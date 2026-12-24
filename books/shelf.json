@@ -1,0 +1,16 @@
+[
+ {
+  "book": "books/nirmala",
+  "title": "निर्मला",
+  "title_en": "Nirmala",
+  "by": "Premchand",
+  "kind": "story"
+ },
+ {
+  "book": "books/emi-ka-sach",
+  "title": "EMI का सच",
+  "title_en": "The truth about EMI",
+  "by": "Kitaab Society",
+  "kind": "skill"
+ }
+]

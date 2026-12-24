@@ -11,7 +11,7 @@ from pathlib import Path
 from sarvamai import SarvamAI
 
 DIR = Path(__file__).parent / "gossip_test"
-CAP = 8.0  # credits, kept under 10 because listed prices leave out GST
+CAP = 20.0  # credits in total. Listed prices leave out GST
 LEDGER = DIR / "spend.json"
 BOOK = (DIR / "nirmala_p10-15.txt").read_text()
 VOICES = {

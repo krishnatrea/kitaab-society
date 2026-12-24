@@ -1,0 +1,53 @@
+"""One purse for every paid Sarvam call. A call is refused before it is made if it could pass a limit."""
+import json, os, threading, time
+from contextlib import contextmanager
+from pathlib import Path
+
+LEDGER = Path(__file__).parent / "gossip_test/spend.json"  # shared with gossip_test.py, so the cap covers everything
+CAP = float(os.environ.get("KITAAB_CAP", 20.0))  # credits in total. Listed prices leave out GST
+_lock, _held = threading.RLock(), [0.0]
+
+
+class Broke(Exception):
+    """The next call could pass a limit."""
+
+
+def _log():
+    return json.loads(LEDGER.read_text()) if LEDGER.exists() else []
+
+
+def spent(day=None):
+    return sum(x["credits"] for x in _log() if day is None or x.get("day") == day)
+
+
+def left():
+    with _lock:
+        return CAP - spent() - _held[0]
+
+
+@contextmanager
+def pay(what, worst, keep=0.0, daily=None):
+    """Sets aside the most a call can cost, then writes down what it did cost.   with pay(...) as bill: bill(cost)
+
+    keep: credits that must still be left afterwards. daily: the most that calls with a daily limit, the live talk, may spend together in one day.
+    """
+    today, start, cost = time.strftime("%Y-%m-%d"), time.time(), [None]
+    with _lock:
+        if worst + keep > left() or daily is not None and spent(today) + _held[0] + worst > daily:
+            raise Broke(f"{spent():.2f} of {CAP:g} credits used, and this call could pass a limit")
+        _held[0] += worst
+    try:
+        yield lambda c: cost.__setitem__(0, c)
+    except Exception as e:
+        # Sarvam answered with an error: nothing was sold. Anything else (a timeout, say) may have been charged.
+        cost[0] = cost[0] if cost[0] is not None else 0.0 if getattr(e, "status_code", None) else worst
+        raise
+    finally:
+        with _lock:
+            _held[0] -= worst
+            c = worst if cost[0] is None else cost[0]
+            if c:
+                LEDGER.parent.mkdir(exist_ok=True)
+                new = LEDGER.with_suffix(".new")
+                new.write_text(json.dumps(_log() + [dict(what=what, credits=round(c, 4), secs=round(time.time() - start, 2), day=today if daily is not None else None)], indent=1))
+                new.replace(LEDGER)

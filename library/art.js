@@ -288,6 +288,13 @@ function scene(style, cast, shot) {
 document.head.insertAdjacentHTML('beforeend', '<style>.scene{display:block;width:100%;height:auto}.sway{animation:sway 1.6s ease-in-out infinite alternate}@keyframes sway{to{transform:translateY(-2.5px)}}@media(prefers-reduced-motion:reduce){.sway{animation:none}}</style>');
 (document.body || document.documentElement).insertAdjacentHTML('afterbegin', DEFS);
 const swatch = (st, b, box) => `<svg viewBox="${box}" style="display:block;width:100%;background:${st.air === STYLE.gond.air ? '#142253' : st === STYLE.cheriyal ? '#c4231c' : '#f6e7c8'};border-radius:8px">${b}</svg>`;
-window.ART = {scene, STYLE, has: {people: LOOK, actions: {...DO, leave: 1}, holds: HOLD, places: PLACE, things: THING, moods: {...MOOD, none: 1}, styles: STYLE},
+// A gossiper seen from the waist up, close to us. The page moves .mouth while they talk and shows .dots while they think.
+const MOUTH = {madhubani: [17, 10], kalighat: [2, 10], gond: [17, 10], cheriyal: [1, 8.5], darbari: [16, 7.5]};
+function teller(style, look, colour = 0) {
+  const st = STYLE[style] || STYLE.madhubani, r = LOOK[look] || LOOK.woman, k = r.kid ? .720 : 1, hs = st.body.head * (r.kid ? 1.250 : 1), [mx, my] = MOUTH[style] || MOUTH.madhubani;
+  const box = r.kid ? [-46, -137, 92, 96] : [-64, -184, 128, 134];
+  return `<svg class="teller" viewBox="${box.join(' ')}" aria-hidden="true"><g class="body">${person(st, look, 'talk', null, colour)}<ellipse class="mouth" cx="${mx * hs * k}" cy="${(my * hs - 122) * k}" rx="${4.500 * k}" ry="0" fill="#6e0d0a" stroke="${st.ink}" stroke-width=".8"/></g><g class="dots">${rep(3, i => dot((26 + i * 12) * k, -164 * k, 4.500 * k, '#fff', `stroke="#1c100c" stroke-width="1.500"`))}</g></svg>`;
+}
+window.ART = {scene, teller, STYLE, has: {people: LOOK, actions: {...DO, leave: 1}, holds: HOLD, places: PLACE, things: THING, moods: {...MOOD, none: 1}, styles: STYLE},
   look: (k, l) => swatch(STYLE[k], person(STYLE[k], l, 'stand', HOLD[LOOK[l].prop] ? LOOK[l].prop : null, 1), '-66 -190 132 200'), thing: (k, t) => swatch(STYLE[k], THING[t].d(STYLE[k]), '-104 -190 208 204'), hold: (k, h) => swatch(STYLE[k], HOLD[h](STYLE[k]), {stick: '-62 -60 130 149', umbrella: '-42 -86 90 103', sword: '-38 -64 76 87', broom: '-48 -42 100 115', flag: '-34 -64 80 92'}[h] || '-30 -46 68 78'), mood: (k, m) => swatch(STYLE[k], MOOD[m] ? MOOD[m](STYLE[k]) : '', '-36 -36 72 72')};
 })();

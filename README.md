@@ -10,19 +10,17 @@ Pick a short book, and each chapter becomes a *mohalla* where aunties and dadis 
 
 🎧 [Listen to the first test scene](gossip_test/aunties_test.mp3) (99 seconds, best with headphones). The robotic voice is a stand-in for the user.
 
-Built for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackathon), in the "Read More Books" track.
+Built for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackathon), for people who want to read more books, or learn a skill from one.
 
-## Status: early build
+## Status
 
 | Part | State |
 | --- | --- |
-| Painted society map (`art-map.html`) | Playable. Its gossip lines are handwritten |
-| AI gossip, voices, typed replies and diary (`gossip_test.py`) | Works in the terminal, for one scene |
-| First web page (`index.html`): art, voices, tap-to-talk and diary | Playable, for one scene. Every voice and reply is recorded, so it makes no AI calls |
+| Website (`index.html`, `app.js`, `app.css`) | Playable, with one story (*Nirmala*) and one skill book (*EMI ka sach*). Both are fully recorded, so they run with no AI calls |
+| Server (`server.py`, `talk.py`): spoken and typed talk, your own book, skill practice | Built. The recorded gossip opens each lane; once you speak, both neighbours answer you live and carry on from what you said. Go quiet and the recorded gossip continues. One exchange costs about 0.45 credits |
+| Director (`director.py`): turns a short book into gossip scenes | Made the *EMI ka sach* lane live with Gemma 4. We then corrected one truth card, one line and the practice by hand |
 | Art library (`library/`, `library.html`): 34 people, 20 actions, 30 places, 60 things, 30 held items and 20 moods in 5 styles | Drawn. Each person has a persona and a Sarvam voice picked by name, not listened to yet |
-| Director (`director.py`): turns a short book into gossip scenes using the library | Passes its tests with stand-in AI answers. Not run on a real book with live AI yet |
-| Live replies on the website | Not built yet |
-| Mic, book uploads | Not built yet |
+| Credit limits (`purse.py`) | Every call reserves its worst cost first. Near the limit, live talk switches off and saved books keep playing |
 
 The first scene covers pages 10–15 of *Nirmala*. We corrected two facts and chose the pauses by hand. The director is meant to make that automatic for any book.
 
@@ -30,13 +28,29 @@ The first scene covers pages 10–15 of *Nirmala*. We corrected two facts and ch
 
 - **Token Factory:** Gemma 4 writes the gossip and the live replies.
 - **Bulbul v4 Flash:** gives each aunty a voice.
-- **Saaras v4:** used once to check that the recorded speech is clear. It will power the mic.
+- **Saaras v4:** turns what you say into text for the mic, and was used to check that the recorded speech is clear.
 
 ## Try it
 
-**The first scene:** open `index.html` in a browser, with sound on. It needs no key.
+**The website:** this needs only Python, no key. The recorded book plays in full; live talk and new books stay off.
 
-**The map:** open `art-map.html` in a browser. It needs no key.
+```bash
+python3 server.py       # then open http://localhost:8130
+```
+
+**Everything, with a pretend AI:** talk to the aunties, bring a book and try skill practice without a key or credits. The answers are canned.
+
+```bash
+python3 test_server.py --serve    # then open http://localhost:8131
+```
+
+**Live:** put your Sarvam key in `.env` (steps below), then start the server with it. `KITAAB_CAP` is the most it may ever spend, counted in credits, and `KITAAB_DAILY` is the most live talk may spend in a day. A new book with voices needs about 3 credits per lane.
+
+```bash
+KITAAB_CAP=20 KITAAB_DAILY=5 uv run --env-file .env server.py
+```
+
+The mic works on `localhost` or over HTTPS.
 
 **The art library:** open `library.html` to see every drawing and persona, or `stage.html` to watch the first scene staged with it. Neither needs a key.
 
@@ -44,6 +58,7 @@ The first scene covers pages 10–15 of *Nirmala*. We corrected two facts and ch
 
 ```bash
 python3 test_director.py    # no key, no credits
+python3 test_server.py      # no key, no credits
 python3 director.py gossip_test/nirmala_p10-15.txt --title Nirmala --plan
 ```
 
@@ -57,11 +72,19 @@ uv run --env-file .env gossip_test.py voice   # records the scene, about 2 credi
 uv run --env-file .env gossip_test.py chat    # press Enter to listen, or type to join in
 ```
 
-The script adds up what it spends and stops before 8 credits.
+The script adds up what it spends and stops before 20 credits.
 
-To rebuild the page's audio and text from a recorded scene, run `python3 build_page.py`. It makes no Sarvam calls.
+To rebuild the first book from its recorded scene, run `python3 build_page.py` and then `python3 first_book.py`. They make no Sarvam calls.
+
+To make another book and put it on the shelf (about 3 credits):
+
+```bash
+uv run --env-file .env director.py books/emi-ka-sach/source.txt --title "EMI ka sach" --slug emi-ka-sach --kind skill
+uv run --env-file .env add_book.py emi-ka-sach --by "Kitaab Society"
+```
 
 ## Credits
 
+- *EMI ka sach* is a short chapter written for this project with AI help. It teaches general money sense and is not financial advice.
 - *Nirmala* is by Premchand. The text comes from [Hindi Wikisource](https://hi.wikisource.org/wiki/निर्मला), which marks it as public domain in India.
 - The art is drawn in code and inspired by Kaavad (Rajasthan), Madhubani (Bihar), Kalighat (Kolkata), Gond (Madhya Pradesh), Cheriyal (Telangana), and Mughal and Awadh court painting. Thank you to the artist communities who keep these traditions alive.

@@ -12,10 +12,10 @@ read -> check -> write -> stage. The AI does each step, and plain code checks it
 import argparse, difflib, hashlib, json, os, random, re, sys, time
 from pathlib import Path
 
+import purse
+
 HERE = Path(__file__).parent
 CATALOG = json.loads((HERE / "library/catalog.js").read_text().split("window.CATALOG =", 1)[1].strip().rstrip(";"))
-LEDGER = HERE / "gossip_test/spend.json"  # shared with gossip_test.py, so the cap covers both
-CAP = 8.0  # credits in total. Listed prices leave out GST
 MODEL, PRICE_IN, PRICE_OUT = "gemma4", 35, 90  # credits per million tokens, from Sarvam's pricing page
 MAX_WORDS, MIN_FACTS = 2500, 4
 
@@ -44,47 +44,43 @@ class Problem(Exception):
     """An answer the checks refuse."""
 
 
+class Unfit(Exception):
+    """A text we will not make gossip from."""
+
+
 # ================= talking to the AI =================
-def spent():
-    return sum(x["credits"] for x in json.loads(LEDGER.read_text())) if LEDGER.exists() else 0.0
-
-
 def top_cost(system, user, max_tokens):
     return (len((system + user).encode()) * PRICE_IN + max_tokens * PRICE_OUT) / 1e6  # a token is never shorter than a byte
 
 
 class Sarvam:
     """Asks the model, stops at the credit cap, and saves every answer so it is paid for only once."""
-    def __init__(self, folder):
-        self.folder, self.client = folder, None
+    def __init__(self, folder, keep=0.0, daily=None):
+        self.folder, self.client, self.limits = folder, None, dict(keep=keep, daily=daily)
 
     def __call__(self, step, system, user, max_tokens, temperature):
         key = hashlib.sha256(f"{MODEL}|{system}|{user}|{temperature}".encode()).hexdigest()[:12]
         saved = self.folder / f"{step}_{key}.txt"
         if saved.exists():
             return saved.read_text()
-        if spent() + top_cost(system, user, max_tokens) > CAP:
-            sys.exit(f"Stopped: {spent():.2f} credits used, and this call could pass the cap of {CAP}.")
         if not self.client:
             from sarvamai import SarvamAI
             self.client = SarvamAI(api_subscription_key=os.environ["SARVAM_API_KEY"], timeout=90)
-        t = time.time()
-        r = self.client.chat.completions_v2(model=MODEL, max_tokens=max_tokens, temperature=temperature,
-            messages=[{"role": "system", "content": system}, {"role": "user", "content": user}])
-        cost = (r.usage.prompt_tokens * PRICE_IN + r.usage.completion_tokens * PRICE_OUT) / 1e6
-        log = json.loads(LEDGER.read_text()) if LEDGER.exists() else []
-        LEDGER.write_text(json.dumps(log + [dict(what=f"director {step}", credits=round(cost, 4), secs=round(time.time() - t, 2))], indent=1))
+        with purse.pay(f"director {step}", top_cost(system, user, max_tokens), **self.limits) as bill:
+            r = self.client.chat.completions_v2(model=MODEL, max_tokens=max_tokens, temperature=temperature,
+                messages=[{"role": "system", "content": system}, {"role": "user", "content": user}])
+            bill((r.usage.prompt_tokens * PRICE_IN + r.usage.completion_tokens * PRICE_OUT) / 1e6)
         text = r.choices[0].message.content or ""
         self.folder.mkdir(parents=True, exist_ok=True)
         saved.write_text(text)
         return text
 
 
-def ask(ai, step, system, user, shape, check, max_tokens=6000, temperature=0.4):
-    """Ask for JSON and check it. A refused answer gets one more try, told what was wrong."""
+def ask(ai, step, system, user, shape, check, max_tokens=6000, temperature=0.4, tries=2):
+    """Ask for JSON and check it. A refused answer is asked again, told what was wrong."""
     user += "\n\nसिर्फ़ एक valid JSON दो, इसी आकार में, और कुछ नहीं:\n" + shape
     note = ""
-    for attempt in (1, 2):
+    for attempt in range(1, tries + 1):
         text = ai(step, system, user + note, max_tokens, temperature)
         try:
             try:
@@ -96,9 +92,9 @@ def ask(ai, step, system, user, shape, check, max_tokens=6000, temperature=0.4):
             except (KeyError, TypeError, AttributeError, ValueError) as e:
                 raise Problem(f"a field is missing or has the wrong form ({e})")
         except Problem as p:
-            print(f"  {step}: refused, {p}" + (". Asking once more." if attempt == 1 else "."))
+            print(f"  {step}: refused, {p}" + (". Asking again." if attempt < tries else "."))
             note, last = f"\n\nपिछले जवाब में यह गलती थी, ठीक करो: {p}", p
-    raise Problem(f"{step} failed twice: {last}")
+    raise Problem(f"{step} failed {tries} times: {last}")
 
 
 # ================= the book =================
@@ -156,10 +152,12 @@ def find_quote(quote, pages):
 # ================= step 1: read =================
 def read(ai, pages, kind):
     book = "\n\n".join(f"[{n}]\n{t}" for n, t in pages)
-    topic = ("रोज़ की ज़िंदगी में काम आने वाली 7 बातें चुनो जो यह किताब सिखाती है। rumour: वही बात उलटी, जैसी आम गलती लोग सच में करते हैं।\ncast: एक या दो पड़ोसी गढ़ो जिन्हें यही सीखना है, और किताब में लोग हों तो वे भी।\npractice.task: सुनने वाला 30 सेकंड में बोलकर क्या करके दिखाए। practice.checks: अच्छे जवाब की 3 निशानियाँ।"
+    topic = ("रोज़ की ज़िंदगी में काम आने वाली 7 बातें चुनो जो यह किताब सिखाती है। rumour: वही बात उलटी, जैसी आम गलती लोग सच में करते हैं। किताब में असली अंक या उदाहरण हों तो fact और rumour दोनों में वही रखो।\ncast: एक या दो पड़ोसी गढ़ो जिन्हें यही सीखना है, और किताब में लोग हों तो वे भी।\npractice.task: सुनने वाले से सीधे तुम कहकर बोलो कि 30 सेकंड में बोलकर क्या करके दिखाए। काम ऐसा हो जो किताब का हुनर असली ज़िंदगी में लगाए, सुनने वाला अपनी ही भूमिका में रहे, और हिसाब के लिए ज़रूरी अंक task में हों। practice.checks: अच्छे जवाब की 3 छोटी निशानियाँ, हर एक 8 शब्द से कम, जिनमें सही जवाब या अंक मत बताओ।"
              if kind == "skill" else "7 तथ्य चुनो जिन पर मोहल्ला सबसे ज़्यादा बातें करेगा: झगड़े, पैसे, राज़, फ़ैसले, किसने किसे क्या कहा।\nrumour: वही बात गलत रूप में, जैसे पड़ोसन ने उल्टा सुन लिया हो।\ncast: इन तथ्यों के लोग, ज़्यादा से ज़्यादा 6।")
 
     def check(d):
+        if d.get("fit") is False:
+            raise Unfit(str(d.get("why_not") or "")[:200])
         cast = {}
         for c in d["cast"][:6]:
             cid = re.sub(r"[^a-z0-9_]", "", str(c["id"]).lower())
@@ -189,8 +187,9 @@ title: इस हिस्से का मज़ेदार नाम, 2 स�
 {topic}
 fact: आज की आसान बोलचाल में एक वाक्य। quote: सबूत के लिए किताब से 6 से 12 लगातार शब्द हूबहू।
 rumour सुनने में सच लगे, पर fact के साथ सच न हो सके। "अफ़वाह" शब्द मत लिखो। fact_en और rumour_en: सीधा English अनुवाद।
+fit: false सिर्फ़ तब, जब हिस्से में यौन सामग्री, नफ़रत, खुद को या किसी को नुकसान पहुँचाने के तरीके, या किसी असली आम इंसान की निजी बातें हों, या वह न कहानी हो न कुछ सिखाता हो। तब why_not में एक आसान वाक्य में वजह दो। साहित्य में दुख, झगड़ा या बुरे लोग होना ठीक है।
 cast id: छोटे English अक्षर। look इनमें से एक: {"; ".join(f"{k} ({v['draws']})" for k, v in CATALOG["people"].items())}""",
-        '{"title": "...", "title_en": "...", "about": "...", "cast": [{"id": "ravi", "name": "रवि", "look": "man"}], "facts": [{"fact": "...", "fact_en": "...", "quote": "...", "rumour": "...", "rumour_en": "..."}]'
+        '{"fit": true, "why_not": "", "title": "...", "title_en": "...", "about": "...", "cast": [{"id": "ravi", "name": "रवि", "look": "man"}], "facts": [{"fact": "...", "fact_en": "...", "quote": "...", "rumour": "...", "rumour_en": "..."}]'
         + (', "practice": {"task": "...", "checks": ["...", "...", "..."]}}' if kind == "skill" else "}"), check)
 
 
@@ -219,6 +218,25 @@ def verify(ai, scene, seed):
     scene["facts"], scene["lies"] = facts, sorted(random.Random(seed).sample(can_lie, 2))
 
 
+def listen(ai, scene, lines):
+    """A lie must sound as true as the rest. If the talk itself gives it away, there is nothing left to catch."""
+    cards = [dict(id=f["id"], baat=f["rumour"]) for f in scene["facts"] if f["id"] in scene["lies"]]
+
+    def check(d):
+        by = {int(v["id"]): v for v in d["results"]}
+        if not set(scene["lies"]) <= set(by):
+            raise Problem("every id must be judged")
+        return by
+
+    by = ask(ai, "listen", "तुम सख़्त जाँचकर्ता हो। सिर्फ़ बातचीत पढ़कर फ़ैसला करते हो, अपनी जानकारी से नहीं।",
+        json.dumps(cards, ensure_ascii=False) + "\n\nबातचीत:\n" + "\n".join(f"{l['who']}: {l['text']}" for l in lines)
+        + "\n\nहर id के लिए: told_as_true = कोई इस बात को पक्की सच्चाई की तरह बताता है, किसी की गलतफ़हमी या सोच की तरह नहीं। given_away = बातचीत में ही कोई इसे गलत, पागलपन या बेवकूफ़ी कहता है, या इसका उलटा बताता है।",
+        '{"results": [{"id": 1, "told_as_true": true, "given_away": false}]}', check, max_tokens=600, temperature=0.1)
+    bad = [i for i in scene["lies"] if by[i].get("told_as_true") is not True or by[i].get("given_away") is not False]
+    if bad:
+        raise Problem(f"baat {bad} must be told as a plain sure fact, not as someone's mistake or belief, and nobody may doubt it or say the opposite")
+
+
 # ================= step 3: write the gossip. The writer is not told which two are false =================
 def write(ai, scene):
     lies, tellers = set(scene["lies"]), scene["tellers"]
@@ -239,6 +257,13 @@ def write(ai, scene):
         used = {l["fact"] for l in lines} - {0}
         if not lies <= used or len(used) < 4:
             raise Problem(f"these ids must be used: {sorted(lies)}, and at least 4 in total")
+        if len({l["who"] for l in lines if l["fact"]}) < 2:
+            raise Problem("one person tells every baat. Both must bring news")
+        listen(ai, scene, lines)
+        v = d.get("invite") if isinstance(d.get("invite"), dict) else {}
+        text = str(v.get("text") or "").strip()
+        good = 3 <= len(text.split()) <= 28 and "?" in text and v.get("who") in tellers
+        scene["invite"] = dict(who=v["who"], text=text, en=str(v.get("en", ""))) if good else dict(who=tellers[0], text="अरे, ऐसे चुपचाप क्या सुनना? इधर आओ, तुम बताओ! तुम्हारी क्या राय है?", en="Why just listen quietly? Come here, you tell us! What do you think?")
         return lines
 
     scene["lines"] = ask(ai, "write", voice(tellers), f"किताब का हिस्सा: {scene['about']}\nमोहल्ले तक पहुँची बातें:\n" + json.dumps(told, ensure_ascii=False) + f"""
@@ -247,14 +272,17 @@ def write(ai, scene):
 1. पहले 3 संवादों में साफ़ हो जाए कि किसकी बात हो रही है और मामला क्या है।
 2. बातें रट कर मत सुनाओ। दोनों अपनी राय, ताने और अपने घर के किस्से मिलाकर बताएँ।
 3. कुल 5 बातें आएँ, जिनमें {sorted(lies)} ज़रूर हों, और उनका मतलब बिल्कुल न बदले। जिस संवाद में कोई बात आए, baat_id में उसका id दो, वरना 0।
+   हर बात पक्की ख़बर की तरह बताओ, "उसे लगा कि" या "वह समझता है कि" की तरह नहीं। कोई किसी बात को गलत या पागलपन न कहे। दोनों लोग कम से कम एक-एक बात लाएँ, और अंक हों तो अंक बोलें।
 4. एक मज़ाक शुरू में बोओ और आख़िर में नए मोड़ के साथ वापस लाओ।
 5. कुछ संवाद सिर्फ़ दो या तीन शब्द के हों। कोई संवाद 25 शब्द से लंबा न हो।
 6. आख़िरी संवाद बीच में रुके, ताकि आगे सुनने का मन करे।
+invite: पास खड़े सुनने वाले को बातचीत में खींचने वाला एक अलग संवाद, 20 शब्द तक, इसी विषय पर उसकी अपनी ज़िंदगी या राय के एक आसान सवाल के साथ। वह लड़का है या लड़की, पता नहीं, इसलिए वाक्य से पता न चले।
 en: छोटा, मज़ेदार English अनुवाद। punch: true सिर्फ़ वहाँ जहाँ किसी मज़ाक की आख़िरी चोट हो।""",
-        '{"lines": [{"who": "%s", "text": "...", "en": "...", "baat_id": 0, "punch": false}]}' % tellers[0], check, max_tokens=8000, temperature=0.9)
+        '{"lines": [{"who": "%s", "text": "...", "en": "...", "baat_id": 0, "punch": false}], "invite": {"who": "%s", "text": "...?", "en": "..."}}' % tuple(tellers), check, max_tokens=8000, temperature=0.9, tries=3)
     # The listener may speak only after a punchline, about 40% and 75% of the way through.
     n, ok = len(scene["lines"]), [i for i, l in enumerate(scene["lines"]) if l.pop("punch") and i < len(scene["lines"]) - 1]
-    scene["pauses"] = sorted({min(ok, key=lambda i: abs(i - n * at)) for at in (0.4, 0.75)}) if ok else [int(n * 0.4), int(n * 0.75)]
+    near = {min(ok, key=lambda i: abs(i - n * at)) for at in (0.4, 0.75)} if ok else set()
+    scene["pauses"] = sorted(near) if len(near) == 2 else [int(n * 0.4), int(n * 0.75)]
 
 
 # ================= step 4: stage it. The AI may only name things the library can draw =================
@@ -350,7 +378,7 @@ def direct(ai, text, title, kind="story", scenes=1, style=None, tellers=None):
         scene["tellers"] = list(tellers or TELLERS[i % len(TELLERS)])
         write(ai, scene)
         stage(ai, scene)
-        scene.update(style=style or styles[i % len(styles)], pages=[run[0][0], run[-1][0]])
+        scene.update(style=style or styles[i % len(styles)], pages=[run[0][0], run[-1][0]], text=[list(p) for p in run])
         print(f"  ready: {len(scene['lines'])} lines, {len(scene['shots'])} pictures" + (f". Not in the library: {', '.join(scene['missing'])}" if scene["missing"] else ""))
         out.append(scene)
     return dict(title=title, kind=kind, unit=unit, scenes=out)
@@ -386,10 +414,10 @@ if __name__ == "__main__":
             size = sum(len(t.encode()) for _, t in run)
             # Tokens come from the book once and from our own lists about once per call; answers are capped.
             likely, most = (size / 4 * 35 + 9000 * 35 + 6500 * 90) / 1e6, (size * 35 + 40000 * 35 + (6000 * 2 + 1500 + 8000) * 90) / 1e6
-            print(f"Scene {i}: {unit}s {run[0][0]} to {run[-1][0]}, {sum(len(t.split()) for _, t in run)} words. Likely about {likely:.1f} credits, at most about {2 * most:.1f} if every step is asked twice.")
-        sys.exit(f"{spent():.2f} of {CAP} credits used so far. Nothing was called.")
+            print(f"Scene {i}: {unit}s {run[0][0]} to {run[-1][0]}, {sum(len(t.split()) for _, t in run)} words. Likely about {likely:.1f} credits, at most about {2.5 * most:.1f} if every step is asked again.")
+        sys.exit(f"{purse.spent():.2f} of {purse.CAP:g} credits used so far. Nothing was called.")
     try:
         path = save(direct(Sarvam(HERE / "books" / slug / "replies"), text, a.title, a.kind, a.scenes, a.style, a.tellers), slug)
-    except Problem as p:
+    except (Problem, Unfit, purse.Broke) as p:
         sys.exit(f"Stopped: {p}")
-    print(f"\nSaved {path.relative_to(HERE)}. {spent():.2f} of {CAP} credits used.\nWatch it: stage.html?book={slug}")
+    print(f"\nSaved {path.relative_to(HERE)}. {purse.spent():.2f} of {purse.CAP:g} credits used.\nWatch it: stage.html?book={slug}")

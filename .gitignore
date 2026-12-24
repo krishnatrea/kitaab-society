@@ -11,3 +11,6 @@ gossip_test/bad_reply.txt
 
 # raw AI answers saved by director.py
 books/*/replies/
+
+# books people bring to the website
+made/

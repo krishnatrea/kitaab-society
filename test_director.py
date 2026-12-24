@@ -17,6 +17,7 @@ READ = dict(title="घी और घमंड", title_en="Ghee and pride", about
           dict(id="guest", name="बाराती", look="old_man"), dict(id="seller", name="घी वाला", look="merchant")],
     facts=[dict(fact=f["fact"], quote=f["quote"], rumour=f["rumour"], fact_en=FACT_EN.get(f["id"], ("",))[0], rumour_en=FACT_EN.get(f["id"], ("", ""))[1]) for f in OLD["facts"]])
 VERIFY = dict(results=[dict(id=i, fact_ok=True, rumour_false=i in (3, 7)) for i in range(1, 8)])
+LISTEN = dict(results=[dict(id=i, told_as_true=True, given_away=False) for i in range(1, 8)])
 WHO = dict(sharma="woman", verma="old_woman")
 WRITE = dict(lines=[dict(who=WHO[l["who"]], text=l["text"], en=EN[l["text"]], baat_id=l["baat_id"], punch=i in (5, 9)) for i, l in enumerate(OLD["lines"])])
 p = lambda who, does, **k: dict(who=who, does=does, **k)
@@ -34,7 +35,7 @@ STAGE = dict(shots=[
 
 def fake(**changed):
     """Stands in for the AI. A list gives a different answer on each try."""
-    answers = dict(read=READ, verify=VERIFY, write=WRITE, stage=STAGE) | changed
+    answers = dict(read=READ, verify=VERIFY, write=WRITE, listen=LISTEN, stage=STAGE) | changed
     calls = []
 
     def ai(step, system, user, max_tokens, temperature):
@@ -69,6 +70,11 @@ assert [f["book"]["page"] for f in s["facts"]] == [f["page"] for f in OLD["facts
 assert all(f["book"]["mark"] in f["book"]["text"] for f in s["facts"])
 assert s["lies"] == [3, 7] and s["pauses"] == [5, 9] and len(s["shots"]) == 8 and [f["id"] for f in s["facts"] if "true_shot" in f] == [3, 7]
 assert "झूठ" not in next(u for step, u in ai.calls if step == "write"), "the writer must not be told what is false"
+assert s["invite"]["who"] == "woman" and "?" in s["invite"]["text"]
+# A lie that the talk itself gives away is written again, and so is gossip where one person does all the telling.
+gone = edit(LISTEN, lambda x: x["results"][2].update(given_away=True)); ai = fake(listen=[gone, LISTEN]); run(ai)
+assert "baat [3] must be told" in [u for step, u in ai.calls if step == "write"][1] and "failed 3 times" in refused(fake(listen=gone))
+assert "Both must bring news" in refused(fake(write=edit(WRITE, lambda w: [l.update(baat_id=0) for l in w["lines"] if l["who"] == "old_woman"] and [w["lines"][i].update(who="woman") for i in range(14)])))
 # 2. A made-up quote is dropped, and too few real ones stops the run.
 one = edit(READ, lambda r: r["facts"][0].update(quote="यह वाक्य इस किताब में कहीं भी नहीं लिखा है"))
 v6 = dict(results=[dict(id=i, fact_ok=True, rumour_false=True) for i in range(1, 7)])
