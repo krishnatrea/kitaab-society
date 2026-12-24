@@ -1,20 +1,37 @@
 // Kitaab Society, the page. It plays saved books by itself; live talk and new books come from server.py.
 const $ = id => document.getElementById(id), rep = (n, f) => Array.from({length: n}, (_, i) => f(i)).join('');
-const PEOPLE = CATALOG.people, name = k => PEOPLE[k].name, K = '#1c100c';
+const PEOPLE = CATALOG.people, name = k => pack.names?.[k] || PEOPLE[k].name, K = '#1c100c';
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches, sleep = ms => new Promise(r => setTimeout(r, ms));
 const el = (tag, cls = '', text = '') => { const e = document.createElement(tag); e.className = cls; e.textContent = text; return e; };
 const button = (label, fn, cls = '', en) => { const b = el('button', cls, label); b.type = 'button'; if (en) b.append(el('span', 't', en)); b.onclick = () => fn(b); return b; };
 
 // ---------- what this phone remembers ----------
-let mem = {made: [], notes: {}, en: true, job: null};
+let mem = {made: [], notes: {}, en: true, job: null, lang: null};
 try { mem = {...mem, ...JSON.parse(localStorage.getItem('kitaab') || '{}')}; } catch {}
 const keep = () => { try { localStorage.setItem('kitaab', JSON.stringify(mem)); } catch {} };
+// ---------- languages. Each sentence in the code is a key; lang/xx.json holds what people read ----------
+const LANGS = CATALOG.languages; let pack = {};
+const t = (s, v = {}) => (pack.ui?.[s] ?? s).replace(/\{(\w+)\}/g, (_, k) => v[k] ?? '');
+async function speakIn(lang) {
+  if (!LANGS[lang]) lang = 'hi'; let p = {};
+  try { const r = await fetch(`lang/${lang}.json`); if (!r.ok) throw 0; p = await r.json(); } catch { lang = 'hi'; }
+  pack = p; mem.lang = lang; keep(); books.clear(); document.documentElement.lang = LANGS[lang].code.replace('od', 'or'); $('say').lang = LANGS[lang].code.replace('od', 'or');
+  const font = {bn: 'Da', te: 'Tammudu', ta: 'Thambi', gu: 'Bhai', kn: 'Tamma', ml: 'Chettan', pa: 'Paaji', od: 'Bhaina'}[lang];
+  if (font && !$('font-' + lang)) { const l = el('link'); l.id = 'font-' + lang; l.rel = 'stylesheet'; l.href = `https://fonts.googleapis.com/css2?family=Baloo+${font}+2:wght@500;700;800&display=swap`; document.head.append(l); }
+  document.body.style.setProperty('--script', font ? `"Baloo ${font} 2"` : '"Baloo 2"');
+  document.querySelectorAll('[data-t]').forEach(e => e.textContent = t(e.dataset.t)); $('typed').placeholder = t('Apni baat likho'); $('typed').ariaLabel = t('Apni baat likho'); captions();
+}
+function languages() {
+  const s = el('nav', 'langs'); s.setAttribute('aria-label', 'Language');
+  for (const [k, l] of Object.entries(LANGS).sort(([a], [b]) => (b === mem.lang) - (a === mem.lang))) { const b = button(l.name, async () => { await speakIn(k); route(); }, k === mem.lang ? '' : 'soft'); b.lang = l.code; b.title = l.english; if (k === mem.lang) b.setAttribute('aria-current', 'true'); s.append(b); }
+  return s;
+}
 let live = false, server = {live: false, books: 0, words: 2500, least: 250};
 async function checkServer() { try { const r = await fetch('api/status'); if (r.ok) server = await r.json(); } catch {} live = server.live; }
 async function post(url, body, type = 'application/json') {
-  let r; try { r = await fetch(url, {method: 'POST', headers: {'Content-Type': type}, body: type === 'application/json' ? JSON.stringify(body) : body, signal: AbortSignal.timeout(60000)}); } catch { throw Error('मोहल्ले से संपर्क टूट गया। फिर से कोशिश करो।'); }
+  let r; try { r = await fetch(url, {method: 'POST', headers: {'Content-Type': type}, body: type === 'application/json' ? JSON.stringify(body) : body, signal: AbortSignal.timeout(60000)}); } catch { throw Error(t('मोहल्ले से संपर्क टूट गया। फिर से कोशिश करो।')); }
   const d = await r.json().catch(() => ({}));
-  if (!r.ok) { if (r.status === 503) live = false; throw Error(d.why || 'कुछ गड़बड़ हो गई।'); }
+  if (!r.ok) { if (r.status === 503) live = false; throw Error(t(d.why || 'कुछ गड़बड़ हो गई।')); }
   return d;
 }
 
@@ -34,36 +51,37 @@ const crown = `<svg class="crown" viewBox="0 0 430 128" aria-hidden="true"><path
 // ================= the society: one lane for each part of the book =================
 const books = new Map();
 async function load(path) {
-  if (!books.has(path)) { const r = await fetch(path + '/story.json'); if (!r.ok) throw Error('यह किताब नहीं मिली।'); books.set(path, await r.json()); }
+  if (!books.has(path)) { let r = mem.lang === 'hi' ? null : await fetch(`${path}/story_${mem.lang}.json`); const other = r && !r.ok; if (!r?.ok) r = await fetch(path + '/story.json'); if (!r.ok) throw Error('404'); books.set(path, {...await r.json(), other}); }
   return books.get(path);
 }
-const unit = (b, n) => `${b.unit === 'page' ? 'Page' : 'Hissa'} ${n}`, note = (path, i) => mem.notes[`${path}/${i}`];
-const topCard = () => { const t = el('div'); t.innerHTML = crown; const c = el('div', 'card top'); c.append(el('h1', '', 'Kitaab Society'), el('p', '', 'Kitaab aapki, gapshap mohalle ki.'), el('p', 't', 'Your book becomes a neighbourhood that gossips about it.')); t.append(c); return t; };
+const unit = (b, a, z = a) => t((b.unit === 'page' ? 'Page' : 'Hissa') + (z > a ? ' {a} se {b}' : ' {n}'), {n: a, a, b: z}), note = (path, i) => mem.notes[`${path}/${i}`];
+const topCard = () => { const w = el('div'); w.innerHTML = crown; const c = el('div', 'card top'); c.append(el('h1', '', 'Kitaab Society'), el('p', '', t('Kitaab aapki, gapshap mohalle ki.')), el('p', 't', 'Your book becomes a neighbourhood that gossips about it.'), languages()); w.append(c); return w; };
 let shelfList;
 async function shelf(on) {
   shelfList ??= await fetch('books/shelf.json').then(r => r.json()).catch(() => []);
-  const s = el('nav', 'shelf'); s.setAttribute('aria-label', 'Kitaabein');
-  for (const b of [...shelfList, ...mem.made]) { const x = button(b.title, () => location.hash = '#/' + b.book, b.book === on ? '' : 'soft'); if (b.book === on) x.setAttribute('aria-current', 'page'); x.append(el('small', '', b.kind === 'skill' ? 'Hunar' : 'Kahani')); s.append(x); }
-  s.append(button('+ Apni kitaab', () => location.hash = '#/nayi', on === 'new' ? '' : 'green')); return s;
+  const s = el('nav', 'shelf'); s.setAttribute('aria-label', t('Kitaabein'));
+  for (const b of [...shelfList, ...mem.made]) { const x = button(pack.books?.[b.book] || b.title, () => location.hash = '#/' + b.book, b.book === on ? '' : 'soft'); if (b.book === on) x.setAttribute('aria-current', 'page'); x.append(el('small', '', t(b.kind === 'skill' ? 'Hunar' : 'Kahani'))); s.append(x); }
+  s.append(button(t('+ Apni kitaab'), () => location.hash = '#/nayi', on === 'new' ? '' : 'green')); return s;
 }
 async function home(path) {
   const me = ++view; let b;
   try { b = await load(path); } catch (e) { b = null; }
   const parts = [topCard(), await shelf(path)]; if (me !== view) return;
-  if (!b) parts.push(Object.assign(el('div', 'card about'), {textContent: 'यह किताब नहीं मिली। शायद link अधूरा है।'}));
+  if (!b) parts.push(Object.assign(el('div', 'card about'), {textContent: t('यह किताब नहीं मिली। शायद link अधूरा है।')}));
   else {
     if (path.startsWith('made/') && !mem.made.some(m => m.book === path)) { mem.made.push({book: path, title: b.title, kind: b.kind}); keep(); }
     const c = el('div', 'card about'); c.append(el('h2', '', b.title), el('div', 't', [b.by, b.kind === 'skill' ? 'Learn a skill' : 'A story', `${b.scenes.length} ${b.scenes.length > 1 ? 'lanes' : 'lane'}`].filter(Boolean).join(' · ')));
-    if (path.startsWith('made/')) { const r = el('div', 'row'); r.append(button('Link bhejo', async x => { const d = {title: b.title, url: location.href}; try { if (navigator.share) await navigator.share(d); else { await navigator.clipboard.writeText(d.url); x.textContent = 'Link copy ho gaya'; } } catch {} }, 'soft'), button('Shelf se hatao', () => { mem.made = mem.made.filter(m => m.book !== path); keep(); location.hash = '#/'; }, 'soft')); c.append(r); }
+    if (b.other) c.append(el('p', '', t('Yeh kitaab abhi is bhasha mein nahi hai, isliye Hindi mein hai.')));
+    if (path.startsWith('made/')) { const r = el('div', 'row'); r.append(button(t('Link bhejo'), async x => { const d = {title: b.title, url: location.href}; try { if (navigator.share) await navigator.share(d); else { await navigator.clipboard.writeText(d.url); x.textContent = t('Link copy ho gaya'); } } catch {} }, 'soft'), button(t('Shelf se hatao'), () => { mem.made = mem.made.filter(m => m.book !== path); keep(); location.hash = '#/'; }, 'soft')); c.append(r); }
     parts.push(c);
     b.scenes.forEach((s, i) => {
-      const n = note(path, i), t = el('button', 'tier' + (n?.done ? ' open' : '')); t.type = 'button';
-      t.innerHTML = ART.scene(s.style, s.cast, s.shots[0]) + ['l', 'r'].map(x => `<span class="leaf ${x}">${leaf(x, i % 4)}</span>`).join('');
-      t.setAttribute('aria-label', `${s.title_en || s.title}, darwaza kholo`);
-      t.append(el('span', 'tag', n?.done ? `${n.found} / ${s.lies.length} jhooth pakde · Phir suno` : 'Darwaza kholo'));
-      t.onclick = async () => { unlock(); t.classList.add('open'); if (!n?.done && !calm) await sleep(900); location.hash = `#/${path}/${i}`; };
-      const beam = el('div', 'beam'); beam.append(el('b', '', s.title), el('span', '', `${unit(b, s.pages[0])}${s.pages[1] > s.pages[0] ? ' se ' + s.pages[1] : ''} · ${s.tellers.map(name).join(' aur ')}`));
-      parts.push(t, beam);
+      const n = note(path, i), d = el('button', 'tier' + (n?.done ? ' open' : '')); d.type = 'button';
+      d.innerHTML = ART.scene(s.style, s.cast, s.shots[0]) + ['l', 'r'].map(x => `<span class="leaf ${x}">${leaf(x, i % 4)}</span>`).join('');
+      d.setAttribute('aria-label', `${s.title}, ${t('Darwaza kholo')}`);
+      d.append(el('span', 'tag', n?.done ? t('{n} / {m} jhooth pakde · Phir suno', {n: n.found, m: s.lies.length}) : t('Darwaza kholo')));
+      d.onclick = async () => { unlock(); d.classList.add('open'); if (!n?.done && !calm) await sleep(900); location.hash = `#/${path}/${i}`; };
+      const beam = el('div', 'beam'); beam.append(el('b', '', s.title), el('span', '', `${unit(b, ...s.pages)} · ${s.tellers.map(name).join(' · ')}`));
+      parts.push(d, beam);
     });
   }
   $('home').replaceChildren(...parts); $('home').hidden = false; $('lane').hidden = true; document.title = (b ? b.title + ' · ' : '') + 'Kitaab Society'; scrollTo(0, 0);
@@ -72,41 +90,41 @@ async function home(path) {
 // ================= bring your own book =================
 async function newBook() {
   const me = ++view; await checkServer(); const top = topCard(), sh = await shelf('new'); if (me !== view) return;
-  const box = el('div'); $('home').replaceChildren(top, sh, box); $('home').hidden = false; $('lane').hidden = true; document.title = 'Nayi kitaab · Kitaab Society'; scrollTo(0, 0);
+  const box = el('div'); $('home').replaceChildren(top, sh, box); $('home').hidden = false; $('lane').hidden = true; document.title = `${t('Apni kitaab laao')} · Kitaab Society`; scrollTo(0, 0);
   if (mem.job) return watch(box, me);
   const f = el('form', 'card');
-  f.innerHTML = `<div><h2>Apni kitaab laao</h2><p class="sub">Chhoti kitaab ya ek hissa do. Mohalla use padhega aur gapshap shuru kar dega.</p></div>
-<label>Kitaab ka naam<input name="title" maxlength="80" required autocomplete="off"></label>
-<fieldset><legend>Yeh kya hai?</legend><label><input type="radio" name="kind" value="story" checked>Kahani</label><label><input type="radio" name="kind" value="skill">Hunar, kuch seekhna hai</label></fieldset>
-<label>Kitaab ka hissa<textarea name="text" required placeholder="Yahan paste karo"></textarea></label>
-<div class="row"><label class="btn soft">Ya .txt file chuno<input type="file" accept=".txt,text/plain" hidden></label><span id="count" class="sub" style="margin:0;align-self:center"></span></div>
-<fieldset id="lanes"><legend>Kitni galiyan?</legend></fieldset>
-<label><input type="checkbox" name="allowed" required>Yeh likhai meri hai, ya mujhe ise yahan daalne ki ijaazat hai</label>
-<p class="sub" style="margin:0">Yeh hissa Sarvam AI ko bheja jaata hai aur is website par rakha jaata hai. Jiske paas link hoga, wahi khol payega.</p>
-<div class="err" role="alert" hidden></div><div><button class="green">Mohalla basao</button></div>`;
-  const err = f.querySelector('.err'), say = t => { err.textContent = t; err.hidden = !t; };
+  f.innerHTML = `<div><h2>${t('Apni kitaab laao')}</h2><p class="sub">${t('Chhoti kitaab ya ek hissa do. Mohalla use padhega aur gapshap shuru kar dega.')}</p></div>
+<label>${t('Kitaab ka naam')}<input name="title" maxlength="80" required autocomplete="off"></label>
+<fieldset><legend>${t('Yeh kya hai?')}</legend><label><input type="radio" name="kind" value="story" checked>${t('Kahani')}</label><label><input type="radio" name="kind" value="skill">${t('Hunar, kuch seekhna hai')}</label></fieldset>
+<label>${t('Kitaab ka hissa')}<textarea name="text" required placeholder="${t('Yahan paste karo')}"></textarea></label>
+<div class="row"><label class="btn soft">${t('Ya .txt file chuno')}<input type="file" accept=".txt,text/plain" hidden></label><span id="count" class="sub" style="margin:0;align-self:center"></span></div>
+<fieldset id="lanes"><legend>${t('Kitni galiyan?')}</legend></fieldset>
+<label><input type="checkbox" name="allowed" required>${t('Yeh likhai meri hai, ya mujhe ise yahan daalne ki ijaazat hai')}</label>
+<p class="sub" style="margin:0">${t('Yeh hissa Sarvam AI ko bheja jaata hai aur is website par rakha jaata hai. Jiske paas link hoga, wahi khol payega.')}</p>
+<div class="err" role="alert" hidden></div><div><button class="green">${t('Mohalla basao')}</button></div>`;
+  const err = f.querySelector('.err'), say = x => { err.textContent = t(x); err.hidden = !x; };
   f.querySelector('#lanes').append(...[1, 2, 3].map(n => { const l = el('label'); l.innerHTML = `<input type="radio" name="scenes" value="${n}" ${n === 1 ? 'checked' : ''} ${n > server.books && n > 1 ? 'disabled' : ''}>${n}`; return l; }));
-  const count = () => { const n = f.text.value.trim().split(/\s+/).filter(Boolean).length, most = server.words * +f.scenes.value; $('count').textContent = `${n} shabd (${server.least} se ${most} chahiye)`; return n >= server.least && n <= most; };
+  const count = () => { const n = f.text.value.trim().split(/\s+/).filter(Boolean).length, most = server.words * +f.scenes.value; $('count').textContent = t('{n} shabd ({a} se {b} chahiye)', {n, a: server.least, b: most}); return n >= server.least && n <= most; };
   f.oninput = () => { if (server.books) say(""); count(); }; box.append(f); count();
   f.querySelector('[type=file]').onchange = async e => { const x = e.target.files[0]; if (!x) return; if (x.size > 350000) return say('यह file बहुत बड़ी है। एक या दो अध्याय दो।'); f.text.value = await x.text(); if (!f.title.value) f.title.value = x.name.replace(/\.txt$/i, ''); count(); };
   if (!server.books) { f.querySelector('.green').disabled = true; say('अभी नई किताब नहीं बन सकती: credits कम हैं या server बंद है। शेल्फ़ वाली किताबें सुन सकते हो।'); }
   f.onsubmit = async e => {
     e.preventDefault(); if (!count()) return say('शब्द कम या ज़्यादा हैं।');
     const b = f.querySelector('.green'); b.disabled = true; say('');
-    try { const d = {title: f.title.value, kind: f.kind.value, text: f.text.value, scenes: +f.scenes.value, allowed: f.allowed.checked}; mem.job = {...await post('api/books', d), title: d.title, kind: d.kind}; keep(); box.replaceChildren(); watch(box, me); }
+    try { const d = {title: f.title.value, kind: f.kind.value, text: f.text.value, scenes: +f.scenes.value, allowed: f.allowed.checked, lang: mem.lang}; mem.job = {...await post('api/books', d), title: d.title, kind: d.kind}; keep(); box.replaceChildren(); watch(box, me); }
     catch (x) { say(x.message); b.disabled = false; }
   };
 }
 async function watch(box, me) {
-  const c = el('div', 'card about'), bar = el('div', 'bar'), fill = el('i'), step = el('p'), duo = el('div'); step.lang = 'hi'; step.setAttribute('aria-live', 'polite'); bar.append(fill);
+  const c = el('div', 'card about'), bar = el('div', 'bar'), fill = el('i'), step = el('p'), duo = el('div'); step.setAttribute('aria-live', 'polite'); bar.append(fill);
   duo.innerHTML = ART.scene('darbari', {a: {look: 'librarian', colour: 0}, b: {look: 'teacher', colour: 2}}, {place: 'library', people: [{who: 'a', does: 'read'}, {who: 'b', does: 'think'}], things: [], mood: 'idea'});
-  c.append(el('h2', '', mem.job.title), step, bar, el('p', 't', 'This takes a few minutes. You can close the page and come back.')); box.append(duo, c);
+  c.append(el('h2', '', mem.job.title), step, bar, el('p', 't', t('This takes a few minutes. You can close the page and come back.'))); box.append(duo, c);
   for (let miss = 0; me === view;) {
     let j; try { const r = await fetch('api/jobs/' + mem.job.id); j = r.status === 404 ? {state: 'failed', why: 'server बंद हो गया था, किताब पूरी नहीं हुई।'} : await r.json(); miss = 0; } catch { if (++miss > 20) j = {state: 'failed', why: 'server से संपर्क नहीं हो पा रहा।'}; }
     if (me !== view) return;
     if (j?.state === 'ready') { mem.made.push({book: j.book, title: mem.job.title, kind: mem.job.kind}); mem.job = null; keep(); location.hash = '#/' + j.book; return; }
-    if (j?.state === 'failed') { mem.job = null; keep(); step.textContent = j.why; bar.hidden = true; c.append(button('Phir se koshish karo', newBook)); return; }
-    if (j) { const [d, t] = (j.voices || '0/1').split('/'), part = {'किताब पढ़ी जा रही है': .05, 'हर बात का सबूत ढूँढा जा रहा है': .3, 'गपशप लिखी जा रही है': .45, 'तस्वीरें बन रही हैं': .75}[j.step]; step.textContent = `${j.step}...` + (j.scenes > 1 && part ? ` (गली ${j.scene} / ${j.scenes})` : ''); fill.style.width = 100 * (part ? .75 * (j.scene - 1 + part) / j.scenes : .75 + .25 * d / (t || 1)) + '%'; }
+    if (j?.state === 'failed') { mem.job = null; keep(); step.textContent = t(j.why); bar.hidden = true; c.append(button(t('Phir se koshish karo'), newBook)); return; }
+    if (j) { const [d, all] = (j.voices || '0/1').split('/'), part = {'किताब पढ़ी जा रही है': .05, 'हर बात का सबूत ढूँढा जा रहा है': .3, 'गपशप लिखी जा रही है': .45, 'तस्वीरें बन रही हैं': .75, 'दूसरी भाषा में लिखा जा रहा है': .95}[j.step]; step.textContent = `${t(j.step)}...` + (j.scenes > 1 && part ? ` (${j.scene} / ${j.scenes})` : ''); fill.style.width = 100 * (part ? .75 * (j.scene - 1 + part) / j.scenes : .75 + .25 * d / (all || 1)) + '%'; }
     await sleep(1500);
   }
 }
@@ -157,24 +175,24 @@ const add = (k, v) => { if (v != null && !st[k].includes(v)) st[k].push(v); save
 async function lane(p, i) {
   const me = ++view; run++; let b; try { b = await load(p); } catch {} if (me !== view) return; if (!b?.scenes[i]) return void (location.hash = '#/');
   path = p; story = b; idx = i; scene = b.scenes[i]; shown = null; st = {marks: [], caught: [], fell: [], pages: [], ...note(p, i)}; checkServer();
-  $('laneT').textContent = scene.title; $('laneS').textContent = `${b.title}, ${unit(b, scene.pages[0])}${scene.pages[1] > scene.pages[0] ? ' se ' + scene.pages[1] : ''}`; document.title = `${scene.title} · Kitaab Society`;
+  $('laneT').textContent = scene.title; $('laneS').textContent = `${b.title}, ${unit(b, ...scene.pages)}`; document.title = `${scene.title} · Kitaab Society`;
   ['a', 'b'].forEach((s, n) => { const k = scene.tellers[n]; $(s).className = 'sit'; $(s).innerHTML = ART.teller(scene.style, k, n * 2); $(s).append(el('span', '', name(k))); });
   $('pic').className = ''; $('pic').innerHTML = `<div class="leaf l">${leaf('l', i % 4)}</div><div class="leaf r">${leaf('r', i % 4)}</div>`; picture(scene.shots[0]);
   $('home').hidden = true; $('lane').hidden = false; $('pause').hidden = true; $('me').hidden = true; $('wait').hidden = true;
-  show(scene.tellers.map(name).join(' aur '), scene.about, ''); buttons([]); scrollTo(0, 0);
+  show(scene.tellers.map(name).join(' · '), scene.about, ''); buttons([]); scrollTo(0, 0);
   if (ctx) return play();
-  const s = el('div'), c = el('div', 'card'); s.id = 'start'; c.append(el('p', '', 'Darwaze ke peeche kuch chal raha hai. Awaaz on rakhna.'), button('Darwaza kholo', () => { unlock(); play(); })); s.append(c); $('pic').append(s);
+  const s = el('div'), c = el('div', 'card'); s.id = 'start'; c.append(el('p', '', t('Darwaze ke peeche kuch chal raha hai. Awaaz on rakhna.')), button(t('Darwaza kholo'), () => { unlock(); play(); })); s.append(c); $('pic').append(s);
 }
 function lineButtons(l) {
   const list = [], f = fact(l.fact);
-  if (live) list.push(['Beech mein bolo', () => { paused = false; $("pause").textContent = "Ruko"; cut = "mic"; }, 'green mic']);
-  if (f) { const on = () => st.marks.includes(f.id), label = () => on() ? 'Shaq likh liya' : 'Mujhe shaq hai'; list.push([label(), b => { st.marks = on() ? st.marks.filter(x => x !== f.id) : [...st.marks, f.id]; save(); b.setAttribute('aria-pressed', on()); b.textContent = label(); }], ['Kitaab mein dekho', () => openFact(f), 'soft']); }
+  if (live) list.push([t('Beech mein bolo'), () => { paused = false; $("pause").textContent = t("Ruko"); cut = "mic"; }, 'green mic']);
+  if (f) { const on = () => st.marks.includes(f.id), label = () => t(on() ? 'Shaq likh liya' : 'Mujhe shaq hai'); list.push([label(), b => { st.marks = on() ? st.marks.filter(x => x !== f.id) : [...st.marks, f.id]; save(); b.setAttribute('aria-pressed', on()); b.textContent = label(); }], [t('Kitaab mein dekho'), () => openFact(f), 'soft']); }
   buttons(list); if (f && st.marks.includes(f.id)) $('act').children[live ? 1 : 0].setAttribute('aria-pressed', true);
 }
 async function play() {
   const me = ++run; paused = false; cut = null; talk = []; told = new Set(); hands = false; st = {marks: [], caught: [], fell: [], pages: st.pages, done: st.done, found: 0};
-  $('start')?.remove(); $('pause').hidden = false; $('pause').textContent = 'Ruko'; $('pic').classList.add('open'); shown = null; picture(scene.shots[scene.lines[0].shot]);
-  show(scene.title, 'दरवाज़ा खुल रहा है...', 'The doors are opening...'); buttons([]); await rest(calm ? 200 : 1300, me);
+  $('start')?.remove(); $('pause').hidden = false; $('pause').textContent = t('Ruko'); $('pic').classList.add('open'); shown = null; picture(scene.shots[scene.lines[0].shot]);
+  show(scene.title, t('दरवाज़ा खुल रहा है...'), 'The doors are opening...'); buttons([]); await rest(calm ? 200 : 1300, me);
   const L = scene.lines, end = L.length - 2; let stray = false, gone = new Set(); // gone: news you already got live. stray: a recorded line that answers one we skipped
   for (let i = 0; i < L.length; i++) {
     if (me !== run) return; const l = L[i], next = L[i + 1];
@@ -186,8 +204,8 @@ async function play() {
   }
   if (me !== run) return;
   if (scene.practice) await practice(me); if (me !== run) return;
-  $('pause').hidden = true; show('Gossip khatam', 'तुम्हें किसकी बात सही लगी?', 'Whose word would you trust?');
-  buttons([...scene.tellers.map(k => [name(k), () => diary(k), 'green']), ['Pata nahi', () => diary(), 'soft']]);
+  $('pause').hidden = true; show(t('Gossip khatam'), t('तुम्हें किसकी बात सही लगी?'), 'Whose word would you trust?');
+  buttons([...scene.tellers.map(k => [name(k), () => diary(k), 'green']), [t('Pata nahi'), () => diary(), 'soft']]);
 }
 // Any line, recorded or live: picture, words, voice, and a place in the memory of this talk.
 async function line(l, me) {
@@ -221,36 +239,36 @@ function turn(i, me, round, typing) {
   return new Promise(done => {
     const l = scene.lines[i], most = 12000; let left = most, over = false; const bar = $('wait').firstChild;
     const pick = a => { if (over) return; over = true; clearInterval(tick); $('wait').hidden = true; $('type').hidden = true; done(a); };
-    const write = () => { $('type').hidden = false; $('act').replaceChildren(button('Bas sunna hai', () => pick(null), 'soft')); $('typed').value = ''; $('typed').focus(); };
-    if (!round && !talk.at(-1)?.text.includes('?')) show('Tumhari baari', 'कुछ बोलोगे, या बस सुनोगे?', 'Say something, or just keep listening?');
+    const write = () => { $('type').hidden = false; $('act').replaceChildren(button(t('Bas sunna hai'), () => pick(null), 'soft')); $('typed').value = ''; $('typed').focus(); };
+    if (!round && !talk.at(-1)?.text.includes('?')) show(t('Tumhari baari'), t('कुछ बोलोगे, या बस सुनोगे?'), 'Say something, or just keep listening?');
     const f = fact(l.fact), list = [];
-    if (live) list.push(['Bolo', () => pick({mic: true}), 'green mic'], ['Likho', write, 'green']);
-    if (!round) list.push(...(l.asks || []).map(a => [a.say, () => pick(live ? {text: a.say, falls: a.falls} : a), 'green', a.en])); if (f && !round) list.push(['Kitaab mein dekho', () => openFact(f), 'soft']);
-    buttons([...list, ['Bas sunna hai', () => pick(null), 'soft']]); if (typing) write();
+    if (live) list.push([t('Bolo'), () => pick({mic: true}), 'green mic'], [t('Likho'), write, 'green']);
+    if (!round) list.push(...(l.asks || []).map(a => [a.say, () => pick(live ? {text: a.say, falls: a.falls} : a), 'green', a.en])); if (f && !round) list.push([t('Kitaab mein dekho'), () => openFact(f), 'soft']);
+    buttons([...list, [t('Bas sunna hai'), () => pick(null), 'soft']]); if (typing) write();
     $('type').onsubmit = e => { e.preventDefault(); const t = $('typed').value.trim(); if (t) pick({text: t}); };
     $('wait').hidden = calm; bar.style.transform = 'none';
     const tick = setInterval(() => { if (me !== run) return pick(null); if (stopped() || calm || !$('type').hidden) return; left -= 60; bar.style.transform = `scaleX(${Math.max(0, left / most)})`; if (left <= 0) pick(null); }, 60);
   });
 }
-const mine = text => { $('me').textContent = 'Tum: ' + text; $('me').hidden = false; };
-async function trouble(why, me) { show('Kitaab Society', why, ''); buttons([]); await rest(2400, me); }
+const mine = text => { $('me').textContent = t('Tum: {t}', {t: text}); $('me').hidden = false; };
+async function trouble(why, me) { show('Kitaab Society', t(why), ''); buttons([]); await rest(2400, me); }
 
 // Gives 'live' after a live answer, true if you may try again, and false when the gossip should carry on.
 async function answer(pick, i, me) {
   buttons([]);
   if (pick.say) { // no live talk: a saved question with a recorded answer
     mine(pick.say); add('caught', pick.catches); add('fell', pick.falls);
-    show(name(pick.who) + ' soch rahi hain', pick.think.text, pick.think.en); await speak(pick.who, pick.think, me, true);
-    if (pick.clip && me === run) { show(name(pick.who), pick.text, pick.text_en); await speak(pick.who, pick, me); talk.push({who: 'user', text: pick.say}, {who: pick.who, text: pick.text}); }
+    show(name(pick.who), pick.think.text, pick.think.en); await speak(pick.who, pick.think, me, true);
+    if (pick.text && me === run) { show(name(pick.who), pick.text, pick.text_en); await speak(pick.who, pick, me); talk.push({who: 'user', text: pick.say}, {who: pick.who, text: pick.text}); }
     await rest(400, me); return live;
   }
   const who = talk.findLast(t => t.who !== 'user')?.who || scene.tellers[0], th = scene.think?.[who] || {text: 'हम्म...', en: 'Hmm...'}; let ready = false;
   const job = (async () => {
-    const text = pick.text || (await post('api/hear', pick.sound, pick.sound.type)).text; if (!text) return {why: 'कुछ सुनाई नहीं दिया। फिर से बोलो।'}; if (me !== run) return {};
+    const text = pick.text || (await post('api/hear?lang=' + mem.lang, pick.sound, pick.sound.type)).text; if (!text) return {why: 'कुछ सुनाई नहीं दिया। फिर से बोलो।'}; if (me !== run) return {};
     mine(text); add('fell', pick.falls); const short = text.split(/\s+/).length < 5;
     if (short && /^(आगे|बस सुन|जारी|aage|continue)/i.test(text)) return {end: true};
     if (short && /(किताब|पेज|page|kitaab).*(खोल|दिखा|khol|dikha|open)/i.test(text)) { openFact(fact(scene.lines[i].fact) || scene.facts[0]); return {again: true}; }
-    return {said: text, ...await post('api/reply', {book: path, scene: idx, talk: talk.slice(-20), told: [...told], text})};
+    return {said: text, ...await post('api/reply', {book: path, lang: mem.lang, scene: idx, talk: talk.slice(-20), told: [...told], text})};
   })().catch(e => ({why: e.message})).finally(() => ready = true);
   // Most answers come within two seconds. Only a slow one gets the spoken "hmm", and that stops when the answer is ready.
   $(seat(who)).classList.add('think'); show(name(who), '...', '');
@@ -267,19 +285,19 @@ async function record(me, auto, long) {
   mic ??= await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: true, noiseSuppression: true, autoGainControl: true}}); if (me !== run) return null;
   mic.getTracks().forEach(t => t.enabled = true);
   const type = ['audio/webm;codecs=opus', 'audio/mp4', 'audio/ogg;codecs=opus'].find(t => MediaRecorder.isTypeSupported(t)), r = new MediaRecorder(mic, {mimeType: type, audioBitsPerSecond: 32000}), got = [];
-  let out = 'send', heard = 0, hush = 0, floor = .02, t = 0; r.ondataavailable = e => got.push(e.data);
+  let out = 'send', heard = 0, hush = 0, floor = .02, ms = 0; r.ondataavailable = e => got.push(e.data);
   const ear = ctx?.createMediaStreamSource(mic), meter = ctx?.createAnalyser(), wave = new Float32Array(1024); if (ear) { meter.fftSize = 1024; ear.connect(meter); if (ctx.state === 'suspended') ctx.resume(); }
   const end = new Promise(d => r.onstop = d), stop = how => { out = how; if (r.state === 'recording') r.stop(); };
-  $('who').textContent = 'Mic on hai, bolo...';
-  buttons([['Bol diya', () => stop('send'), 'mic rec'], ['Likho', () => stop('type'), 'green'], ['Bas sunna hai', () => stop('quiet'), 'soft']]);
+  $('who').textContent = t('Mic on hai, bolo...');
+  buttons([[t('Bol diya'), () => stop('send'), 'mic rec'], [t('Likho'), () => stop('type'), 'green'], [t('Bas sunna hai'), () => stop('quiet'), 'soft']]);
   const bar = $('wait').firstChild; $('wait').hidden = false; r.start();
   const tick = setInterval(() => {
-    if (me !== run || stopped()) return stop('quiet'); t += 50; let loud = 0;
+    if (me !== run || stopped()) return stop('quiet'); ms += 50; let loud = 0;
     if (meter) { meter.getFloatTimeDomainData(wave); loud = Math.sqrt(wave.reduce((a, v) => a + v * v, 0) / 1024); }
     const talking = loud > Math.max(.012, floor * 2.5); if (!talking) floor = floor * .95 + loud * .05;
     if (talking) { heard += 50; hush = 0; } else hush += 50;
     bar.style.transform = `scaleX(${Math.min(1, loud * 9).toFixed(2)})`; // moves with your voice, so you can see it hears you
-    if (heard >= 250 ? hush >= (long ? 2500 : 1100) || t >= (long ? 29000 : 20000) : t >= (auto ? 7000 : 10000)) stop(heard >= 250 ? 'send' : 'quiet');
+    if (heard >= 250 ? hush >= (long ? 2500 : 1100) || ms >= (long ? 29000 : 20000) : ms >= (auto ? 7000 : 10000)) stop(heard >= 250 ? 'send' : 'quiet');
   }, 50);
   await end; clearInterval(tick); ear?.disconnect(); mic?.getTracks().forEach(t => t.enabled = false); $('wait').hidden = true; buttons([]);
   return out === 'send' ? {sound: new Blob(got, {type: type.split(';')[0]})} : out === 'type' ? 'type' : null;
@@ -288,13 +306,13 @@ async function record(me, auto, long) {
 async function practice(me) {
   const p = scene.practice, first = scene.tellers[0]; picture(scene.shots.at(-1));
   for (;;) {
-    show('Ab tumhari baari', p.task, ''); const ul = el('ul', 'checks'); ul.append(...p.checks.map(c => el('li', st.done3?.[p.checks.indexOf(c)] ? 'yes' : '', c)));
+    show(t('Ab tumhari baari'), p.task, ''); const ul = el('ul', 'checks'); ul.append(...p.checks.map(c => el('li', st.done3?.[p.checks.indexOf(c)] ? 'yes' : '', c)));
     const pick = await new Promise(d => { const alive = setInterval(() => { if (me !== run) { clearInterval(alive); d(null); } }, 200), go = x => { clearInterval(alive); d(x); };
-      buttons([...(live ? [['Bolkar dikhao', () => go({mic: true}), 'green mic'], ['Likhkar dikhao', () => { $('type').hidden = false; $('typed').focus(); }, 'green']] : []), [st.done3 ? 'Diary kholo' : live ? 'Baad mein' : 'Aage badho', () => go(null), 'soft']]); $('act').prepend(ul); ul.style.width = '100%'; $('type').onsubmit = e => { e.preventDefault(); if ($('typed').value.trim()) go({text: $('typed').value.trim()}); }; });
+      buttons([...(live ? [[t('Bolkar dikhao'), () => go({mic: true}), 'green mic'], [t('Likhkar dikhao'), () => { $('type').hidden = false; $('typed').focus(); }, 'green']] : []), [t(st.done3 ? 'Diary kholo' : live ? 'Baad mein' : 'Aage badho'), () => go(null), 'soft']]); $('act').prepend(ul); ul.style.width = '100%'; $('type').onsubmit = e => { e.preventDefault(); if ($('typed').value.trim()) go({text: $('typed').value.trim()}); }; });
     if (!pick || me !== run) return; buttons([]);
     try {
-      let text = pick.text; if (pick.mic) { const s = (await record(me, false, true).finally(micOff))?.sound; if (!s) continue; show(name(first) + ' sun rahe hain', '...', ''); $(seat(first)).classList.add('think'); text = (await post('api/hear', s, s.type)).text; if (!text) throw Error('कुछ सुनाई नहीं दिया। फिर से बोलो।'); }
-      mine(text); $(seat(first)).classList.add('think'); const r = await post('api/practice', {book: path, scene: idx, text}); $(seat(first)).classList.remove('think'); if (me !== run) return;
+      let text = pick.text; if (pick.mic) { const s = (await record(me, false, true).finally(micOff))?.sound; if (!s) continue; show(name(first), '...', ''); $(seat(first)).classList.add('think'); text = (await post('api/hear?lang=' + mem.lang, s, s.type)).text; if (!text) throw Error('कुछ सुनाई नहीं दिया। फिर से बोलो।'); }
+      mine(text); $(seat(first)).classList.add('think'); const r = await post('api/practice', {book: path, lang: mem.lang, scene: idx, text}); $(seat(first)).classList.remove('think'); if (me !== run) return;
       st.done3 = r.done; save(); show(name(r.who), r.text, r.en); await speak(r.who, r, me); await rest(900, me);
     } catch (e) { $(seat(first)).classList.remove('think'); await trouble(e.name === 'NotAllowedError' || e.name === 'NotFoundError' ? 'mic नहीं खुला। लिखकर दिखाओ।' : e.message, me); }
   }
@@ -303,36 +321,37 @@ async function practice(me) {
 // ================= the real page, and the secret diary =================
 let at = 0;
 function openPage(k, hit) {
-  const [num, text] = scene.text[k]; at = k; add('pages', num); $('bookT').textContent = unit(story, num); $('bookS').textContent = [story.title, story.by].filter(Boolean).join(', ');
+  const [num, text] = scene.text[k]; at = k; add('pages', num); $('bookT').textContent = unit(story, num); $('bookS').textContent = [story.title, story.by].filter(Boolean).join(', ') + (mem.lang === 'hi' ? '' : '. ' + t('Yeh asli panna hai, kitaab ki apni bhasha mein.'));
+  $('page').lang = /[\u0900-\u097f]/.test(text) ? 'hi' : ''; $('bookF').hidden = true;
   const i = hit ? text.indexOf(hit) : -1; if (i < 0) $('page').textContent = text; else $('page').replaceChildren(text.slice(0, i), el('mark', '', hit), text.slice(i + hit.length));
   $('prevP').disabled = k === 0; $('nextP').disabled = k === scene.text.length - 1; if (!$('book').open) $('book').showModal(); $('book').scrollTop = 0; $('page').querySelector('mark')?.scrollIntoView({block: 'center'});
 }
-const openFact = f => openPage(Math.max(0, scene.text.findIndex(([n]) => n === f.book.page)), f.book.mark);
+const openFact = f => { openPage(Math.max(0, scene.text.findIndex(([n]) => n === f.book.page)), f.book.mark); if (story.lang) { $('bookF').textContent = f.fact; $('bookF').hidden = false; } }; // the page stays in the book's language, so say in yours what it proves
 function diary(trust) {
   st.done = true; save(); const lies = scene.facts.filter(f => scene.lies.includes(f.id)), liars = new Set(lies.map(f => scene.lines.find(l => l.fact === f.id)?.who));
-  const count = () => `${lies.length} jhooth the, tumne ${st.found ? st.found : 'ek bhi nahi'} ${st.found === 1 ? 'pakda' : st.found ? 'pakde' : 'pakda'}. ` + (!trust ? '' : liars.has(trust) ? `Aur ${name(trust)} par bharosa? Jhooth unhi ki baaton mein tha! ` : `${name(trust)} par bharosa sahi tha. `) + (st.pages.length ? `Tumne asli kitaab ke ${st.pages.length} ${st.pages.length > 1 ? 'panne khole' : 'panna khola'}.` : 'Ab asli panna kholkar dekho.');
+  const count = () => [t('Jhooth the {n}, tumne pakde {k}.', {n: lies.length, k: st.found}), trust && t(liars.has(trust) ? '{who} par bharosa? Jhooth unhi ki baaton mein tha!' : '{who} par bharosa sahi tha.', {who: name(trust)}), st.pages.length ? t('Tumne asli kitaab ke panne khole: {n}.', {n: st.pages.length}) : t('Ab asli panna kholkar dekho.')].filter(Boolean).join(' ');
   $('score').textContent = count();
   $('notes').replaceChildren(...[...scene.facts].sort((a, b) => scene.lies.includes(b.id) - scene.lies.includes(a.id) || a.book.page - b.book.page).map(f => {
-    const lie = scene.lies.includes(f.id), n = el('div', 'note' + (lie ? ' lie' : '')), d = el('div'), sus = st.marks.includes(f.id), hi = (c, t) => { const p = el('p', c, t); p.lang = 'hi'; return p; };
+    const lie = scene.lies.includes(f.id), n = el('div', 'note' + (lie ? ' lie' : '')), d = el('div'), sus = st.marks.includes(f.id), hi = (c, x) => { const p = el('p', c, x); p.lang = $('say').lang; return p; };
     if (lie) d.append(hi('heard', f.rumour), el('div', 't', f.rumour_en || ''));
     d.append(hi('', f.fact), el('div', 't', f.fact_en || ''));
-    const you = lie ? (st.caught.includes(f.id) ? 'Tumne seedha bata diya!' : sus ? 'Tumhara shaq sahi tha!' : st.fell.includes(f.id) ? 'Tumne bhi maan liya tha.' : 'Yeh nikal gaya.') : sus ? 'Tumhe shaq tha, par yeh sach nikla.' : ''; if (you) d.append(el('div', 'you', you));
-    d.append(button(`${lie ? 'Sach jaanna hai? ' : ''}${unit(story, f.book.page)} padho`, () => { openFact(f); $('score').textContent = count(); }, lie ? '' : 'soft')); n.append(el('span', 'stamp', lie ? 'Jhooth' : 'Sach'), d); return n;
+    const you = lie ? (st.caught.includes(f.id) ? 'Tumne seedha bata diya!' : sus ? 'Tumhara shaq sahi tha!' : st.fell.includes(f.id) ? 'Tumne bhi maan liya tha.' : 'Yeh nikal gaya.') : sus ? 'Tumhe shaq tha, par yeh sach nikla.' : ''; if (you) d.append(el('div', 'you', t(you)));
+    d.append(button(t(lie ? 'Sach jaanna hai? {page} padho' : '{page} padho', {page: unit(story, f.book.page)}), () => { openFact(f); $('score').textContent = count(); }, lie ? '' : 'soft')); n.append(el('span', 'stamp', t(lie ? 'Jhooth' : 'Sach')), d); return n;
   }));
   $('whole').hidden = !/^https:\/\//.test(story.link || ''); if (!$('whole').hidden) $('whole').href = story.link;
-  $('diary').showModal(); $('diary').scrollTop = 0; show(scene.title, 'गली शांत है। अभी के लिए।', 'The lane is quiet. For now.'); buttons([['Diary kholo', () => $('diary').showModal(), 'green'], ['Phir se suno', play, 'soft']]);
+  $('diary').showModal(); $('diary').scrollTop = 0; show(scene.title, t('गली शांत है। अभी के लिए।'), 'The lane is quiet. For now.'); buttons([[t('Diary kholo'), () => $('diary').showModal(), 'green'], [t('Phir se suno'), play, 'soft']]);
 }
 
 // ================= buttons that are always there, and the address bar =================
 const leave = () => { location.hash = '#/' + path; };
 $('back').onclick = leave; $('out').onclick = () => { $('diary').close(); leave(); }; $('again').onclick = () => { $('diary').close(); play(); };
 $('bookX').onclick = () => $('book').close(); $('prevP').onclick = () => openPage(at - 1); $('nextP').onclick = () => openPage(at + 1);
-$('pause').onclick = () => { paused = !paused; $('pause').textContent = paused ? 'Chalo' : 'Ruko'; };
-const captions = () => { document.body.classList.toggle('no-en', !mem.en); $('enBtn').setAttribute('aria-pressed', mem.en); };
+$('pause').onclick = () => { paused = !paused; $('pause').textContent = t(paused ? 'Chalo' : 'Ruko'); };
+const captions = () => { document.body.classList.toggle('no-en', !mem.en || mem.lang === 'en'); $('enBtn').setAttribute('aria-pressed', mem.en); $('enBtn').hidden = mem.lang === 'en'; };
 $('enBtn').onclick = () => { mem.en = !mem.en; keep(); captions(); };
 function route() {
   run++; document.querySelectorAll('dialog[open]').forEach(d => d.close());
   const m = location.hash.match(/^#\/(books\/[a-z0-9-]+|made\/[\w-]{16})(?:\/(\d))?$/);
   if (location.hash === '#/nayi') newBook(); else if (m && m[2]) lane(m[1], +m[2]); else home(m ? m[1] : 'books/nirmala');
 }
-addEventListener('hashchange', route); captions(); checkServer(); route();
+addEventListener('hashchange', route); checkServer(); speakIn(mem.lang || (navigator.languages || []).map(l => l.slice(0, 2)).map(l => l === 'or' ? 'od' : l).find(l => l !== 'en' && LANGS[l]) || 'hi').then(route);

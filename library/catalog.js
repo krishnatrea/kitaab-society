@@ -1,6 +1,20 @@
 // Everything the library can draw, and who the 34 people are. art.js draws it, director.py shows it to the AI.
 // Keep this file as plain JSON after the "=".
 window.CATALOG = {
+  "languages": {
+    "hi": {"name": "हिन्दी", "english": "Hindi", "code": "hi-IN", "script": "0900-097F"},
+    "en": {"name": "English", "english": "English", "code": "en-IN", "script": "0041-007A", "women": ["sanchita_en_social", "chandrika_en_stories"], "men": ["sunny_en_social", "ojas_en_social"]},
+    "bn": {"name": "বাংলা", "english": "Bengali", "code": "bn-IN", "script": "0980-09FF", "women": ["roopa_bn_conversational", "suman_hi_companion"], "men": ["arnab_bn_conversation", "bimal_bn_suspense"]},
+    "mr": {"name": "मराठी", "english": "Marathi", "code": "mr-IN", "script": "0900-097F", "women": ["rupali_mr_stories", "ishita_mr_conversational"], "men": ["nilesh_mr_conversation", "mukul_mr_stories"]},
+    "te": {"name": "తెలుగు", "english": "Telugu", "code": "te-IN", "script": "0C00-0C7F", "women": ["sravani_te_companion", "harika_te_stories_dramatic"], "men": ["charan_te_companion", "chiranjeevi_te_stories"]},
+    "ta": {"name": "தமிழ்", "english": "Tamil", "code": "ta-IN", "script": "0B80-0BFF", "women": ["nila_ta_customer", "meenakshi_ta_narration"], "men": ["arun_ta_customer", "gokul_ta_narration"]},
+    "gu": {"name": "ગુજરાતી", "english": "Gujarati", "code": "gu-IN", "script": "0A80-0AFF", "women": ["pooja_gu_conversational", "suman_hi_companion"], "men": ["bhavik_gu_conversation", "chirag_hi_social"]},
+    "kn": {"name": "ಕನ್ನಡ", "english": "Kannada", "code": "kn-IN", "script": "0C80-0CFF", "women": ["chaitra_kn_conversation", "suchitra_kn_narration"], "men": ["chetan_kn_conversation", "prajwal_kn_narration"]},
+    "ml": {"name": "മലയാളം", "english": "Malayalam", "code": "ml-IN", "script": "0D00-0D7F", "women": ["nimisha_ml_companion", "anagha_ml_companion"], "men": ["midhun_ml_companion", "sreejith_ml_customer"]},
+    "pa": {"name": "ਪੰਜਾਬੀ", "english": "Punjabi", "code": "pa-IN", "script": "0A00-0A7F", "women": ["ritu_hi_social_lively", "suman_hi_companion"], "men": ["anand_pa_conversation", "jaspal_pa_banking"]},
+    "od": {"name": "ଓଡ଼ିଆ", "english": "Odia", "code": "od-IN", "script": "0B00-0B7F", "women": ["barsha_or_stories", "snigdha_or_customer"], "men": ["niranjan_or_companion", "manas_or_customer"]}
+  },
+  "women": ["woman", "old_woman", "girl", "queen", "teen_girl", "maid", "bride", "cook", "nurse", "police", "artist", "librarian", "reporter"],
   "styles": {
     "madhubani": "Mithila, Bihar",
     "kalighat": "Kolkata, West Bengal",

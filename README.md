@@ -88,3 +88,18 @@ uv run --env-file .env add_book.py emi-ka-sach --by "Kitaab Society"
 - *EMI ka sach* is a short chapter written for this project with AI help. It teaches general money sense and is not financial advice.
 - *Nirmala* is by Premchand. The text comes from [Hindi Wikisource](https://hi.wikisource.org/wiki/निर्मला), which marks it as public domain in India.
 - The art is drawn in code and inspired by Kaavad (Rajasthan), Madhubani (Bihar), Kalighat (Kolkata), Gond (Madhya Pradesh), Cheriyal (Telangana), and Mughal and Awadh court painting. Thank you to the artist communities who keep these traditions alive.
+
+## Languages
+
+The whole site works in 11 languages: Hindi, English, Bengali, Marathi, Telugu, Tamil, Gujarati, Kannada, Malayalam, Punjabi and Odia. These are all the languages Sarvam's Bulbul can speak.
+
+- `lang/ui.json` lists every sentence on the page. `lang/xx.json` has the same sentences in each language, Hindi included, and the neighbours' names.
+- `books/*/story_xx.json` is a whole book in another language. The real page is never translated, so readers always see the book's own words.
+- `tongue.py` picks a voice for each language, refuses answers in the wrong script, and translates new books.
+- Live talk listens, answers and speaks in the language you picked. The saved books have recorded voices in Hindi only; in other languages their gossip plays as captions until voices are recorded:
+
+```bash
+python3 add_book.py nirmala --lang ta --opening --cost
+```
+
+Leave out `--cost` (and add the key with `uv run --env-file .env`) to record them.

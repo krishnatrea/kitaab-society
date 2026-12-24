@@ -7,18 +7,21 @@ import contextlib, http.client, io, json, os, re, sys, tempfile, threading, time
 from pathlib import Path
 
 os.environ.pop("SARVAM_API_KEY", None)
-import director, purse, server, talk
+import director, purse, server, talk, tongue
 with contextlib.redirect_stdout(io.StringIO()):
     import test_director as t
 
 TMP = Path(tempfile.mkdtemp())
 purse.LEDGER, purse.CAP, server.MADE = TMP / "spend.json", 50.0, TMP / "made"
 VOICE = (director.HERE / "books/nirmala-2/line_07.mp3").read_bytes()
+# What the pretend neighbours say when they are asked for another language: "The lane is quiet. For now."
+LINE = {k: tongue.pack(k).get("ui", {}).get("गली शांत है। अभी के लिए।") for k in tongue.LANGS}
+asked = lambda user: next((k for k, l in tongue.LANGS.items() if f"spoken {l['english']}," in user), "hi")
 SKILL = dict(practice=dict(task="30 सेकंड में अपना महीने का budget बोलकर बताओ।", checks=["कमाई बताई", "तीन बड़े खर्च बताए", "बचत की रकम बताई"]))
 
 
 class Pretend:
-    slow, broke, prompts = 0.0, False, []
+    slow, broke, prompts, stubborn, said = 0.0, False, [], False, []
 
     def __call__(self, step, system, user, max_tokens, temperature):
         time.sleep(self.slow); self.prompts.append((step, user))
@@ -28,19 +31,21 @@ class Pretend:
         if "UNFIT" in user:
             read = read | dict(fit=False, why_not="test")
         return json.dumps(dict(read=read, verify=t.VERIFY, write=t.WRITE, listen=t.LISTEN, stage=t.STAGE, reply=self.chat(user) if step == "reply" else 0,
-            judge=dict(caught=[3, 2, 99] if "बहस" in user.split("user ने कहा:")[-1] else []), practice=dict(done=[True, False, True], text="कमाई और बचत साफ़ बताई, शाबाश! अगली बार तीनों खर्च भी गिनाना।", en="Income and savings were clear, well done! Next time list the three expenses too."))[step], ensure_ascii=False)
+            translate={str(i): LINE[asked(user)] for i in range(1, 200)}, judge=dict(caught=[3, 2, 99] if "बहस" in user.split("user ने कहा:")[-1] else []), practice=dict(done=[True, False, True], text=LINE[asked(user)] or "कमाई और बचत साफ़ बताई, शाबाश! अगली बार तीनों खर्च भी गिनाना।", en="Income and savings were clear, well done! Next time list the three expenses too."))[step], ensure_ascii=False)
 
     def chat(self, user):
         """Two lines that repeat your words, so you can see that the talk follows you."""
         who = re.findall(r'"who": "(\w+)"', user)[-2:]; news = re.search(r'\{"id": (\d+), "baat": "([^"]+)"\}। अर्थ', user)
         you = json.loads(re.search(r"ने अभी कहा: (.+)", user)[1])
+        if (k := asked(user)) != "hi" and not self.stubborn:
+            return dict(lines=[dict(who=who[0], text=LINE[k], en="The lane is quiet.", baat_id=0), dict(who=who[1], text=LINE[k], en="The lane is quiet.", baat_id=int(news[1]) if news else 0)])
         return dict(lines=[dict(who=who[0], text=f"अच्छा, तो तुम कहते हो {' '.join(you.split()[:8])}! वाह!", en="So that is what you say! Wow!", baat_id=0),
                            dict(who=who[1], text=f"और सुनो! {' '.join(news[2].split()[:22])} तुम क्या कहोगे? {{baat_id: 6}}" if news else "हमारे पास तो बातें ख़त्म हो गईं।", en="And listen to this! What would you say?", baat_id=int(news[1]) if news else 0)])
 
-    def say(self, who, text):
-        time.sleep(self.slow); return VOICE
+    def say(self, who, text, lang="hi"):
+        time.sleep(self.slow); self.said.append((who, lang)); return VOICE
 
-    def hear(self, sound, kind):
+    def hear(self, sound, kind, lang="hi"):
         time.sleep(self.slow); return "आंटी, मिलावट नहीं थी, घी पर तो बस बहस हुई थी"
 
 
@@ -117,12 +122,37 @@ with contextlib.redirect_stdout(io.StringIO()):
     assert finish(call("POST", "/api/books", new | dict(text=t.TEXT + " UNFIT"))[1]["id"])["state"] == "failed"
 assert len([p for p in server.MADE.iterdir()]) == 2, "a failed book must leave nothing behind"
 assert call("POST", "/api/books", new)[0] == 429, "three books a day from one address"
-# 6. Limits: too much talk is slowed down, and low credits switch live talk off but not the saved books.
+# 6. Every language: the whole page, both books, a live answer, practice, and a new book.
+ui = json.loads((director.HERE / "lang/ui.json").read_text()); code_text = (director.HERE / "app.js").read_text() + (director.HERE / "index.html").read_text() + (director.HERE / "server.py").read_text()
+assert len(tongue.LANGS) == 11 and not [k for k in ui if k not in code_text and not k.startswith(("Page {", "Hissa {"))], [k for k in ui if k not in code_text]
+used = set(re.findall(r"(?<![\w$.])t\('([^']+)'", (director.HERE / "app.js").read_text())) | set(re.findall(r'data-t="([^"]+)"', (director.HERE / "index.html").read_text())); assert used <= set(ui), used - set(ui)
+for k in tongue.LANGS:
+    site.seen.clear()
+    p = call("GET", f"/lang/{k}.json")[1]; assert set(p["ui"]) == set(ui) and all(p["ui"].values()) and len(p["names"]) >= 6, k
+    if k != "hi":
+        for b in ("nirmala", "emi-ka-sach"):
+            hi, x = (json.loads((director.HERE / f"books/{b}/{n}.json").read_text()) for n in ("story", f"story_{k}"))
+            assert call("GET", f"/books/{b}/story_{k}.json")[0] == 200 and x["lang"] == k and len(tongue.strings(hi)) == len(tongue.strings(x)) and all(tongue.speaks(w[i], k) for w, i in tongue.strings(x) if len(w[i]) > 25), (k, b)
+            assert [l["fact"] for l in hi["scenes"][0]["lines"]] == [l["fact"] for l in x["scenes"][0]["lines"]] and hi["scenes"][0]["text"] == x["scenes"][0]["text"] and hi["scenes"][0]["lies"] == x["scenes"][0]["lies"]
+    ai.said.clear(); code, r = call("POST", "/api/reply", ask | dict(lang=k)); assert code == 200 and len(r["lines"]) == 2 and all(tongue.speaks(l["text"], k) and l["audio"] for l in r["lines"]) and {l for _, l in ai.said} == {k}, (k, code, r)
+    for a, b in director.TELLERS:
+        va, vb = tongue.voice(a, k), tongue.voice(b, k); assert va["speaker"] != vb["speaker"], (k, a, b)
+    assert talk.who_answers(s, [], tongue.name("old_woman", k) + "!", k) == "old_woman", k
+    assert call("POST", "/api/practice", dict(book="books/emi-ka-sach", scene=0, text="x", lang=k))[0] == 200
+assert talk.who_answers(s, [dict(who="old_woman", text="x")], "ആന്റീ, മായമില്ലായിരുന്നു", "ml") == "woman", "calling someone changes the end of the name"
+ai.stubborn = True
+with contextlib.redirect_stdout(io.StringIO()):
+    assert call("POST", "/api/reply", ask | dict(lang="ta"))[0] == 502, "Hindi is refused when Tamil was asked for"
+ai.stubborn = False; site.seen.clear()
+assert call("POST", "/api/reply", ask | dict(lang="../x"))[0] == 200 and call("GET", "/lang/../.env")[0] == 404
+site.seen.clear(); done = finish(call("POST", "/api/books", new | dict(lang="ta"))[1]["id"]); assert done["state"] == "ready", done
+tamil, hindi = (call("GET", f"/{done['book']}/{n}.json")[1]["scenes"][0] for n in ("story_ta", "story")); assert tamil["lines"][0]["clip"] == "ta_s0_00.mp3" and call("GET", f"/{done['book']}/ta_s0_00.mp3")[0] == 200 and not hindi["lines"][0].get("clip")
+# 7. Limits: too much talk is slowed down, and low credits switch live talk off but not the saved books.
 codes = [call("POST", "/api/reply", ask)[0] for _ in range(32)]; assert codes[-1] == 429
 site.seen.clear(); ai.broke = True; assert call("POST", "/api/reply", ask)[0] == 503; ai.broke = False
 purse.LEDGER.write_text(json.dumps([dict(what="x", credits=49.8)])); assert call("GET", "/api/status")[1] | dict(words=0, least=0) == dict(live=False, books=0, words=0, least=0)
 assert call("POST", "/api/reply", ask)[0] == 503 and call("GET", "/books/nirmala/story.json")[0] == 200
-# 7. The purse never lets calls running side by side pass the cap, and does not charge for an error answer.
+# 8. The purse never lets calls running side by side pass the cap, and does not charge for an error answer.
 purse.LEDGER.write_text("[]"); purse.CAP, refused = 1.0, []
 
 

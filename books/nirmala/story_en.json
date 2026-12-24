@@ -1,0 +1,578 @@
+{
+ "title": "Nirmala",
+ "title_en": "Nirmala",
+ "by": "Premchand",
+ "kind": "story",
+ "unit": "page",
+ "link": "https://hi.wikisource.org/wiki/निर्मला/२",
+ "scenes": [
+  {
+   "title": "Match Lane",
+   "title_en": "Rishta Gali",
+   "about": "The lawyer Udaybhanu's daughter is getting married, and he and his wife Kalyani are at war over the cost.",
+   "style": "madhubani",
+   "pages": [
+    10,
+    15
+   ],
+   "tellers": [
+    "woman",
+    "old_woman"
+   ],
+   "cast": {
+    "kalyani": {
+     "name": "Kalyani",
+     "look": "woman",
+     "colour": 0
+    },
+    "uday": {
+     "name": "Udaybhanu",
+     "look": "office",
+     "colour": 1
+    },
+    "helper": {
+     "name": "The helper",
+     "look": "worker",
+     "colour": 2
+    },
+    "halwai": {
+     "name": "The sweet maker",
+     "look": "man",
+     "colour": 3
+    },
+    "guest": {
+     "name": "A wedding guest",
+     "look": "old_man",
+     "colour": 0
+    },
+    "seller": {
+     "name": "The ghee seller",
+     "look": "merchant",
+     "colour": 1
+    }
+   },
+   "shots": [
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "uday",
+       "does": "argue"
+      },
+      {
+       "who": "kalyani",
+       "does": "argue"
+      }
+     ],
+     "things": [
+      "coins"
+     ],
+     "mood": "money"
+    },
+    {
+     "place": "yard",
+     "people": [
+      {
+       "who": "helper",
+       "does": "run"
+      },
+      {
+       "who": "halwai",
+       "does": "argue"
+      }
+     ],
+     "things": [
+      "stove"
+     ],
+     "mood": "fight"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "uday",
+       "does": "bow"
+      },
+      {
+       "who": "guest",
+       "does": "wow"
+      },
+      {
+       "who": "kalyani",
+       "does": "argue"
+      }
+     ],
+     "things": [],
+     "mood": "fight"
+    },
+    {
+     "place": "yard",
+     "people": [
+      {
+       "who": "guest",
+       "does": "argue"
+      },
+      {
+       "who": "helper",
+       "does": "give",
+       "holds": "cup"
+      }
+     ],
+     "things": [
+      "mandap",
+      "food"
+     ],
+     "mood": "none"
+    },
+    {
+     "place": "market",
+     "people": [
+      {
+       "who": "seller",
+       "does": "whisper"
+      },
+      {
+       "who": "uday",
+       "does": "give",
+       "holds": "coin"
+      }
+     ],
+     "things": [
+      "pot"
+     ],
+     "mood": "secret"
+    },
+    {
+     "place": "court",
+     "people": [
+      {
+       "who": "uday",
+       "does": "talk",
+       "holds": "book"
+      },
+      {
+       "who": "guest",
+       "does": "cry"
+      }
+     ],
+     "things": [
+      "scale"
+     ],
+     "mood": "none"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "uday",
+       "does": "argue"
+      },
+      {
+       "who": "kalyani",
+       "does": "leave"
+      }
+     ],
+     "things": [],
+     "mood": "fight"
+    },
+    {
+     "place": "shop",
+     "people": [
+      {
+       "who": "kalyani",
+       "does": "argue"
+      },
+      {
+       "who": "seller",
+       "does": "wow"
+      }
+     ],
+     "things": [
+      "pot"
+     ],
+     "mood": "fight"
+    }
+   ],
+   "lines": [
+    {
+     "who": "woman",
+     "text": "Dadi, war has broken out at Udaybhanu the lawyer's house. It's their daughter's wedding, and they're fighting over the budget!",
+     "en": "Dadi, war has broken out at Udaybhanu the lawyer's house. It's their daughter's wedding, and they're fighting over the budget!",
+     "fact": 4,
+     "shot": 0,
+     "clip": null,
+     "lie": false,
+     "asks": []
+    },
+    {
+     "who": "old_woman",
+     "text": "War with whom? That's no war, it's noise. My ears are ringing.",
+     "en": "War with whom? That's no war, it's noise. My ears are ringing.",
+     "fact": 2,
+     "shot": 1,
+     "clip": null,
+     "lie": false,
+     "asks": []
+    },
+    {
+     "who": "woman",
+     "text": "That's the one! Kalyani bhabhi trashed his honour in front of everyone. Right in front of her own parents' family!",
+     "en": "That's the one! Kalyani bhabhi trashed his honour in front of everyone. Right in front of her own parents' family!",
+     "fact": 7,
+     "shot": 2,
+     "clip": null,
+     "lie": true,
+     "asks": []
+    },
+    {
+     "who": "old_woman",
+     "text": "He's a lawyer. He must be used to losing.",
+     "en": "He's a lawyer. He must be used to losing.",
+     "fact": 7,
+     "shot": 2,
+     "clip": null,
+     "lie": false,
+     "asks": []
+    },
+    {
+     "who": "woman",
+     "text": "But look at her logic. She says you can't please wedding guests, they'll always find some fault.",
+     "en": "But look at her logic. She says you can't please wedding guests, they'll always find some fault.",
+     "fact": 5,
+     "shot": 3,
+     "clip": null,
+     "lie": false,
+     "asks": []
+    },
+    {
+     "who": "old_woman",
+     "text": "She's right. We ran short of paneer once, and got taunted for three and a half years.",
+     "en": "She's right. We ran short of paneer once, and got taunted for three and a half years.",
+     "fact": 5,
+     "shot": 3,
+     "clip": null,
+     "lie": false,
+     "asks": [
+      {
+       "say": "Dadi, how much did Kalyani bhabhi want to spend?",
+       "en": "Dadi, how much did Kalyani bhabhi want to spend?",
+       "who": "old_woman",
+       "think": {
+        "text": "Wait, let me put my glasses on first...",
+        "en": "Wait, let me put my glasses on first...",
+        "clip": null
+       },
+       "text": "Five thousand, child, five thousand! How much did you blow on your own wedding?",
+       "text_en": "Five thousand, child, five thousand! How much did you blow on your own wedding?",
+       "clip": null
+      }
+     ]
+    },
+    {
+     "who": "woman",
+     "text": "Forget that. The real news is how stingy they are: they bought adulterated ghee for the guests!",
+     "en": "Forget that. The real news is how stingy they are: they bought adulterated ghee for the guests!",
+     "fact": 3,
+     "shot": 4,
+     "clip": null,
+     "lie": true,
+     "asks": []
+    },
+    {
+     "who": "old_woman",
+     "text": "Ghee? Or oil?",
+     "en": "Ghee? Or oil?",
+     "fact": 3,
+     "shot": 4,
+     "clip": null,
+     "lie": false,
+     "asks": []
+    },
+    {
+     "who": "woman",
+     "text": "It's ghee, but adulterated! When stomachs go bad, the lawyer himself will fight the case.",
+     "en": "It's ghee, but adulterated! When stomachs go bad, the lawyer himself will fight the case.",
+     "fact": 3,
+     "shot": 5,
+     "clip": null,
+     "lie": false,
+     "asks": []
+    },
+    {
+     "who": "old_woman",
+     "text": "And deduct his own fee.",
+     "en": "And deduct his own fee.",
+     "fact": 3,
+     "shot": 5,
+     "clip": null,
+     "lie": false,
+     "asks": [
+      {
+       "say": "Aunty, it wasn't adulterated. They only argued about the ghee.",
+       "en": "Aunty, it wasn't adulterated. They only argued about the ghee.",
+       "who": "woman",
+       "think": {
+        "text": "Oh Ram, what have you asked me!",
+        "en": "Oh Ram, what have you asked me!",
+        "clip": null
+       },
+       "text": "Oh! So now you're the lawyer's accountant? How would we know, child, we were only guessing.",
+       "text_en": "Oh! So now you're the lawyer's accountant? How would we know, child, we were only guessing.",
+       "clip": null,
+       "catches": 3
+      },
+      {
+       "say": "Yes aunty, it must be adulterated!",
+       "en": "Yes aunty, it must be adulterated!",
+       "who": "old_woman",
+       "think": {
+        "text": "Hmm... let me remember, child...",
+        "en": "Hmm... let me remember, child...",
+        "clip": null
+       },
+       "falls": 3,
+       "clip": null
+      }
+     ]
+    },
+    {
+     "who": "woman",
+     "text": "Don't laugh. The fight got so bad that Kalyani bhabhi walked right out of the room.",
+     "en": "Don't laugh. The fight got so bad that Kalyani bhabhi walked right out of the room.",
+     "fact": 6,
+     "shot": 6,
+     "clip": null,
+     "lie": false,
+     "asks": []
+    },
+    {
+     "who": "old_woman",
+     "text": "Where did she go?",
+     "en": "Where did she go?",
+     "fact": 6,
+     "shot": 6,
+     "clip": null,
+     "lie": false,
+     "asks": []
+    },
+    {
+     "who": "woman",
+     "text": "No idea. But I hear she went to complain at that adulterated ghee man's shop!",
+     "en": "No idea. But I hear she went to complain at that adulterated ghee man's shop!",
+     "fact": 3,
+     "shot": 7,
+     "clip": null,
+     "lie": false,
+     "asks": []
+    },
+    {
+     "who": "old_woman",
+     "text": "So now the ghee man will need a lawyer too...",
+     "en": "So now the ghee man will need a lawyer too...",
+     "fact": 3,
+     "shot": 7,
+     "clip": null,
+     "lie": false,
+     "asks": []
+    }
+   ],
+   "facts": [
+    {
+     "id": 2,
+     "fact": "The helpers make more noise and arguments than work.",
+     "fact_en": "The helpers make more noise and arguments than work.",
+     "rumour": null,
+     "rumour_en": null,
+     "book": {
+      "page": 11,
+      "text": "जहाँ एक आदमी को जाना होता है, पाँच दौड़ते हैं। काम कम होता है, हुल्लड़ अधिक। जरा-जरा सी बात पर घण्टों तर्क-वितर्क होता है; और अन्त में वकील साहब को आकर निश्चय करना पड़ता है।",
+      "mark": "काम कम होता है, हुल्लड़ अधिक।"
+     }
+    },
+    {
+     "id": 3,
+     "fact": "The helpers only argued about whether the ghee was good. These pages never say it was adulterated.",
+     "fact_en": "The helpers only argued about whether the ghee was good. These pages never say it was adulterated.",
+     "rumour": "They bought adulterated ghee for the guests.",
+     "rumour_en": "They bought adulterated ghee for the guests.",
+     "book": {
+      "page": 11,
+      "text": "एक कहता है, यह घी खराब है। दूसरा कहता है, इससे अच्छा बाजार में मिल जाय, तो टाँग की राह निकल जाऊँ। तीसरा कहता है, इसमें तो हीक आती है। चौथा कहता है, तुम्हारी नाक ही सड़ गई है, तुम क्या जानो घी किसे कहते हैं। जव से यहाँ आए हो, घी मिलने लगा है; नहीं तो घी के दर्शन भी न होते थे। इस पर तकरार बढ़ जाती है; और वकील साहब को झगड़ा चुकाना पड़ता है।",
+      "mark": "एक कहता है, यह घी खराब है। दूसरा कहता है, इससे अच्छा बाजार में मिल जाय, तो टाँग की राह निकल जाऊँ।"
+     },
+     "true_shot": {
+      "place": "yard",
+      "people": [
+       {
+        "who": "helper",
+        "does": "argue"
+       },
+       {
+        "who": "halwai",
+        "does": "argue"
+       }
+      ],
+      "things": [
+       "pot"
+      ],
+      "mood": "fight"
+     },
+     "lie_shot": {
+      "place": "market",
+      "people": [
+       {
+        "who": "seller",
+        "does": "whisper"
+       },
+       {
+        "who": "uday",
+        "does": "give",
+        "holds": "coin"
+       }
+      ],
+      "things": [
+       "pot"
+      ],
+      "mood": "secret"
+     }
+    },
+    {
+     "id": 4,
+     "fact": "They fought over money: his estimate had reached 10,000, and she wanted to stop at 5,000.",
+     "fact_en": "They fought over money: his estimate had reached 10,000, and she wanted to stop at 5,000.",
+     "rumour": null,
+     "rumour_en": null,
+     "book": {
+      "page": 13,
+      "text": "कल्याणी--कह तो रही हूँ, पक्का इरादा कर लो कि पाँच हजार से अधिक न खर्च करेंगे। घर में तो टका है नहीं; कर्ज ही का भरोसा ठहरा, तो इतना क़र्ज क्यों ले लो कि जिन्दगी में अदा न हो। आखिर मेरे और बच्चे भी तो हैं, उनके लिए भी तो कुछ चाहिए।",
+      "mark": "पक्का इरादा कर लो कि पाँच हजार से अधिक न खर्च करेंगे।"
+     }
+    },
+    {
+     "id": 5,
+     "fact": "Kalyani believes wedding guests can never be pleased.",
+     "fact_en": "Kalyani believes wedding guests can never be pleased.",
+     "rumour": null,
+     "rumour_en": null,
+     "book": {
+      "page": 12,
+      "text": "कल्याणी--जब से ब्रह्मा ने सृष्टि रची, तब से आज तक कभी बारातियों को कोई प्रसन्न नहीं कर सका। उन्हें दोष निकालने और निन्दा करने का कोई न कोई अवसर मिल ही जाता है। जिसे अपने घर सूखी रोटियाँ भी मुयस्सर नहीं, वह भी बारात में जाकर नानाशाह बन बैठता है।",
+      "mark": "तब से आज तक कभी बारातियों को कोई प्रसन्न नहीं कर सका।"
+     }
+    },
+    {
+     "id": 6,
+     "fact": "The quarrel ended with Kalyani walking out of the room.",
+     "fact_en": "The quarrel ended with Kalyani walking out of the room.",
+     "rumour": null,
+     "rumour_en": null,
+     "book": {
+      "page": 15,
+      "text": "उदयभानु--तब कहाँ जा रही हो?\n\nकल्याणी--तुम यह पूछने वाले कौन होते हो? ईश्वर की सृष्टि में असंख्य प्राणियों के लिए जगह है, क्या मेरे ही लिए जगह नहीं है?\n\nयह कह कर कल्याणी कमरे के बाहर निकल गई।",
+      "mark": "यह कह कर कल्याणी कमरे के बाहर निकल गई।"
+     }
+    },
+    {
+     "id": 7,
+     "fact": "It was the other way round: he taunted her about being proud of her parents' home.",
+     "fact_en": "It was the other way round: he taunted her about being proud of her parents' home.",
+     "rumour": "She humiliated him in front of her parents' family.",
+     "rumour_en": "She humiliated him in front of her parents' family.",
+     "book": {
+      "page": 15,
+      "text": "यह कहते-कहते कल्याणी का चेहरा तमतमा उठा। वह झमक कर उठी; और कमरे से द्वार की ओर चली। वकील साहब मुक़दमों में तो खूब मीन-मेख निकालते थे;लेकिन खियों के स्वभाव का उन्हें कुछ यों ही सा ज्ञान था। यही एक ऐसी विद्या है, जिसमें आदमी बूढ़ा होने पर भी कोरा रह जाता है। अगर अब भी वह नरम पड़ जाते; और कल्याणी का हाथ पकड़ कर विठा लेते, तो शायद वह रुक जाती, लेकिन आप से यह तो नहो सका; उलटे चलते-चलाते एक और चर्का दिया।\n\nबोले--मैके का घमण्ड होगा।\n\nकल्याणी ने द्वार पर रुक कर पति की ओर लाल-लाल नेत्रों से देखा; और बफर कर बोली--मैके वाले मेरी तक़दीर के साथी नहीं हैं; और न मैं इतनी नीच हूँ कि उनकी रोटियों पर जा पडूँ।",
+      "mark": "बोले--मैके का घमण्ड होगा।"
+     },
+     "true_shot": {
+      "place": "room",
+      "people": [
+       {
+        "who": "uday",
+        "does": "argue"
+       },
+       {
+        "who": "kalyani",
+        "does": "cry"
+       }
+      ],
+      "things": [],
+      "mood": "sad"
+     },
+     "lie_shot": {
+      "place": "room",
+      "people": [
+       {
+        "who": "uday",
+        "does": "bow"
+       },
+       {
+        "who": "guest",
+        "does": "wow"
+       },
+       {
+        "who": "kalyani",
+        "does": "argue"
+       }
+      ],
+      "things": [],
+      "mood": "fight"
+     }
+    }
+   ],
+   "lies": [
+    3,
+    7
+   ],
+   "pauses": [
+    5,
+    9
+   ],
+   "practice": null,
+   "think": {
+    "woman": {
+     "text": "Oh Ram, what have you asked me!",
+     "en": "Oh Ram, what have you asked me!",
+     "clip": null
+    },
+    "old_woman": {
+     "text": "Hmm... let me remember, child...",
+     "en": "Hmm... let me remember, child...",
+     "clip": null
+    }
+   },
+   "invite": {
+    "who": "old_woman",
+    "text": "Why listen in hiding, child? Come here! Tell us, should anyone spend this much on a wedding?",
+    "en": "Why listen in hiding, child? Come here! Tell us, should anyone spend this much on a wedding?",
+    "clip": null
+   },
+   "text": [
+    [
+     10,
+     "बाबू उदयभानुलाल का मकान बाज़ार में बना हुआ है। बरामदे में सुनार के हथौड़े, और कमरे में दर्ज़ी की सुइयाँ चल रही हैं। सामने नीम के नीचे बढ़ई चारपाइयाँ बना रहा है। खपरैल में हलवाई के लिए भट्ठा खोदा गया है। मेहमानों के लिए अलग एक मकान ठीक किया गया है। यह प्रबन्ध किया जा रहा है कि हरेक मेहमान के लिए एक-एक चारपाई, एक-एक कुर्सी और एक-एक मेज़ हो। हर तीन मेहमानों के लिए एक-एक कहार रखने की तजवीज़ हो रही है। अभी बारात आने में एक महीने की देर है, लेकिन तैयारियाँ अभी से हो रही हैं। बारातियों का ऐसा सत्कार किया जाय कि किसी को ज़बान हिलाने का मौक़ा न मिले। वे लोग भी याद करें कि किसी के यहाँ बारात में गए थे। एक पूरा मकान बर्तनों से भरा हुआ है। चाय के सेट हैं, नाश्ते की"
+    ],
+    [
+     11,
+     "तश्तरियाँ, थाल, लोटे, गिलास! जो लोग नित्य खाट पर पड़ हुक्का पीते रहते थे, बड़ी तत्परता से काम में लगे हुए हैं। अपनी उपयोगिता को सिद्ध करने का ऐसा अच्छा अवसर उन्हें फिर बहुत दिनो के वाद मिलेगा। जहाँ एक आदमी को जाना होता है, पाँच दौड़ते हैं। काम कम होता है, हुल्लड़ अधिक। जरा-जरा सी बात पर घण्टों तर्क-वितर्क होता है; और अन्त में वकील साहब को आकर निश्चय करना पड़ता है। एक कहता है, यह घी खराब है। दूसरा कहता है, इससे अच्छा बाजार में मिल जाय, तो टाँग की राह निकल जाऊँ। तीसरा कहता है, इसमें तो हीक आती है। चौथा कहता है, तुम्हारी नाक ही सड़ गई है, तुम क्या जानो घी किसे कहते हैं। जव से यहाँ आए हो, घी मिलने लगा है; नहीं तो घी के दर्शन भी न होते थे। इस पर तकरार बढ़ जाती है; और वकील साहब को झगड़ा चुकाना पड़ता है।\n\nरात के नौ बजे थे। उदयभानुलाल अन्दर बैठे हुए खर्च का तखमीना लगा रहे थे। वह प्रायः रोज ही तखमीना लगाते थे; पर रोज़ ही उसमें कुछ न कुछ परिवर्तन और परिवर्द्धन करना पड़ता था। सामने कल्याणी भौहैं सिकोड़े हुए खड़ी थी। बाबू साहव ने बड़ी देर के बाद सिर उठाया; और बोले--दस हजार से कम नहीं होता, बल्कि शायद और बढ़ जाय।\n\nकल्याणी--दस दिन में पाँच हजार से दस हजार हुए। एक महीने में तो शायद एक लाख की नौबत आ जाय!"
+    ],
+    [
+     12,
+     "उदयभानु--क्या करूँ, जग-हँसाई भी तो अच्छी नहीं लगती। कोई शिकायत हुई, तो लोग कहेंगे नाम बड़े, दर्शन थोड़े। फिर जब वह मुझसे दहेज एक पाई नहीं लेते, तो मेरा भी तो यह कर्त्तव्य है कि मेहमानों के आदर-सत्कार में कोई बात उठा न रक्खूँ!\n\nकल्याणी--जब से ब्रह्मा ने सृष्टि रची, तब से आज तक कभी बारातियों को कोई प्रसन्न नहीं कर सका। उन्हें दोष निकालने और निन्दा करने का कोई न कोई अवसर मिल ही जाता है। जिसे अपने घर सूखी रोटियाँ भी मुयस्सर नहीं, वह भी बारात में जाकर नानाशाह बन बैठता है। तेल खुशबूदार नहीं, साबुन टके सेर का जाने कहाँ से बटोर लाए, कहार बात नहीं सुनते, लालटेनें धुआँ देती हैं, कुर्सियों में खटमल हैं,चारपाइयाँ ढीली हैं, जनवासे की जगह हवादार नहीं; ऐसी-ऐसी हजारों शिकायतें होती रहती हैं। उन्हें आप कहाँ तक रोकिएगा? अगर यह मौका न मिला, तो और कोई ऐब निकाल लिए जायँगे। भई, यह तेल तो रण्डियों के लगाने लायक है, हमें तो सादा तेल चाहिए; जनाब यह साबुन नहीं भेजा है, अपनी अमीरी की शान दिखाई है; मानो हमने साबुन देखा ही नहीं। ये कहार नहीं, यमदूत हैं; जब देखिए सिर पर सवार; लालटेनें ऐसी भेजी हैं कि आँखें चमकने लगती हैं। अगर दस-पाँच दिन इस रोशनी में बैठना पड़े, तो आँखें फूट जायँ। जनवासा क्या है, अभागे का भाग्य है, जिस पर चारों तरफ़ से झोंके आते रहते हैं। मैं तो फिर यही कहूँगी कि बारातियों के नखरों का विचार ही छोड़ दो।"
+    ],
+    [
+     13,
+     "उदयभानु--तो आखिर तुम मुझे क्या करने कहती हो?\n\nकल्याणी--कह तो रही हूँ, पक्का इरादा कर लो कि पाँच हजार से अधिक न खर्च करेंगे। घर में तो टका है नहीं; कर्ज ही का भरोसा ठहरा, तो इतना क़र्ज क्यों ले लो कि जिन्दगी में अदा न हो। आखिर मेरे और बच्चे भी तो हैं, उनके लिए भी तो कुछ चाहिए।\n\nउदयभानु--तो क्या आज मैं मरा जाता हूँ? \n\nकल्याणी--जीने-मरने का हाल कोई नहीं जानता।\n\nउदयभानु--तो तुम बैठी यही मनाया करती हो?\n\nकल्याणी--इसमें बिगड़ने की तो कोई बात नहीं है। मरना एक दिन सभी को है। कोई यहाँ अमर होकर थोड़े ही आया है। आँखें बन्द कर लेने से तो होने वाली बात न टलेगी। रोज ऑखों देखती हूँ, बाप का देहान्त हो जाता है, उसके बच्चे गली-गली ठोकरें खाते फिरते हैं। आदमी ऐसा काम ही क्यों करे?\n\nउदयभानु ने जल कर कहा-- तो अब समझ लूँ कि मेरे मरने के दिन निकट आ गए, यह तुम्हारी भविष्यवाणी है। सुहाग से स्त्रियों का जी ऊवते नहीं सुना था, आज यह नई बात मालूम हुई! रँडापे में भी कोई सुख होगा ही!!\n\nकल्याणी--तुम से दुनिया की भी कोई बात कही जाती है, तो जहर उगलने लगते हो। इसीलिए न कि जानते हो इसे कहीं ठिकाना नहीं है--मेरी ही रोटियों पर पड़ी हुई है; या और"
+    ],
+    [
+     14,
+     "कुछ? जहाँ कोई बात कही, बस सिर हो गए; मानो मैं घर की लौंडी हूँ, मेरा केवल रोटी और कपड़े का नाता है। जितना ही मैं दबती हूँ, तुम और भी दबाते हो। मुफ्तख़ोरे माल उड़ाएँ, कोई मुँह न खोले: शराब-कबाब में रुपये लुटें, कोई जबान न हिलाए। ये सारे काँटे मेरे बच्चों ही के सिर तो बोए जा रहे है! \n\nउदयभानु--तो मैं क्या तुम्हारा गुलाम हूँ? \n\nकल्याणी--तो क्या मैं तुम्हारी लौंडी हूँ?\n\nउदयभानु--ऐसे मर्द और होंगे, जो औरतों के इशारों पर नाचते हैं।\n\nकल्याणी--तो ऐसी स्त्रियाँ भी और होंगी, जो मर्दों की जूतियाँ सहा करती हैं। \n\nउदयभानु--मैं कमा कर लाता हूँ; जैसे चाहूँ खर्च कर सकता हूँ। किसी को बोलने का अधिकार नहीं है। \n\nकल्याणी--तो आप अपना घर सँभालिए। ऐसे घर को मेरा दूर ही से सलाम है, जहाँ मेरी कोई पूछ नहीं। घर में तुम्हारा जितना अधिकार है, उतना ही मेरा भी। इससे जो भर भी कम नहीं। अगर तुम अपने मन के राजा हो, तो मैं भी अपने मन की रानी हूँ। तुम्हारा घर तुम्हें मुबारक रहे, मेरे लिए पेट की रोटियों की कमी नहीं है । तुम्हारे बच्चे हैं; मारो या जिलाओ। न आँखों से देखूगी, न पीड़ा होगी। आँखें फूटीं, पीर गई!\n\nउदयभानु--क्या तुम समझती हो कि तुम न सँभालोगी, वो"
+    ],
+    [
+     15,
+     "मेरा घर ही न सँभलेगा? मैं अकेले ऐसे-ऐसे दस घर सँभाल सकता हूँ।\n\nकल्याणी--कौन! अगर आज के महीनवें दिन मिट्टी में न मिल जाय, तो कहना कोई कहती थी।  \n\nयह कहते-कहते कल्याणी का चेहरा तमतमा उठा। वह झमक कर उठी; और कमरे से द्वार की ओर चली। वकील साहब मुक़दमों में तो खूब मीन-मेख निकालते थे;लेकिन खियों के स्वभाव का उन्हें कुछ यों ही सा ज्ञान था। यही एक ऐसी विद्या है, जिसमें आदमी बूढ़ा होने पर भी कोरा रह जाता है। अगर अब भी वह नरम पड़ जाते; और कल्याणी का हाथ पकड़ कर विठा लेते, तो शायद वह रुक जाती, लेकिन आप से यह तो नहो सका; उलटे चलते-चलाते एक और चर्का दिया।\n\nबोले--मैके का घमण्ड होगा।\n\nकल्याणी ने द्वार पर रुक कर पति की ओर लाल-लाल नेत्रों से देखा; और बफर कर बोली--मैके वाले मेरी तक़दीर के साथी नहीं हैं; और न मैं इतनी नीच हूँ कि उनकी रोटियों पर जा पडूँ।\n\nउदयभानु--तब कहाँ जा रही हो?\n\nकल्याणी--तुम यह पूछने वाले कौन होते हो? ईश्वर की सृष्टि में असंख्य प्राणियों के लिए जगह है, क्या मेरे ही लिए जगह नहीं है?\n\nयह कह कर कल्याणी कमरे के बाहर निकल गई। आँगन में"
+    ]
+   ]
+  }
+ ],
+ "lang": "en"
+}

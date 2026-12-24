@@ -110,7 +110,7 @@ except d.Problem as e:
     assert "barber or cook" in str(e)
 assert all("नंदू" in d.voice(["barber", k]) and v["name_hi"] in d.voice(["barber", k]) and v["persona"] in d.voice(["barber", k]) for k, v in d.CATALOG["people"].items())
 # 9. The library has what we promised, and every person has a voice of their own.
-C = d.CATALOG; count = {k: len([w for w in C[k] if w != "none"]) for k in C}
+C = d.CATALOG; count = {k: len([w for w in C[k] if w != "none"]) for k in C if k not in ("languages", "women")}
 assert count == dict(styles=5, people=34, actions=20, holds=30, places=30, things=60, moods=20), count
 assert len({v["voice"]["speaker"] for v in C["people"].values()}) == 34 and all(0.5 <= v["voice"]["pace"] <= 2 and -0.5 <= v["voice"]["pitch"] <= 0.5 for v in C["people"].values())
 assert set(sum(d.TELLERS, ())) <= set(C["people"])

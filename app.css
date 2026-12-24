@@ -1,8 +1,8 @@
 *{box-sizing:border-box;margin:0}
 :root{--ink:#2a0d08;--gold:#f2b21c;--red:#b3201a;--paper:#fdf0cf;--green:#1a6a40;--soft:#6b3d2c}
 html{scroll-behavior:smooth}
-body{background:#4a0f12;font-family:"Baloo 2","Noto Sans Devanagari",system-ui,sans-serif;color:#3a120c;min-height:100dvh}
-button,a.btn,label.btn{font:800 16px/1.25 "Baloo 2","Noto Sans Devanagari",system-ui,sans-serif;color:#fff;background:var(--red);border:3px solid var(--ink);border-radius:12px;padding:8px 14px;min-height:44px;cursor:pointer;box-shadow:0 3px 0 var(--ink);text-decoration:none;display:inline-block}
+body{background:#4a0f12;font-family:var(--script,"Baloo 2"),"Baloo 2","Noto Sans Devanagari",system-ui,sans-serif;color:#3a120c;min-height:100dvh}
+button,a.btn,label.btn{font:800 16px/1.25 var(--script,"Baloo 2"),"Baloo 2","Noto Sans Devanagari",system-ui,sans-serif;color:#fff;background:var(--red);border:3px solid var(--ink);border-radius:12px;padding:8px 14px;min-height:44px;cursor:pointer;box-shadow:0 3px 0 var(--ink);text-decoration:none;display:inline-block}
 button:active{transform:translateY(3px);box-shadow:none}
 button:disabled{opacity:.55;cursor:not-allowed}
 .soft.soft{background:#fff8e4;color:#3a120c}
@@ -73,7 +73,7 @@ h1,h2{line-height:1.15}
 #wait{flex:none;height:6px;border-radius:3px;background:#e6cf9b;margin-top:8px;overflow:hidden}
 #wait i{display:block;height:100%;background:var(--green);transform-origin:left}
 #type{display:flex;gap:8px;margin-top:auto;padding-top:10px}
-input,textarea{font:500 17px/1.4 "Baloo 2","Noto Sans Devanagari",system-ui,sans-serif;color:#3a120c;background:#fffaf0;border:3px solid var(--ink);border-radius:10px;padding:8px 12px;width:100%;min-width:0}
+input,textarea{font:500 17px/1.4 var(--script,"Baloo 2"),"Baloo 2","Noto Sans Devanagari",system-ui,sans-serif;color:#3a120c;background:#fffaf0;border:3px solid var(--ink);border-radius:10px;padding:8px 12px;width:100%;min-width:0}
 .mic.rec{background:var(--red)!important;color:#fff!important;animation:glow 1s ease-in-out infinite alternate}
 @media(min-width:900px) and (min-height:560px){
   #lane{width:min(1240px,100%);grid-template:"hud hud hud" auto "a pic b" minmax(0,1fr) "sheet sheet sheet" minmax(176px,auto)/minmax(150px,1fr) auto minmax(150px,1fr);column-gap:14px}
@@ -121,3 +121,8 @@ form legend{font-weight:700;font-size:16px;margin-bottom:4px}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
 button .t{color:inherit;opacity:.9}
+
+.langs{display:flex;gap:6px;overflow-x:auto;margin:12px -8px 0;padding:0 2px 5px;scrollbar-width:none}
+.langs button{flex:none;font-size:15px;padding:4px 12px}
+h1,h2,.beam b{overflow-wrap:anywhere}
+#bookF{position:sticky;top:0;z-index:1;font-weight:700;margin:6px 0 10px;padding:8px 12px;background:#fff8e4;border-left:5px solid var(--green)}

@@ -22,12 +22,19 @@ MAX_WORDS, MIN_FACTS = 2500, 4
 TELLERS = [("woman", "old_woman"), ("barber", "tea_seller"), ("teen_girl", "maid")]  # who gossips in scene 1, 2, 3
 
 
-def voice(tellers):
-    who = "\n".join(f"- {k}: {p['name_hi']}, {p['age']} साल। {p['persona']}। आदत: {p['habit']}।" for k in tellers for p in [CATALOG["people"][k]])
-    return f"""तुम एक हिंदी कॉमेडी लेखक हो। मोहल्ले के दो लोग बैठकर एक किताब के लोगों की गपशप ऐसे करते हैं जैसे वे पड़ोस में रहते हों।
+def voice(tellers, lang="hi"):
+    import tongue
+    who = "\n".join(f"- {k}: {tongue.name(k, lang)}, {p['age']} साल। {p['persona']}। आदत: {p['habit']}।" for k in tellers for p in [CATALOG["people"][k]])
+    L = CATALOG["languages"][lang]
+    speech = ("रोज़ बोली जाने वाली हिंदी, देवनागरी में। आम English शब्द Latin में (budget, manager, tension)। किताबी हिंदी नहीं।" if lang == "hi" else
+              "Simple spoken Indian English, in Latin letters. No Hindi sentences." if lang == "en" else
+              f"रोज़ बोली जाने वाली {L['english']} ({L['name']}), सिर्फ़ {L['english']} की अपनी लिपि में। आम English शब्द Latin में। किताबी भाषा नहीं, और हिंदी बिल्कुल नहीं।")
+    if lang != "hi":
+        speech += f" नीचे के निर्देश और नमूना हिंदी में हैं, पर हर text {L['english']} में ही लिखना।"
+    return f"""तुम एक {'हिंदी' if lang == 'hi' else L['english']} कॉमेडी लेखक हो। मोहल्ले के दो लोग बैठकर एक किताब के लोगों की गपशप ऐसे करते हैं जैसे वे पड़ोस में रहते हों।
 {who}
 हर एक की बोली अलग सुनाई दे। आदत एक या दो बार ही आए, हर संवाद में नहीं।
-भाषा: रोज़ बोली जाने वाली हिंदी, देवनागरी में। आम English शब्द Latin में (budget, manager, tension)। किताबी हिंदी नहीं।
+भाषा: {speech}
 हँसी कैसे आए: एक दूसरे की बात काटना, घर की छोटी चीज़ों से तुलना, अपनी शेखी मारकर फँस जाना। चुटकुले सुनाना नहीं।
 किसी के शरीर, जाति, धर्म या किसी बच्ची की शादी पर मज़ाक नहीं। गाली नहीं। दुख की बात पर मज़ाक दुखी इंसान का नहीं, मोहल्ले का उड़े।
 
@@ -99,7 +106,7 @@ def ask(ai, step, system, user, shape, check, max_tokens=6000, temperature=0.4, 
 
 # ================= the book =================
 def words(t):
-    return re.sub(r"[^\w\u0900-\u097F]+", " ", t.replace("़", "").lower()).split()
+    return re.sub(r"[^\w\u0900-\u0D7F]+", " ", t.replace("़", "").lower()).split()
 
 
 def read_pages(text):
@@ -133,7 +140,7 @@ def find_quote(quote, pages):
     if len(q) < 4:
         return None
     for num, text in pages:
-        spans = [(m.start(), m.end(), w[0]) for m in re.finditer(r"[\w\u0900-\u097F]+", text) if (w := words(m[0]))]
+        spans = [(m.start(), m.end(), w[0]) for m in re.finditer(r"[\w\u0900-\u0D7F]+", text) if (w := words(m[0]))]
         for i in range(max(1, len(spans) - len(q) + 1)):
             window = spans[i:i + len(q)]
             score = difflib.SequenceMatcher(None, q, [w for *_, w in window], autojunk=False).ratio()
