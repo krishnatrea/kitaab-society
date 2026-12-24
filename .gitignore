@@ -8,3 +8,6 @@ gossip_test/*.wav
 gossip_test/spend.json
 gossip_test/tape.json
 gossip_test/bad_reply.txt
+
+# raw AI answers saved by director.py
+books/*/replies/

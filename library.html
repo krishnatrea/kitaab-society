@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kitaab Society: art library</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#4a0f12;color:#3a120c;font-family:"Baloo 2",system-ui,sans-serif;padding:12px}
+main{width:min(1120px,100%);margin:0 auto;display:grid;gap:14px}
+section,header{background:#fdf0cf;border:3px solid #2a0d08;outline:4px solid #f2b21c;outline-offset:-7px;border-radius:16px;padding:17px 20px 20px}
+header{position:sticky;top:0;z-index:2}
+h1,h2{color:#b3201a;line-height:1.15}h1{font-size:25px}h2{font-size:21px}
+p{font-size:15.5px;line-height:1.35}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+button{font:700 15px "Baloo 2",system-ui,sans-serif;color:#3a120c;background:#fff8e4;border:3px solid #2a0d08;border-radius:11px;padding:4px 12px;min-height:42px;cursor:pointer}
+button[aria-pressed=true]{background:#b3201a;color:#fff}
+:focus-visible{outline:3px solid #2b6cd4;outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--w,150px),1fr));gap:12px;margin-top:12px}
+article{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;align-items:start}
+article p{font-size:14px;margin-top:3px}h3{font-size:16px;line-height:1.2}.draws{opacity:.75}.says{font-weight:700;color:#b3201a}code{display:block;font-size:12px;margin-top:4px;overflow-wrap:anywhere}
+figcaption{font-weight:700;font-size:14px;line-height:1.2;margin-top:4px}
+</style>
+</head>
+<body>
+<main>
+<header><h1>Art library</h1><p id="note"></p><div class="row" id="styles"></div></header>
+<section><h2>Places</h2><div class="grid" id="places" style="--w:210px"></div></section>
+<section><h2>People</h2><div class="grid" id="people" style="--w:250px"></div></section>
+<section><h2>Actions</h2><div class="grid" id="actions" style="--w:190px"></div></section>
+<section><h2>Things</h2><div class="grid" id="things" style="--w:112px"></div></section>
+<section><h2>In the hand</h2><div class="grid" id="holds" style="--w:92px"></div></section>
+<section><h2>Moods</h2><div class="grid" id="moods" style="--w:92px"></div></section>
+</main>
+<script src="library/catalog.js"></script>
+<script src="library/art.js"></script>
+<script>
+const $ = id => document.getElementById(id), C = window.CATALOG;
+const fill = (id, f) => $(id).innerHTML = Object.keys(C[id]).filter(k => k !== 'none').map(k => `<figure>${f(k)}<figcaption>${k.replaceAll('_', ' ')}</figcaption></figure>`).join('');
+function draw(style) {
+  history.replaceState(null, '', '#' + style);
+  $('note').textContent = `${C.styles[style]}. Every item below exists in all ${Object.keys(C.styles).length} styles.`;
+  $('styles').replaceChildren(...Object.keys(C.styles).map(k => { const b = document.createElement('button'); b.textContent = ART.STYLE[k].name; b.setAttribute('aria-pressed', k === style); b.onclick = () => { draw(k); $('styles').querySelector('[aria-pressed=true]').focus({preventScroll: true}); }; return b; }));
+  const cast = {a: {look: 'woman', colour: 0}, b: {look: 'man', colour: 2}};
+  fill('places', k => ART.scene(style, cast, {place: k, people: []}));
+  fill('actions', k => ART.scene(style, cast, {place: 'room', people: [{who: 'b', does: 'stand'}, {who: 'a', does: k}]}));
+  $('people').innerHTML = Object.entries(C.people).map(([k, v]) => `<article><div>${ART.look(style, k)}</div><div><h3>${v.name}, ${v.age}</h3><p class="draws">${v.draws}</p><p lang="hi">${v.persona}</p><p lang="hi">${v.habit}</p><p lang="hi" class="says">“${v.says}”</p><code>${v.voice.speaker}<br>pace ${v.voice.pace}, pitch ${v.voice.pitch}</code></div></article>`).join('');
+  fill('things', k => ART.thing(style, k)); fill('holds', k => ART.hold(style, k)); fill('moods', k => ART.mood(style, k));
+}
+draw(C.styles[location.hash.slice(1)] ? location.hash.slice(1) : 'madhubani');
+// If a word is in the list but has no drawing (or the other way round), say so in the console.
+for (const [kind, words] of Object.entries(C)) for (const k of new Set([...Object.keys(words), ...Object.keys(ART.has[kind])])) if (!words[k] || !ART.has[kind][k]) console.error('library mismatch:', kind, k);
+</script>
+</body>
+</html>
