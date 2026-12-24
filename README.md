@@ -1,0 +1,51 @@
+# Kitaab Society
+
+**Your book becomes a neighbourhood that gossips about it.**
+
+Pick a short book, and each chapter becomes a *mohalla* where aunties and dadis talk about what happened. Listen quietly, or speak up and they answer you. Some of what they say is wrong. A secret diary keeps track of what was *sach* and what was *jhooth*, then sends you to the real page: "Sach jaanna hai? Page 11 padho."
+
+> **Sharma aunty:** "Pet kharab hoga toh vakeel sahab hi case ladenge!"
+>
+> **Verma dadi:** "Apni fees kaat lenge."
+
+🎧 [Listen to the first test scene](gossip_test/aunties_test.mp3) (99 seconds, best with headphones). The robotic voice is a stand-in for the user.
+
+Built for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackathon), in the "Read More Books" track.
+
+## Status: early build
+
+| Part | State |
+| --- | --- |
+| Painted society map (`art-map.html`) | Playable. Its gossip lines are handwritten |
+| AI gossip, voices, typed replies and diary (`gossip_test.py`) | Works in the terminal, for one scene |
+| Website that joins the two | Not built yet |
+| Mic, book uploads | Not built yet |
+
+The first scene covers pages 10–15 of *Nirmala*. We corrected two facts and chose the pauses by hand. Making that automatic for any book is the next step.
+
+## Sarvam products used so far
+
+- **Token Factory:** Gemma 4 writes the gossip and the live replies.
+- **Bulbul v4 Flash:** gives each aunty a voice.
+- **Saaras v4:** used once to check that the recorded speech is clear. It will power the mic.
+
+## Try it
+
+**The map:** open `art-map.html` in a browser. It needs no key.
+
+**The aunties:** you need [uv](https://docs.astral.sh/uv/), [ffmpeg](https://ffmpeg.org/) and a Sarvam API key. Playback uses `afplay`, so this test runs on a Mac.
+
+```bash
+cp .env.example .env    # then put your key in .env
+uv venv
+uv pip install -r requirements.txt
+uv run --env-file .env gossip_test.py voice   # records the scene, about 2 credits
+uv run --env-file .env gossip_test.py chat    # press Enter to listen, or type to join in
+```
+
+The script adds up what it spends and stops before 8 credits.
+
+## Credits
+
+- *Nirmala* is by Premchand. The text comes from [Hindi Wikisource](https://hi.wikisource.org/wiki/निर्मला), which marks it as public domain in India.
+- The map is drawn in code and inspired by Kaavad (Rajasthan), Madhubani (Bihar), Kalighat (Kolkata), Gond (Madhya Pradesh) and Cheriyal (Telangana). Thank you to the artist communities who keep these traditions alive.

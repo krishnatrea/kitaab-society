@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kitaab Society</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#4a0f12;font-family:"Baloo 2",system-ui,sans-serif;color:#fff;overflow-x:hidden}
+#box{position:relative;width:min(430px,100%);margin:0 auto;padding:84px 0 210px}
+.crown,.foot,.tier svg,.beam svg{display:block;width:100%}
+.tier{position:relative;border:10px solid #f2b21c;outline:3px solid #2a0d08;outline-offset:-3px;background:#2a0d08;perspective:1300px}
+.beam{position:relative;height:74px;background:#1f7a4a;border:3px solid #2a0d08;border-width:3px 3px;display:flex;flex-direction:column;align-items:center;justify-content:center;background-image:radial-gradient(circle at 12px 12px,#f2b21c 3px,#0000 4px);background-size:24px 24px}
+.beam b{background:#c4231c;border:3px solid #f2b21c;border-radius:10px;padding:0 18px;font-size:21px;line-height:1.35;box-shadow:0 3px 0 #2a0d08}
+.beam span{background:#2a0d08;border-radius:0 0 8px 8px;padding:1px 12px 2px;font-size:13px;color:#ffe7ae}
+.leaf{position:absolute;top:0;bottom:0;width:50%;transition:transform 1.5s cubic-bezier(.45,0,.25,1)}
+.leaf svg{width:100%;height:100%}
+.leaf.l{left:0;transform-origin:left}.leaf.r{right:0;transform-origin:right}
+.open .leaf.l{transform:rotateY(-152deg)}.open .leaf.r{transform:rotateY(152deg)}
+.open .leaf{pointer-events:none}
+.leaf{cursor:pointer}
+@media(max-width:700px){.open .leaf.l{transform:rotateY(-96deg)}.open .leaf.r{transform:rotateY(96deg)}#box{overflow:hidden}}
+.hud,.sheet{position:fixed;z-index:9;left:50%;transform:translateX(-50%);width:min(410px,calc(100% - 20px))}
+.hud{top:10px;display:flex;align-items:center;padding:6px 16px;background:#fdf0cf;color:#3a120c;border:3px solid #2a0d08;outline:4px solid #f2b21c;outline-offset:-7px;border-radius:14px}
+.hud b{display:block;font-size:17px;line-height:1.15}.hud small{font-size:13px}
+.hud .st{margin-left:auto;font-weight:800;font-size:18px;color:#b3201a}
+.sheet{bottom:12px;background:#fdf0cf;color:#3a120c;border:3px solid #2a0d08;outline:4px solid #f2b21c;outline-offset:-7px;border-radius:18px;padding:16px 18px 18px 126px;min-height:140px;box-shadow:0 10px 30px #0008}
+#face{position:absolute;left:12px;top:12px;bottom:12px;width:102px;height:calc(100% - 24px);border:2px solid #2a0d08;border-radius:9px;background:#f6e7c8}
+#who{font-weight:700;font-size:14px;color:#b3201a}
+#say{font-weight:700;font-size:17px;line-height:1.25;margin:1px 0 10px}
+#act{display:flex;gap:8px;flex-wrap:wrap}
+#act button{font:800 16px "Baloo 2",system-ui,sans-serif;color:#fff;background:#c4231c;border:3px solid #2a0d08;border-radius:12px;padding:4px 14px;cursor:pointer;box-shadow:0 3px 0 #2a0d08}
+#act button+button{background:#1f7a4a}
+#act button:active{transform:translateY(3px);box-shadow:none}
+button:focus-visible,.nd:focus-visible{outline:3px solid #2b6cd4;outline-offset:2px}
+.nd{cursor:pointer}
+.nd text,.bub text{font-family:inherit;font-weight:800;text-anchor:middle}
+.bob{animation:bob 1.7s ease-in-out infinite alternate}.bob.b{animation-delay:-.9s}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 60s linear infinite}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.4s ease-out infinite}
+.look{animation:look 4s steps(1) infinite}
+@keyframes bob{to{transform:translateY(-5px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{from{transform:scale(1);opacity:1}to{transform:scale(1.55);opacity:0}}
+@keyframes look{0%,45%{transform:translateX(-2px)}50%,95%{transform:translateX(2px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="hud"><div><b>Shaq Niwas Society</b><small id="prog"></small></div><div class="st" id="stars"></div></div>
+<main id="box"></main>
+<div class="sheet"><svg id="face" aria-hidden="true"></svg><div id="who"></div><div id="say" aria-live="polite"></div><div id="act"></div></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<pattern id="mred" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#cf3222"/><path d="M0 0L9 9M9 0L0 9" stroke="#1c100c" stroke-width=".9"/></pattern>
+<pattern id="mgrn" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#2f7a46"/><path d="M0 4H8M2 0V4M6 4V8" stroke="#1c100c" stroke-width=".9"/></pattern>
+<pattern id="myel" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#f0ad22"/><circle cx="5" cy="5" r="2.4" fill="#cf3222" stroke="#1c100c" stroke-width=".8"/></pattern>
+<pattern id="mblu" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#2d5f9e"/><path d="M0 6L6 0" stroke="#f6e7c8" stroke-width="1"/></pattern>
+<pattern id="mbor" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="24" height="24" fill="#f0ad22"/><path d="M0 24L12 2L24 24z" fill="#cf3222" stroke="#1c100c" stroke-width="1.6"/><circle cx="12" cy="16" r="3" fill="#f6e7c8" stroke="#1c100c"/><circle cx="0" cy="5" r="3" fill="#2f7a46"/><circle cx="24" cy="5" r="3" fill="#2f7a46"/></pattern>
+<pattern id="tk" width="9" height="8" patternUnits="userSpaceOnUse"><path d="M1 2h4M5.5 6h4" stroke="#0d1430" stroke-width="1.5" stroke-linecap="round" opacity=".75"/></pattern>
+<pattern id="tw" width="9" height="8" patternUnits="userSpaceOnUse"><path d="M1 2h4M5.5 6h4" stroke="#fff3d0" stroke-width="1.5" stroke-linecap="round" opacity=".85"/></pattern>
+<pattern id="tv" width="7" height="10" patternUnits="userSpaceOnUse"><path d="M2 1v5M5.5 5v5" stroke="#0d1430" stroke-width="1.4" stroke-linecap="round" opacity=".7"/></pattern>
+<pattern id="cbor" width="28" height="24" patternUnits="userSpaceOnUse"><rect width="28" height="24" fill="#1c1a3a"/><path d="M0 12Q7 0 14 12T28 12" fill="none" stroke="#3fa05a" stroke-width="2.5"/><circle cx="7" cy="15" r="4.5" fill="#f6c52b"/><circle cx="7" cy="15" r="1.8" fill="#c4231c"/><circle cx="21" cy="8" r="4.5" fill="#fff"/><circle cx="21" cy="8" r="1.8" fill="#c4231c"/></pattern>
+<radialGradient id="paper" r=".75"><stop stop-color="#f1e1b8"/><stop offset="1" stop-color="#d9bf88"/></radialGradient>
+</defs></svg>
+
+<script>
+const $ = id => document.getElementById(id);
+const rep = (n, f) => Array.from({length: n}, (_, i) => f(i)).join('');
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const K = '#1c100c';
+const petals = (x, y, n, r, w, l, f, s = K, sw = 1.5) => rep(n, i => `<ellipse cx="${x}" cy="${y - r}" rx="${w}" ry="${l}" fill="${f}" stroke="${s}" stroke-width="${sw}" transform="rotate(${360 / n * i} ${x} ${y})"/>`);
+const dot = (x, y, r, f, e = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${e}/>`;
+const at = (x, y, s, body, cls = 'bob') => `<g transform="translate(${x} ${y}) scale(${Array.isArray(s) ? s.join(' ') : s})"><g class="${cls}">${body}</g></g>`;
+const bubble = (x, y, t, fill, ink) => `<g class="bub bob"><path d="M${x - 40} ${y - 17}h80a13 13 0 0 1 0 28h-34l-9 12l-3 -12h-34a13 13 0 0 1 0 -28z" fill="${fill}" stroke="${ink}" stroke-width="2.5"/><text x="${x}" y="${y + 3}" font-size="16" fill="${ink}">${t}</text></g>`;
+
+// ================= MADHUBANI: side-on faces, fish eyes, every gap filled =================
+function mWoman(sari, veil, old) {
+  const s = `stroke="${K}" stroke-width="2.4" stroke-linejoin="round"`, sk = '#e39a3f';
+  return `<path d="M12 -31Q-30 -44 -36 2Q-42 60 -54 104L-10 104L-12 20z" fill="url(#${veil})" ${s}/>` +
+    `<path d="M-14 22H14L24 84L62 190H-66L-26 84z" fill="url(#${sari})" ${s}/>` +
+    `<path d="M-26 84H24M-50 150H48M-58 172H56" stroke="${K}" stroke-width="2.4"/><path d="M-51 153L-57 169H55L49 153z" fill="#f0ad22" stroke="${K}" stroke-width="1.5"/>` + rep(11, i => dot(-47 + i * 9.6, 161, 3, '#cf3222', `stroke="${K}"`)) +
+    rep(7, i => `<path d="M${-22 + i * 7} 86L${-38 + i * 12.5} 149" stroke="${K}" stroke-width="1"/>`) +
+    `<path d="M-16 -18Q-12 -30 8 -28Q18 -26 20 -14L34 -1L22 4Q27 9 21 13Q21 24 6 25Q-16 24 -18 4z" fill="${sk}" ${s}/>` +
+    `<path d="M10 -29Q-14 -30 -18 4Q-22 -4 -24 8Q-34 -34 10 -36z" fill="${old ? '#d8d2c4' : K}" ${s}/>` +
+    `<path d="M-9 -5Q6 -20 21 -7Q7 6 -9 -5z" fill="#fff" ${s}/>${dot(8, -7, 5, K)}<path d="M-9 -15Q5 -26 19 -16" fill="none" stroke="${K}" stroke-width="2"/>` +
+    `<path d="M15 12Q20 9 23 11Q20 15 15 12z" fill="#cf3222" stroke="${K}"/>${dot(15, -21, 2.6, '#cf3222')}<circle cx="29" cy="6" r="5" fill="none" stroke="#f0ad22" stroke-width="2.4"/>` +
+    `<path d="M-11 14l-4 13h9z" fill="#f0ad22" stroke="${K}"/>` + rep(5, i => dot(-10 + i * 5.5, 30 + Math.sin(i / 4 * 3.14) * 6, 3, '#f0ad22', `stroke="${K}"`)) +
+    `<path d="M8 40Q34 70 46 54L42 16" fill="none" stroke="${K}" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 40Q34 70 46 54L42 16" fill="none" stroke="${sk}" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>` +
+    `<path d="M38 35l12 -1M38 41l12 -1" stroke="#cf3222" stroke-width="3.5"/><path d="M38 12l-3 -10M42 11l0 -11M46 12l4 -9" stroke="${K}" stroke-width="3" stroke-linecap="round"/>`;
+}
+const mFish = (x, y, s, f) => `<g transform="translate(${x} ${y}) scale(${s})" stroke="${K}" stroke-width="2"><path d="M-30 0Q0 -24 26 0Q0 24 -30 0zM-28 0L-46 -13Q-40 0 -46 13z" fill="${f}"/><path d="M-14 -11Q-6 0 -14 11M-4 -12Q4 0 -4 12M6 -11Q13 0 6 11" fill="none"/><circle cx="17" cy="-2" r="4" fill="#fff"/><circle cx="17" cy="-2" r="1.5" fill="${K}"/></g>`;
+const mBird = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})" stroke="${K}" stroke-width="2">${rep(6, i => `<g transform="rotate(${-78 + i * 19} -8 6)"><path d="M-8 6L-14 -48Q-8 -62 -2 -48z" fill="url(#${i % 2 ? 'mgrn' : 'mblu'})"/><circle cx="-8" cy="-46" r="4.5" fill="#f0ad22"/></g>`)}<path d="M-18 8Q-8 26 12 14Q22 2 18 -20Q30 -20 32 -26Q22 -36 13 -28Q8 -8 -18 8z" fill="#2d5f9e"/><circle cx="20" cy="-26" r="3" fill="#fff"/><path d="M-2 18v14M6 18v14" fill="none"/></g>`;
+function madhubani(road) {
+  const sprig = (x, y, a, c) => `<g transform="translate(${x} ${y}) rotate(${a})" stroke="${K}" stroke-width=".9"><path d="M0 9V-6"/><ellipse cx="-4" cy="0" rx="4.4" ry="2.3" fill="${c}" transform="rotate(35 -4 0)"/><ellipse cx="4" cy="0" rx="4.4" ry="2.3" fill="${c}" transform="rotate(-35 4 0)"/><circle cy="-8" r="2.8" fill="#cf3222"/></g>`;
+  return `<rect width="430" height="440" fill="#f6e7c8"/>` + rep(154, i => sprig(30 + (i % 14) * 28.4 + rnd() * 8, 34 + Math.floor(i / 14) * 37 + rnd() * 8, rnd() * 360, ['#2f7a46', '#f0ad22', '#2d5f9e'][i % 3])) +
+    `<g class="spin">${dot(215, 136, 88, '#1c100c')}${dot(215, 136, 85, '#e8672a')}${petals(215, 136, 20, 70, 9, 14, '#f0ad22')}${dot(215, 136, 58, 'url(#mgrn)', `stroke="${K}" stroke-width="2"`)}${petals(215, 136, 14, 42, 8, 14, '#cf3222')}${dot(215, 136, 28, '#f6e7c8', `stroke="${K}" stroke-width="2"`)}${petals(215, 136, 8, 14, 5, 11, '#2d5f9e')}${dot(215, 136, 6, '#f0ad22', `stroke="${K}"`)}</g>` +
+    mFish(75, 62, .85, 'url(#myel)') + mFish(318, 56, [-.7, .7].join(' '), 'url(#mgrn)') + mBird(62, 268, .82) +
+    road + at(148, 136, .98, mWoman('mred', 'myel')) + at(284, 136, [-.98, .98], mWoman('mgrn', 'mblu', 1), 'bob b') + bubble(215, 60, 'Haaye!', '#fff', K) +
+    `<path d="M0 0H430V440H0zM24 24V416H406V24z" fill="url(#mbor)" fill-rule="evenodd" stroke="${K}" stroke-width="3"/>`;
+}
+
+// ================= KALIGHAT: plain paper, black brush lines, shading along the edge =================
+let kid = 0;
+const wash = (d, fill, edge, w = 15) => { const id = 'k' + kid++; return `<clipPath id="${id}"><path d="${d}"/></clipPath><path d="${d}" fill="${fill}"/><g clip-path="url(#${id})" fill="none" stroke="${edge}"><path d="${d}" stroke-width="${w * 1.7}" opacity=".28"/><path d="${d}" stroke-width="${w}" opacity=".38"/><path d="${d}" stroke-width="${w * .45}" opacity=".55"/></g><path d="${d}" fill="none" stroke="${K}" stroke-width="2.2" stroke-linejoin="round"/>`; };
+const kArm = (d, skin, edge, hand) => ['#1c100c 21', edge + ' 16.5', skin + ' 10.5'].map(v => { const [c, w] = v.split(' '); return `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${c === edge ? 'opacity=".85"' : ''}/>`; }).join('') + `<path d="${hand}" stroke="${K}" stroke-width="9" stroke-linecap="round" fill="none"/><path d="${hand}" stroke="${skin}" stroke-width="5" stroke-linecap="round" fill="none"/>`;
+function kBabu(o) {
+  const {skin, edge, shawl, sEdge, pose, tash} = o, ln = `fill="none" stroke="${K}" stroke-linecap="round"`;
+  const fold = 'M-38 118Q-64 176 -40 216H-6L0 164L8 216H40Q64 174 42 118z';
+  return wash('M-34 214Q-52 226 -34 230H-8V214zM8 214V230H36Q52 226 38 214z', skin, edge, 7) + wash(fold, '#fffdf2', '#5b86a8') +
+    `<path d="M-6 122Q-34 160 -28 212M2 122Q30 160 26 212M-20 124Q-46 160 -36 206M18 124Q46 160 38 206" ${ln} stroke-width="1.6"/><path d="M0 120Q-12 150 0 166Q12 150 0 120z" fill="${K}"/>` +
+    wash('M-16 18Q-54 26 -52 82Q-56 112 -38 122H42Q58 110 52 80Q52 26 16 18z', '#fffdf2', '#5b86a8') +
+    wash('M-24 20Q4 62 34 124L58 112Q40 48 12 16z', shawl, sEdge, 10) + rep(8, i => `<path d="M${-14 + i * 7.6} ${31 + i * 12}l15 -8" stroke="#f4d06a" stroke-width="1.8"/>`) +
+    (pose === 'bag'
+      ? wash('M-48 38Q-84 78 -58 112Q-36 124 -12 106L-16 92Q-38 102 -50 88Q-52 70 -32 52z', skin, edge, 9) + wash('M-20 86Q-32 118 -14 134Q8 144 22 130Q34 112 16 86Q22 78 18 74H-22Q-26 78 -20 86z', '#e7b23a', '#8a4b12', 11) + `<path d="M-20 86H16" stroke="${K}" stroke-width="4"/><text x="-2" y="121" font-size="27" text-anchor="middle" font-weight="800" fill="${K}">₹</text>` + kArm('M47 46Q66 74 80 62Q82 40 76 14', skin, edge, 'M75 10L72 -14')
+      : wash('M-46 38Q-78 84 -50 104Q-24 98 -6 80L-14 70Q-36 84 -46 78Q-44 62 -30 52z', skin, edge, 9) + kArm('M47 48Q62 76 72 62Q62 38 44 18', skin, edge, 'M42 16L30 6')) +
+    wash('M-9 14H9V26Q0 34 -9 26z', skin, edge, 5) + wash('M-25 -16Q-24 -42 0 -42Q26 -42 25 -14Q24 12 0 24Q-22 12 -25 -16z', skin, edge, 9) +
+    `<path d="M-25 -8Q-24 -26 -4 -36Q14 -34 25 -8Q34 -2 32 14Q44 0 34 -18Q36 -54 0 -55Q-36 -54 -34 -18Q-44 0 -34 14Q-32 -2 -25 -8z" fill="${K}"/>` +
+    [-11, 11].map(x => `<path d="M${x - 10} -9Q${x} -19 ${x + 10} -10Q${x} -3 ${x - 10} -9z" fill="#fff" stroke="${K}" stroke-width="1.8"/><path d="M${x - 10} -9l4 -2v3z" fill="#d2452f"/><g class="look">${dot(x + 2, -11, 3.7, K)}</g><path d="M${x - 11} -20Q${x} -29 ${x + 11} -20" ${ln} stroke-width="2.4"/>`).join('') +
+    `<path d="M-2 -10Q-6 1 2 1" ${ln} stroke-width="1.6"/><path d="M-5 11Q0 7 6 11Q0 16 -5 11z" fill="#c4231c" stroke="${K}"/>` + (tash ? `<path d="M0 5Q-10 1 -17 8Q-20 3 -17 0M0 5Q10 1 17 8Q20 3 17 0" ${ln} stroke-width="3"/>` : '');
+}
+const kCat = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})">` + wash('M-26 60Q-34 10 -12 -2Q-30 -14 -24 -44L-12 -34H8L20 -44Q26 -14 12 -2Q36 12 28 60z', '#f8f1dc', '#8a6a3c', 11) + `<path d="M26 54Q58 50 48 18" fill="none" stroke="${K}" stroke-width="8" stroke-linecap="round"/><path d="M-20 14Q-6 18 -22 26M22 18Q8 22 25 32M-16 40Q-4 42 -18 50" stroke="${K}" stroke-width="5" fill="none"/>${dot(-10, -20, 5, '#f4d06a', `stroke="${K}" stroke-width="1.6"`)}${dot(8, -20, 5, '#f4d06a', `stroke="${K}" stroke-width="1.6"`)}${dot(-9, -20, 2, K)}${dot(9, -20, 2, K)}<path d="M-20 -9l-13 -3M-20 -6l-13 2M17 -9l13 -3M17 -6l13 2" stroke="${K}"/><rect x="-20" y="-10" width="38" height="17" rx="2" fill="#8fb98a" stroke="${K}" stroke-width="2"/><text x="-1" y="4" font-size="14" font-weight="800" text-anchor="middle" fill="${K}">₹</text></g>`;
+const BABU = {skin: '#f3b53d', edge: '#a85212', shawl: '#c93424', sEdge: '#5e0f0c', pose: 'bag', tash: 1};
+const BHAI = {skin: '#d98b45', edge: '#6e2e10', shawl: '#2d6e58', sEdge: '#0e2e25', pose: 'whisper'};
+function kalighat(road) {
+  const swag = rep(4, i => wash(`M${16 + i * 100} 14H${116 + i * 100}Q${108 + i * 100} 62 ${66 + i * 100} 62Q${24 + i * 100} 62 ${16 + i * 100} 14z`, '#d5402c', '#5e0f0c', 12) + `<path d="M${36 + i * 100} 16Q${46 + i * 100} 46 ${66 + i * 100} 48Q${86 + i * 100} 46 ${96 + i * 100} 16" fill="none" stroke="#f4d06a" stroke-width="2"/>`);
+  return `<rect width="430" height="440" fill="url(#paper)"/>` + swag + road + kCat(357, 258, .8) + at(140, 138, .92, kBabu(BABU)) + at(276, 142, [-.9, .9], kBabu(BHAI), 'bob b') + bubble(312, 78, 'Pakka!', '#fffdf2', K) +
+    `<path d="M0 0H430V440H0zM14 14V426H416V14z" fill="#1c100c" fill-rule="evenodd"/><rect x="17" y="17" width="396" height="406" fill="none" stroke="#e7b23a" stroke-width="4"/>`;
+}
+
+// ================= GOND: solid shapes, rhythmic marks, ringed eyes =================
+const ring = (x, y, r, c = '#f08a24') => dot(x, y, r, '#fff3d0') + dot(x, y, r * .78, c) + dot(x, y, r * .56, '#fff3d0') + `<g class="look">${dot(x, y, r * .36, '#0d1430')}</g>`;
+const gond = (d, f, t = 'tk', c = '#fff3d0') => `<path d="${d}" fill="${f}"/><path d="${d}" fill="url(#${t})"/><path d="${d}" fill="none" stroke="#0d1430" stroke-width="5"/><path d="${d}" fill="none" stroke="${c}" stroke-width="2.6" stroke-dasharray=".1 5.4" stroke-linecap="round"/>`;
+function gBro(o) {
+  return gond('M-32 100L-30 170H-4L0 120L6 170H32V100z', o.leg, 'tw') + gond('M-34 168H-2V180H-40zM4 168H34L42 180H4z', '#fff3d0', 'tv', o.cap) +
+    gond('M-10 16Q-38 22 -40 68L-35 108H35L40 68Q38 22 14 16z', o.top, 'tv') + gond('M26 34Q66 54 48 88L33 80Q42 62 18 54z', o.skin) +
+    `<rect x="38" y="66" width="17" height="28" rx="4" fill="#0d1430" stroke="#7ff0dd" stroke-width="2.5" transform="rotate(14 46 80)"/>` +
+    gond('M-21 -8Q-18 -30 4 -30Q22 -28 23 -12L33 1L23 5Q23 20 4 22Q-21 20 -21 -8z', o.skin) + `<path d="M12 11Q19 12 22 9" fill="none" stroke="#0d1430" stroke-width="2.6" stroke-linecap="round"/>` + ring(9, -1, 9.5, o.top) +
+    gond('M-25 -16Q-22 -46 4 -46Q26 -43 25 -24L46 -20L43 -13L-25 -13z', o.cap, 'tk');
+}
+const BRO = {skin: '#d9772f', top: '#e63f6f', leg: '#1f8a86', cap: '#ffd23f'}, BRO2 = {skin: '#b4632b', top: '#ffd23f', leg: '#7b4fc9', cap: '#2fb39a'};
+function gondScene(road) {
+  const leaves = [[60, 92], [104, 58], [152, 88], [186, 48], [236, 82], [262, 44], [312, 66], [352, 104], [110, 124], [312, 128], [212, 122], [40, 142]];
+  const br = 'M200 312Q212 230 198 176Q150 168 112 126M204 214Q190 150 152 92M206 206Q214 150 212 122M206 200Q222 130 262 48M208 214Q258 178 312 130M212 180Q180 120 186 52M242 190Q300 160 350 108M196 180Q110 170 62 96M176 174Q100 176 44 146M306 150Q322 110 312 70M200 120Q202 90 188 54';
+  return `<rect width="430" height="440" fill="#142253"/>` + rep(90, i => dot(rnd() * 430, rnd() * 330, 1 + rnd() * 1.1, ['#7ff0dd', '#ffd23f', '#fff3d0'][i % 3])) +
+    [34, 27, 20].map((r, i) => `<circle cx="66" cy="222" r="${r}" fill="${i ? 'none' : '#fff3d0'}" stroke="${['#ffd23f', '#f08a24', '#e63f6f'][i]}" stroke-width="3" stroke-dasharray=".1 6" stroke-linecap="round"/>`).join('') +
+    `<path d="M0 330Q110 300 215 318T430 306V440H0z" fill="#1f8a86"/><path d="M0 330Q110 300 215 318T430 306V440H0z" fill="url(#tw)"/>` +
+    `<path d="${br}" fill="none" stroke="#a8431f" stroke-width="13" stroke-linecap="round"/><path d="${br}" fill="none" stroke="#ffd23f" stroke-width="7" stroke-dasharray="1.6 6"/>` +
+    leaves.map(([x, y], i) => `<g transform="rotate(${(i * 47) % 50 - 25} ${x} ${y})">${gond(`M${x - 27} ${y}Q${x} ${y - 27} ${x + 27} ${y}Q${x} ${y + 27} ${x - 27} ${y}z`, ['#2fb39a', '#7bb83c', '#e63f6f', '#f08a24'][i % 4], i % 2 ? 'tk' : 'tv')}${ring(x, y, 9.5, ['#e63f6f', '#f08a24', '#2fb39a', '#7b4fc9'][i % 4])}</g>`).join('') +
+    road + at(132, 178, .92, gBro(BRO)) + at(298, 178, [-.92, .92], gBro(BRO2), 'bob b') + bubble(215, 190, 'Brooo!', '#ffd23f', '#0d1430') +
+    `<path d="M0 0H430V440H0zM14 14V426H416V14z" fill="#e63f6f" fill-rule="evenodd"/><path d="M7 7H423V433H7z" fill="none" stroke="#fff3d0" stroke-width="5" stroke-dasharray=".1 9" stroke-linecap="round"/>`;
+}
+
+// ================= CHERIYAL: red ground, story rows, curtains and pearl dots =================
+function cFig(o) {
+  const s = `stroke="${K}" stroke-width="2" stroke-linejoin="round"`;
+  return `<path d="M-13 20Q-30 24 -28 60L-36 118H36L28 60Q30 24 13 20z" fill="${o.a}" ${s}/><path d="M-13 20L30 78L26 98L-24 34z" fill="${o.b}" ${s}/>` + rep(8, i => dot(-30 + i * 8.6, 110, 2.6, '#fff')) + rep(5, i => dot(-8 + i * 9, 32 + i * 11, 2, '#fff')) +
+    `<path d="M${o.up ? '-26 34L-48 4' : '-26 34L-40 66'}M26 34L${o.up ? '42 62' : '48 8'}" stroke="${K}" stroke-width="13" stroke-linecap="round"/><path d="M${o.up ? '-26 34L-48 4' : '-26 34L-40 66'}M26 34L${o.up ? '42 62' : '48 8'}" stroke="${o.s}" stroke-width="9" stroke-linecap="round"/>` +
+    `<ellipse rx="21" ry="24" fill="${o.s}" ${s}/><path d="M-22 2Q-28 -34 0 -34Q28 -34 22 2Q18 -18 0 -21Q-18 -18 -22 2z" fill="${K}"/>` + rep(6, i => dot(-15 + i * 6, -23 + Math.abs(i - 2.5) * 2, 2, '#fff')) +
+    [-8, 8].map(x => `<path d="M${x - 8} -2Q${x} -10 ${x + 8} -2Q${x} 5 ${x - 8} -2z" fill="#fff" stroke="${K}" stroke-width="1.6"/>${dot(x, -2, 3, K)}`).join('') + `<path d="M-5 11Q0 16 5 11z" fill="#c4231c" stroke="${K}"/>` + (o.m ? `<path d="M-11 9Q0 3 11 9" fill="none" stroke="${K}" stroke-width="3"/>` : dot(0, -12, 2.4, '#c4231c'));
+}
+const CF = [{a: '#2b62b5', b: '#f6c52b', s: '#f0c04a', up: 1}, {a: '#f6c52b', b: '#2f8a4c', s: '#c98448', m: 1}, {a: '#2f8a4c', b: '#fff', s: '#f0c04a'}];
+function cheriyal(road) {
+  const arch = i => { const x = 38 + i * 120; return `<path d="M${x} 262V136Q${x + 57} 70 ${x + 114} 136V262z" fill="${['#2f8a4c', '#1c1a3a', '#2b62b5'][i]}" stroke="${K}" stroke-width="2.5"/><path d="M${x + 2} 134Q${x + 57} 76 ${x + 112} 134Q${x + 96} 164 ${x + 78} 130Q${x + 57} 160 ${x + 36} 130Q${x + 18} 164 ${x + 2} 134z" fill="${['#f6c52b', '#fff', '#f6c52b'][i]}" stroke="${K}" stroke-width="2"/>`; };
+  const col = x => `<rect x="${x - 8}" y="126" width="16" height="136" fill="#f6c52b" stroke="${K}" stroke-width="2"/>` + rep(6, i => dot(x, 142 + i * 21, 4, '#c4231c', `stroke="#fff" stroke-width="1.5"`));
+  const tree = (x, y) => `<path d="M${x} ${y}V${y - 34}" stroke="#7a3f22" stroke-width="7"/><ellipse cx="${x}" cy="${y - 52}" rx="25" ry="29" fill="#1f6b3a" stroke="${K}" stroke-width="2"/>` + rep(12, i => `<ellipse cx="${x - 14 + (i % 4) * 9.5}" cy="${y - 68 + Math.floor(i / 4) * 15}" rx="3" ry="5.5" fill="#8fd05a"/>`);
+  return `<rect width="430" height="440" fill="#c4231c"/><rect y="262" width="430" height="24" fill="url(#cbor)"/><path d="M30 118L215 38L400 118z" fill="#f6c52b" stroke="${K}" stroke-width="3"/>` + petals(215, 88, 10, 15, 5, 10, '#fff') + dot(215, 88, 9, '#c4231c', `stroke="${K}" stroke-width="2"`) + rep(10, i => dot(62 + i * 34, 111, 4, '#c4231c')) +
+    `<rect x="28" y="116" width="374" height="14" fill="#fff" stroke="${K}" stroke-width="2"/>` + rep(3, arch) + [34, 155, 275, 396].map(col).join('') + at(95, 164, .82, cFig(CF[0])) + at(215, 164, .82, cFig(CF[1]), 'bob b') + at(335, 164, .82, cFig(CF[2])) +
+    tree(56, 392) + tree(112, 400) + road + rep(5, i => at(162 + i * 42, 370, .38, cFig({...CF[(i * 2) % 3], up: i % 2, m: i % 3 === 1}), i % 2 ? 'bob' : 'bob b')) + `<path d="M0 0H430V440H0zM24 24V416H406V24z" fill="url(#cbor)" fill-rule="evenodd" stroke="${K}" stroke-width="3"/>`;
+}
+
+// ================= roads and stops, each in its own art =================
+const RIGHT = 'M88 440V366Q150 408 215 390Q290 388 342 362Q398 300 382 200T372 0', LEFT = 'M372 440Q376 390 342 362Q290 388 215 390Q150 408 88 366Q34 300 48 200T58 0';
+const P1 = [[88, 362], [215, 388], [342, 362]], P2 = [...P1].reverse();
+const line = (d, c, w, e = '') => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" ${e}/>`;
+const ROAD = [
+  line(RIGHT, K, 32) + line(RIGHT, '#f0ad22', 27) + line(RIGHT, '#cf3222', 27, 'stroke-dasharray="7 9"') + line(RIGHT, K, 11) + line(RIGHT, '#f6e7c8', 7),
+  line(LEFT, K, 31) + line(LEFT, '#8a6a3c', 26) + line(LEFT, '#c5a263', 18) + line(LEFT, '#f3e3ba', 9),
+  (d => line(d, '#0d1430', 34, 'stroke-linecap="round"') + line(d, '#f08a24', 28, 'stroke-linecap="round"') + line(d, '#0d1430', 20, 'stroke-dasharray="2 7"') + line(d, '#fff3d0', 3, 'stroke-dasharray=".1 8" stroke-linecap="round"') + gond('M358 214Q366 176 386 160Q406 178 404 214Q382 236 358 214z', '#f08a24', 'tv') + ring(373, 198, 7, '#e63f6f') + ring(392, 198, 7, '#e63f6f') + `<path d="M386 162v-14l-6 -7M386 148l6 -7" stroke="#e63f6f" stroke-width="3" fill="none"/>`)('M88 440V366Q150 408 215 390Q290 388 342 362Q396 320 382 214'),
+  (d => line(d, K, 33) + line(d, '#f6c52b', 28) + line(d, '#c4231c', 6, 'stroke-dasharray=".1 13" stroke-linecap="round"'))('M382 440V372Q376 338 300 336Q215 336 215 288')
+];
+const M = [
+  {n: 'Rishta Gali', art: 'Madhubani · Mithila, Bihar', draw: madhubani, p: P1},
+  {n: 'Dahej Chowk', art: 'Kalighat · Kolkata, West Bengal', draw: kalighat, p: P2},
+  {n: 'Shaq Wali Gali', art: 'Gond · Madhya Pradesh', draw: gondScene, p: P1},
+  {n: 'The College', art: 'Cheriyal · Telangana', draw: cheriyal, p: []}
+];
+const num = (x, y, n, c, o) => `<text x="${x}" y="${y + 9}" font-size="25" fill="${c}" stroke="${o}" stroke-width="5" paint-order="stroke">${n}</text>`;
+const STOP = [
+  (x, y, n) => petals(x, y, 12, 24, 6, 9, '#cf3222') + dot(x, y, 22, '#f0ad22', `stroke="${K}" stroke-width="2.5"`) + dot(x, y, 17, '#f6e7c8', `stroke="${K}" stroke-width="1.5"`) + num(x, y, n, K, '#f6e7c8'),
+  (x, y, n) => dot(x + 2, y + 4, 28, K) + dot(x, y, 27, '#b8741c', `stroke="${K}" stroke-width="2.5"`) + dot(x, y, 23, '#e7a92e') + dot(x - 2, y - 2, 18, '#fbd873') + dot(x, y, 22, 'none', `stroke="${K}" stroke-width="1.5" stroke-dasharray="2 4"`) + num(x, y, n, K, '#fbd873'),
+  (x, y, n) => dot(x, y, 29, '#0d1430') + dot(x, y, 26, '#e63f6f') + dot(x, y, 24, 'none', 'stroke="#fff3d0" stroke-width="3" stroke-dasharray=".1 6" stroke-linecap="round"') + dot(x, y, 19, '#ffd23f') + dot(x, y, 17, 'none', 'stroke="#0d1430" stroke-width="2" stroke-dasharray="2 4"') + num(x, y, n, '#0d1430', '#ffd23f')
+];
+
+// ================= the painted Kaavad doors =================
+function leaf(side, i) {
+  const pal = [['#c4231c', '#1f7a4a'], ['#1f7a4a', '#c4231c'], ['#c4231c', '#1d4f96'], ['#1d4f96', '#c4231c']][i];
+  const fig = (x, y, c, k) => `<g transform="translate(${x} ${y})" stroke="${K}" stroke-width="1.6"><path d="M-11 38L-7 8H7L11 38z" fill="${c}"/><circle r="9" fill="#e9ad55"/><path d="M-9 -1Q-9 -13 0 -13Q9 -13 9 -1Q0 -7 -9 -1z" fill="${K}"/><path d="M7 12L${k ? 17 : 15} ${k ? 2 : 24}M-7 12L${k ? -15 : -17} ${k ? 24 : 2}" stroke-width="3.5"/><circle cx="-3" cy="1" r="1.2" fill="${K}"/><circle cx="3" cy="1" r="1.2" fill="${K}"/></g>`;
+  const ele = (x, y, c) => `<g transform="translate(${x} ${y})" stroke="${K}" stroke-width="2" stroke-linejoin="round"><path d="M-30 40V8Q-30 -14 0 -14H12Q32 -14 33 8Q33 26 40 36L33 40Q24 26 23 18L18 22V40H8V24H-14V40z" fill="${c}"/><path d="M-20 -13H4L8 10H-24z" fill="#f2b21c"/><path d="M10 -10Q22 -8 18 12Q8 10 10 -10z" fill="${c}"/><circle cx="25" cy="0" r="2" fill="${K}"/><path d="M27 16q6 3 9 -2" fill="none" stroke="#fff" stroke-width="3"/><path d="M-30 6q-7 8 -4 18" fill="none"/>${rep(4, i => dot(-17 + i * 6, 4, 1.5, '#c4231c'))}</g>`;
+  const turban = (x, y) => `<g transform="translate(${x} ${y})" stroke="${K}" stroke-width="1.6"><path d="M-12 -3Q-14 -18 1 -18Q14 -16 11 -3Q0 -9 -12 -3z" fill="#e8672a"/><path d="M-10 -8Q2 -16 11 -7" fill="none"/><path d="M-6 5Q0 2 6 5" fill="none" stroke-width="2.4"/></g>`;
+  const cell = r => { const y = 18 + r * 101; return `<rect x="17" y="${y}" width="181" height="92" rx="${r ? 3 : 30}" fill="${pal[r % 2]}" stroke="${K}" stroke-width="2.5"/>` + (r === 1 ? petals(107, y + 46, 12, 24, 7, 14, '#f2b21c') + petals(107, y + 46, 8, 11, 5, 9, '#fff') + dot(107, y + 46, 7, '#c4231c', `stroke="${K}"`) + fig(42, y + 34, '#fff', 0) + fig(172, y + 34, '#fff', 1) : r % 2 === 0 ? fig(40, y + 33, '#f2b21c', 1) + turban(40, y + 33) + ele(108, y + 36, r ? '#e97fa0' : '#fff') + fig(176, y + 33, '#7fc4e0', 0) : rep(4, k => fig(43 + k * 43, y + 33, ['#f2b21c', '#fff', '#e97fa0', '#7fc4e0'][(k + i) % 4], k % 2) + (k % 2 ? turban(43 + k * 43, y + 33) : ''))) + rep(9, k => dot(29 + k * 19.6, y + 84, 2.4, '#f2b21c')); };
+  return `<svg viewBox="0 0 215 420" preserveAspectRatio="none" aria-hidden="true"><rect width="215" height="420" fill="#f2b21c"/><rect x="5" y="5" width="205" height="410" fill="none" stroke="${K}" stroke-width="3"/>${rep(4, cell)}${dot(side === 'l' ? 203 : 12, 210, 9, '#fff3d0', `stroke="${K}" stroke-width="3"`)}</svg>`;
+}
+const crown = `<svg class="crown" viewBox="0 0 430 128" aria-hidden="true"><path d="M20 128L64 74Q140 88 215 20Q290 88 366 74L410 128z" fill="#f2b21c" stroke="#2a0d08" stroke-width="4"/><path d="M52 122L82 92Q150 98 215 44Q280 98 348 92L378 122z" fill="#c4231c" stroke="#2a0d08" stroke-width="3"/><path d="M215 70Q176 48 132 62V116Q176 104 215 122Q254 104 298 116V62Q254 48 215 70z" fill="#fdf0cf" stroke="#2a0d08" stroke-width="4"/><path d="M215 70V122" stroke="#2a0d08" stroke-width="3"/>${[176, 254].map(x => `<path d="M${x - 24} 84Q${x} 62 ${x + 24} 84Q${x} 102 ${x - 24} 84z" fill="#fff" stroke="#2a0d08" stroke-width="3"/><g class="look">${dot(x, 83, 8, '#2a0d08')}</g>`).join('')}</svg>`;
+const beam = m => `<div class="beam"><b>${m.n}</b><span>${m.art}</span></div>`;
+const tier = (m, i) => `<section class="tier" id="t${i}"><svg viewBox="0 0 430 440" role="group" aria-label="${m.n}, in ${m.art} style">${m.draw(ROAD[i])}<g id="s${i}"></g></svg><div class="leaf l" data-t="${i}">${leaf('l', i)}</div><div class="leaf r" data-t="${i}">${leaf('r', i)}</div></section>`;
+$('box').innerHTML = crown + [3, 2, 1, 0].map(i => tier(M[i], i) + beam(M[i])).join('') + `<svg class="foot" viewBox="0 0 430 40" aria-hidden="true"><path d="M0 0H430L408 38H22z" fill="#f2b21c" stroke="#2a0d08" stroke-width="4"/>${rep(17, i => dot(39 + i * 22, 18, 5, i % 2 ? '#1f7a4a' : '#c4231c'))}</svg>`;
+
+// ================= play =================
+const FACE = {
+  aunty: ['-46 -50 100 126', () => mWoman('mred', 'myel'), '#f6e7c8'], dadi: ['-46 -50 100 126', () => mWoman('mgrn', 'mblu', 1), '#f6e7c8'],
+  babu: ['-52 -64 104 131', () => kBabu({...BABU, pose: ''}), '#ead7ac'], bhai: ['-52 -64 104 131', () => kBabu({...BHAI, pose: ''}), '#ead7ac'],
+  bro: ['-46 -50 100 126', () => gBro(BRO), '#142253'], bro2: ['-46 -50 100 126', () => gBro(BRO2), '#142253'], prof: ['-50 -46 100 126', () => cFig(CF[1]), '#c4231c']
+};
+const G = [
+  ['aunty', 'Sharma aunty', 'Suna? Nirmala ki shaadi pehle kahin aur tay hui thi!'],
+  ['dadi', 'Verma dadi', 'Dulha toh Nirmala ki hi umar ka hai!', 'Pakda! Totaram ji is much older than her.'],
+  ['aunty', 'Secret panel', 'The gupt paat slides open: what does Nirmala think of this match?'],
+  ['babu', 'Tapri wale babu', 'Pehla rishta kyun toota? Paise ka chakkar hai!'],
+  ['bhai', 'Bhaiya', 'Dahej ka isse koi lena dena nahi tha!', 'Pakda! Dowry is why the first match fell through.'],
+  ['babu', 'Secret panel', 'The gupt paat slides open: what did the family lose with that match?'],
+  ['bro', 'Bro', 'Bro, Totaram uncle apne hi bete par shaq kar rahe hain!'],
+  ['bro2', 'Doosra bro', 'Woh toh sabse chhote bete par shaq karte hain!', 'Pakda! He suspects Mansaram, the eldest son.'],
+  ['bro', 'Secret panel', 'The gupt paat slides open: what is Mansaram hiding from his father?']
+];
+let cur = -1; const got = Array(9).fill(0);
+const star = (x, y, r, on) => `<polygon points="${rep(10, i => { const a = i * Math.PI / 5 - Math.PI / 2, q = i % 2 ? r * .5 : r; return `${x + Math.cos(a) * q},${y + Math.sin(a) * q} `; })}" fill="${on ? '#ffd640' : '#fff'}" stroke="${K}" stroke-width="2"/>`;
+function draw() {
+  for (let t = 0; t < 3; t++) $('s' + t).innerHTML = M[t].p.map(([x, y], k) => {
+    const i = t * 3 + k, lock = i > cur, now = i === cur && !got[i];
+    return `<g class="nd" role="button" tabindex="${cur < t * 3 ? -1 : 0}" data-i="${i}" aria-label="Stop ${i + 1}${lock ? ', locked' : got[i] ? ', done' : ''}">${now ? `<circle class="pulse" cx="${x}" cy="${y}" r="31" fill="none" stroke="#fff" stroke-width="6"/>` : ''}${STOP[t](x, y, i + 1)}${lock ? `<circle cx="${x}" cy="${y}" r="31" fill="#d9c9a8" opacity=".58"/><g transform="translate(${x + 20} ${y - 20})"><circle r="11" fill="${K}"/><path d="M-3 -1v-2a3 3 0 0 1 6 0v2" stroke="#fff" stroke-width="2" fill="none"/><rect x="-5" y="-1" width="10" height="7" rx="1.5" fill="#fff"/></g>` : ''}${got[i] ? star(x - 19, y - 28, 10, 1) + star(x, y - 35, 12, got[i] > 1) + star(x + 19, y - 28, 10, got[i] > 2) : ''}</g>`;
+  }).join('');
+  for (let t = 0; t < 4; t++) $('t' + t).classList.toggle('open', cur >= t * 3);
+  $('stars').textContent = `★ ${got.reduce((a, b) => a + b, 0)}/27`;
+  $('prog').textContent = `Nirmala · ${got.filter(Boolean).length} of 9 stops`;
+}
+function say(f, who, text, btns) {
+  const [vb, d, bg] = FACE[f];
+  $('face').setAttribute('viewBox', vb); $('face').setAttribute('preserveAspectRatio', 'xMidYMid slice'); $('face').style.background = bg; $('face').innerHTML = d();
+  $('who').textContent = who; $('say').textContent = text;
+  $('act').replaceChildren(...btns.map(([t, fn]) => { const b = document.createElement('button'); b.textContent = t; b.onclick = fn; return b; }));
+}
+function go(t, smooth = true) {
+  const r = $('t' + t).getBoundingClientRect(), free = innerHeight - 78 - 165, calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  scrollTo({top: scrollY + r.top - 78 - (free - r.height) / 2, behavior: smooth && !calm ? 'smooth' : 'auto'});
+}
+function win(i, n, text) { got[i] = Math.max(got[i], n); draw(); say(G[i][0], G[i][1], text, [['Next stop', () => next(i)]]); }
+function next(i) {
+  if (cur === i) cur++;
+  const t = Math.floor(cur / 3);
+  if (cur % 3 === 0) { go(t); setTimeout(draw, 650); } else draw();
+  if (cur > 8) return say('prof', 'The College', 'Sab yahan hain. Ab hogi asli behes: galti kiski thi?', [['Play again', reset]]);
+  play(cur);
+}
+function play(i) {
+  if (cur < 0) return say('aunty', 'Sharma aunty', 'Pehle darwaza toh kholo!', [['Open the doors', begin]]);
+  if (i > cur) return say(G[Math.min(cur, 8)][0], 'Locked', `Finish stop ${cur + 1} first.`, [[`Go to stop ${cur + 1}`, () => { go(Math.floor(cur / 3)); play(cur); }]]);
+  const [f, who, l, truth] = G[i];
+  if (!truth) return say(f, who, l, [[i % 3 === 2 ? 'Read the secret' : 'Phir kya hua?', () => win(i, 3, i % 3 === 2 ? 'Secret collected. Only you know this!' : 'Ab tumhe bhi pata hai. Kisi ko batana mat!')]]);
+  let n = 3; const ask = t => say(f, who, t, [['Jhooth pakda!', () => win(i, n, truth)], ['Sach hai', () => { n = Math.max(1, n - 1); ask('Rumour spread! Phir se suno: ' + l); }]]);
+  ask(l);
+}
+function begin() { cur = 0; draw(); go(0); play(0); }
+function reset() { cur = -1; got.fill(0); draw(); go(0); say('aunty', 'Sharma aunty', 'Naye ho kya? Darwaza kholo, bahut kuch batana hai!', [['Open the doors', begin]]); }
+$('box').addEventListener('click', e => { const n = e.target.closest('.nd'); if (n) return play(+n.dataset.i); const l = e.target.closest('.leaf'); if (l) { if (cur < 0 && l.dataset.t === '0') begin(); else play(+l.dataset.t * 3); } });
+$('box').addEventListener('keydown', e => { const n = e.target.closest('.nd'); if (n && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); play(+n.dataset.i); } });
+history.scrollRestoration = 'manual';
+reset();
+for (const ev of ['load', 'resize']) addEventListener(ev, () => go(Math.max(0, Math.floor(cur / 3)), false));
+</script>
+</body>
+</html>

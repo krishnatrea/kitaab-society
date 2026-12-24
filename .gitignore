@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.DS_Store
+
+# made by running the test
+gossip_test/*.wav
+gossip_test/spend.json
+gossip_test/tape.json
+gossip_test/bad_reply.txt
