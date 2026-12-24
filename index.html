@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kitaab Society: Rishta Gali</title>
+<meta name="description" content="Your book becomes a neighbourhood that gossips about it.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+:root{--ink:#2a0d08;--gold:#f2b21c;--red:#b3201a;--paper:#fdf0cf;--green:#1a6a40}
+html,body{height:100%}
+body{background:#4a0f12;font-family:"Baloo 2","Noto Sans Devanagari",system-ui,sans-serif;color:#3a120c;display:grid;grid-template-rows:auto minmax(0,1fr) 220px;height:100dvh;overflow:hidden}
+button,a.btn{font:800 16px/1.25 "Baloo 2","Noto Sans Devanagari",system-ui,sans-serif;color:#fff;background:var(--red);border:3px solid var(--ink);border-radius:12px;padding:8px 14px;min-height:44px;cursor:pointer;box-shadow:0 3px 0 var(--ink);text-decoration:none;display:inline-block}
+button:active{transform:translateY(3px);box-shadow:none}
+button.soft{background:#fff8e4;color:#3a120c}
+button.green{background:var(--green)}
+button[aria-pressed=true]{background:var(--gold);color:#3a120c}
+:focus-visible{outline:3px solid #2b6cd4;outline-offset:2px}
+[hidden]{display:none!important}
+.card{background:var(--paper);border:3px solid var(--ink);outline:4px solid var(--gold);outline-offset:-7px}
+
+.hud{display:flex;align-items:center;gap:8px;width:min(1000px,calc(100% - 20px));margin:max(10px,env(safe-area-inset-top)) auto 8px;padding:7px 14px;border-radius:14px}
+.hud h1{font-size:18px;line-height:1.15}.hud p{font-size:13px;line-height:1.2}
+.hud .r{margin-left:auto;display:flex;gap:6px}
+.hud button{padding:4px 10px;font-size:14px}
+
+.mid{container-type:size;display:grid;place-items:center;min-height:0}
+.stage{position:relative;height:100cqh;width:min(calc(100cqw - 20px),140.6cqh);border:10px solid var(--gold);box-shadow:0 0 0 3px var(--ink),inset 0 0 0 3px var(--ink);background:var(--ink);perspective:1500px;overflow:hidden}
+.stage>svg{display:block;width:100%;height:100%}
+.leaf{position:absolute;top:0;bottom:0;width:50%;transition:transform 1.6s cubic-bezier(.45,0,.25,1),visibility 0s 1.6s}
+.leaf svg{display:block;width:100%;height:100%}
+.leaf.l{left:0;transform-origin:left}.leaf.r{right:0;transform-origin:right}
+.open .leaf{visibility:hidden}
+.open .leaf.l{transform:rotateY(-100deg)}.open .leaf.r{transform:rotateY(100deg)}
+.start{position:absolute;inset:0;display:grid;place-items:end center;padding:14px}
+.start .card{max-width:350px;padding:14px 20px 16px;border-radius:18px;text-align:center;box-shadow:0 10px 30px #0009}
+.start .crown{width:150px;margin:0 auto 4px;display:block}
+.start h2{font-size:23px;line-height:1.1;color:var(--red)}
+.start p{font-size:16px;line-height:1.35;margin:5px 0 10px}
+.start small{display:block;margin-top:9px;font-size:13px;line-height:1.3}
+.me{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);width:max-content;max-width:86%;background:#fff;border:3px solid var(--ink);border-radius:16px 16px 4px 16px;padding:6px 14px;font-weight:700;font-size:16px;line-height:1.3}
+.me b{color:var(--green);font-size:13px;display:block}
+
+.sheet{width:min(1000px,calc(100% - 20px));margin:8px auto max(10px,env(safe-area-inset-bottom));border-radius:18px;padding:13px 18px 15px;min-height:calc(100% - 18px);align-self:end;position:relative;z-index:2;display:flex;flex-direction:column}
+#who{font-weight:800;font-size:14px;color:var(--red);line-height:1.2}
+#say{font-weight:700;font-size:19px;line-height:1.35}
+#en{font-size:14.5px;line-height:1.3;margin-top:2px;color:#6b3d2c}
+.act{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.act button{text-align:left}
+.act span{display:block;font-weight:500;font-size:13px;line-height:1.2}
+.wait{height:6px;border-radius:3px;background:#e6cf9b;margin-top:8px;overflow:hidden}
+.wait i{display:block;height:100%;background:var(--green);transform-origin:left}
+
+dialog{margin:auto;width:min(620px,calc(100% - 20px));max-height:calc(100dvh - 24px);border-radius:18px;padding:22px 24px;color:#3a120c;overflow:auto}
+dialog::backdrop{background:#2a0d08d9}
+dialog[open]{animation:rise .5s cubic-bezier(.2,.8,.3,1)}
+dialog h2{font-size:24px;line-height:1.15;color:var(--red)}
+dialog .sub{font-size:15px;line-height:1.35;margin:4px 0 12px}
+#page{white-space:pre-line;background:#fffaf0;border:2px solid #d8bd85;border-radius:8px;padding:16px 18px;font-size:18px;line-height:1.75;font-weight:500}
+mark{background:#ffd95e;color:inherit;padding:1px 2px;border-radius:3px}
+.foot{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.note{border-top:2px dashed #c79a4d;padding:13px 0 14px;display:grid;grid-template-columns:74px 1fr;gap:4px 14px}
+.stamp{justify-self:start;align-self:start;font-weight:800;font-size:15px;padding:1px 10px;border-radius:7px;border:3px solid;transform:rotate(-6deg);color:var(--green)}
+.lie .stamp{color:var(--red)}
+.note p{font-weight:700;font-size:17px;line-height:1.35}
+.note .t{font-weight:500;font-size:14.5px;color:#6b3d2c;line-height:1.35}
+.note .heard{text-decoration:line-through;text-decoration-color:var(--red);font-weight:500}
+.note .heard+.t{margin-bottom:8px}
+.note .you{font-weight:700;font-size:14.5px;color:var(--green)}
+.note button{margin-top:7px;padding:4px 12px;font-size:15px}
+.no-en .t,.no-en #en,.no-en .act span{display:none}
+
+.puppet .hand,.puppet .specs{transition:transform .25s ease-out}
+.puppet .specs{transform:translateY(-22px)}
+.puppet.specs-on .specs{transform:none}
+.puppet .pup{transition:transform .3s}
+.puppet.think .pup{transform:translate(0,-4px)}
+.puppet .dots{opacity:0;transition:opacity .2s}
+.puppet.think .dots{opacity:1}
+.puppet .body{animation:sway 2.6s ease-in-out infinite alternate}
+.puppet.talk .body{animation-duration:.55s}
+.dots circle{animation:hop .9s ease-in-out infinite alternate}
+.dots circle:nth-child(2){animation-delay:.2s}.dots circle:nth-child(3){animation-delay:.4s}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 80s linear infinite}
+.pic{opacity:0;transition:opacity .45s}.pic.on{opacity:1}
+.look{animation:look 4s steps(1) infinite}
+@keyframes sway{to{transform:translateY(-4px)}}
+@keyframes hop{to{transform:translateY(-6px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes look{0%,45%{transform:translateX(-2px)}50%,95%{transform:translateX(2px)}}
+@keyframes rise{from{transform:translateY(40px);opacity:0}}
+@media(max-width:480px){dialog{padding:18px 18px 20px}.note{grid-template-columns:1fr}.stamp{margin-bottom:4px}body{grid-template-rows:auto minmax(0,1fr) 262px}.sheet{padding-inline:15px}.act button{font-size:15px;padding-inline:10px}.act button.green{width:100%}}
+@media(min-width:760px){body{grid-template-rows:auto minmax(0,1fr) 176px}#say{font-size:22px}}
+@media(max-height:640px){body{grid-template-rows:auto minmax(0,1fr) 190px}.sheet{padding-block:9px 11px}#say{font-size:17px}.hud p{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hud card">
+  <div><h1>Rishta Gali</h1><p>Nirmala, page 10 se 15</p></div>
+  <div class="r"><button class="soft" id="enBtn" aria-pressed="true" aria-label="English captions">EN</button><button class="soft" id="pause" hidden>Ruko</button></div>
+</header>
+<div class="mid"><main class="stage" id="stage">
+  <svg id="art" viewBox="0 0 900 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Madhubani painting: Sharma aunty and Verma dadi gossip in a lane, with a sun between them showing what they talk about"></svg>
+  <div class="me" id="me" hidden></div>
+  <div class="leaf l" id="L"></div><div class="leaf r" id="R"></div>
+  <div class="start" id="start"><div class="card"><div id="crown"></div><h2>Darwaze ke peeche kuch chal raha hai...</h2><p>Do aunties, ek shaadi, aur do jhooth. Chupchaap suno, ya beech mein bol do.</p><button id="go">Darwaza kholo</button><small>Awaaz on rakhna. Headphones ho toh aur mazaa.</small></div></div>
+</main></div>
+<section class="sheet card" id="sheet" aria-label="Gossip">
+  <div id="who">Kitaab Society</div><div id="say" lang="hi">किताब आपकी, गपशप मोहल्ले की।</div><div id="en">Your book. The neighbourhood's gossip.</div>
+  <div class="wait" id="wait" hidden><i></i></div>
+  <div class="act" id="act"></div>
+</section>
+<dialog id="book" class="card" aria-labelledby="bookT"><h2 id="bookT"></h2><p class="sub">Premchand ki Nirmala, doosra parichhed</p><div id="page" lang="hi"></div><div class="foot"><button id="bookX">Wapas chalo</button></div></dialog>
+<dialog id="diary" class="card" aria-labelledby="diaryT"><h2 id="diaryT">Gupt paat: tumhari secret diary</h2><p class="sub" id="score"></p><div id="notes"></div><div class="foot"><a class="btn" id="chapter" target="_blank" rel="noopener">Poora chapter padho</a><button class="soft" id="again">Phir se suno</button></div></dialog>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<pattern id="mred" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#cf3222"/><path d="M0 0L9 9M9 0L0 9" stroke="#1c100c" stroke-width=".9"/></pattern>
+<pattern id="mgrn" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#2f7a46"/><path d="M0 4H8M2 0V4M6 4V8" stroke="#1c100c" stroke-width=".9"/></pattern>
+<pattern id="myel" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#f0ad22"/><circle cx="5" cy="5" r="2.4" fill="#cf3222" stroke="#1c100c" stroke-width=".8"/></pattern>
+<pattern id="mblu" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#2d5f9e"/><path d="M0 6L6 0" stroke="#f6e7c8" stroke-width="1"/></pattern>
+<pattern id="mbor" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="24" height="24" fill="#f0ad22"/><path d="M0 24L12 2L24 24z" fill="#cf3222" stroke="#1c100c" stroke-width="1.6"/><circle cx="12" cy="16" r="3" fill="#f6e7c8" stroke="#1c100c"/><circle cx="0" cy="5" r="3" fill="#2f7a46"/><circle cx="24" cy="5" r="3" fill="#2f7a46"/></pattern>
+</defs></svg>
+<script src="books/nirmala-2/scene.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const rep = (n, f) => Array.from({length: n}, (_, i) => f(i)).join('');
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const K = '#1c100c';
+const petals = (x, y, n, r, w, l, f, s = K, sw = 1.5) => rep(n, i => `<ellipse cx="${x}" cy="${y - r}" rx="${w}" ry="${l}" fill="${f}" stroke="${s}" stroke-width="${sw}" transform="rotate(${360 / n * i} ${x} ${y})"/>`);
+const dot = (x, y, r, f, e = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${e}/>`;
+
+// ================= the painting: Madhubani, side-on faces, fish eyes, every gap filled =================
+function woman(id, sari, veil, old) {
+  const s = `stroke="${K}" stroke-width="2.4" stroke-linejoin="round"`, sk = '#e39a3f';
+  return `<g class="puppet" id="${id}"><g class="body"><path d="M12 -31Q-30 -44 -36 2Q-42 60 -54 104L-10 104L-12 20z" fill="url(#${veil})" ${s}/>` +
+    `<path d="M-14 22H14L24 84L62 190H-66L-26 84z" fill="url(#${sari})" ${s}/>` +
+    `<path d="M-26 84H24M-50 150H48M-58 172H56" stroke="${K}" stroke-width="2.4"/><path d="M-51 153L-57 169H55L49 153z" fill="#f0ad22" stroke="${K}" stroke-width="1.5"/>` + rep(11, i => dot(-47 + i * 9.6, 161, 3, '#cf3222', `stroke="${K}"`)) +
+    rep(7, i => `<path d="M${-22 + i * 7} 86L${-38 + i * 12.5} 149" stroke="${K}" stroke-width="1"/>`) +
+    `<path d="M-16 -18Q-12 -30 8 -28Q18 -26 20 -14L34 -1L22 4Q27 9 21 13Q21 24 6 25Q-16 24 -18 4z" fill="${sk}" ${s}/>` +
+    `<path d="M10 -29Q-14 -30 -18 4Q-22 -4 -24 8Q-34 -34 10 -36z" fill="${old ? '#d8d2c4' : K}" ${s}/>` +
+    `<path d="M-9 -5Q6 -20 21 -7Q7 6 -9 -5z" fill="#fff" ${s}/><g class="pup">${dot(8, -7, 5, K)}</g><path d="M-9 -15Q5 -26 19 -16" fill="none" stroke="${K}" stroke-width="2"/>` +
+    `<ellipse class="mouth" cx="17" cy="12" rx="5.5" ry="1.6" fill="#8e1410" stroke="${K}" stroke-width="1.4"/>${dot(15, -21, 2.6, '#cf3222')}<circle cx="29" cy="6" r="5" fill="none" stroke="#f0ad22" stroke-width="2.4"/>` +
+    (old ? `<g class="specs"><circle cx="8" cy="-6" r="13" fill="#cfe6f0" fill-opacity=".35" stroke="${K}" stroke-width="2.6"/><path d="M-5 -7L-20 -10" stroke="${K}" stroke-width="2.6"/></g>` : '') +
+    `<path d="M-11 14l-4 13h9z" fill="#f0ad22" stroke="${K}"/>` + rep(5, i => dot(-10 + i * 5.5, 30 + Math.sin(i / 4 * 3.14) * 6, 3, '#f0ad22', `stroke="${K}"`)) +
+    `<g class="hand"><path d="M8 40Q34 70 46 54L42 16" fill="none" stroke="${K}" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 40Q34 70 46 54L42 16" fill="none" stroke="${sk}" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>` +
+    `<path d="M38 35l12 -1M38 41l12 -1" stroke="#cf3222" stroke-width="3.5"/><path d="M38 12l-3 -10M42 11l0 -11M46 12l4 -9" stroke="${K}" stroke-width="3" stroke-linecap="round"/></g></g>` +
+    `<g class="dots">${rep(3, i => dot(-8 + i * 13, -52, 4.6, '#fff', `stroke="${K}" stroke-width="2"`))}</g></g>`;
+}
+const mFish = (x, y, s, f) => `<g transform="translate(${x} ${y}) scale(${s})" stroke="${K}" stroke-width="2"><path d="M-30 0Q0 -24 26 0Q0 24 -30 0zM-28 0L-46 -13Q-40 0 -46 13z" fill="${f}"/><path d="M-14 -11Q-6 0 -14 11M-4 -12Q4 0 -4 12M6 -11Q13 0 6 11" fill="none"/><circle cx="17" cy="-2" r="4" fill="#fff"/><circle cx="17" cy="-2" r="1.5" fill="${K}"/></g>`;
+const mBird = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})" stroke="${K}" stroke-width="2">${rep(6, i => `<g transform="rotate(${-78 + i * 19} -8 6)"><path d="M-8 6L-14 -48Q-8 -62 -2 -48z" fill="url(#${i % 2 ? 'mgrn' : 'mblu'})"/><circle cx="-8" cy="-46" r="4.5" fill="#f0ad22"/></g>`)}<path d="M-18 8Q-8 26 12 14Q22 2 18 -20Q30 -20 32 -26Q22 -36 13 -28Q8 -8 -18 8z" fill="#2d5f9e"/><circle cx="20" cy="-26" r="3" fill="#fff"/><path d="M-2 18v14M6 18v14" fill="none"/></g>`;
+
+const O = `stroke="${K}" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"`;
+const mini = (x, y, s, robe, o = {}) => `<g transform="translate(${x} ${y}) scale(${s} ${Math.abs(s)})" ${O}><path d="M-13 14L-22 66H22L13 14z" fill="url(#${robe})"/><path d="${o.arm || 'M10 24Q26 36 32 18'}" fill="none" stroke-width="9"/><path d="${o.arm || 'M10 24Q26 36 32 18'}" fill="none" stroke="#e39a3f" stroke-width="5"/><path d="M-12 -12Q0 -24 13 -10L22 0L14 3Q14 15 2 15Q-13 14 -12 -12z" fill="#e39a3f"/><path d="M12 -15Q-14 -26 -14 6Q-22 -28 12 -19z" fill="${o.cap || K}"/><path d="M-3 -4Q6 -12 14 -4Q6 3 -3 -4z" fill="#fff" stroke-width="1.6"/>${dot(7, -4, 2.6, K)}${o.tash ? `<path d="M8 7q7 -4 11 1" fill="none"/>` : ''}</g>`;
+const coin = (x, y, r) => dot(x, y, r, '#f0ad22', `stroke="${K}" stroke-width="2"`) + `<text x="${x}" y="${y + r * .42}" font-size="${r * 1.25}" font-weight="800" text-anchor="middle" fill="${K}">₹</text>`;
+const pot = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})" ${O}><path d="M-20 -30H20L15 -20Q44 -6 34 24Q24 42 0 42Q-24 42 -34 24Q-44 -6 -15 -20z" fill="url(#myel)"/><ellipse cy="-30" rx="21" ry="6" fill="#fbe08a"/><path d="M-36 6H36M-37 16H37" fill="none"/></g>`;
+const PICS = {
+  house: `<g ${O}><path d="M-50 44V-8H50V44z" fill="url(#mred)"/><path d="M-60 -8L-34 -42H34L60 -8z" fill="#f0ad22"/><path d="M-14 44V14Q0 -6 14 14V44z" fill="#2d5f9e"/><path d="M-42 8h16v16h-16zM26 8h16v16h-16z" fill="#f6e7c8"/></g>` + rep(9, i => dot(-48 + i * 12, -4 + Math.abs(Math.sin(i * .8)) * 7, 4.4, i % 2 ? '#e8672a' : '#fff', `stroke="${K}"`)) + coin(0, -26, 12),
+  quarrel: mini(-34, 0, .82, 'mgrn', {arm: 'M10 24Q30 26 38 8'}) + mini(34, 0, -.82, 'mblu', {tash: 1, arm: 'M10 24Q30 26 38 8'}) + `<path d="M0 -52l-8 18h9l-7 18 19 -25h-9l7 -11z" fill="#cf3222" ${O}/>`,
+  guests: mini(-38, 4, .72, 'mred', {tash: 1, cap: '#e8672a'}) + mini(0, 4, .72, 'mblu', {tash: 1, cap: '#f0ad22'}) + mini(38, 4, .72, 'mgrn', {tash: 1, cap: '#cf3222'}) + `<g ${O}><path d="M-30 -44H30a10 10 0 0 1 0 20H4l-6 9 -2 -9H-30a10 10 0 0 1 0 -20z" fill="#fff"/><path d="M-22 -34h8M-6 -34h8M10 -34h12" stroke-width="3.4"/></g>`,
+  paneer: `<g ${O}><ellipse cy="18" rx="54" ry="24" fill="#2d5f9e"/><ellipse cy="14" rx="44" ry="17" fill="#e8672a"/><path d="M-10 8l14 -7 13 7 -13 8zM-10 8v9l14 8v-9zM4 16v9l13 -8v-9z" fill="#fff8e4"/></g><path d="M-26 -22q-8 -10 0 -18M0 -22q-8 -10 0 -18M26 -22q-8 -10 0 -18" fill="none" ${O}/>`,
+  ghee: pot(0, 4, 1.12) + `<path d="M52 -44L20 -26" ${O} stroke-width="5"/><ellipse cx="15" cy="-24" rx="9" ry="5" fill="#fbe08a" ${O}/>` + dot(-48, -30, 4, '#fbe08a', `stroke="${K}" stroke-width="1.6"`) + dot(-54, -10, 3, '#fbe08a', `stroke="${K}" stroke-width="1.6"`),
+  door: `<g ${O}><path d="M-46 50V-46H10V50z" fill="url(#myel)"/><path d="M-36 50V-34H0V50z" fill="${K}"/><path d="M-36 50V-34L-14 -24V58z" fill="url(#mred)"/></g>` + mini(34, 0, .84, 'mgrn') ,
+  shop: `<g ${O}><path d="M-54 46V-10H54V46z" fill="#f6e7c8"/><path d="M-60 -10L-50 -40H50L60 -10z" fill="url(#mbor)"/><path d="M-54 22H54V46H-54z" fill="url(#mblu)"/></g>` + pot(-30, 6, .42) + pot(0, 6, .42) + mini(34, 2, -.5, 'mred', {tash: 1})
+};
+function tree(x, y, flip) {
+  const tip = [[-58, -196], [-30, -236], [6, -250], [42, -232], [66, -192], [74, -150], [-68, -152], [-36, -170], [36, -172], [2, -196]];
+  return `<g transform="translate(${x} ${y}) scale(${flip ? -1 : 1} 1)" ${O}>` + tip.map(([a, b]) => `<path d="M0 -70Q${a * .3} ${b * .7} ${a} ${b}" fill="none" stroke-width="5"/>`).join('') + `<path d="M-16 0Q-6 -50 -10 -110H12Q8 -50 20 0z" fill="url(#mred)"/>` +
+    tip.map(([a, b], i) => rep(7, k => `<path d="M${a} ${b}q9 -13 0 -27q-9 14 0 27z" fill="${i % 3 ? '#2f7a46' : '#5e9a3a'}" stroke-width="1.5" transform="rotate(${k * 51 + i * 9} ${a} ${b})"/>`) + dot(a, b, 5.5, i % 2 ? '#cf3222' : '#f0ad22', `stroke="${K}" stroke-width="1.6"`)).join('') + '</g>';
+}
+function painting() {
+  const sprig = (x, y, a, c) => `<g transform="translate(${x} ${y}) rotate(${a})" stroke="${K}" stroke-width=".9"><path d="M0 9V-6"/><ellipse cx="-4" cy="0" rx="4.4" ry="2.3" fill="${c}" transform="rotate(35 -4 0)"/><ellipse cx="4" cy="0" rx="4.4" ry="2.3" fill="${c}" transform="rotate(-35 4 0)"/><circle cy="-8" r="2.8" fill="#cf3222"/></g>`;
+  const X = 450, Y = 212;
+  return `<rect width="900" height="640" fill="#f6e7c8"/>` + rep(434, i => sprig(12 + (i % 31) * 29 + rnd() * 9, 44 + Math.floor(i / 31) * 33 + rnd() * 9, rnd() * 360, ['#2f7a46', '#f0ad22', '#2d5f9e'][i % 3])) +
+    tree(120, 520) + tree(780, 520, 1) + mBird(206, 440, 1.15) + `<g transform="translate(694 440) scale(-1 1)">${mBird(0, 0, 1.15)}</g>` + mFish(268, 92, .95, 'url(#myel)') + mFish(632, 92, '-.95 .95', 'url(#mgrn)') +
+    `<g class="spin">${dot(X, Y, 134, K)}${dot(X, Y, 131, '#e8672a')}${petals(X, Y, 24, 113, 11, 18, '#f0ad22')}${dot(X, Y, 96, 'url(#mgrn)', `stroke="${K}" stroke-width="2.4"`)}${petals(X, Y, 26, 88, 7, 9, '#cf3222')}</g>` + dot(X, Y, 79, '#fff6dd', `stroke="${K}" stroke-width="3"`) +
+    Object.entries(PICS).map(([k, v]) => `<g class="pic" id="pic-${k}" transform="translate(${X} ${Y}) scale(1.06)">${v}</g>`).join('') +
+    `<rect y="512" width="900" height="128" fill="#cf3222"/><rect y="512" width="900" height="26" fill="url(#mbor)" stroke="${K}" stroke-width="2.4"/>` + rep(33, i => `<path d="M${i * 28} 548h24v18h-24zM${i * 28 - 14} 570h24v18h-24zM${i * 28} 592h24v18h-24z" fill="${i % 3 ? '#e2553d' : '#f0ad22'}" stroke="${K}" stroke-width="1.4"/>`) +
+    `<g transform="translate(330 292) scale(1.42)">${woman('sharma', 'mred', 'myel')}</g><g transform="translate(570 292) scale(-1.42 1.42)">${woman('verma', 'mgrn', 'mblu', 1)}</g>` +
+    `<path d="M0 0H900V16H0z" fill="url(#mbor)" stroke="${K}" stroke-width="2"/>` + rep(31, i => `<path d="M${i * 30 + 2} 16q11 18 0 ${i % 2 ? 34 : 26}q-11 -16 0 -${i % 2 ? 34 : 26}z" fill="#2f7a46" ${O}/>` + dot(i * 30 + 17, 23, 6.5, i % 2 ? '#e8672a' : '#f0ad22', `stroke="${K}" stroke-width="1.6"`));
+}
+function leaf(side, i) {
+  const pal = [['#c4231c', '#1f7a4a'], ['#1f7a4a', '#c4231c'], ['#c4231c', '#1d4f96'], ['#1d4f96', '#c4231c']][i];
+  const fig = (x, y, c, k) => `<g transform="translate(${x} ${y})" stroke="${K}" stroke-width="1.6"><path d="M-11 38L-7 8H7L11 38z" fill="${c}"/><circle r="9" fill="#e9ad55"/><path d="M-9 -1Q-9 -13 0 -13Q9 -13 9 -1Q0 -7 -9 -1z" fill="${K}"/><path d="M7 12L${k ? 17 : 15} ${k ? 2 : 24}M-7 12L${k ? -15 : -17} ${k ? 24 : 2}" stroke-width="3.5"/><circle cx="-3" cy="1" r="1.2" fill="${K}"/><circle cx="3" cy="1" r="1.2" fill="${K}"/></g>`;
+  const ele = (x, y, c) => `<g transform="translate(${x} ${y})" stroke="${K}" stroke-width="2" stroke-linejoin="round"><path d="M-30 40V8Q-30 -14 0 -14H12Q32 -14 33 8Q33 26 40 36L33 40Q24 26 23 18L18 22V40H8V24H-14V40z" fill="${c}"/><path d="M-20 -13H4L8 10H-24z" fill="#f2b21c"/><path d="M10 -10Q22 -8 18 12Q8 10 10 -10z" fill="${c}"/><circle cx="25" cy="0" r="2" fill="${K}"/><path d="M27 16q6 3 9 -2" fill="none" stroke="#fff" stroke-width="3"/><path d="M-30 6q-7 8 -4 18" fill="none"/>${rep(4, i => dot(-17 + i * 6, 4, 1.5, '#c4231c'))}</g>`;
+  const turban = (x, y) => `<g transform="translate(${x} ${y})" stroke="${K}" stroke-width="1.6"><path d="M-12 -3Q-14 -18 1 -18Q14 -16 11 -3Q0 -9 -12 -3z" fill="#e8672a"/><path d="M-10 -8Q2 -16 11 -7" fill="none"/><path d="M-6 5Q0 2 6 5" fill="none" stroke-width="2.4"/></g>`;
+  const cell = r => { const y = 18 + r * 101; return `<rect x="17" y="${y}" width="181" height="92" rx="${r ? 3 : 30}" fill="${pal[r % 2]}" stroke="${K}" stroke-width="2.5"/>` + (r === 1 ? petals(107, y + 46, 12, 24, 7, 14, '#f2b21c') + petals(107, y + 46, 8, 11, 5, 9, '#fff') + dot(107, y + 46, 7, '#c4231c', `stroke="${K}"`) + fig(42, y + 34, '#fff', 0) + fig(172, y + 34, '#fff', 1) : r % 2 === 0 ? fig(40, y + 33, '#f2b21c', 1) + turban(40, y + 33) + ele(108, y + 36, r ? '#e97fa0' : '#fff') + fig(176, y + 33, '#7fc4e0', 0) : rep(4, k => fig(43 + k * 43, y + 33, ['#f2b21c', '#fff', '#e97fa0', '#7fc4e0'][(k + i) % 4], k % 2) + (k % 2 ? turban(43 + k * 43, y + 33) : ''))) + rep(9, k => dot(29 + k * 19.6, y + 84, 2.4, '#f2b21c')); };
+  return `<svg viewBox="0 0 215 420" preserveAspectRatio="none" aria-hidden="true"><rect width="215" height="420" fill="#f2b21c"/><rect x="5" y="5" width="205" height="410" fill="none" stroke="${K}" stroke-width="3"/>${rep(4, cell)}${dot(side === 'l' ? 203 : 12, 210, 9, '#fff3d0', `stroke="${K}" stroke-width="3"`)}</svg>`;
+}
+const crown = `<svg class="crown" viewBox="0 0 430 128" aria-hidden="true"><path d="M20 128L64 74Q140 88 215 20Q290 88 366 74L410 128z" fill="#f2b21c" stroke="#2a0d08" stroke-width="4"/><path d="M52 122L82 92Q150 98 215 44Q280 98 348 92L378 122z" fill="#c4231c" stroke="#2a0d08" stroke-width="3"/><path d="M215 70Q176 48 132 62V116Q176 104 215 122Q254 104 298 116V62Q254 48 215 70z" fill="#fdf0cf" stroke="#2a0d08" stroke-width="4"/><path d="M215 70V122" stroke="#2a0d08" stroke-width="3"/>${[176, 254].map(x => `<path d="M${x - 24} 84Q${x} 62 ${x + 24} 84Q${x} 102 ${x - 24} 84z" fill="#fff" stroke="#2a0d08" stroke-width="3"/><g class="look">${dot(x, 83, 8, '#2a0d08')}</g>`).join('')}</svg>`;
+
+$('art').innerHTML = painting(); $('L').innerHTML = leaf('l', 0); $('R').innerHTML = leaf('r', 0); $('crown').innerHTML = crown;
+
+// ================= playing the saved scene. Nothing here calls an API =================
+const S = window.SCENE, NAME = {sharma: 'Sharma aunty', verma: 'Verma dadi'}, fact = id => S.facts.find(f => f.id === id);
+const sound = new Audio(), calm = matchMedia('(prefers-reduced-motion:reduce)').matches, sleep = ms => new Promise(r => setTimeout(r, ms));
+let paused = false, run = 0, marks, read, caught, fell, spoke;
+const stopped = () => paused || $('book').open;
+
+function show(who, text, en) { $('who').textContent = who; $('say').textContent = text; $('en').textContent = en || ''; }
+function buttons(list) {
+  $('act').replaceChildren(...list.map(([label, fn, cls = '', en]) => {
+    const b = document.createElement('button'); b.className = cls; b.textContent = label; if (en) { const s = document.createElement('span'); s.textContent = en; b.append(s); } b.onclick = () => fn(b); return b;
+  }));
+}
+function picture(name) { document.querySelectorAll('.pic').forEach(p => p.classList.toggle('on', p.id === 'pic-' + name)); }
+
+// Plays one clip and moves the mouth and hand with it. If the sound can't play, the captions still run on time.
+function speak(who, id, me, think) {
+  return new Promise(done => {
+    const c = S.clips[id], g = $(who), mouth = g.querySelector('.mouth'), hand = g.querySelector('.hand');
+    let mute = false, t = 0, last = performance.now(), over = false;
+    g.classList.add(think ? 'think' : 'talk');
+    if (id === 'think_verma_1') g.classList.add('specs-on');
+    const end = () => { if (over) return; over = true; clearInterval(tick); sound.onended = sound.onerror = null; mouth.setAttribute('ry', 1.6); hand.style.transform = ''; g.classList.remove('think', 'talk'); done(); };
+    sound.onended = end; sound.onerror = () => mute = true;
+    sound.src = `books/nirmala-2/${id}.mp3`;
+    if (!stopped()) sound.play().catch(e => { if (e.name !== 'AbortError') mute = true; });
+    const tick = setInterval(() => {
+      const now = performance.now(), dt = (now - last) / 1000; last = now;
+      if (me !== run) { sound.pause(); return end(); }
+      if (stopped()) { if (!sound.paused) sound.pause(); return; }
+      if (mute) t += dt; else { if (sound.paused && !sound.ended) sound.play().catch(e => { if (e.name !== 'AbortError') mute = true; }); t = sound.currentTime; }
+      const v = +(c.mouth[Math.floor(t / .08)] || 0);
+      mouth.setAttribute('ry', 1.6 + v * .75);
+      if (!calm) hand.style.transform = `translateY(${-v * .9}px)`;
+      if (mute && t >= c.secs) end();
+    }, 60);
+  });
+}
+async function rest(ms, me) { for (let left = ms; left > 0 && me === run;) { await sleep(50); if (!stopped()) left -= 50; } }
+
+function openBook(id) {
+  const b = fact(id).book, [a, z] = b.text.split(b.mark), m = document.createElement('mark');
+  read.add(id); m.textContent = b.mark; $('bookT').textContent = `Page ${b.page}`; $('page').replaceChildren(a, m, z); $('book').showModal(); $('book').scrollTop = 0;
+}
+function lineButtons(l) {
+  const on = () => marks.has(l.fact), label = () => on() ? 'Shaq likh liya' : 'Mujhe shaq hai';
+  buttons([[label(), b => { on() ? marks.delete(l.fact) : marks.add(l.fact); b.setAttribute('aria-pressed', on()); b.textContent = label(); }], ['Kitaab mein dekho', () => openBook(l.fact), 'soft']]);
+  $('act').firstChild.setAttribute('aria-pressed', on());
+}
+// Your turn to speak. If you stay quiet, the gossip carries on by itself.
+function turn(l, me) {
+  return new Promise(done => {
+    let left = 10000, over = false; const bar = $('wait').firstChild, pick = a => { if (over) return; over = true; clearInterval(tick); $('wait').hidden = true; done(a); };
+    show('Tumhari baari', 'कुछ बोलोगे, या बस सुनोगे?', 'Say something, or just keep listening?');
+    buttons([...l.asks.map(a => [a.say, () => pick(a), 'green', a.en]), ['Kitaab mein dekho', () => openBook(l.fact), 'soft'], ['Bas sunna hai', () => pick(null), 'soft']]);
+    $('wait').hidden = calm; bar.style.transform = 'none';
+    const tick = setInterval(() => { if (me !== run) return pick(null); if (stopped() || calm) return; left -= 60; bar.style.transform = `scaleX(${Math.max(0, left / 10000)})`; if (left <= 0) pick(null); }, 60);
+  });
+}
+async function answer(a, me) {
+  spoke++; if (a.catches) caught.add(a.catches); if (a.falls) fell.add(a.falls);
+  buttons([]); $('me').innerHTML = '<b>Tum</b>'; $('me').append(a.say); $('me').hidden = false;
+  show(NAME[a.who] + ' soch rahi hain', a.think_text, a.think_en); await speak(a.who, a.think, me, true);
+  if (a.reply && me === run) { show(NAME[a.who], a.text, a.text_en); await speak(a.who, a.reply, me); }
+  await rest(500, me); $('me').hidden = true;
+}
+async function play() {
+  const me = ++run; marks = new Set(); read = new Set(); caught = new Set(); fell = new Set(); spoke = 0; paused = false;
+  $('verma').classList.remove('specs-on'); $('me').hidden = true; $('start').hidden = true; $('pause').hidden = false; $('pause').textContent = 'Ruko'; $('stage').classList.add('open'); picture('house');
+  show('Rishta Gali', 'दरवाज़ा खुल रहा है...', 'The doors are opening...'); buttons([]);
+  await rest(calm ? 200 : 1500, me);
+  for (const l of S.lines) {
+    if (me !== run) return;
+    picture(l.pic); show(NAME[l.who], l.text, l.en); lineButtons(l);
+    await speak(l.who, l.clip, me); await rest(260, me);
+    if (me !== run) return;
+    if (l.asks.length) { const a = await turn(l, me); if (a && me === run) await answer(a, me); }
+  }
+  if (me !== run) return;
+  $('pause').hidden = true; show('Gossip khatam', 'तुम्हें किसकी बात सही लगी?', 'Whose word would you trust?');
+  buttons([['Sharma aunty', () => diary('sharma'), 'green'], ['Verma dadi', () => diary('verma'), 'green'], ['Pata nahi', () => diary(), 'soft']]);
+}
+
+// ================= the secret diary =================
+const el = (tag, cls, text) => { const e = document.createElement(tag); e.className = cls; e.textContent = text; return e; };
+function diary(trust) {
+  const lies = S.facts.filter(f => f.lie), found = lies.filter(f => marks.has(f.id) || caught.has(f.id)).length;
+  $('score').textContent = `Do jhooth the, tumne ${['ek bhi nahi pakda', 'ek pakda', 'dono pakde'][found]}. ` + (trust === 'verma' ? 'Dadi par bharosa sahi tha: dono jhooth aunty ke the.' : trust === 'sharma' ? 'Aur aunty par bharosa? Dono jhooth unhi ke the!' : 'Dono jhooth Sharma aunty ke the.');
+  $('notes').replaceChildren(...[...S.facts].sort((a, b) => b.lie - a.lie || a.book.page - b.book.page).map(f => {
+    const n = el('div', 'note' + (f.lie ? ' lie' : ''), ''), d = el('div', '', ''), sus = marks.has(f.id);
+    if (f.lie) { const h = el('p', 'heard', f.heard); h.lang = 'hi'; d.append(h, el('div', 't', f.heard_en)); }
+    const p = el('p', '', f.text); p.lang = 'hi'; d.append(p, el('div', 't', f.en));
+    const you = f.lie ? (caught.has(f.id) ? 'Tumne aunty ko seedha bata diya!' : sus ? 'Tumhara shaq sahi tha!' : fell.has(f.id) ? 'Tumne bhi maan liya tha.' : 'Yeh nikal gaya.') : sus ? 'Tumhe shaq tha, par yeh sach nikla.' : '';
+    if (you) d.append(el('div', 'you', you));
+    const b = el('button', f.lie ? '' : 'soft', `${f.lie ? 'Sach jaanna hai? ' : ''}Page ${f.book.page} padho`); b.onclick = () => openBook(f.id); d.append(b);
+    n.append(el('span', 'stamp', f.lie ? 'Jhooth' : 'Sach'), d); return n;
+  }));
+  $('diary').showModal(); $('diary').scrollTop = 0;
+  show('Rishta Gali', 'गली शांत है। अभी के लिए।', 'The lane is quiet. For now.'); buttons([['Diary kholo', () => $('diary').showModal(), 'green'], ['Phir se suno', play, 'soft']]);
+}
+
+$('chapter').href = S.chapter;
+$('go').onclick = play;
+$('again').onclick = () => { $('diary').close(); play(); };
+$('bookX').onclick = () => $('book').close();
+$('pause').onclick = () => { paused = !paused; $('pause').textContent = paused ? 'Chalo' : 'Ruko'; };
+$('enBtn').onclick = () => { const off = document.body.classList.toggle('no-en'); $('enBtn').setAttribute('aria-pressed', !off); };
+picture('house');
+</script>
+</body>
+</html>

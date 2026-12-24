@@ -18,7 +18,8 @@ Built for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackath
 | --- | --- |
 | Painted society map (`art-map.html`) | Playable. Its gossip lines are handwritten |
 | AI gossip, voices, typed replies and diary (`gossip_test.py`) | Works in the terminal, for one scene |
-| Website that joins the two | Not built yet |
+| First web page (`index.html`): art, voices, tap-to-talk and diary | Playable, for one scene. Every voice and reply is recorded, so it makes no AI calls |
+| Live replies on the website | Not built yet |
 | Mic, book uploads | Not built yet |
 
 The first scene covers pages 10–15 of *Nirmala*. We corrected two facts and chose the pauses by hand. Making that automatic for any book is the next step.
@@ -30,6 +31,8 @@ The first scene covers pages 10–15 of *Nirmala*. We corrected two facts and ch
 - **Saaras v4:** used once to check that the recorded speech is clear. It will power the mic.
 
 ## Try it
+
+**The first scene:** open `index.html` in a browser, with sound on. It needs no key.
 
 **The map:** open `art-map.html` in a browser. It needs no key.
 
@@ -45,7 +48,9 @@ uv run --env-file .env gossip_test.py chat    # press Enter to listen, or type t
 
 The script adds up what it spends and stops before 8 credits.
 
+To rebuild the page's audio and text from a recorded scene, run `python3 build_page.py`. It makes no Sarvam calls.
+
 ## Credits
 
 - *Nirmala* is by Premchand. The text comes from [Hindi Wikisource](https://hi.wikisource.org/wiki/निर्मला), which marks it as public domain in India.
-- The map is drawn in code and inspired by Kaavad (Rajasthan), Madhubani (Bihar), Kalighat (Kolkata), Gond (Madhya Pradesh) and Cheriyal (Telangana). Thank you to the artist communities who keep these traditions alive.
+- The art is drawn in code and inspired by Kaavad (Rajasthan), Madhubani (Bihar), Kalighat (Kolkata), Gond (Madhya Pradesh) and Cheriyal (Telangana). Thank you to the artist communities who keep these traditions alive.
