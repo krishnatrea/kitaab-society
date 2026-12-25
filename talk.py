@@ -1,5 +1,5 @@
 """Everything a person can say to the mohalla, and every voice it answers in. Needs SARVAM_API_KEY."""
-import base64, json, os, re, threading
+import base64, io, json, os, re, secrets, threading, time, urllib.error, urllib.request, zipfile
 from concurrent.futures import ThreadPoolExecutor
 
 import director, purse, tongue
@@ -9,6 +9,45 @@ PEOPLE = CATALOG["people"]
 THINK = dict(text="हम्म... रुको, ज़रा याद करने दो...", en="Hmm... wait, let me remember...")
 BATCH = 4  # lines that get their voices together
 VOICE_PRICE, HEAR_PRICE = 2 / 1000, 0.49 / 60  # credits per character, and per second
+READ_PRICE = 0.5  # credits per page read by Document AI
+DOC = "https://api.sarvam.ai/doc-ai/v1/job"
+
+
+def _doc(path, body=None, kind=None):
+    """One call to Document AI. An error Sarvam answers with carries its status_code, so purse knows nothing was sold."""
+    head = {"api-subscription-key": os.environ["SARVAM_API_KEY"], **({"Content-Type": kind} if kind else {})}
+    try:
+        with urllib.request.urlopen(urllib.request.Request(DOC + path, body, head, method="POST" if body else "GET"), timeout=60) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        e.status_code = e.code; raise
+
+
+def plain(md):
+    """Markdown from Document AI, as the words on the page: no pictures, headings marks, bold or table bars."""
+    md = re.sub(r"!\[[^\]]*\]\([^)]*\)|<[^>]+>", "", md)
+    lines = (re.sub(r"^\s*(#{1,6}\s+|[-*]\s+(?=\S))|\*\*|__", "", l).strip(" |") for l in md.splitlines())
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(" ".join(l.replace("|", " ").split()) for l in lines)).strip()
+
+
+def parse(image, lang):
+    """The text of one photographed page. Parse runs as a job: send it, wait for it, then take the Markdown out of its ZIP."""
+    b = secrets.token_hex(16)
+    part = lambda name, extra="": f'--{b}\r\nContent-Disposition: form-data; name="{name}"{extra}\r\n'.encode()
+    body = b"".join(part(k) + f"\r\n{v}\r\n".encode() for k, v in {"language": tongue.LANGS[lang]["code"], "output_format": "md"}.items())
+    body += part("file", '; filename="page.jpg"') + b"Content-Type: image/jpeg\r\n\r\n" + image + f"\r\n--{b}--\r\n".encode()
+    job = _doc("/parse", body, f"multipart/form-data; boundary={b}")["job_id"]
+    for _ in range(45):
+        state = _doc(f"/{job}/status")["status"]
+        if state in ("completed", "partially_completed"):
+            break
+        if state in ("failed", "rejected"):
+            raise Problem(f"Document AI: {state}")
+        time.sleep(2)
+    else:
+        raise TimeoutError("Document AI took too long")
+    with urllib.request.urlopen(_doc(f"/{job}/download-url")["url"], timeout=60) as r, zipfile.ZipFile(io.BytesIO(r.read())) as z:
+        return plain("\n\n".join(z.read(n).decode() for n in sorted(z.namelist()) if n.endswith(".md")))
 
 
 class Sarvam(director.Sarvam):
@@ -48,6 +87,13 @@ class Sarvam(director.Sarvam):
             r = client.speech_to_text.transcribe(file=(f"voice.{kind}", sound, f"audio/{kind}"), model="saaras:v4", mode="codemix", language_code="unknown" if lang == "hi" else tongue.LANGS[lang]["code"])
             bill(min(30, len(sound) / 4000) * HEAR_PRICE)  # the page records at 4,000 bytes a second or more
         return (r.transcript or "").strip()
+
+    def read(self, image, lang="hi", keep=0.0):
+        """keep: credits that must be left afterwards, so the book these pages are for can still be made."""
+        with purse.pay("read", READ_PRICE, keep) as bill:
+            text = parse(image, lang)
+            bill(READ_PRICE)
+        return text
 
 
 # ================= answering the listener =================

@@ -147,7 +147,8 @@ async function newBook() {
     try {
       if (pdf && !pdf.pages) {
         const [a, b] = range(); lock = await navigator.wakeLock?.request('screen').catch(() => null); let seen;
-        try { seen = await PDF.look(a, b, mem.lang, (n, m) => tell(t('Panne padhe ja rahe hain... {n} / {m}', {n: n + 1, m})), () => me === view); } catch (bad) { tell(''); throw Error(t(oops(bad))); }
+        const ask = live ? async c => (await post(`api/read?lang=${mem.lang}`, await new Promise(r => c.toBlob(r, 'image/jpeg', .8)), 'image/jpeg')).text : null;
+        try { seen = await PDF.look(a, b, mem.lang, (n, m) => tell(t('Panne padhe ja rahe hain... {n} / {m}', {n: n + 1, m})), () => me === view, ask); } catch (bad) { tell(''); throw Error(t(oops(bad))); }
         if (me !== view) return; d.text = PDF.pick(seen, a, b); const n = PDF.words(d.text).length; tell(t('{n} shabd ({a} se {b} chahiye)', {n, a: server.least, b: server.words})); if (n < server.least || n > server.words) throw Error(t('शब्द कम या ज़्यादा हैं।'));
       } else d.text = text();
       mem.job = {...await post('api/books', d), title: d.title, kind: d.kind}; keep(); box.replaceChildren(); watch(box, me);
