@@ -3,7 +3,7 @@
   python3 test_server.py            run the checks
   python3 test_server.py --serve    open the pretend site on http://localhost:8131 and click around
 """
-import contextlib, http.client, io, json, os, re, sys, tempfile, threading, time
+import contextlib, http.client, io, json, os, re, shutil, sys, tempfile, threading, time
 from pathlib import Path
 
 os.environ.pop("SARVAM_API_KEY", None)
@@ -12,7 +12,8 @@ with contextlib.redirect_stdout(io.StringIO()):
     import test_director as t
 
 TMP = Path(tempfile.mkdtemp())
-purse.LEDGER, purse.CAP, server.MADE = TMP / "spend.json", 50.0, TMP / "made"
+purse.LEDGER, purse.DAY, server.MADE, server.ROOT = TMP / "spend.json", 50.0, TMP / "made", TMP
+shutil.copytree(director.HERE / "books", TMP / "books", ignore=shutil.ignore_patterns("replies"))  # pretend voices must never reach the real books
 VOICE = (director.HERE / "books/nirmala-2/line_07.mp3").read_bytes()
 # What the pretend neighbours say when they are asked for another language: "The lane is quiet. For now."
 LINE = {k: tongue.pack(k).get("ui", {}).get("गली शांत है। अभी के लिए।") for k in tongue.LANGS}
@@ -28,10 +29,24 @@ class Pretend:
         if self.broke:
             raise purse.Broke("test")
         read = t.READ | (SKILL if "practice" in user else {})
+        if step == "read" and read["facts"][0]["quote"] not in user:  # not the Nirmala pages: quote whatever we were given
+            w = user.split("</book>")[0].split("]", 1)[1].split()
+            read = read | dict(facts=[f | dict(quote=" ".join(w[i * 20 + 3:i * 20 + 11])) for i, f in enumerate(read["facts"])])
         if "UNFIT" in user:
             read = read | dict(fit=False, why_not="test")
-        return json.dumps(dict(read=read, verify=t.VERIFY, write=t.WRITE, listen=t.LISTEN, stage=t.STAGE, reply=self.chat(user) if step == "reply" else 0,
+        return json.dumps(dict(producer=self.plan(user) if step == "producer" else 0, witness=dict(people=[dict(who=k, ok=True, why="") for k in re.findall(r'"(\w+)": \{"umar"', user)], fixes=[]), read=read, verify=t.VERIFY, write=self.gossip(system) if step == "write" else 0, listen=t.LISTEN, stage=t.STAGE, reply=self.chat(user) if step == "reply" else 0,
             translate={str(i): LINE[asked(user)] for i in range(1, 200)}, judge=dict(caught=[3, 2, 99] if "बहस" in user.split("user ने कहा:")[-1] else []), practice=dict(done=[True, False, True], text=LINE[asked(user)] or "कमाई और बचत साफ़ बताई, शाबाश! अगली बार तीनों खर्च भी गिनाना।", en="Income and savings were clear, well done! Next time list the three expenses too."))[step], ensure_ascii=False)
+
+    def plan(self, user):
+        pages, most = [int(n) for n in re.findall(r"^\[(\d+)\] \(\d+ words\)", user, re.M)], int(re.search(r"ज़्यादा (\d+) गली", user)[1])
+        each, who = -(-len(pages) // most), [("woman", "old_woman"), ("teen_boy", "old_man"), ("barber", "queen"), ("teen_girl", "cook")]
+        lanes = [{"from": p[0], "to": p[-1], "tellers": who[i], "know": {who[i][0]: "छत से सब दिखता है"}} for i in range(most) if (p := pages[i * each:(i + 1) * each])]
+        return dict(mohallas=[dict(name=n, name_en=e, style=s, lanes=x) for n, e, s, x in (("शादी वाला मोहल्ला", "The wedding quarter", "gond", lanes[:2]), ("झगड़े वाला मोहल्ला", "The quarrel quarter", "kalighat", lanes[2:])) if x])
+
+    def gossip(self, system):
+        """The same lines, said by whoever the producer put in this lane."""
+        who = re.findall(r"^- (\w+):", system, re.M); swap = dict(zip(("woman", "old_woman"), who))
+        return dict(lines=[l | dict(who=swap[l["who"]]) for l in t.WRITE["lines"]])
 
     def chat(self, user):
         """Two lines that repeat your words, so you can see that the talk follows you."""
@@ -110,13 +125,13 @@ assert call("POST", "/api/reply", ask, Origin="https://evil.example")[0] == 403 
 assert "बहस" in call("POST", "/api/hear", b"x" * 900, Content_Type="audio/webm;codecs=opus")[1]["text"]
 assert call("POST", "/api/hear", b"x" * 900, Content_Type="text/plain")[0] == 400 and call("POST", "/api/hear", b"x" * 400_001, Content_Type="audio/webm")[0] == 413
 # 5. A new book, with voices, that only its link opens. Then a skill book with practice.
-new = dict(title="Meri kitaab", kind="story", text=t.TEXT, scenes=1, allowed=True)
+new = dict(title="Meri kitaab", kind="story", text=t.TEXT, allowed=True)
 code, j = call("POST", "/api/books", new); assert code == 200, j
 done = finish(j["id"]); assert done["state"] == "ready", done
-made = call("GET", f"/{done['book']}/story.json")[1]; assert all(l["clip"] for l in made["scenes"][0]["lines"]) and call("GET", f"/{done['book']}/s0_00.mp3")[0] == 200 and made["scenes"][0]["text"][0][0] == 10
+made = call("GET", f"/{done['book']}/story.json")[1]; assert not any(l.get("clip") for l in made["scenes"][0]["lines"]) and made["scenes"][0]["text"][0][0] == 10
 assert call("POST", "/api/reply", ask | dict(book=done["book"], text="सच में?"))[0] == 200 and call("POST", "/api/practice", dict(book=done["book"], scene=0, text="x"))[0] == 400
 skill = finish(call("POST", "/api/books", new | dict(kind="skill"))[1]["id"]); assert call("POST", "/api/practice", dict(book=skill["book"], scene=0, text="मेरी कमाई बीस हज़ार"))[1]["done"] == [True, False, True]
-for bad in (dict(allowed=False), dict(text="छोटा"), dict(scenes=9), dict(kind="x"), dict(title="")):
+for bad in (dict(allowed=False), dict(text="छोटा"), dict(text="शब्द " * 16001), dict(kind="x"), dict(title="")):
     assert call("POST", "/api/books", new | bad)[0] == 400, bad
 with contextlib.redirect_stdout(io.StringIO()):
     assert finish(call("POST", "/api/books", new | dict(text=t.TEXT + " UNFIT"))[1]["id"])["state"] == "failed"
@@ -145,15 +160,36 @@ with contextlib.redirect_stdout(io.StringIO()):
     assert call("POST", "/api/reply", ask | dict(lang="ta"))[0] == 502, "Hindi is refused when Tamil was asked for"
 ai.stubborn = False; site.seen.clear()
 assert call("POST", "/api/reply", ask | dict(lang="../x"))[0] == 200 and call("GET", "/lang/../.env")[0] == 404
+big = "\n\n".join(f"[page {n}]\n" + " ".join(f"शब्द{n}क{i}" for i in range(170)) for n in range(20, 44))
+site.seen.clear(); done = finish(call("POST", "/api/books", new | dict(text=big))[1]["id"]); assert done["state"] == "ready" and [l["step"] for l in done["lanes"]] == ["गली तैयार"] * 4, done
+many = call("GET", f"/{done['book']}/story.json")[1]["scenes"]; assert [x["pages"] for x in many] == [[20, 25], [26, 31], [32, 37], [38, 43]] and many[0]["style"] == many[1]["style"] != many[2]["style"] and many[2]["mohalla"].startswith("झगड़े") and many[1]["tellers"][0] == "teen_boy"
+# Voices: four lines at a time, once for everybody, with the invite when you are called in. Nobody listens, nothing is paid.
+site.seen.clear(); L = many[0]["lines"]; pause = many[0]["pauses"][0]; v = dict(book=done["book"], scene=0); want = lambda **k: call("POST", "/api/voices", v | k)
+ai.said.clear(); code, x = want(**{"from": 0}); assert code == 200 and [bool(x["lines"][str(n)]) for n in range(len(L))] == [n < 4 for n in range(len(L))] and len(ai.said) == 4 + (pause < 4), (code, x)
+assert call("GET", f"/{done['book']}/{x['lines']['0']}")[0] == 200 and call("GET", f"/{done['book']}/story.json")[1]["scenes"][0]["lines"][0]["clip"] == "s0_00.mp3"
+ai.said.clear(); assert want(**{"from": 0})[0] == 200 and not ai.said, "a voice is paid for once"
+assert want(**{"from": pause // 4 * 4})[1]["invite"] and want(**{"from": 99})[0] == 200 and all(want(**bad)[0] in (400, 404) for bad in ({"from": -1}, {"from": "x"}, {"from": 0, "scene": 9}, {"from": 0, "book": "books/../x"}))
+ai.said.clear(); assert call("POST", "/api/voices", dict(book="books/nirmala", scene=0, lang="hi") | {"from": 0})[0] == 200 and not ai.said, "recorded books cost nothing"
+assert call("POST", "/api/voices", dict(book="books/nirmala", scene=0, lang="ta") | {"from": 0})[1]["lines"]["0"] == "ta_s0_00.mp3" and ai.said[0][1] == "ta" and call("GET", "/books/nirmala/ta_s0_00.mp3")[0] == 200 and not (director.HERE / "books/nirmala/ta_s0_00.mp3").exists()
 site.seen.clear(); done = finish(call("POST", "/api/books", new | dict(lang="ta"))[1]["id"]); assert done["state"] == "ready", done
-tamil, hindi = (call("GET", f"/{done['book']}/{n}.json")[1]["scenes"][0] for n in ("story_ta", "story")); assert tamil["lines"][0]["clip"] == "ta_s0_00.mp3" and call("GET", f"/{done['book']}/ta_s0_00.mp3")[0] == 200 and not hindi["lines"][0].get("clip")
+tamil, hindi = (call("GET", f"/{done['book']}/{n}.json")[1]["scenes"][0] for n in ("story_ta", "story")); assert tongue.speaks(tamil["lines"][0]["text"], "ta") and tongue.speaks(hindi["lines"][0]["text"], "hi")
+assert call("POST", "/api/voices", dict(book=done["book"], scene=0, lang="ta") | {"from": 0})[1]["lines"]["0"] == "ta_s0_00.mp3" and not call("GET", f"/{done['book']}/story.json")[1]["scenes"][0]["lines"][0].get("clip")
 # 7. Limits: too much talk is slowed down, and low credits switch live talk off but not the saved books.
 codes = [call("POST", "/api/reply", ask)[0] for _ in range(32)]; assert codes[-1] == 429
 site.seen.clear(); ai.broke = True; assert call("POST", "/api/reply", ask)[0] == 503; ai.broke = False
-purse.LEDGER.write_text(json.dumps([dict(what="x", credits=49.8)])); assert call("GET", "/api/status")[1] | dict(words=0, least=0) == dict(live=False, books=0, words=0, least=0)
+purse.LEDGER.write_text(json.dumps([dict(what="x", credits=49.8, day=purse.today())])); assert call("GET", "/api/status")[1] | dict(words=0, least=0) == dict(live=False, books=0, words=0, least=0)
 assert call("POST", "/api/reply", ask)[0] == 503 and call("GET", "/books/nirmala/story.json")[0] == 200
-# 8. The purse never lets calls running side by side pass the cap, and does not charge for an error answer.
-purse.LEDGER.write_text("[]"); purse.CAP, refused = 1.0, []
+# 8. The purse never lets calls running side by side pass the limit of the day, and does not charge for an error answer.
+purse.LEDGER.write_text(json.dumps([dict(what="old", credits=500, day="2026-01-01"), dict(what="older", credits=500, day=None)])); assert purse.left() == 50, "earlier days do not count, and there is no total limit"
+helper = director.Sarvam(TMP, budget=1.0)
+with helper.pay("t", 0.9) as bill:
+    bill(0.4)
+try:
+    with helper.pay("t", 0.7):
+        raise AssertionError("one book went past its budget")
+except purse.Broke:
+    pass
+purse.LEDGER.write_text("[]"); purse.DAY, refused = 1.0, []
 
 
 def buy():

@@ -3,7 +3,8 @@
   uv run --env-file .env server.py      then open http://localhost:8130
 
 Without a key, or when the credits run low, recorded books still play. Only live talk and new books switch off.
-Settings: PORT, HOST, KITAAB_CAP (all credits), KITAAB_DAILY (credits a day), KITAAB_KEEP (credits new books may not touch).
+Settings: PORT, HOST, KITAAB_DAILY (credits a day), KITAAB_KEEP (how many of those new books must leave for live talk),
+KITAAB_BOOK (the most one new book may cost), KITAAB_CAP (credits in total, no limit unless you set one).
 """
 import json, os, re, secrets, shutil, threading, time
 from collections import defaultdict, deque
@@ -14,15 +15,16 @@ from urllib.parse import parse_qs, urlsplit
 import director, purse, talk, tongue
 
 HERE = Path(__file__).parent
+ROOT = HERE  # where books/ is
 MADE = HERE / "made"  # books people bring. Only someone who has the link can open one
-DAILY = float(os.environ.get("KITAAB_DAILY", 5.0))
-KEEP = float(os.environ.get("KITAAB_KEEP", 0.5))
-PER_SCENE = 3.3  # a new scene with voices, a little above what we expect
-MIN_WORDS, MAX_SCENES = 250, 3
-OPEN = re.compile(r"(index\.html|app\.(js|css)|library\.html|stage\.html|art-map\.html|library/[a-z]+\.js|books/shelf\.json|lang/[a-z]{2}\.json|books/[a-z0-9-]+/[a-z0-9_]+\.(json|js|mp3)|made/[A-Za-z0-9_-]{16}/(story(_[a-z]{2})?\.json|[a-z0-9_]+\.mp3))")
+KEEP = float(os.environ.get("KITAAB_KEEP", 5.0))
+BOOK = float(os.environ.get("KITAAB_BOOK", 8.0))
+PER_SCENE = 1.2  # a new lane, without voices. Those are made when somebody listens
+MIN_WORDS, MAX_WORDS, MAX_SCENES = 250, 16000, 4  # 30 full pages
+OPEN = re.compile(r"(index\.html|(app|pdf)\.js|app\.css|library\.html|stage\.html|art-map\.html|library/[a-z]+\.js|books/shelf\.json|lang/[a-z]{2}\.json|books/[a-z0-9-]+/[a-z0-9_]+\.(json|js|mp3)|made/[A-Za-z0-9_-]{16}/(story(_[a-z]{2})?\.json|[a-z0-9_]+\.mp3))")
 TYPES = {".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json; charset=utf-8", ".mp3": "audio/mpeg"}
 SOUNDS = {"audio/webm": "webm", "audio/mp4": "mp4", "audio/ogg": "ogg", "audio/wav": "wav"}
-STEPS = {"read": "किताब पढ़ी जा रही है", "verify": "हर बात का सबूत ढूँढा जा रहा है", "write": "गपशप लिखी जा रही है", "listen": "गपशप लिखी जा रही है", "stage": "तस्वीरें बन रही हैं", "translate": "दूसरी भाषा में लिखा जा रहा है", "voice": "आवाज़ें रिकॉर्ड हो रही हैं"}
+STEPS = {"producer": "गलियाँ बाँटी जा रही हैं", "witness": "गवाह बोली परख रहा है", "done": "गली तैयार", "left": "यह गली नहीं बनी", "read": "किताब पढ़ी जा रही है", "verify": "हर बात का सबूत ढूँढा जा रहा है", "write": "गपशप लिखी जा रही है", "listen": "झूठ और सच की आख़िरी जाँच", "stage": "तस्वीरें बन रही हैं", "translate": "दूसरी भाषा में लिखा जा रहा है"}
 
 
 class No(Exception):
@@ -34,9 +36,9 @@ class No(Exception):
 class Site:
     def __init__(self, ai=None, book_ai=None):
         key = bool(os.environ.get("SARVAM_API_KEY"))
-        self.ai = ai or (talk.Sarvam(daily=DAILY) if key else None)
-        self.book_ai = book_ai or (lambda folder: talk.Sarvam(folder, keep=KEEP, daily=None))
-        self.jobs, self.making, self.lock = {}, threading.Lock(), threading.Lock()
+        self.ai = ai or (talk.Sarvam() if key else None)
+        self.book_ai = book_ai or (lambda folder: talk.Sarvam(folder, keep=KEEP, budget=BOOK))
+        self.jobs, self.making, self.voicing, self.lock = {}, threading.Lock(), threading.Lock(), threading.Lock()
         self.seen = defaultdict(deque)
 
     def limit(self, who, what, most, secs):
@@ -53,17 +55,20 @@ class Site:
                     del self.seen[k]
 
     def status(self):
-        live = bool(self.ai) and purse.left() > 0.3 and purse.spent(time.strftime("%Y-%m-%d")) < DAILY - 0.3
-        return dict(live=live, books=min(MAX_SCENES, max(0, int((purse.left() - KEEP) / PER_SCENE))) if self.ai else 0, words=director.MAX_WORDS, least=MIN_WORDS)
+        live = bool(self.ai) and purse.left() > 0.3
+        return dict(live=live, books=int(min(MAX_SCENES, max(0, (purse.left() - KEEP) // PER_SCENE))) if self.ai else 0, words=MAX_WORDS, least=MIN_WORDS)
 
-    def story(self, name, lang="hi"):
+    def find(self, name, lang="hi"):
         if not re.fullmatch(r"books/[a-z0-9-]+|made/[A-Za-z0-9_-]{16}", str(name)):
             raise No(404, "यह किताब नहीं मिली।")
-        folder = HERE / name if name.startswith("books/") else MADE / name[5:]
+        folder = ROOT / name if name.startswith("books/") else MADE / name[5:]
         path = next((p for p in (folder / f"story_{lang}.json", folder / "story.json") if p.exists()), None)
         if not path:
             raise No(404, "यह किताब नहीं मिली।")
-        return json.loads(path.read_text())
+        return path
+
+    def story(self, name, lang="hi"):
+        return json.loads(self.find(name, lang).read_text())
 
     def scene(self, d):
         scenes, i = self.story(d.get("book"), tongue.known(d.get("lang")))["scenes"], d.get("scene")
@@ -85,6 +90,20 @@ class Site:
         self.live(); self.limit(who, "talk", 30, 3600)
         return talk.reply(self.ai, scene, said, told, text, tongue.known(d.get("lang")))
 
+    def voices(self, d, who):
+        """The next few lines get their voices, once and for everybody, when the first listener reaches them. Nobody listens: nothing is paid."""
+        path, i, start = self.find(d.get("book"), tongue.known(d.get("lang"))), d.get("scene"), d.get("from")
+        self.scene(d)
+        if type(start) is not int or start < 0:
+            raise No(400, "बात समझ नहीं आई।")
+        with self.voicing:
+            book = json.loads(path.read_text()); s = book["scenes"][i]; lang = tongue.known(book.get("lang"))
+            if jobs := talk.few(s, i, start, lang):
+                self.live(); self.limit(who, "voices", 80, 3600)
+                talk.record(self.ai, book, path.parent, lang=lang, jobs=jobs)
+                new = path.with_suffix(".new"); new.write_text(json.dumps(book, ensure_ascii=False, indent=1)); new.replace(path)
+        return dict(lines={n: l.get("clip") for n, l in enumerate(s["lines"])}, invite=(s.get("invite") or {}).get("clip"))
+
     def practice(self, d, who):
         scene, text = self.scene(d), " ".join(str(d.get("text", "")).split())[:900]
         if not scene.get("practice") or not text:
@@ -100,13 +119,14 @@ class Site:
         return dict(text=self.ai.hear(sound, kind, lang)[:900])
 
     def make(self, d, who):
-        title, text, kind, scenes = " ".join(str(d.get("title", "")).split())[:80], str(d.get("text", "")).strip(), d.get("kind"), d.get("scenes")
+        title, text, kind = " ".join(str(d.get("title", "")).split())[:80], str(d.get("text", "")).strip(), d.get("kind")
         count = len(text.split())
-        if not title or kind not in ("story", "skill") or type(scenes) is not int or not 1 <= scenes <= MAX_SCENES or d.get("allowed") is not True:
+        if not title or kind not in ("story", "skill") or d.get("allowed") is not True:
             raise No(400, "किताब का नाम, हिस्सा और इजाज़त, तीनों चाहिए।")
-        if not MIN_WORDS <= count <= director.MAX_WORDS * scenes:
-            raise No(400, f"इसमें {count} शब्द हैं। {MIN_WORDS} से {director.MAX_WORDS * scenes} शब्द चाहिए।")
-        if self.status()["books"] < scenes:
+        if not MIN_WORDS <= count <= MAX_WORDS:
+            raise No(400, f"इसमें {count} शब्द हैं। {MIN_WORDS} से {MAX_WORDS} शब्द चाहिए।")
+        scenes = self.status()["books"]  # the producer may use fewer
+        if not scenes:
             raise No(503, "अभी नई किताब के लिए credits कम हैं।")
         if not self.making.acquire(blocking=False):
             raise No(429, "एक किताब अभी बन रही है। थोड़ी देर में आना।")
@@ -115,7 +135,7 @@ class Site:
         except No:
             self.making.release(); raise
         name = secrets.token_urlsafe(12)
-        job = self.jobs[name] = dict(state="making", step=STEPS["read"], scene=1, scenes=scenes)
+        job = self.jobs[name] = dict(state="making", step=STEPS["producer"], lanes=[], book="", why="")
         threading.Thread(target=self.work, args=(name, job, title, text, kind, scenes, tongue.known(d.get("lang"))), daemon=True).start()
         return dict(id=name)
 
@@ -123,18 +143,16 @@ class Site:
         folder = MADE / name
         try:
             folder.mkdir(parents=True)
-            ai, reads = self.book_ai(folder / "replies"), [0]
+            ai, now = self.book_ai(folder / "replies"), {}
 
-            def watched(step, *a):
-                reads[0] += step == "read" and "पिछले जवाब में यह गलती थी" not in a[1]
-                job.update(step=STEPS[step], scene=max(1, reads[0]))
-                return ai(step, *a)
-            book = talk.ready(director.direct(watched, text, title, kind, scenes))
+            def tell(i, step, plan):
+                now[i] = STEPS[step]
+                job.update(step=STEPS[step], lanes=[dict(pages=[l["run"][0][0], l["run"][-1][0]], tellers=l["tellers"], step=now.get(n, "")) for n, l in enumerate(plan)])
+            book = talk.ready(director.direct(ai, text, title, kind, scenes, auto=True, lang=lang, tell=tell))
             if lang != "hi":  # the Hindi one stays too, with captions only, for a friend who opens the link in another language
                 (folder / "story.json").write_text(json.dumps(book, ensure_ascii=False))
-                book = tongue.translate(watched, book, lang)
-            job.update(step=STEPS["voice"], voices="0")
-            talk.record(ai, book, folder, lambda done, total: job.update(voices=f"{done}/{total}"), lang)
+                job.update(step=STEPS["translate"])
+                book = tongue.translate(ai, book, lang)
             (folder / ("story.json" if lang == "hi" else f"story_{lang}.json")).write_text(json.dumps(book, ensure_ascii=False))
             shutil.rmtree(folder / "replies", ignore_errors=True)
             job.update(state="ready", book=f"made/{name}")
@@ -172,7 +190,7 @@ def handler(site):
             if m := re.fullmatch(r"api/jobs/([A-Za-z0-9_-]{16})", path):
                 job = site.jobs.get(m[1])
                 return self.send(200 if job else 404, job or dict(why="यह किताब नहीं मिली।"))
-            file = (MADE / path[5:] if path.startswith("made/") else HERE / path) if OPEN.fullmatch(path) else None
+            file = (MADE / path[5:] if path.startswith("made/") else ROOT / path if path.startswith("books/") else HERE / path) if OPEN.fullmatch(path) else None
             if not file or not file.is_file():
                 return self.send(404, dict(why="यहाँ कुछ नहीं है।"))
             self.send(200, file.read_bytes(), file.suffix, "max-age=3600" if file.suffix == ".mp3" else "no-cache")
@@ -181,7 +199,7 @@ def handler(site):
         def do_POST(self):
             try:
                 path, size = urlsplit(self.path).path, int(self.headers.get("Content-Length") or 0)
-                if size > 400_000:
+                if size > (900_000 if path == "/api/books" else 400_000):
                     for _ in range(min(size, 4_000_000) // 65536 + 1):  # take it in first, or the browser never sees the answer
                         if not self.rfile.read(min(65536, size)):
                             break
@@ -193,7 +211,7 @@ def handler(site):
                     raise No(403, "यह माँग किसी और जगह से आई है।")
                 if path == "/api/hear":
                     return self.send(200, site.hear(body, self.headers.get("Content-Type", ""), self.who(), tongue.known(parse_qs(urlsplit(self.path).query).get("lang", ["hi"])[0])))
-                job = {"/api/reply": site.reply, "/api/practice": site.practice, "/api/books": site.make}.get(path)
+                job = {"/api/reply": site.reply, "/api/practice": site.practice, "/api/voices": site.voices, "/api/books": site.make}.get(path)
                 if not job:
                     raise No(404, "यहाँ कुछ नहीं है।")
                 try:
@@ -223,5 +241,5 @@ def serve(site, port, host="127.0.0.1"):
 if __name__ == "__main__":
     port, site = int(os.environ.get("PORT", 8130)), Site()
     s = site.status()
-    print(f"Kitaab Society: http://localhost:{port}   live talk {'on' if s['live'] else 'off'}, new books {'on' if s['books'] else 'off'}, {purse.spent():.2f} of {purse.CAP:g} credits used", flush=True)
+    print(f"Kitaab Society: http://localhost:{port}   live talk {'on' if s['live'] else 'off'}, new books {'on' if s['books'] else 'off'}, {purse.spent(purse.today()):.2f} credits used today, at most {purse.DAY:g} a day", flush=True)
     serve(site, port, os.environ.get("HOST", "127.0.0.1")).serve_forever()

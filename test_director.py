@@ -33,14 +33,18 @@ STAGE = dict(shots=[
     truths=[dict(id=3, place="yard", people=[p("helper", "argue"), p("halwai", "argue")], things=["pot"], mood="fight"), dict(id=7, place="room", people=[p("uday", "argue"), p("kalyani", "cry")], things=[], mood="sad")])
 
 
+WITNESS = dict(people=[dict(who=k, ok=True, why="") for k in ("woman", "old_woman")], fixes=[])
+PLAN = dict(mohallas=[dict(name="शादी वाला मोहल्ला", name_en="The wedding quarter", style="gond", lanes=[{"from": 10, "to": 15, "tellers": ["woman", "old_woman"], "know": dict(woman="छत से सब दिखता है", bunty="x")}])])
+
+
 def fake(**changed):
     """Stands in for the AI. A list gives a different answer on each try."""
-    answers = dict(read=READ, verify=VERIFY, write=WRITE, listen=LISTEN, stage=STAGE) | changed
+    answers = dict(producer=PLAN, read=READ, verify=VERIFY, write=WRITE, witness=WITNESS, listen=LISTEN, stage=STAGE) | changed
     calls = []
 
     def ai(step, system, user, max_tokens, temperature):
         calls.append((step, user))
-        a = answers[step]
+        a = answers[step](user) if callable(answers[step]) else answers[step]
         a = a.pop(0) if isinstance(a, list) else a
         return a if isinstance(a, str) else json.dumps(a, ensure_ascii=False)
     ai.calls = calls
@@ -114,5 +118,69 @@ C = d.CATALOG; count = {k: len([w for w in C[k] if w != "none"]) for k in C if k
 assert count == dict(styles=5, people=34, actions=20, holds=30, places=30, things=60, moods=20), count
 assert len({v["voice"]["speaker"] for v in C["people"].values()}) == 34 and all(0.5 <= v["voice"]["pace"] <= 2 and -0.5 <= v["voice"]["pitch"] <= 0.5 for v in C["people"].values())
 assert set(sum(d.TELLERS, ())) <= set(C["people"])
+
+# 10. The producer plans the lanes. Whatever it answers, the plan can be made: real pages, not too long, nobody twice, no shared voice, someone with slang.
+import tongue
+long = [(n, "शब्द " * 170) for n in range(3, 33)]  # 30 pages, 5,100 words
+ask = lambda a, b, *who, **k: {"from": a, "to": b, "tellers": list(who), "know": {who[0]: "मज़ेदार कारण"}} | k
+
+
+def plan(answer, pages=long, most=3, lang="hi"):
+    with contextlib.redirect_stdout(io.StringIO()):
+        return d.produce(fake(producer=answer), pages, "story", most, lang)
+
+
+def sound(p, lang="hi"):
+    who = [k for l in p for k in l["tellers"]]; last = 0
+    assert len(set(who)) == len(who) and all(d.CATALOG["people"][k]["age"] >= 18 for k in who), who
+    assert len(p) == 1 or any(d.CATALOG["people"][k].get("slang") for k in who), who
+    for l in p:
+        assert tongue.voice(l["tellers"][0], lang)["speaker"] != tongue.voice(l["tellers"][1], lang)["speaker"], (lang, l["tellers"])
+        assert l["run"][0][0] > last and sum(len(t.split()) for _, t in l["run"]) <= d.MAX_WORDS; last = l["run"][-1][0]
+    return p
+
+
+two = dict(mohallas=[dict(name="एक", style="gond", lanes=[ask(3, 9, "woman", "old_woman"), ask(10, 32, "woman", "cook")]), dict(name="दो", style="gond", lanes=[ask(30, 32, "barber", "queen")])])
+p2 = sound(plan(two)); assert [l["mohalla"] for l in p2] == ["एक", "एक", "दो"] and p2[0]["style"] == p2[1]["style"] != p2[2]["style"] and p2[0]["know"] and p2[1]["run"][-1][0] < 32
+for lang in tongue.LANGS:
+    sound(plan(two, lang=lang), lang)
+    for a in d.CATALOG["people"]:
+        if d.CATALOG["people"][a]["age"] >= 18:
+            sound(d.seat([d.lane(long[:3], (a, a), "gond"), d.lane(long[3:6], (a, "woman"), "gond"), d.lane(long[6:9], ("woman", a), "gond")], lang), lang)
+for junk in ("not json", dict(mohallas=[]), dict(mohallas=[dict(name="x", style="x", lanes=[ask(90, 99, "woman", "cook")])]), dict(mohallas=[dict(name="x", lanes=[ask(3, 9, "girl", "boy")])]), dict(mohallas="x")):
+    assert len(sound(plan(junk))) == 3, junk
+assert len(plan(two, pages=long[:3])) == 1 and len(sound(plan(two, most=1))) == 1
+assert plan(two | dict(people=[dict(name="रवि", kaun="दूल्हे के पिता"), "x"]))[0]["log"] == "रवि (दूल्हे के पिता)"
+# 11. The finished book keeps its mohalla. A lane that fails is left out; if all fail, the run stops.
+steps = []; ai = fake()
+with contextlib.redirect_stdout(io.StringIO()):
+    b = d.direct(ai, TEXT, "Nirmala", scenes=3, auto=True, tell=lambda i, step, plan: steps.append((i, step)))
+s = b["scenes"][0]; assert s["mohalla"] == "शादी वाला मोहल्ला" and s["style"] == "gond" and s["know"] == dict(woman="छत से सब दिखता है") and steps[0] == (None, "producer") and steps[-1] == (0, "done")
+assert "छत से सब दिखता है" in next(u for step, u in ai.calls if step == "write")
+try:
+    run(fake(read="no"), auto=True); raise AssertionError("a book without lanes was accepted")
+except d.Problem:
+    pass
+# 12. The witness mends weak lines but never the news. The fact checker takes out events nobody planted.
+WL = OLD["lines"]; free, news = [i for i, l in enumerate(WL) if not l["baat_id"]], [i for i, l in enumerate(WL) if l["baat_id"]]
+fix = lambda i, t="अरे वाह, full scene है!": dict(line=i, text=t, en="Wow")
+s = run(fake(witness=WITNESS | dict(fixes=[fix(free[0]), fix(news[0]), fix(99), fix("x")])))["scenes"][0]
+assert s["lines"][free[0]]["text"].startswith("अरे वाह") and s["lines"][news[0]]["text"] == WL[news[0]]["text"]
+assert len(run(fake(witness="no")) ["scenes"][0]["lines"]) == 14, "no witness, same gossip"
+s = run(fake(listen=LISTEN | dict(invented=[free[1], news[0], 77])))["scenes"][0]; assert len(s["lines"]) == 13 and WL[free[1]]["text"] not in [l["text"] for l in s["lines"]] and all(p < 12 for p in s["pauses"])
+assert len(run(fake(listen=LISTEN | dict(insults=[free[1]])))["scenes"][0]["lines"]) == 13 and "insults" in refused(fake(listen=LISTEN | dict(insults=[news[0]])))
+assert plan(dict(mohallas=[dict(name="x", style="gond", lanes=[ask(3, 9, "रिया", "मिश्रा दादा")])]), most=1)[0]["tellers"] == ["teen_girl", "old_man"]
+slip = lambda *n: edit(LISTEN, lambda x: x["results"][2].update(given_away=True, where=list(n)))
+ai = fake(listen=slip(free[1])); s = run(ai)["scenes"][0]; assert len(s["lines"]) == 13 and [step for step, _ in ai.calls].count("write") == 1, "one doubting remark goes, no new gossip is paid for"
+assert "must be told" in refused(fake(listen=slip(news[0]))) and "must be told" in refused(fake(listen=slip(free[0], news[0])))
+all_false = dict(results=[dict(id=i, fact_ok=True, rumour_false=True, leaked=i not in (3, 7)) for i in range(1, 8)]); assert run(fake(verify=all_false))["scenes"][0]["lies"] == [3, 7], "a lie the summary corrects is not used"
+assert d.worn([dict(who="old_man", text=x) for x in ("हमारे ज़माने में मिठाई", "अरे, हमारे ज़माने में शादी", "कुछ और बात")]) == {"हमारे जमाने में": [0, 1]}
+assert len(run(fake(witness=WITNESS | dict(fixes=[fix(free[0], "बहुत " * 24)])))["scenes"][0]["lines"][free[0]]["text"].split()) < 24, "a mended line may not grow long"
+assert all(d.RUDE.search(x) for x in ("काले रंग का", "रंग बहुत काला है", "वे काफी मोटे हैं", "अफ्रीका के हबशी", "नीची जात"))
+assert not [x for x in ("पंडित मोटेराम के साथ मिठाई खाई", "रँगीलीबाई के घर", "दाल में कुछ काला है", "घर से निकाली गई", "मोटा दहेज चाहिए", "मोटे तौर पर", "बदलते रंगों से", "काला धन") if d.RUDE.search(x)]
+nasty = edit(READ, lambda r: r["facts"][0].update(fact="उनका रंग बहुत काला है")); assert len(run(fake(read=nasty, verify=v6, stage=every, write=edit(WRITE, lambda w: [l.update(baat_id=i % 7) for i, l in enumerate(w["lines"])])))["scenes"][0]["facts"]) == 6
+assert "insults" in refused(fake(write=edit(WRITE, lambda w: w["lines"][1].update(text="वह तो काले आदमी हैं"))))
+# 13. Slang belongs to some people only, and their neighbour is the one who gets it wrong.
+assert "rizz" in d.voice(["teen_boy", "old_woman"]) and "उलटा समझे" in d.voice(["teen_boy", "old_woman"]) and "slang" not in d.voice(["woman", "old_woman"]) and "Tamil" in d.voice(["teen_girl", "maid"], "ta")
 
 print("All director checks passed, no credits used.\nSaved", d.save(book, "nirmala-director").relative_to(d.HERE), "to watch in stage.html")

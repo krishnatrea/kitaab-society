@@ -26,7 +26,7 @@ function languages() {
   for (const [k, l] of Object.entries(LANGS).sort(([a], [b]) => (b === mem.lang) - (a === mem.lang))) { const b = button(l.name, async () => { await speakIn(k); route(); }, k === mem.lang ? '' : 'soft'); b.lang = l.code; b.title = l.english; if (k === mem.lang) b.setAttribute('aria-current', 'true'); s.append(b); }
   return s;
 }
-let live = false, server = {live: false, books: 0, words: 2500, least: 250};
+let live = false, server = {live: false, books: 0, words: 16000, least: 250};
 async function checkServer() { try { const r = await fetch('api/status'); if (r.ok) server = await r.json(); } catch {} live = server.live; }
 async function post(url, body, type = 'application/json') {
   let r; try { r = await fetch(url, {method: 'POST', headers: {'Content-Type': type}, body: type === 'application/json' ? JSON.stringify(body) : body, signal: AbortSignal.timeout(60000)}); } catch { throw Error(t('मोहल्ले से संपर्क टूट गया। फिर से कोशिश करो।')); }
@@ -75,6 +75,7 @@ async function home(path) {
     if (path.startsWith('made/')) { const r = el('div', 'row'); r.append(button(t('Link bhejo'), async x => { const d = {title: b.title, url: location.href}; try { if (navigator.share) await navigator.share(d); else { await navigator.clipboard.writeText(d.url); x.textContent = t('Link copy ho gaya'); } } catch {} }, 'soft'), button(t('Shelf se hatao'), () => { mem.made = mem.made.filter(m => m.book !== path); keep(); location.hash = '#/'; }, 'soft')); c.append(r); }
     parts.push(c);
     b.scenes.forEach((s, i) => {
+      if (s.mohalla && s.mohalla !== b.scenes[i - 1]?.mohalla) { const m = el('div', 'mohalla'); m.append(el('h3', '', s.mohalla)); if (s.mohalla_en && mem.lang !== 'en') m.append(el('p', 't', s.mohalla_en)); parts.push(m); }
       const n = note(path, i), d = el('button', 'tier' + (n?.done ? ' open' : '')); d.type = 'button';
       d.innerHTML = ART.scene(s.style, s.cast, s.shots[0]) + ['l', 'r'].map(x => `<span class="leaf ${x}">${leaf(x, i % 4)}</span>`).join('');
       d.setAttribute('aria-label', `${s.title}, ${t('Darwaza kholo')}`);
@@ -93,38 +94,72 @@ async function newBook() {
   const box = el('div'); $('home').replaceChildren(top, sh, box); $('home').hidden = false; $('lane').hidden = true; document.title = `${t('Apni kitaab laao')} · Kitaab Society`; scrollTo(0, 0);
   if (mem.job) return watch(box, me);
   const f = el('form', 'card');
-  f.innerHTML = `<div><h2>${t('Apni kitaab laao')}</h2><p class="sub">${t('Chhoti kitaab ya ek hissa do. Mohalla use padhega aur gapshap shuru kar dega.')}</p></div>
+  f.innerHTML = `<div><h2>${t('Apni kitaab laao')}</h2><p class="sub">${t('PDF do aur 20 se 30 panne chuno. Mohalle, galiyan aur padosi khud ban jayenge.')}</p>
+<label class="btn green">${t('PDF ya .txt file chuno')}<input type="file" accept=".pdf,application/pdf,.txt,text/plain" class="file"></label></div>
+<div id="pdf" hidden><h3>${t('Kaunse panne?')}</h3><div class="row"><label>${t('Is panne se')}<input name="from" type="number" inputmode="numeric" min="1"></label><label>${t('Is panne tak')}<input name="to" type="number" inputmode="numeric" min="1"></label></div><p class="sub" id="picked"></p><div class="peek"><div></div><div></div></div><p class="sub" id="photo" hidden></p></div>
+<label id="paste">${t('Kitaab ka hissa')}<textarea name="text" placeholder="${t('Yahan paste karo')}"></textarea></label>
 <label>${t('Kitaab ka naam')}<input name="title" maxlength="80" required autocomplete="off"></label>
 <fieldset><legend>${t('Yeh kya hai?')}</legend><label><input type="radio" name="kind" value="story" checked>${t('Kahani')}</label><label><input type="radio" name="kind" value="skill">${t('Hunar, kuch seekhna hai')}</label></fieldset>
-<label>${t('Kitaab ka hissa')}<textarea name="text" required placeholder="${t('Yahan paste karo')}"></textarea></label>
-<div class="row"><label class="btn soft">${t('Ya .txt file chuno')}<input type="file" accept=".txt,text/plain" hidden></label><span id="count" class="sub" style="margin:0;align-self:center"></span></div>
-<fieldset id="lanes"><legend>${t('Kitni galiyan?')}</legend></fieldset>
 <label><input type="checkbox" name="allowed" required>${t('Yeh likhai meri hai, ya mujhe ise yahan daalne ki ijaazat hai')}</label>
 <p class="sub" style="margin:0">${t('Yeh hissa Sarvam AI ko bheja jaata hai aur is website par rakha jaata hai. Jiske paas link hoga, wahi khol payega.')}</p>
-<div class="err" role="alert" hidden></div><div><button class="green">${t('Mohalla basao')}</button></div>`;
-  const err = f.querySelector('.err'), say = x => { err.textContent = t(x); err.hidden = !x; };
-  f.querySelector('#lanes').append(...[1, 2, 3].map(n => { const l = el('label'); l.innerHTML = `<input type="radio" name="scenes" value="${n}" ${n === 1 ? 'checked' : ''} ${n > server.books && n > 1 ? 'disabled' : ''}>${n}`; return l; }));
-  const count = () => { const n = f.text.value.trim().split(/\s+/).filter(Boolean).length, most = server.words * +f.scenes.value; $('count').textContent = t('{n} shabd ({a} se {b} chahiye)', {n, a: server.least, b: most}); return n >= server.least && n <= most; };
-  f.oninput = () => { if (server.books) say(""); count(); }; box.append(f); count();
-  f.querySelector('[type=file]').onchange = async e => { const x = e.target.files[0]; if (!x) return; if (x.size > 350000) return say('यह file बहुत बड़ी है। एक या दो अध्याय दो।'); f.text.value = await x.text(); if (!f.title.value) f.title.value = x.name.replace(/\.txt$/i, ''); count(); };
-  if (!server.books) { f.querySelector('.green').disabled = true; say('अभी नई किताब नहीं बन सकती: credits कम हैं या server बंद है। शेल्फ़ वाली किताबें सुन सकते हो।'); }
+<p id="count" class="sub" style="margin:0" role="status"></p><div class="err" role="alert" hidden></div><div><button class="green">${t('Mohalla basao')}</button></div>`;
+  const q = s => f.querySelector(s), err = q('.err'), go = q('button.green'), say = x => { err.textContent = t(x); err.hidden = !x; }, tell = x => q('#count').textContent = x;
+  const WHY = {locked: 'इस PDF पर password है।', broken: 'यह PDF नहीं खुली। दूसरी file आज़माओ।', net: 'पन्ने पढ़ने का औज़ार नहीं आया। internet देखकर फिर से कोशिश करो।'}, oops = x => x instanceof PDF.Bad ? WHY[x.message] : /import|fetch|load/i.test(x?.message) ? WHY.net : WHY.broken;
+  let pdf = null, looks = 0;
+  const range = () => { const a = +f.from.value, b = +f.to.value; return a >= 1 && b >= a && b <= pdf.last && b - a < PDF.MOST ? [a, b] : null; };
+  const text = () => !pdf ? f.text.value.trim() : range() && pdf.pages ? PDF.pick(pdf.pages, ...range()) : '';
+  const enough = () => { const n = PDF.words(text().replace(/\[page \d+\]/g, '')).length; tell(pdf && !pdf.pages ? '' : t('{n} shabd ({a} se {b} chahiye)', {n, a: server.least, b: server.words})); return n >= server.least && n <= server.words; };
+  async function peek() {  // small pictures of the first and last page you picked, so you know it is the right part
+    const now = ++looks, r = range(); q('#picked').textContent = t('{n} panne chune. 20 se 30 sabse achhe, 30 se zyada nahi.', {n: r ? r[1] - r[0] + 1 : 0});
+    q('#photo').hidden = !!pdf.pages; q('#photo').textContent = t('Is PDF ke panne photo jaise hain. Phone inhe khud padhega, lagbhag {m} minute. Page khula rakhna.', {m: r ? Math.max(1, Math.ceil((r[1] - r[0] + 1) / 10)) : 0});
+    enough(); await sleep(250); if (now !== looks || !r) return;
+    for (const k of [0, 1]) { const c = await PDF.draw(r[k], 320).catch(() => null); if (now !== looks) return; q('.peek').children[k].replaceChildren(...(c ? [c, el('small', '', t('Page {n}', {n: r[k]}))] : [])); }
+  }
+  f.oninput = e => { if (server.books) say(''); if (pdf && /from|to/.test(e.target.name)) peek(); else if (e.target !== q('.file')) enough(); };
+  box.append(f); enough();
+  q('.file').onchange = async e => {
+    const x = e.target.files[0]; if (!x) return; e.target.value = ''; say(''); go.disabled = true; pdf = null; looks++;
+    try {
+      if (/\.pdf$/i.test(x.name) || x.type === 'application/pdf') {
+        tell(t('PDF khul rahi hai...')); const r = await PDF.read(x, (a, b) => tell(`${t('PDF khul rahi hai...')} ${a} / ${b}`)); if (me !== view) return;
+        pdf = {...r, last: r.pages ? r.pages.length : r.count}; const a = r.pages ? PDF.begin(r.pages) + 1 : 1; f.from.value = a; f.to.value = Math.min(pdf.last, a + (r.pages ? 24 : 19)); f.from.max = f.to.max = pdf.last;
+        if (r.title || !f.title.value) f.title.value = r.title || x.name.replace(/\.pdf$/i, '').replace(/[_-]+/g, ' ').slice(0, 80); peek();
+      } else if (x.size > 800000) say('यह file बहुत बड़ी है। एक या दो अध्याय दो।');
+      else { f.text.value = await x.text(); if (!f.title.value) f.title.value = x.name.replace(/\.txt$/i, ''); enough(); }
+    } catch (bad) { pdf = null; tell(''); say(oops(bad)); }
+    q('#pdf').hidden = !pdf; q('#paste').hidden = !!pdf; go.disabled = !server.books;
+  };
+  if (!server.books) { go.disabled = true; say('अभी नई किताब नहीं बन सकती: credits कम हैं या server बंद है। शेल्फ़ वाली किताबें सुन सकते हो।'); }
   f.onsubmit = async e => {
-    e.preventDefault(); if (!count()) return say('शब्द कम या ज़्यादा हैं।');
-    const b = f.querySelector('.green'); b.disabled = true; say('');
-    try { const d = {title: f.title.value, kind: f.kind.value, text: f.text.value, scenes: +f.scenes.value, allowed: f.allowed.checked, lang: mem.lang}; mem.job = {...await post('api/books', d), title: d.title, kind: d.kind}; keep(); box.replaceChildren(); watch(box, me); }
-    catch (x) { say(x.message); b.disabled = false; }
+    e.preventDefault(); if (pdf && !range() || (!pdf || pdf.pages) && !enough()) return say('शब्द कम या ज़्यादा हैं।');
+    const all = [...f.elements], hold = x => all.forEach(y => y.disabled = x); let lock; const d = {title: f.title.value, kind: f.kind.value, allowed: f.allowed.checked, lang: mem.lang}; hold(true); say('');
+    try {
+      if (pdf && !pdf.pages) {
+        const [a, b] = range(); lock = await navigator.wakeLock?.request('screen').catch(() => null); let seen;
+        try { seen = await PDF.look(a, b, mem.lang, (n, m) => tell(t('Panne padhe ja rahe hain... {n} / {m}', {n: n + 1, m})), () => me === view); } catch (bad) { tell(''); throw Error(t(oops(bad))); }
+        if (me !== view) return; d.text = PDF.pick(seen, a, b); const n = PDF.words(d.text).length; tell(t('{n} shabd ({a} se {b} chahiye)', {n, a: server.least, b: server.words})); if (n < server.least || n > server.words) throw Error(t('शब्द कम या ज़्यादा हैं।'));
+      } else d.text = text();
+      mem.job = {...await post('api/books', d), title: d.title, kind: d.kind}; keep(); box.replaceChildren(); watch(box, me);
+    } catch (x) { say(x.message); hold(false); } finally { lock?.release(); }
   };
 }
+// Who is at work on a step, and how far a lane is by then.
+const CREW = {'गलियाँ बाँटी जा रही हैं': ['Producer', 0], 'किताब पढ़ी जा रही है': ['Director', .1], 'हर बात का सबूत ढूँढा जा रहा है': ['Fact checker', .35], 'गपशप लिखी जा रही है': ['Director', .45], 'गवाह बोली परख रहा है': ['Gawah', .65], 'झूठ और सच की आख़िरी जाँच': ['Fact checker', .75], 'तस्वीरें बन रही हैं': ['Director', .85], 'गली तैयार': ['', 1], 'यह गली नहीं बनी': ['', 1]};
 async function watch(box, me) {
-  const c = el('div', 'card about'), bar = el('div', 'bar'), fill = el('i'), step = el('p'), duo = el('div'); step.setAttribute('aria-live', 'polite'); bar.append(fill);
+  const c = el('div', 'card about'), bar = el('div', 'bar'), fill = el('i'), step = el('p'), duo = el('div'), list = el('ul', 'crew'); step.setAttribute('aria-live', 'polite'); bar.append(fill);
   duo.innerHTML = ART.scene('darbari', {a: {look: 'librarian', colour: 0}, b: {look: 'teacher', colour: 2}}, {place: 'library', people: [{who: 'a', does: 'read'}, {who: 'b', does: 'think'}], things: [], mood: 'idea'});
-  c.append(el('h2', '', mem.job.title), step, bar, el('p', 't', t('This takes a few minutes. You can close the page and come back.'))); box.append(duo, c);
+  c.append(el('h2', '', mem.job.title), step, list, bar, el('p', 't', t('This takes a few minutes. You can close the page and come back.'))); box.append(duo, c);
   for (let miss = 0; me === view;) {
     let j; try { const r = await fetch('api/jobs/' + mem.job.id); j = r.status === 404 ? {state: 'failed', why: 'server बंद हो गया था, किताब पूरी नहीं हुई।'} : await r.json(); miss = 0; } catch { if (++miss > 20) j = {state: 'failed', why: 'server से संपर्क नहीं हो पा रहा।'}; }
     if (me !== view) return;
     if (j?.state === 'ready') { mem.made.push({book: j.book, title: mem.job.title, kind: mem.job.kind}); mem.job = null; keep(); location.hash = '#/' + j.book; return; }
     if (j?.state === 'failed') { mem.job = null; keep(); step.textContent = t(j.why); bar.hidden = true; c.append(button(t('Phir se koshish karo'), newBook)); return; }
-    if (j) { const [d, all] = (j.voices || '0/1').split('/'), part = {'किताब पढ़ी जा रही है': .05, 'हर बात का सबूत ढूँढा जा रहा है': .3, 'गपशप लिखी जा रही है': .45, 'तस्वीरें बन रही हैं': .75, 'दूसरी भाषा में लिखा जा रहा है': .95}[j.step]; step.textContent = `${t(j.step)}...` + (j.scenes > 1 && part ? ` (${j.scene} / ${j.scenes})` : ''); fill.style.width = 100 * (part ? .75 * (j.scene - 1 + part) / j.scenes : .75 + .25 * d / (all || 1)) + '%'; }
+    if (j) {
+      const lanes = j.lanes || [], sum = lanes.reduce((n, l) => n + (CREW[l.step]?.[1] || 0), 0);
+      step.textContent = t(j.step === 'गली तैयार' ? 'गपशप लिखी जा रही है' : j.step) + '...'; step.hidden = lanes.length && !!CREW[j.step];
+      list.replaceChildren(...lanes.map(l => { const r = el('li'), w = CREW[l.step]?.[0]; r.append(el('b', '', l.tellers.map(name).join(' + ')), el('span', l.step === 'गली तैयार' ? 'yes' : '', l.step ? (w ? t(w) + ': ' : '') + t(l.step) : '...')); return r; }));
+      fill.style.width = 100 * (lanes.length ? .08 + .87 * sum / lanes.length : .03) + '%';
+    }
     await sleep(1500);
   }
 }
@@ -174,7 +209,7 @@ const add = (k, v) => { if (v != null && !st[k].includes(v)) st[k].push(v); save
 
 async function lane(p, i) {
   const me = ++view; run++; let b; try { b = await load(p); } catch {} if (me !== view) return; if (!b?.scenes[i]) return void (location.hash = '#/');
-  path = p; story = b; idx = i; scene = b.scenes[i]; shown = null; st = {marks: [], caught: [], fell: [], pages: [], ...note(p, i)}; checkServer();
+  path = p; story = b; idx = i; scene = b.scenes[i]; shown = null; st = {marks: [], caught: [], fell: [], pages: [], ...note(p, i)}; checkServer().then(() => { if (me === view) voices(0); });
   $('laneT').textContent = scene.title; $('laneS').textContent = `${b.title}, ${unit(b, ...scene.pages)}`; document.title = `${scene.title} · Kitaab Society`;
   ['a', 'b'].forEach((s, n) => { const k = scene.tellers[n]; $(s).className = 'sit'; $(s).innerHTML = ART.teller(scene.style, k, n * 2); $(s).append(el('span', '', name(k))); });
   $('pic').className = ''; $('pic').innerHTML = `<div class="leaf l">${leaf('l', i % 4)}</div><div class="leaf r">${leaf('r', i % 4)}</div>`; picture(scene.shots[0]);
@@ -189,6 +224,11 @@ function lineButtons(l) {
   if (f) { const on = () => st.marks.includes(f.id), label = () => t(on() ? 'Shaq likh liya' : 'Mujhe shaq hai'); list.push([label(), b => { st.marks = on() ? st.marks.filter(x => x !== f.id) : [...st.marks, f.id]; save(); b.setAttribute('aria-pressed', on()); b.textContent = label(); }], [t('Kitaab mein dekho'), () => openFact(f), 'soft']); }
   buttons(list); if (f && st.marks.includes(f.id)) $('act').children[live ? 1 : 0].setAttribute('aria-pressed', true);
 }
+// A line without a voice gets one when you reach it, four lines at a time, and keeps it for the next listener.
+function voices(i) {
+  const s = scene, l = s.lines[i], from = i - i % 4; if (!live || !l || l.clip) return null;
+  return (s.asked ??= {})[from] ??= post('api/voices', {book: path, lang: mem.lang, scene: idx, from}).then(r => { for (const [n, c] of Object.entries(r.lines)) if (c) s.lines[n].clip = c; if (r.invite && s.invite) s.invite.clip = r.invite; }).catch(() => {});
+}
 async function play() {
   const me = ++run; paused = false; cut = null; talk = []; told = new Set(); hands = false; st = {marks: [], caught: [], fell: [], pages: st.pages, done: st.done, found: 0};
   $('start')?.remove(); $('pause').hidden = false; $('pause').textContent = t('Ruko'); $('pic').classList.add('open'); shown = null; picture(scene.shots[scene.lines[0].shot]);
@@ -197,6 +237,7 @@ async function play() {
   for (let i = 0; i < L.length; i++) {
     if (me !== run) return; const l = L[i], next = L[i + 1];
     if (l.fact) stray = gone.has(l.fact); if (stray && i < end) continue; stray = false;
+    voices(i + 2); const wait = voices(i); if (wait) await Promise.race([wait, sleep(6000)]); if (me !== run) return;
     if (ctx && next?.clip) clip(`${path}/${next.clip}`);
     if (await line(l, me) === false) return;
     const wants = cut, stop = i === scene.pauses[0]; cut = null;

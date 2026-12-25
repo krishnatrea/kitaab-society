@@ -51,7 +51,7 @@ def strings(book):
     """Every sentence a reader sees or hears, as (where, key), always in the same order."""
     out = []
     for s in book["scenes"]:
-        out += [(s, "title"), (s, "about")] + [(c, "name") for c in s["cast"].values()]
+        out += [(s, "mohalla")] * bool(s.get("mohalla")) + [(s, "title"), (s, "about")] + [(c, "name") for c in s["cast"].values()]
         for l in s["lines"]:
             out.append((l, "text"))
             for a in l.get("asks") or []:
@@ -97,4 +97,8 @@ The two gossiping neighbours are: {', '.join(f"{name(k)} = {name(k, lang)}" for 
 Nobody knows if the listener is a man or a woman, so do not show it.
 
 {json.dumps(src, ensure_ascii=False, indent=0)}""", '{"1": "...", "2": "..."}', check, max_tokens=8000, temperature=0.4)
-    return fill(book, texts, lang)
+    new, first = fill(book, texts, lang), {}
+    for old, s in zip(book["scenes"], new["scenes"]):
+        if old.get("mohalla"):  # lanes of one mohalla were translated apart, but its name must stay the same
+            s["mohalla"] = first.setdefault(old["mohalla"], s["mohalla"])
+    return new

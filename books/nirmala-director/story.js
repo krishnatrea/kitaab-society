@@ -11,31 +11,37 @@ window.STORY = {
    "cast": {
     "kalyani": {
      "name": "कल्याणी",
+     "kaun": "",
      "look": "woman",
      "colour": 0
     },
     "uday": {
      "name": "उदयभानु",
+     "kaun": "",
      "look": "office",
      "colour": 1
     },
     "helper": {
      "name": "कहार",
+     "kaun": "",
      "look": "worker",
      "colour": 2
     },
     "halwai": {
      "name": "हलवाई",
+     "kaun": "",
      "look": "man",
      "colour": 3
     },
     "guest": {
      "name": "बाराती",
+     "kaun": "",
      "look": "old_man",
      "colour": 0
     },
     "seller": {
      "name": "घी वाला",
+     "kaun": "",
      "look": "merchant",
      "colour": 1
     }
@@ -204,6 +210,7 @@ window.STORY = {
     "woman",
     "old_woman"
    ],
+   "know": {},
    "invite": {
     "who": "woman",
     "text": "अरे, ऐसे चुपचाप क्या सुनना? इधर आओ, तुम बताओ! तुम्हारी क्या राय है?",
@@ -471,6 +478,8 @@ window.STORY = {
     }
    ],
    "style": "kalighat",
+   "mohalla": "",
+   "mohalla_en": "",
    "pages": [
     10,
     15

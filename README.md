@@ -19,8 +19,9 @@ Built for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackath
 | Website (`index.html`, `app.js`, `app.css`) | Playable, with one story (*Nirmala*) and one skill book (*EMI ka sach*). Both are fully recorded, so they run with no AI calls |
 | Server (`server.py`, `talk.py`): spoken and typed talk, your own book, skill practice | Built. The recorded gossip opens each lane; once you speak, both neighbours answer you live and carry on from what you said. Go quiet and the recorded gossip continues. One exchange costs about 0.45 credits |
 | Director (`director.py`): turns a short book into gossip scenes | Made the *EMI ka sach* lane live with Gemma 4. We then corrected one truth card, one line and the practice by hand |
+| Your own PDF (`pdf.js`) and the crew that plans its lanes | Built and tested with a pretend AI, not yet with the real one |
 | Art library (`library/`, `library.html`): 34 people, 20 actions, 30 places, 60 things, 30 held items and 20 moods in 5 styles | Drawn. Each person has a persona and a Sarvam voice picked by name, not listened to yet |
-| Credit limits (`purse.py`) | Every call reserves its worst cost first. Near the limit, live talk switches off and saved books keep playing |
+| Spending (`purse.py`) | No limit on the total. Every call reserves its worst cost first, and one day or one book cannot pass its own safety limit. Past the day's limit, live talk rests until tomorrow and saved books keep playing |
 
 The first scene covers pages 10–15 of *Nirmala*. We corrected two facts and chose the pauses by hand. The director is meant to make that automatic for any book.
 
@@ -44,10 +45,15 @@ python3 server.py       # then open http://localhost:8130
 python3 test_server.py --serve    # then open http://localhost:8131
 ```
 
-**Live:** put your Sarvam key in `.env` (steps below), then start the server with it. `KITAAB_CAP` is the most it may ever spend, counted in credits, and `KITAAB_DAILY` is the most live talk may spend in a day. A new book with voices needs about 3 credits per lane.
+**Live:** put your Sarvam key in `.env` (steps below), then start the server with it. It keeps its own costs down:
+
+- Voices are made four lines at a time, only when somebody reaches them, and kept for the next listener.
+- A new book costs about 1 credit per lane before anyone listens, and never more than `KITAAB_BOOK` (8).
+- One day never costs more than `KITAAB_DAILY` (30). New books leave `KITAAB_KEEP` (5) of those for live talk.
+- Set `KITAAB_CAP` if you also want a limit on the total.
 
 ```bash
-KITAAB_CAP=20 KITAAB_DAILY=5 uv run --env-file .env server.py
+uv run --env-file .env server.py
 ```
 
 The mic works on `localhost` or over HTTPS.
@@ -72,7 +78,7 @@ uv run --env-file .env gossip_test.py voice   # records the scene, about 2 credi
 uv run --env-file .env gossip_test.py chat    # press Enter to listen, or type to join in
 ```
 
-The script adds up what it spends and stops before 20 credits.
+The script adds up what it spends.
 
 To rebuild the first book from its recorded scene, run `python3 build_page.py` and then `python3 first_book.py`. They make no Sarvam calls.
 
@@ -89,6 +95,21 @@ uv run --env-file .env add_book.py emi-ka-sach --by "Kitaab Society"
 - *Nirmala* is by Premchand. The text comes from [Hindi Wikisource](https://hi.wikisource.org/wiki/निर्मला), which marks it as public domain in India.
 - The art is drawn in code and inspired by Kaavad (Rajasthan), Madhubani (Bihar), Kalighat (Kolkata), Gond (Madhya Pradesh), Cheriyal (Telangana), and Mughal and Awadh court painting. Thank you to the artist communities who keep these traditions alive.
 
+## From a PDF to a neighbourhood
+
+Choose a PDF and pick up to 30 pages. The phone reads the file itself, and only the text of those pages is sent. Many Hindi PDFs lose letters when their text is copied, and old books are scans, so the phone reads such pages as pictures instead (OCR, free, a few minutes on a phone). Then a crew takes over:
+
+| Who | What they do |
+| --- | --- |
+| Producer | Splits the pages into mohallas and up to 4 lanes, gives each mohalla its own art style, and picks two neighbours who will clash. One of them talks in slang |
+| Director | Reads each lane's pages, writes the gossip and stages the pictures |
+| Fact checker | Proves every fact on its page. Later checks the finished gossip: the lies must sound true, and events nobody planted are taken out |
+| Witness | Asks of each neighbour: would you say it like that, and how do you know? Rewrites up to 4 weak lines, never the ones with news |
+
+Five of the 34 neighbours have slang: Riya and Bunty (Gen Z), Kartik (office Gen Z), Priya (reels) and Nandu (Bombay tapori). An elder next to them gets it wrong. A lane that fails its checks is left out, and the rest of the book still opens.
+
+PDF reading uses [PDF.js](https://mozilla.github.io/pdf.js/) and [Tesseract.js](https://tesseract.projectnaptha.com/), loaded from jsDelivr only when someone opens a PDF.
+
 ## Languages
 
 The whole site works in 11 languages: Hindi, English, Bengali, Marathi, Telugu, Tamil, Gujarati, Kannada, Malayalam, Punjabi and Odia. These are all the languages Sarvam's Bulbul can speak.
@@ -96,7 +117,7 @@ The whole site works in 11 languages: Hindi, English, Bengali, Marathi, Telugu, 
 - `lang/ui.json` lists every sentence on the page. `lang/xx.json` has the same sentences in each language, Hindi included, and the neighbours' names.
 - `books/*/story_xx.json` is a whole book in another language. The real page is never translated, so readers always see the book's own words.
 - `tongue.py` picks a voice for each language, refuses answers in the wrong script, and translates new books.
-- Live talk listens, answers and speaks in the language you picked. The saved books have recorded voices in Hindi only; in other languages their gossip plays as captions until voices are recorded:
+- Live talk listens, answers and speaks in the language you picked. The saved books have recorded voices in Hindi only; in other languages the voices are made when the first person listens. To record them ahead of time:
 
 ```bash
 python3 add_book.py nirmala --lang ta --opening --cost

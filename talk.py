@@ -7,13 +7,14 @@ from director import CATALOG, Problem
 
 PEOPLE = CATALOG["people"]
 THINK = dict(text="हम्म... रुको, ज़रा याद करने दो...", en="Hmm... wait, let me remember...")
+BATCH = 4  # lines that get their voices together
 VOICE_PRICE, HEAR_PRICE = 2 / 1000, 0.49 / 60  # credits per character, and per second
 
 
 class Sarvam(director.Sarvam):
     """The director's AI, which saves answers, plus a chat that does not, plus voice in and out."""
-    def __init__(self, folder=None, keep=0.0, daily=None):
-        super().__init__(folder, keep, daily)
+    def __init__(self, folder=None, keep=0.0, budget=float("inf")):
+        super().__init__(folder, keep, budget)
         self.lock = threading.Lock()
 
     def connect(self):
@@ -27,7 +28,7 @@ class Sarvam(director.Sarvam):
         client = self.connect()
         if self.folder:
             return super().__call__(step, system, user, max_tokens, temperature)
-        with purse.pay(step, director.top_cost(system, user, max_tokens), **self.limits) as bill:
+        with self.pay(step, director.top_cost(system, user, max_tokens)) as bill:
             r = client.chat.completions_v2(model=director.MODEL, max_tokens=max_tokens, temperature=temperature,
                 messages=[{"role": "system", "content": system}, {"role": "user", "content": user}])
             bill((r.usage.prompt_tokens * director.PRICE_IN + r.usage.completion_tokens * director.PRICE_OUT) / 1e6)
@@ -35,7 +36,7 @@ class Sarvam(director.Sarvam):
 
     def say(self, who, text, lang="hi"):
         client = self.connect()
-        with purse.pay("voice", len(text) * VOICE_PRICE, **self.limits) as bill:
+        with self.pay("voice", len(text) * VOICE_PRICE) as bill:
             r = client.text_to_speech.convert(text=text, language_code=tongue.LANGS[lang]["code"], model="bulbul:v4-flash",
                 speech_sample_rate=24000, output_audio_codec="mp3", temperature=0.9, **tongue.voice(who, lang))
             bill(len(text) * VOICE_PRICE)
@@ -43,7 +44,7 @@ class Sarvam(director.Sarvam):
 
     def hear(self, sound, kind, lang="hi"):
         client = self.connect()
-        with purse.pay("hear", 30 * HEAR_PRICE, **self.limits) as bill:  # the API takes 30 seconds at most
+        with self.pay("hear", 30 * HEAR_PRICE) as bill:  # the API takes 30 seconds at most
             r = client.speech_to_text.transcribe(file=(f"voice.{kind}", sound, f"audio/{kind}"), model="saaras:v4", mode="codemix", language_code="unknown" if lang == "hi" else tongue.LANGS[lang]["code"])
             bill(min(30, len(sound) / 4000) * HEAR_PRICE)  # the page records at 4,000 bytes a second or more
         return (r.transcript or "").strip()
@@ -81,6 +82,8 @@ def reply(ai, scene, talk, told, text, lang="hi"):
             t = re.sub(r"(भाई साहब|भाईसाहब|बहन जी|बहनजी|भैया|भाई)\s*[,!]\s*", "", t)  # nobody knows who is listening
             if k not in scene["tellers"] or not t or len(t.split()) > 32:
                 raise Problem("each line needs who from the two ids, and text of 1 to 18 words")
+            if director.RUDE.search(t):
+                raise Problem("never speak about somebody's skin, body, race or caste")
             if not tongue.speaks(t, lang):
                 raise Problem(f"text must be in {tongue.LANGS[lang]['english']}, in its own script")
             i = int(l.get("baat_id") or 0)
@@ -93,6 +96,7 @@ def reply(ai, scene, talk, told, text, lang="hi"):
         bring = (f"दूसरे संवाद में {two} user या {one} की बात पकड़कर यह नई बात पक्की ख़बर की तरह छेड़ें और उसका baat_id दें: {json.dumps(dict(id=news, baat=baat[news]), ensure_ascii=False)}। अर्थ न बदले।"
                  if news else f"दूसरे संवाद में {two} उसी बात पर अपनी राय जोड़ें। नई बात मत छेड़ो।")
         lines = director.ask(ai, "reply", director.voice(scene["tellers"], lang), f"""किताब का हिस्सा: {scene['about']}
+लोग: {director.people(scene)}{"".join(f"{chr(10)}{tongue.name(k, lang)} को ख़बर कैसे मिली: {v}" for k, v in scene.get("know", {}).items())}
 दोनों लोग इतना ही जानते और मानते हैं:
 {json.dumps([dict(id=i, baat=b) for i, b in baat.items()], ensure_ascii=False)}
 इनमें से बताई जा चुकी: {sorted(told)}
@@ -190,13 +194,21 @@ def clips(book, lang="hi", opening=False):
     return jobs
 
 
+def few(scene, i, start, lang="hi"):
+    """What is missing among the next lines, and the invite if you are called in there. Most voices are made this way, when somebody is really listening."""
+    pre = "" if lang == "hi" else lang + "_"; end = start + BATCH
+    jobs = [(l, l["who"], l["text"], f"{pre}s{i}_{n:02}.mp3") for n, l in enumerate(scene["lines"]) if start <= n < end and not l.get("clip")]
+    v = scene.get("invite")
+    return jobs + [(v, v["who"], v["text"], f"{pre}s{i}_invite.mp3")] * bool(v and not v.get("clip") and start <= scene["pauses"][0] < end)
+
+
 def voice_cost(book, folder=None, lang="hi", opening=False):
     return sum(len(text) for _, _, text, name in clips(book, lang, opening) if not folder or not (folder / name).exists()) * VOICE_PRICE
 
 
-def record(ai, book, folder, progress=lambda done, total: None, lang="hi", opening=False):
-    """One clip for each line, and one thinking clip for each neighbour. Out of credits: the rest stay as captions."""
-    jobs, done = clips(book, lang, opening), [0]
+def record(ai, book, folder, progress=lambda done, total: None, lang="hi", opening=False, jobs=None):
+    """One clip for each line, and one thinking clip for each neighbour, or only these jobs. Out of credits: the rest stay as captions."""
+    jobs, done = clips(book, lang, opening) if jobs is None else jobs, [0]
 
     def one(job):
         item, who, text, name = job

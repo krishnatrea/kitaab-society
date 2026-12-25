@@ -30,18 +30,18 @@ if __name__ == "__main__":
     folder = HERE / "books" / a.slug
     if a.lang:
         path = folder / f"story_{a.lang}.json"; book = json.loads(path.read_text())
-        print(f"Voices will cost about {talk.voice_cost(book, folder, a.lang, a.opening):.2f} credits, {talk.purse.left():.2f} are left.")
+        print(f"Voices will cost about {talk.voice_cost(book, folder, a.lang, a.opening):.2f} credits. {talk.purse.spent():.2f} used so far.")
         if not a.cost:
             talk.record(talk.Sarvam(), book, folder, lang=a.lang, opening=a.opening)
             path.write_text(json.dumps(book, ensure_ascii=False, indent=1))
         sys.exit()
     book = json.loads((folder / "story.js").read_text().split("window.STORY =", 1)[1].strip().rstrip(";"))
     book["by"] = a.by
-    print(f"Voices will cost about {talk.voice_cost(book) + 0.2:.1f} credits, {talk.purse.left():.2f} are left.")
+    print(f"Voices will cost about {talk.voice_cost(book) + 0.2:.1f} credits. {talk.purse.spent():.2f} used so far.")
     talk.record(talk.Sarvam(), book, folder)
     silent = [l["text"] for s in book["scenes"] for l in s["lines"] if not l["clip"]]
     if silent:
         sys.exit(f"{len(silent)} lines have no voice yet. Not shelved. Run it again.")
     (folder / "story.json").write_text(json.dumps(book, ensure_ascii=False, indent=1))
     shelve(book, a.slug)
-    print(f"On the shelf. {talk.purse.spent():.2f} of {talk.purse.CAP:g} credits used.")
+    print(f"On the shelf. {talk.purse.spent():.2f} credits used so far.")
