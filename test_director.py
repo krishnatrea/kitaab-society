@@ -150,7 +150,7 @@ for lang in tongue.LANGS:
 for junk in ("not json", dict(mohallas=[]), dict(mohallas=[dict(name="x", style="x", lanes=[ask(90, 99, "woman", "cook")])]), dict(mohallas=[dict(name="x", lanes=[ask(3, 9, "girl", "boy")])]), dict(mohallas="x")):
     assert len(sound(plan(junk))) == 3, junk
 assert len(plan(two, pages=long[:3])) == 1 and len(sound(plan(two, most=1))) == 1
-assert plan(two | dict(people=[dict(name="रवि", kaun="दूल्हे के पिता"), "x"]))[0]["log"] == "रवि (दूल्हे के पिता)"
+assert plan(two | dict(people=[dict(name="रवि", kaun="दूल्हे के पिता"), "x"]), [(n, t + (" रवि" if n == long[0][0] else "")) for n, t in long])[0]["log"] == "रवि (दूल्हे के पिता)"
 # 10b. The AI's private marks are never heard or read.
 for x in ("बाहर निकल गईं। id: 6", "बाहर निकल गईं। {baat_id: 6}", "बाहर निकल गईं। (baat id 6)", "बाहर निकल गईं। [id=6]", 'बाहर निकल गईं। "id": 6', "बाहर निकल गईं। ID 6", "बाहर निकल गईं। आईडी: ६", "बाहर निकल गईं। baat_id"):
     assert d.spoken(x) == "बाहर निकल गईं।", (x, d.spoken(x))
@@ -158,6 +158,22 @@ assert d.spoken("निकल गईं। id: 6 तुम बताओ?") == "�
 for x in ("मेरी email id भूल गई!", "Covid 19 के बाद", "10 हज़ार दिए, id card भी", "I did 6 rounds", "घड़ी में 6 बजे"):
     assert d.spoken(x) == x, (x, d.spoken(x))
 leak = run(fake(write=edit(WRITE, lambda w: [l.update(text=l["text"] + " id: 6", en=l["en"] + " (id: 6)") for l in w["lines"]])))["scenes"][0]["lines"]; assert not [l for l in leak if "id" in l["text"] or "id: 6" in l["en"]]
+# 10c. Names the book cuts short or the scan misread come out in full. The real page is never touched.
+BOOK = [(1, "भाल०--मैं क्या करूँ? भालचन्द्र चुप हो गये। माल० हँसे। मोटे० ने ५०० रु० माँगे।"), (2, "मोटेराम मालूम करने आये। मुवन बोला, भुवनमोहन मुस्कुराया। वावू जी और बाबू जी। डा० साहब।")]
+odd = d.doubtful(BOOK); assert "भालचन्द्र" in odd["भाल०"] and odd["मोटे०"] == ["मोटेराम"] and "भुवनमोहन" in odd["मुवन"] and "५००" not in str(odd) and "डा०" not in odd, odd
+good = [dict(seen="भाल०", real="भालचन्द्र"), dict(seen="माल०", real="भालचन्द्र"), dict(seen="मुवन", real="भुवन")]
+bad = [dict(seen="साहब", real="गधा"), dict(seen="राम", real="रामू"), dict(seen="नहीं है", real="x"), dict(seen="मोटे०", real="मोटे०"), dict(seen="मालूम", real=""), "x", dict(seen=None), dict(real="y")]
+names = d.settle_names(BOOK, good + bad); assert names == {"मोटे०": "मोटेराम", "भाल०": "भालचन्द्र", "माल०": "भालचन्द्र", "मुवन": "भुवन"}, names
+assert d.settle_names(BOOK) == {"मोटे०": "मोटेराम"} and d.settle_names(BOOK, "x") == {"मोटे०": "मोटेराम"}, "two possible names: only the producer may choose"
+assert d.named("भाल० ने मुवन को माल दिया, मोटे॰ को ५०० रु०, डा० को भुवनमोहन, और हरि० गया", names) == "भालचन्द्र ने भुवन को माल दिया, मोटेराम को ५०० रुपये, डॉक्टर को भुवनमोहन, और हरि गया"
+who = [dict(name="रंगीली", kaun="मुवन की माँ"), dict(name="भलामानस", kaun="मुवन के पिता"), dict(name="मुवन", kaun="भलामानस का बेटा"), dict(name="भाल०", kaun="मोटे० के मित्र"), "x"]
+assert d.known_people(who, BOOK + [(3, "रंगीली बोली")], names) == "रंगीली (भुवन की माँ); भालचन्द्र (मोटेराम के मित्र)" and d.known_people(None, BOOK, names) == "", "a made-up person must not reach the reader"
+cut = TEXT.replace("कल्याणी", "कल्या०"); short = lambda x: x.replace("कल्याणी", "कल्या०")
+r2 = json.loads(short(json.dumps(READ, ensure_ascii=False))); ai = fake(producer=PLAN | dict(names=[dict(seen="कल्या०", real="कल्याणी")]), read=r2)
+with contextlib.redirect_stdout(io.StringIO()):
+    s = d.direct(ai, cut, "Nirmala", auto=True)["scenes"][0]
+assert "०" not in "".join([s["title"], s["about"], *[f["fact"] + f["rumour"] for f in s["facts"]], *[c["name"] + c["kaun"] for c in s["cast"].values()]]) and "कल्याणी" in s["about"]
+assert all("कल्याणी" not in t for _, t in s["text"]) and all(f["book"]["mark"] in f["book"]["text"] for f in s["facts"]) and "कल्या० = कल्याणी" in dict(ai.calls)["read"]
 # 11. The finished book keeps its mohalla. A lane that fails is left out; if all fail, the run stops.
 steps = []; ai = fake()
 with contextlib.redirect_stdout(io.StringIO()):
