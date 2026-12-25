@@ -96,7 +96,7 @@ if "--serve" in sys.argv:
 
 PORT = start(0)
 # 1. Only the website's own files are handed out.
-for path in ("/", "/app.js", "/app.css", "/library/art.js", "/books/shelf.json", "/books/nirmala/story.json", "/books/nirmala-2/line_00.mp3"):
+for path in ("/", "/app.js", "/app.css", "/library/art.js", "/library/icon/icon.svg", "/library/icon/icon-180.png", "/library/icon/site.json", "/books/shelf.json", "/books/nirmala/story.json", "/books/nirmala-2/line_00.mp3"):
     assert call("GET", path)[0] == 200, path
 for path in ("/.env", "/.git/config", "/server.py", "/purse.py", "/gossip_test/spend.json", "/gossip_test/scene.json", "/books/../.env", "/books/nirmala/../../.env", "//etc/passwd", "/made/", "/%2eenv", "/library/../.env"):
     assert call("GET", path)[0] == 404, path

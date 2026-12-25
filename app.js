@@ -139,7 +139,8 @@ function peek(s, words) {
   const l = s.lines.find(x => !x.fact || !s.lies.includes(x.fact)) || s.lines[0], n = Math.max(0, s.tellers.indexOf(l.who)), w = button('', () => { const on = w.classList.toggle('on'); w.setAttribute('aria-expanded', on); say.hidden = !on; }, 'peek'), say = el('p', 'hush'); say.hidden = true; say.setAttribute('aria-live', 'polite');
   w.innerHTML = `<span class="hole">${ART.teller(s.style, s.tellers[n], n * 2)}<i class="shut l"></i><i class="shut r"></i></span>`; w.setAttribute('aria-label', t('Khidki mein jhaanko')); w.setAttribute('aria-expanded', false); say.append(el('b', '', name(s.tellers[n]) + ': '), words || l.text); return [w, say];
 }
-const crown = `<svg class="crown" viewBox="0 0 430 128" aria-hidden="true"><path d="M20 128L64 74Q140 88 215 20Q290 88 366 74L410 128z" fill="#f2b21c" stroke="#2a0d08" stroke-width="4"/><path d="M52 122L82 92Q150 98 215 44Q280 98 348 92L378 122z" fill="#c4231c" stroke="#2a0d08" stroke-width="3"/><path d="M215 70Q176 48 132 62V116Q176 104 215 122Q254 104 298 116V62Q254 48 215 70z" fill="#fdf0cf" stroke="#2a0d08" stroke-width="4"/><path d="M215 70V122" stroke="#2a0d08" stroke-width="3"/>${[176, 254].map(x => `<path d="M${x - 24} 84Q${x} 62 ${x + 24} 84Q${x} 102 ${x - 24} 84z" fill="#fff" stroke="#2a0d08" stroke-width="3"/><g class="look">${dot(x, 83, 8, '#2a0d08')}</g>`).join('')}</svg>`;
+// The logo: an open book that is also a house, with neighbours looking out. The same drawing as library/icon.
+const crown = `<svg class="crown" viewBox="22 38 468 422" aria-hidden="true" stroke="#2a0d08" stroke-linejoin="round"><path d="M256 100L420 240H92z" fill="#c4231c" stroke="none"/><path d="M256 226Q170 176 72 240V424Q170 394 256 446Q342 394 440 424V240Q342 176 256 226z" fill="#fdf0cf" stroke-width="18"/><path d="M256 226V446" stroke-width="14"/><path d="M36 236L256 52L476 236L440 280L256 130L72 280z" fill="#f2b21c" stroke-width="18"/>${[[256, 92], [200, 138], [312, 138], [144, 185], [368, 185], [92, 229], [420, 229]].map(([x, y]) => dot(x, y, 11, '#c4231c', 'stroke="none"')).join('')}${[164, 348].map(x => `<path d="M${x - 64} 326Q${x} 242 ${x + 64} 326Q${x} 410 ${x - 64} 326z" fill="#fff" stroke-width="15"/><g class="look">${dot(x, 326, 32, '#2a0d08', 'stroke="none"')}</g>`).join('')}</svg>`;
 
 // ================= the society: one lane for each part of the book =================
 const books = new Map();
@@ -148,8 +149,15 @@ async function load(path) {
   return books.get(path);
 }
 const unit = (b, a, z = a) => t((b.unit === 'page' ? 'Page' : 'Hissa') + (z > a ? ' {a} se {b}' : ' {n}'), {n: a, a, b: z}), note = (path, i) => mem.notes[`${path}/${i}`];
-const logo = () => { const h = el('h1'), a = el('a', 'logo', 'Kitaab Society'); a.href = '#/shuru'; h.append(a); return h; };
+const logo = () => { const h = el('h1'), a = el('a', 'logo', 'Kitaab Society'); a.href = '#/'; h.append(a); return h; };
 const topCard = () => { const w = el('div'); w.innerHTML = crown; const c = el('div', 'card top'); c.append(logo(), el('p', '', t('Kitaab aapki, gapshap mohalle ki.')), el('p', 't', 'Your book becomes a neighbourhood that gossips about it.'), languages()); w.append(c); return w; };
+// On a computer: one bar on top of every page instead of the signboard card. The phone never sees it.
+function menu() {
+  const nav = el('nav'), here = location.hash, link = (label, hash, cls = '') => { const a = el('a', cls, t(label)); a.href = hash; if (here === hash || hash === '#/kala' && here.startsWith('#/kala/')) a.setAttribute('aria-current', 'page'); return a; }, home = logo(), pic = el('span');
+  pic.innerHTML = crown; home.firstChild.prepend(pic.firstChild); nav.setAttribute('aria-label', 'Kitaab Society');
+  nav.append(link('Library', '#/library'), link('Kala ki deewar', '#/kala'), link('Kaavad ke darwaze', '#/library/darwaze', 'extra'), link('+ Apni kitaab', '#/nayi', 'btn green'), link('+ Kaam ki baat', '#/roz', 'btn green'));
+  if (mem.made.some(m => m.own)) nav.append(link('Mera shelf', '#/mera')); $('bar').replaceChildren(home, nav, languages());
+}
 // ---------- the shelf: a painted wall with an arched niche (aala) for every book, on a carved plank, under a string of marigolds ----------
 const bare = (svg, near) => svg.replace(/background:[^;]*;border-radius:8px/, '').replace(/viewBox="[^"]*"/, x => near ? `viewBox="${near === true ? '-46 -84 92 90' : near}"` : x), HAND = '-22 -34 48 46';
 const STYLES = Object.keys(ART.STYLE), sum = x => [...x].reduce((a, c) => (a * 31 + c.charCodeAt()) >>> 0, 7), titleOf = b => pack.books?.[b.book] || b.title;
@@ -168,7 +176,7 @@ let shelfList;
 async function shelf(on) {
   await loadShelf(); const all = [...shelfList, ...mem.made], w = rack([...all.map(b => bookIn(b, b.book === on)), special(bare(ART.thing('madhubani', 'books'), true), t('Poori library'), '#/library')], t('Kitaabein'), 'low');
   requestAnimationFrame(() => { const n = w.querySelector('.niches'), x = n.querySelector('[aria-current]'); if (x) n.scrollLeft = x.offsetLeft - n.clientWidth / 2 + x.offsetWidth / 2; });
-  const add = el('div', 'add'), both = el('div'); add.append(button(t('+ Apni kitaab'), () => location.hash = '#/nayi', on === 'new' ? '' : 'green'), button(t('+ Kaam ki baat'), () => location.hash = '#/roz', on === 'roz' ? '' : 'green')); if (mem.made.some(m => m.own)) add.append(button(t('Mera shelf'), () => location.hash = '#/mera', on === 'mera' ? '' : 'soft')); both.append(w, add); return both;
+  const add = el('div', 'add'), both = el('div', 'near'); add.append(button(t('+ Apni kitaab'), () => location.hash = '#/nayi', on === 'new' ? '' : 'green'), button(t('+ Kaam ki baat'), () => location.hash = '#/roz', on === 'roz' ? '' : 'green')); if (mem.made.some(m => m.own)) add.append(button(t('Mera shelf'), () => location.hash = '#/mera', on === 'mera' ? '' : 'soft')); both.append(w, add); return both;
 }
 // ---------- the library: every book, every art, every door ----------
 // The grand Kaavad: one carved door at a time, and a wall that keeps every surprise you have found, here or in a lane.
@@ -207,17 +215,18 @@ async function home(path) {
   if (!mem.seen) { mem.seen = true; keep(); }
   const me = ++view; let b;
   try { b = await load(path); } catch (e) { b = null; if (e.message === '404' && mem.made.some(m => m.book === path)) { mem.made = mem.made.filter(m => m.book !== path); keep(); PDF.drop(path); PDF.hold(path); } }  // its owner erased it
-  const parts = [topCard(), await shelf(path), habit()].filter(Boolean); if (me !== view) return;
-  if (!b) parts.push(Object.assign(el('div', 'card about'), {textContent: t('यह किताब नहीं मिली। शायद link अधूरा है।')}));
+  const side = el('div', 'side'), galis = el('div', 'galis'), parts = [topCard(), await shelf(path), side, galis], streaks = habit(); if (me !== view) return; if (streaks) side.append(streaks);
+  if (b) { mem.last = path; keep(); }
+  if (!b) side.append(Object.assign(el('div', 'card about'), {textContent: t('यह किताब नहीं मिली। शायद link अधूरा है।')}));
   else {
     if (path.startsWith('made/') && !mem.made.some(m => m.book === path)) { mem.made.push({book: path, title: b.title, kind: b.kind}); keep(); }
     const c = el('div', 'card about'); c.append(el('h2', '', b.title), el('div', 't', [b.by, b.kind === 'skill' ? 'Learn a skill' : 'A story', `${b.scenes.length} ${b.scenes.length > 1 ? 'lanes' : 'lane'}`].filter(Boolean).join(' · ')));
     if (b.other && !b.made) c.append(el('p', '', t('Yeh kitaab abhi is bhasha mein nahi hai, isliye Hindi mein hai.')));
     if (b.made && b.made !== mem.lang && LANGS[b.made]) { const x = LANGS[b.made].name; c.append(el('p', '', t('Yeh mohalla {x} mein bana hai.', {x})), button(t('{x} mein suno', {x}), () => smooth(async () => { await speakIn(b.made); await route(); }), 'green')); }
     if (path.startsWith('made/')) { const r = el('div', 'row'); r.append(button(t('Link bhejo'), x => sendLink(x, b.title, location.href), 'soft'), myBook(path) ? eraser(path) : button(t('Shelf se hatao'), () => forget(path), 'soft')); c.append(r); }
-    parts.push(c);
+    side.append(c);
     b.scenes.forEach((s, i) => {
-      if (s.mohalla && s.mohalla !== b.scenes[i - 1]?.mohalla) { const m = el('div', 'mohalla'); m.append(el('h3', '', s.mohalla)); if (s.mohalla_en && mem.lang !== 'en') m.append(el('p', 't', s.mohalla_en)); parts.push(m); }
+      if (s.mohalla && s.mohalla !== b.scenes[i - 1]?.mohalla) { const m = el('div', 'mohalla'); m.append(el('h3', '', s.mohalla)); if (s.mohalla_en && mem.lang !== 'en') m.append(el('p', 't', s.mohalla_en)); galis.append(m); }
       const n = note(path, i), gold = golden(s, n), door = doorOf(path, i), box = el('div', 'kaavad'), d = el('button', 'tier' + (gold ? ' gold' : n?.done ? ' open' : '')); d.type = 'button';
       d.dataset.door = door; d.innerHTML = ART.scene(s.style, s.cast, s.shots[0]) + pair(x => leaf(x, door), 'out');
       d.setAttribute('aria-label', `${s.title}, ${t('Darwaza kholo')}`);
@@ -225,15 +234,15 @@ async function home(path) {
       d.onclick = async () => { unlock(); const go = () => { location.hash = `#/${path}/${i}`; }; if (box.classList.contains('going')) return go(); if (!n?.done && !calm) { d.querySelector('.leaf').insertAdjacentHTML('beforebegin', pair(x => inner(x, s), 'in') + pop(door, s.style)); d.offsetWidth; found(door); box.classList.add('going'); d.classList.add('ajar'); await sleep(3100); if (me !== view) return; } go(); };
       const beam = el('div', 'beam'); beam.append(el('b', '', s.title), el('span', '', `${unit(b, ...s.pages)} · ${s.tellers.map(k => name(k, artOf(s))).join(' · ')}`)); const art = button(artLine(s.style), () => { location.hash = '#/kala/' + (CRAFT[s.style] ? s.style : 'madhubani'); }, 'art');
       box.append(d); if (!n?.done) box.append(...peek(s));
-      parts.push(box, beam, art);
+      const gali = el('div', 'gali'); gali.append(box, beam, art); galis.append(gali);
     });
-    const m = myBook(path); if (nextFrom(m)) parts.push(more(m));
+    const m = myBook(path); if (nextFrom(m)) galis.append(more(m));
   }
   parts.push(button('🎨 ' + t('Hamari kala kahan se aayi'), () => location.hash = '#/kala', 'art'));
   $('home').replaceChildren(...parts); $('home').hidden = false; $('lane').hidden = true; document.title = (b ? b.title + ' · ' : '') + 'Kitaab Society'; scrollTo({top: 0, behavior: 'instant'});
 }
 
-const forget = path => { mem.made = mem.made.filter(m => m.book !== path); PDF.drop(path); PDF.hold(path); keep(); location.hash = '#/'; };
+const forget = path => { mem.made = mem.made.filter(m => m.book !== path); PDF.drop(path); PDF.hold(path); keep(); location.hash = '#/library'; };
 // Two taps, and then it is gone from the site too, for everybody.
 function eraser(path) {
   let sure = false;
@@ -251,10 +260,22 @@ function gate(side) {
   return `<svg viewBox="0 0 215 648" preserveAspectRatio="${side === 'l' ? 'xMax' : 'xMin'}YMid slice" aria-hidden="true"><rect width="215" height="648" fill="#f2b21c"/>${cut(18, DOOR.rail.draw(side), 18, 120)}${cut(97, h, 17, 94)}${side === 'r' ? `<g transform="translate(215) scale(-1 1)">${sun}</g>` : sun}${cut(478, h, 118, 94)}${cut(557, h, 320, 94)}<path d="M${side === 'l' ? 213.5 : 1.5} 0V648" stroke="${K}" stroke-width="3"/>${dot(side === 'l' ? 203 : 12, 516, 9, '#fff3d0', `stroke="${K}" stroke-width="3"`)}</svg>`;
 }
 let opened = false, hushNow = () => {};
+// One street through all five arts: every house, tree, cart and neighbour is drawn by its own art, on one ground line.
+function street() {
+  const raw = svg => svg.replace(/^<svg[^>]*>|<\/svg>\s*$/g, ''), at = (x, k, g) => `<g transform="translate(${x} 236) scale(${k})">${g}</g>`, S = ART.STYLE;
+  const home = (k, x, i, z = 1.75) => at(x, z, S[k].own.house(S[k], i)), temple = (k, x) => at(x, 1.65, S[k].own.temple(S[k])), thing = (k, what, x, z = 1) => at(x, z, raw(ART.thing(k, what))), who = (k, what, x, turn = 1) => at(x, `${.62 * turn} .62`, raw(ART.look(k, what)));
+  return `<svg viewBox="0 0 2000 280" aria-hidden="true">${thing('madhubani', 'tree', 60, 1.25)}${home('madhubani', 190, 1)}${temple('madhubani', 350)}${home('kalighat', 510, 3, 1.6)}${thing('kalighat', 'tree', 620, 1.2)}${home('gond', 735, 0)}${thing('gond', 'tree', 875, 1.3)}${temple('cheriyal', 1000)}${home('cheriyal', 1150, 1)}${thing('cheriyal', 'tree', 1270, 1.2)}${home('gond', 1390, 2)}${home('darbari', 1540, 1, 1.6)}${thing('darbari', 'tree', 1650, 1.15)}${temple('darbari', 1770)}${home('madhubani', 1920, 0)}
+<rect y="234" width="2000" height="46" fill="#1f7a4a"/><path d="M0 235H2000" stroke="${K}" stroke-width="4"/>${rep(84, i => `<circle cx="${12 + i * 24}" cy="257" r="4.500" fill="#f2b21c"/>`)}
+${who('madhubani', 'old_woman', 268)}${thing('madhubani', 'cow', 118, .72)}${thing('kalighat', 'stall', 440, .82)}${who('kalighat', 'man', 556, -1)}${thing('gond', 'peacock', 668, .8)}${who('gond', 'teen_girl', 806)}${who('gond', 'old_man', 930, -1)}${thing('cheriyal', 'cart', 1085, .8)}${who('cheriyal', 'woman', 1212)}${thing('gond', 'tiger', 1320, .75)}${who('darbari', 'queen', 1462)}${thing('darbari', 'elephant', 1610, .9)}${who('darbari', 'man', 1712, -1)}${who('madhubani', 'woman', 1850)}</svg>`;
+}
 async function landing() {
   const me = ++view; let b; try { b = await load('books/nirmala'); } catch {} if (me !== view) return; if (!b) return home('books/nirmala');
   const s = b.scenes[0], land = el('div', 'land'), top = el('header', 'front'), door = el('div', 'gate' + (opened ? ' ajar' : '')), inside = el('div', 'inside'), seats = el('div', 'seats'), box = el('div', 'card talkbox'), said = el('p', 'said'), row = el('div', 'row');
   const goTo = hash => () => { location.hash = hash; }, bring = el('div'); bring.innerHTML = crown; top.append(bring.firstChild, el('h1', '', 'Kitaab Society'), el('p', 'line', t('Kitaab aapki, gapshap mohalle ki.')), languages());
+  await loadShelf(); if (me !== view) return;
+  const pitch = el('div', 'pitch'), ways = el('div', 'row'), last = mem.last || mem.seen && 'books/nirmala', mine = [...shelfList, ...mem.made].find(x => x.book === last);
+  if (mine) ways.append(button(`${t('Aage padho')}: ${titleOf(mine)}`, goTo('#/' + mine.book), 'green')); ways.append(button(t('+ Apni kitaab'), goTo('#/nayi'), mine ? 'soft' : 'green'), button(t('Poori library'), goTo('#/library'), 'soft'));
+  pitch.append(el('p', '', t('Kitaab shuru karna mushkil lagta hai. Gapshap sunna aasaan hai.')), ways); const road = el('div', 'street'); road.innerHTML = street();
   s.tellers.forEach((k, n) => { const x = el('div', 'seat'); x.innerHTML = ART.teller(s.style, k, n * 2); x.querySelector('.mouth').setAttribute('ry', 4); x.append(el('span', '', name(k, artOf(s)))); seats.append(x); });
   inside.innerHTML = `<div class="view">${ART.scene(s.style, s.cast, s.shots[0])}</div>`; said.setAttribute('aria-live', 'polite'); said.textContent = s.lines[0].text;
   const first = button(t('Poori gapshap suno'), goTo('#/books/nirmala/0'), 'green'); row.append(first, button(t('Yeh sab kya hai?'), () => document.getElementById('kya').scrollIntoView(), 'soft')); box.append(said, row); inside.append(seats, box); inside.inert = !opened;
@@ -270,22 +291,30 @@ async function landing() {
       if (me === view) { said.textContent = t('Padosiyon ki kuch baatein jhooth bhi hoti hain. Pakad paoge?'); }
     }, 'knock'); door.append(win, bubble, go);
   }
-  const part = (id, title, ...x) => { const p = el('section', 'part'); p.id = id; p.append(el('h2', '', title), ...x); return p; }, p = (x, cls = '') => el('p', cls, x);
-  const tile = (svg, title, text) => { const x = el('div', 'card tile'), pic = el('div', 'icon'); pic.innerHTML = svg; pic.setAttribute('aria-hidden', 'true'); x.append(pic, el('h3', '', title), p(text)); return x; }, grid = (cls, ...x) => { const g = el('div', 'grid ' + cls); g.append(...x); return g; };
-  const cast = {a: {look: 'woman', colour: 0}, b: {look: 'old_man', colour: 2}}, shot = {place: 'room', people: [{who: 'a', does: 'talk'}, {who: 'b', does: 'think'}], things: [], mood: 'none'};
-  const arts = grid('arts', ...Object.keys(ART.STYLE).map(k => { const a = el('a', 'card art1'), pic = el('div', 'sample'); a.href = '#/kala/' + k; pic.innerHTML = ART.scene(k, cast, shot); pic.setAttribute('aria-hidden', 'true'); a.append(pic, el('b', '', craft(k).name()), el('span', 'where', craft(k).place())); return a; }));
-  const dream = el('ul', 'card dream'); [['Sabki library', 'Abhi library mein hamari aur tumhari kitaabein hain. Aage un sab ki bhi, jo apni kitaab baantna chahein.'], ['Aur kalayein', 'Bharat ki aur kalayein, har ek apni jagah aur apni pehchaan ke saath.'], ['Kalakaron ke saath', 'Hum chahte hain ki asli kalakar hamare saath galiyan rangein, apne naam ke saath.']].forEach(([a, x]) => { const li = el('li'); li.append(el('b', '', t(a)), p(t(x))); dream.append(li); });
+  const p = (x, cls = '') => el('p', cls, x), box2 = (cls, ...x) => { const d = el('div', cls); d.append(...x); return d; }, draw = (cls, html) => { const d = el('div', cls); d.innerHTML = html; d.setAttribute('aria-hidden', 'true'); return d; };
+  const band = (id, title, ...x) => { const s = el('section', 'band'), w = el('div', 'part'); s.id = id; w.append(el('h2', '', title), ...x); s.append(w); return s; };
+  // a real page beside what the neighbours make of it
+  const l = s.lines.find(x => !x.lie && x.who !== s.lines[0].who) || s.lines[0], f = s.facts.find(x => x.id === l.fact), paper = el('blockquote', 'leafpage'), words = el('p'), at = f ? f.book.text.indexOf(f.book.mark) : -1;
+  if (at >= 0) words.append(f.book.text.slice(0, at), el('mark', '', f.book.mark), f.book.text.slice(at + f.book.mark.length)); else words.textContent = s.text[0][1].slice(0, 240);
+  words.lang = 'hi'; paper.append(words, el('cite', '', `${titleOf(b.book ? b : {book: 'books/nirmala', title: b.title})}, ${unit(b, f ? f.book.page : s.pages[0])}`));
+  const talk2 = box2('gossip', ...[s.lines[0], l].map(x => { const n = Math.max(0, s.tellers.indexOf(x.who)), d = box2('says'), w = el('div'); d.innerHTML = ART.teller(s.style, x.who, n * 2); w.append(el('b', '', name(x.who, artOf(s))), p(x.text)); d.append(w); return d; }));
+  const step = (svg, title, text) => { const x = el('li'); x.append(draw('icon', svg), el('h3', '', title), p(text)); return x; }, steps = el('ol', 'steps');
+  steps.append(step(bare(ART.thing('kalighat', 'books'), '-44 -62 88 63'), t('1. Kitaab lao'), t('Hamari kitaab chuno, apni PDF lao, ya bijli ke bill ki photo kheencho.')), step(ART.teller('madhubani', 'old_woman', 2) + ART.teller('madhubani', 'woman', 0), t('2. Gapshap suno'), t('Padosi tumhari bhasha mein baat karte hain. Gyarah bhashayein hain.')), step(ART.teller('gond', 'watchman', 1), t('3. Jhooth pakdo'), t('Padosi kabhi kabhi galat bolte hain. Shaq karo, phir asli panne par saboot dekho.')));
+  // five tall walls, one for each art, with two of its own people
+  const PAIR = {madhubani: ['woman', 'old_man'], kalighat: ['old_woman', 'man'], gond: ['teen_girl', 'watchman'], cheriyal: ['king', 'queen'], darbari: ['queen', 'king']};
+  const panes = box2('panes', ...STYLES.map(k => { const a = el('a', 'pane'), st = ART.STYLE[k]; a.href = '#/kala/' + k; a.append(draw('air', `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice">${st.air(false, false)}</svg>`), draw('folk2', PAIR[k].map(x => bare(ART.look(k, ART.has.people[x] ? x : 'woman'))).join('')), box2('plate', el('b', '', craft(k).name()), el('span', '', craft(k).place()))); return a; }));
+  const dream = el('ul', 'dream'); [['Sabki library', 'Abhi library mein hamari aur tumhari kitaabein hain. Aage un sab ki bhi, jo apni kitaab baantna chahein.'], ['Aur kalayein', 'Bharat ki aur kalayein, har ek apni jagah aur apni pehchaan ke saath.'], ['Kalakaron ke saath', 'Hum chahte hain ki asli kalakar hamare saath galiyan rangein, apne naam ke saath.']].forEach(([a, x]) => { const li = el('li'); li.append(el('h3', '', t(a)), p(t(x))); dream.append(li); });
   const foot = el('footer', 'foot1'); foot.append(button('🎨 ' + t('Hamari kala kahan se aayi'), goTo('#/kala'), 'art'), p(t('Sarvam ki AI awaazon ke saath, Sarvam Year-End Hackathon ke liye banaya.')), p('Prashant & Harshit'));
-  await loadShelf(); if (me !== view) return;
   const icon = (html, label, hash) => special(html, t(label), hash), books = rack([...shelfList.slice(0, 3).map(b => bookIn(b)), icon(bare(ART.thing('madhubani', 'gift'), true), '+ Apni kitaab', '#/nayi'), icon(bare(ART.hold('kalighat', 'letter'), HAND), '+ Kaam ki baat', '#/roz'), icon(bare(ART.thing('madhubani', 'books'), true), 'Poori library', '#/library')], t('Kitaabein'));
-  const facts = el('ul', 'facts'); facts.append(...[[Object.keys(LANGS).length, t('bhashayein')], [STYLES.length, t('Bharatiya kalayein')], [Object.keys(PEOPLE).length + Object.values(WORDS).reduce((a, x) => a + Object.keys(x).length, 0), t('tasveerein har kala mein')], [ALL, t('chhupe surprise')]].map(([n, x], i) => { const li = el('li'); li.innerHTML = `<svg viewBox="-50 -50 100 100" aria-hidden="true">${petals(0, 0, 14, 38, 8, 11, FLOWER[i], K, 1.6)}${dot(0, 0, 33, '#fff8e4', `stroke="${K}" stroke-width="2.5"`)}<text y="${n > 99 ? 8 : 10}" font-size="${n > 99 ? 25 : 30}" font-weight="800" text-anchor="middle" fill="${FLOWER[i]}">${n}</text></svg>`; li.append(el('b', '', x)); return li; }));
-  land.append(top, door,
-    part('kya', t('Hum kya bana rahe hain'), p(t('Kitaab shuru karna mushkil lagta hai. Gapshap sunna aasaan hai.'), 'big'), p(t('Isliye hum tumhari kitaab ko ek mohalla bana dete hain. Do padosi uski baatein karte hain. Tum suno, beech mein bolo, aur woh jawab dete hain.')), facts),
-    part('kaise', t('Kaise chalta hai'), grid('three', tile(bare(ART.thing('kalighat', 'books'), true), t('1. Kitaab lao'), t('Hamari kitaab chuno, apni PDF lao, ya bijli ke bill ki photo kheencho.')), tile(ART.teller('madhubani', 'old_woman', 2), t('2. Gapshap suno'), t('Padosi tumhari bhasha mein baat karte hain. Gyarah bhashayein hain.')), tile(ART.teller('gond', 'watchman', 1), t('3. Jhooth pakdo'), t('Padosi kabhi kabhi galat bolte hain. Shaq karo, phir asli panne par saboot dekho.')))),
-    part('kala', t('Har gali, ek kala'), p(t('Har gali Bharat ki ek kala se seekhkar bani hai. Kahani sunte sunte tum us kala ko pehchaanne lagte ho.'), 'big'), arts, p(t('Hum har kala ka naam, uski jagah aur uski pehchaan batate hain, aur bharosemand jagah ka link dete hain. Hamari tasveerein code se bani hain. Asli kala kalakaron ke haath mein hai, aur hum chahte hain ki tum unhe jaano.')), button('🎨 ' + t('Hamari kala kahan se aayi'), goTo('#/kala'), 'soft')),
-    part('darwaze', t('Kaavad ke darwaze'), p(t('Rajasthan mein Kaavad ek rangeen mandir hai: ek ke baad ek darwaza khulta hai aur kahani aage badhti hai. Hamari har gali aise hi khulti hai.'), 'big'), kaavad(false), button('📚 ' + t('Sab {n} darwaze dekho', {n: ALL}), goTo('#/library/darwaze'), 'soft')),
-    part('aage', t('Aage kya banana hai'), p(t('Yeh abhi bana nahi hai. Yeh hamara sapna hai.')), dream),
-    part('chalo', t('Ab kahan chalein?'), p(t('Har kitaab ek mohalla hai. Koi bhi kitaab uthao.')), books), foot);
+  const facts = el('ul', 'facts'); facts.append(...[[Object.keys(LANGS).length, t('bhashayein')], [STYLES.length, t('Bharatiya kalayein')], [Object.keys(PEOPLE).length + Object.values(WORDS).reduce((a, x) => a + Object.keys(x).length, 0), t('tasveerein har kala mein')], [ALL, t('chhupe surprise')]].map(([n, x]) => { const li = el('li'); li.append(el('b', '', n), el('span', '', x)); return li; }));
+  const hero = el('div', 'hero'); hero.append(road, top, door, pitch);
+  land.append(hero,
+    band('kya', t('Hum kya bana rahe hain'), p(t('Isliye hum tumhari kitaab ko ek mohalla bana dete hain. Do padosi uski baatein karte hain. Tum suno, beech mein bolo, aur woh jawab dete hain.'), 'big'), box2('demo', paper, talk2), facts),
+    band('kaise', t('Kaise chalta hai'), steps),
+    band('kala', t('Har gali, ek kala'), p(t('Har gali Bharat ki ek kala se seekhkar bani hai. Kahani sunte sunte tum us kala ko pehchaanne lagte ho.'), 'big'), panes, p(t('Hum har kala ka naam, uski jagah aur uski pehchaan batate hain, aur bharosemand jagah ka link dete hain. Hamari tasveerein code se bani hain. Asli kala kalakaron ke haath mein hai, aur hum chahte hain ki tum unhe jaano.')), button('🎨 ' + t('Hamari kala kahan se aayi'), goTo('#/kala'), 'soft')),
+    band('darwaze', t('Kaavad ke darwaze'), p(t('Rajasthan mein Kaavad ek rangeen mandir hai: ek ke baad ek darwaza khulta hai aur kahani aage badhti hai. Hamari har gali aise hi khulti hai.'), 'big'), kaavad(false), button('📚 ' + t('Sab {n} darwaze dekho', {n: ALL}), goTo('#/library/darwaze'), 'soft')),
+    band('aage', t('Aage kya banana hai'), p(t('Yeh abhi bana nahi hai. Yeh hamara sapna hai.')), dream),
+    band('chalo', t('Ab kahan chalein?'), p(t('Har kitaab ek mohalla hai. Koi bhi kitaab uthao.')), books), foot);
   $('home').replaceChildren(land); $('home').hidden = false; $('lane').hidden = true; document.title = 'Kitaab Society'; scrollTo({top: 0, behavior: 'instant'});
 }
 
@@ -338,7 +367,7 @@ function artWorld(k) {
 
 // ================= my shelf, and somebody else's =================
 function cards(list) { return list.map(b => { const c = el('div', 'card about'); c.append(el('h2', '', b.title), el('div', 't', b.kind === 'skill' ? 'Learn a skill' : 'A story'), button(t('Kholo'), () => location.hash = '#/' + b.book, 'green')); return c; }); }
-async function shelfPage(name, parts, on) { const me = ++view, top = [topCard(), await shelf(on)], rest = await parts(); if (me !== view) return; $('home').replaceChildren(...top, ...rest); $('home').hidden = false; $('lane').hidden = true; document.title = `${name} · Kitaab Society`; scrollTo({top: 0, behavior: 'instant'}); }
+async function shelfPage(name, parts, on) { const me = ++view, top = [topCard(), await shelf(on)], rest = await parts(); if (me !== view) return; const grid = el('div', 'cards'); grid.append(...rest); $('home').replaceChildren(...top, grid); $('home').hidden = false; $('lane').hidden = true; document.title = `${name} · Kitaab Society`; scrollTo({top: 0, behavior: 'instant'}); }
 const myShelf = () => shelfPage(t('Mera shelf'), async () => {
   synced = sync(); await synced; const c = el('div', 'card about'), row = el('div', 'row'), mine = mem.made.filter(m => m.own); c.append(el('h2', '', t('Mera shelf')));
   if (!mine.length) { c.append(el('p', '', t('Abhi yahan tumhari koi kitaab nahi hai.'))); return [c]; }
@@ -355,7 +384,7 @@ const theirShelf = id => shelfPage(t('Dost ka shelf'), async () => {
 });
 // Opening the private link takes a yes: with somebody else's link, your next books would land on their shelf.
 const takeShelf = key => shelfPage(t('Mera shelf'), async () => {
-  const c = el('div', 'card about'); c.append(el('h2', '', t('Yeh shelf is phone par kholein?')), el('p', '', t('Haan tabhi bolo jab yeh link tumne khud apne doosre phone se bheja ho.')), button(t('Haan, yeh mera hai'), async () => { mem.keys = mem.made.some(m => m.own) ? [...new Set([...mem.keys, key])] : [key]; keep(); history.replaceState(null, '', '#/mera'); myShelf(); }, 'green'), button(t('Nahi'), () => { history.replaceState(null, '', '#/'); route(); }, 'soft')); return [c];
+  const c = el('div', 'card about'); c.append(el('h2', '', t('Yeh shelf is phone par kholein?')), el('p', '', t('Haan tabhi bolo jab yeh link tumne khud apne doosre phone se bheja ho.')), button(t('Haan, yeh mera hai'), async () => { mem.keys = mem.made.some(m => m.own) ? [...new Set([...mem.keys, key])] : [key]; keep(); history.replaceState(null, '', '#/mera'); myShelf(); }, 'green'), button(t('Nahi'), () => { history.replaceState(null, '', '#/library'); route(); }, 'soft')); return [c];
 });
 
 // ================= bring your own book, or a paper from home =================
@@ -366,7 +395,7 @@ const WHY = {locked: 'इस PDF पर password है। password हटाक
 const oops = x => WHY[x instanceof PDF.Bad && WHY[x.message] ? x.message : 'odd'];
 async function newBook(paper, more) {  // more: the book on my shelf that these pages continue
   const me = ++view, tab = more ? more.book : paper ? 'roz' : 'new'; await checkServer(); const top = topCard(), sh = await shelf(tab), head = more ? `${more.title}: ${t('agle panne')}` : t(paper ? 'Roz ki zindagi se seekho' : 'Apni kitaab laao'); if (me !== view) return;
-  const box = el('div'); $('home').replaceChildren(top, sh, box); $('home').hidden = false; $('lane').hidden = true; document.title = `${head} · Kitaab Society`; scrollTo({top: 0, behavior: 'instant'});
+  const box = el('div', 'desk'); $('home').replaceChildren(top, sh, box); $('home').hidden = false; $('lane').hidden = true; document.title = `${head} · Kitaab Society`; scrollTo({top: 0, behavior: 'instant'});
   if (mem.job) return watch(box, me);
   const f = el('form', 'card'), least = paper ? server.paper : server.least;
   f.innerHTML = `<div><h2>${head}</h2><p class="sub">${paper ? t('Bijli ka bill, warranty card, kiraye ya loan ke kagaz, koi notice: photo kheecho ya PDF do. Padosi uspar gapshap karenge, aur tum aisa har kagaz samajhna seekhoge.') : more ? t('Nayi galiyan isi kitaab ke ant mein judengi.') : t('PDF do aur 20 se 30 panne chuno. Mohalle, galiyan aur padosi khud ban jayenge.')}</p>
@@ -464,7 +493,7 @@ ${paper ? `<p class="sub tip">${t('Photo lene se pehle naam, pata aur account nu
 const CREW = {'गलियाँ बाँटी जा रही हैं': ['Producer', 0], 'किताब पढ़ी जा रही है': ['Director', .1], 'हर बात का सबूत ढूँढा जा रहा है': ['Fact checker', .35], 'गपशप लिखी जा रही है': ['Director', .45], 'गवाह बोली परख रहा है': ['Gawah', .65], 'झूठ और सच की आख़िरी जाँच': ['Fact checker', .75], 'तस्वीरें बन रही हैं': ['Director', .85], 'गली तैयार': ['', 1], 'यह गली नहीं बनी': ['', 1]};
 async function watch(box, me) {
   const c = el('div', 'card about'), bar = el('div', 'bar'), fill = el('i'), step = el('p'), duo = el('div'), list = el('ul', 'crew'); step.setAttribute('aria-live', 'polite'); bar.append(fill);
-  duo.innerHTML = ART.scene('darbari', {a: {look: 'librarian', colour: 0}, b: {look: 'teacher', colour: 2}}, {place: 'library', people: [{who: 'a', does: 'read'}, {who: 'b', does: 'think'}], things: [], mood: 'idea'});
+  box.classList.add('busy'); duo.innerHTML = ART.scene('darbari', {a: {look: 'librarian', colour: 0}, b: {look: 'teacher', colour: 2}}, {place: 'library', people: [{who: 'a', does: 'read'}, {who: 'b', does: 'think'}], things: [], mood: 'idea'});
   c.append(el('h2', '', mem.job.title), step, list, bar, el('p', 't', t('This takes a few minutes. You can close the page and come back.'))); box.append(duo, c);
   for (let miss = 0; me === view;) {
     let j; try { const r = await fetch('api/jobs/' + mem.job.id); j = r.status === 404 ? {state: 'failed', why: 'server बंद हो गया था, किताब पूरी नहीं हुई।'} : await r.json(); miss = 0; } catch { if (++miss > 20) j = {state: 'failed', why: 'server से संपर्क नहीं हो पा रहा।'}; }
@@ -720,12 +749,17 @@ $('back').onclick = leave; $('out').onclick = () => { $('diary').close(); leave(
 $('langX').onclick = () => smooth(() => $('langs').close()); $('langs').onclick = e => { if (e.target === $('langs')) smooth(() => $('langs').close()); };
 $('bookX').onclick = () => $('book').close(); $('prevP').onclick = () => openPage(at - 1); $('nextP').onclick = () => openPage(at + 1);
 $('pause').onclick = () => { paused = !paused; $('pause').textContent = t(paused ? 'Chalo' : 'Ruko'); };
+addEventListener('keydown', e => {  // on a keyboard, in a lane: Space stops and starts the gossip, Esc goes back to the book
+  if ($('lane').hidden || document.querySelector('dialog[open]') || e.target.closest('input,textarea') || e.repeat || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.key === 'Escape') leave(); else if (e.key === ' ' && !e.target.closest('button,a') && !$('pause').hidden) { e.preventDefault(); $('pause').click(); }
+});
 const captions = () => { document.body.classList.toggle('no-en', !mem.en || mem.lang === 'en'); $('enBtn').setAttribute('aria-pressed', mem.en); $('enBtn').hidden = mem.lang === 'en'; };
 $('enBtn').onclick = () => { mem.en = !mem.en; keep(); captions(); };
 function route() {
+  menu();
   run++; hushNow(); document.querySelectorAll('dialog[open]').forEach(d => d.close());
   const m = location.hash.match(/^#\/(books\/[a-z0-9-]+|made\/[\w-]{16})(?:\/(\d{1,2}))?$/), go = location.hash.match(/^#\/(aage|shelf|mera|kala)(?:\/([\w-]{4,64}))?$/);
-  if (location.hash === '#/shuru' || !mem.seen && /^(#\/?)?$/.test(location.hash)) return landing();
+  if (/^(#\/?|#\/shuru)?$/.test(location.hash)) return landing();
   else if (go?.[1] === 'kala' && ART.STYLE[go[2]]) return artWorld(go[2]);
   else if (go?.[1] === 'kala') return artPage().then(() => go[2] && document.getElementById('kala-' + go[2])?.scrollIntoView({block: 'start'}));
   else if (go) { const [, where, id] = go, m = where === 'aage' && myBook('made/' + id); if (where === 'mera') return id ? takeShelf(id) : myShelf(); if (where === 'shelf' && id) return theirShelf(id); return nextFrom(m) ? newBook(false, m) : home(id ? 'made/' + id : 'books/nirmala'); }
