@@ -78,7 +78,7 @@ def reply(ai, scene, talk, told, text, lang="hi"):
     def check(d):
         lines = []
         for l in d["lines"][:2]:
-            t, k = re.sub(r"\s*[{\[(]?\s*baat_id\W*\d*\s*[}\])]?|[{}\[\]]", "", str(l["text"])).strip(), str(l["who"]).strip().lower()
+            t, k = re.sub(r"[{}\[\]]", "", director.spoken(l["text"])).strip(), str(l["who"]).strip().lower()
             t = re.sub(r"(भाई साहब|भाईसाहब|बहन जी|बहनजी|भैया|भाई)\s*[,!]\s*", "", t)  # nobody knows who is listening
             if k not in scene["tellers"] or not t or len(t.split()) > 32:
                 raise Problem("each line needs who from the two ids, and text of 1 to 18 words")
@@ -87,7 +87,7 @@ def reply(ai, scene, talk, told, text, lang="hi"):
             if not tongue.speaks(t, lang):
                 raise Problem(f"text must be in {tongue.LANGS[lang]['english']}, in its own script")
             i = int(l.get("baat_id") or 0)
-            lines.append(dict(who=k, text=t[:300], en=str(l.get("en", ""))[:300], fact=i if i in baat else 0))
+            lines.append(dict(who=k, text=t[:300], en=director.spoken(l.get("en"))[:300], fact=i if i in baat else 0))
         if not lines or lines[0]["who"] != who:
             raise Problem(f"the first line must be by {who}")
         return lines
@@ -163,7 +163,7 @@ def practice(ai, scene, text, lang="hi"):
             raise Problem("done needs exactly 3 answers")
         if not tongue.speaks(str(d["text"]), lang):
             raise Problem(f"text must be in {tongue.LANGS[lang]['english']}, in its own script")
-        return dict(done=[x is True for x in d["done"]], text=str(d["text"])[:400], en=str(d.get("en", ""))[:400])
+        return dict(done=[x is True for x in d["done"]], text=director.spoken(d["text"])[:400], en=director.spoken(d.get("en"))[:400])
 
     r = director.ask(ai, "practice", director.voice(scene["tellers"], lang), f"""user ने यह अभ्यास बोलकर किया: {p['task']}
 अच्छे जवाब की 3 निशानियाँ: {json.dumps(p['checks'], ensure_ascii=False)}

@@ -151,6 +151,13 @@ for junk in ("not json", dict(mohallas=[]), dict(mohallas=[dict(name="x", style=
     assert len(sound(plan(junk))) == 3, junk
 assert len(plan(two, pages=long[:3])) == 1 and len(sound(plan(two, most=1))) == 1
 assert plan(two | dict(people=[dict(name="रवि", kaun="दूल्हे के पिता"), "x"]))[0]["log"] == "रवि (दूल्हे के पिता)"
+# 10b. The AI's private marks are never heard or read.
+for x in ("बाहर निकल गईं। id: 6", "बाहर निकल गईं। {baat_id: 6}", "बाहर निकल गईं। (baat id 6)", "बाहर निकल गईं। [id=6]", 'बाहर निकल गईं। "id": 6', "बाहर निकल गईं। ID 6", "बाहर निकल गईं। आईडी: ६", "बाहर निकल गईं। baat_id"):
+    assert d.spoken(x) == "बाहर निकल गईं।", (x, d.spoken(x))
+assert d.spoken("निकल गईं। id: 6 तुम बताओ?") == "निकल गईं। तुम बताओ?" and d.spoken(None) == ""
+for x in ("मेरी email id भूल गई!", "Covid 19 के बाद", "10 हज़ार दिए, id card भी", "I did 6 rounds", "घड़ी में 6 बजे"):
+    assert d.spoken(x) == x, (x, d.spoken(x))
+leak = run(fake(write=edit(WRITE, lambda w: [l.update(text=l["text"] + " id: 6", en=l["en"] + " (id: 6)") for l in w["lines"]])))["scenes"][0]["lines"]; assert not [l for l in leak if "id" in l["text"] or "id: 6" in l["en"]]
 # 11. The finished book keeps its mohalla. A lane that fails is left out; if all fail, the run stops.
 steps = []; ai = fake()
 with contextlib.redirect_stdout(io.StringIO()):

@@ -27,6 +27,14 @@ MODEL, PRICE_IN, PRICE_OUT = "gemma4", 35, 90  # credits per million tokens, fro
 MAX_WORDS, MIN_FACTS = 2500, 4
 # Old books insult people's skin, body, race and caste. Such lines stay on the real page, but nobody in the mohalla repeats them.
 RUDE = re.compile(r"हबशी|हब्शी|नीग्रो|negro|कलूट|(?<![\u0900-\u097f])(काल|गोर|साँवल|सांवल)[ेाी]\s+(रंग|चमड़ी|आदमी|औरत|मुँह)|रंग[^।,]{0,14}(?<![\u0900-\u097f])(काल|गोर|साँवल|सांवल)[ेाी]|(?<![\u0900-\u097f])मोट[ेाी]\s+(हैं|है|थे|था|थी|आदमी|औरत|पेट|शरीर)|अछूत|नीच जात|नीची जात|छोटी जात|चमार|भंगी", re.I)
+# The AI marks which piece of news a line tells, like "baat_id: 6". Sometimes the mark slips into the words. Nobody should hear it.
+MARK = re.compile(r"""\s*[{\[(]?\s*["']?(?:(?<![A-Za-z_])(?:baat|fact|lie)[ _]?id["']?\W{0,4}\d*|(?<![A-Za-z_])id["']?\s*[:=#-]?\s*\d+|(?<![\u0900-\u097f])आईडी\s*[:=#-]?\s*\d+)\s*[}\])]?""", re.I)
+
+
+def spoken(text):
+    """Only what should be heard and read."""
+    return " ".join(MARK.sub(" ", str(text or "")).split())
+
 MIN_LANE, SKIM = 250, 3500  # fewest words in a lane, and how many words of a long book the producer looks at
 
 TELLERS = [("woman", "old_woman"), ("barber", "tea_seller"), ("teen_girl", "maid")]  # who gossips in scene 1, 2, 3
@@ -417,12 +425,12 @@ fixes: ज़्यादा से ज़्यादा 4 सबसे कम�
             print(f"  witness: not quite {p['who']}, {p.get('why', '')}")
     for x in (d.get("fixes") or [])[:4]:
         try:
-            i, text = int(x["line"]), str(x["text"]).strip()
+            i, text = int(x["line"]), spoken(x["text"])
         except (KeyError, TypeError, ValueError):
             continue
         if 0 <= i < len(lines) and not lines[i]["fact"] and 0 < len(text.split()) <= min(25, max(8, len(lines[i]["text"].split()) + 4)) and re.search("[\u0900-\u097f]", text) and not RUDE.search(text):
             print(f"  witness: \"{lines[i]['text']}\" -> \"{text}\"")
-            lines[i].update(text=text, en=str(x.get("en", "")))
+            lines[i].update(text=text, en=spoken(x.get("en")))
 
 
 # ================= step 3: write the gossip. The writer is not told which two are false =================
@@ -433,7 +441,7 @@ def write(ai, scene):
     def check(d):
         lines = []
         for l in d["lines"]:
-            who, text, baat = str(l["who"]).strip().lower(), str(l["text"]).strip(), int(l.get("baat_id") or 0)
+            who, text, baat = str(l["who"]).strip().lower(), spoken(l["text"]), int(l.get("baat_id") or 0)
             if who not in tellers or not text:
                 raise Problem(f"who must be {tellers[0]} or {tellers[1]}, and text must not be empty")
             if len(text.split()) > 32:
@@ -441,7 +449,7 @@ def write(ai, scene):
             if RUDE.search(text):
                 raise Problem(f"this line insults somebody's looks, race or caste: {text[:60]}")
             baat = baat if 1 <= baat <= len(told) else 0
-            lines.append(dict(who=who, text=text, en=str(l.get("en", "")), fact=baat, lie=baat in lies, punch=l.get("punch") is True))
+            lines.append(dict(who=who, text=text, en=spoken(l.get("en")), fact=baat, lie=baat in lies, punch=l.get("punch") is True))
         if not 10 <= len(lines) <= 16:
             raise Problem(f"{len(lines)} lines, 14 are needed")
         used = {l["fact"] for l in lines} - {0}
@@ -455,9 +463,9 @@ def write(ai, scene):
             raise Problem(f"these lines tell things about the people in the book that are not in the list: {sorted(invented)}. Only opinions and jokes may be added")
         lines = [l for i, l in enumerate(lines) if i not in invented]
         v = d.get("invite") if isinstance(d.get("invite"), dict) else {}
-        text = str(v.get("text") or "").strip()
+        text = spoken(v.get("text"))
         good = 3 <= len(text.split()) <= 28 and "?" in text and v.get("who") in tellers
-        scene["invite"] = dict(who=v["who"], text=text, en=str(v.get("en", ""))) if good else dict(who=tellers[0], text="अरे, ऐसे चुपचाप क्या सुनना? इधर आओ, तुम बताओ! तुम्हारी क्या राय है?", en="Why just listen quietly? Come here, you tell us! What do you think?")
+        scene["invite"] = dict(who=v["who"], text=text, en=spoken(v.get("en"))) if good else dict(who=tellers[0], text="अरे, ऐसे चुपचाप क्या सुनना? इधर आओ, तुम बताओ! तुम्हारी क्या राय है?", en="Why just listen quietly? Come here, you tell us! What do you think?")
         return lines
 
     scene["lines"] = ask(ai, "write", voice(tellers), f"किताब का हिस्सा: {scene['about']}\nलोग: {people(scene)}\nमोहल्ले तक पहुँची बातें:\n" + json.dumps(told, ensure_ascii=False) + "".join(f"\n{k} को ख़बर कैसे मिली: {v}" for k, v in scene.get("know", {}).items()) + f"""

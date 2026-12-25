@@ -54,7 +54,7 @@ class Pretend:
         you = json.loads(re.search(r"ने अभी कहा: (.+)", user)[1])
         if (k := asked(user)) != "hi" and not self.stubborn:
             return dict(lines=[dict(who=who[0], text=LINE[k], en="The lane is quiet.", baat_id=0), dict(who=who[1], text=LINE[k], en="The lane is quiet.", baat_id=int(news[1]) if news else 0)])
-        return dict(lines=[dict(who=who[0], text=f"अच्छा, तो तुम कहते हो {' '.join(you.split()[:8])}! वाह!", en="So that is what you say! Wow!", baat_id=0),
+        return dict(lines=[dict(who=who[0], text=f"अच्छा, तो तुम कहते हो {' '.join(you.split()[:8])}! वाह! id: 6", en="So that is what you say! Wow! (id: 6)", baat_id=0),
                            dict(who=who[1], text=f"और सुनो! {' '.join(news[2].split()[:22])} तुम क्या कहोगे? {{baat_id: 6}}" if news else "हमारे पास तो बातें ख़त्म हो गईं।", en="And listen to this! What would you say?", baat_id=int(news[1]) if news else 0)])
 
     def say(self, who, text, lang="hi"):
@@ -110,7 +110,7 @@ for b in json.loads((director.HERE / "books/shelf.json").read_text()):
 said = [dict(who="woman", text="घी मिलावटी था"), dict(who="old_woman", text="हाय राम!")]
 ask = dict(book="books/nirmala", scene=0, talk=said, told=[1, 3], text="आंटी, घी पर तो बस बहस हुई थी")
 code, r = call("POST", "/api/reply", ask); assert code == 200 and [l["who"] for l in r["lines"]] == ["woman", "old_woman"] and all(l["audio"] for l in r["lines"]) and r["caught"] == [3], (code, r)
-assert "baat" not in r["lines"][1]["text"] and r["lines"][1]["text"].endswith("?")
+assert "baat" not in r["lines"][1]["text"] and not re.search(r"id\W*\d", r["lines"][0]["text"] + r["lines"][0]["en"]) and r["lines"][1]["text"].endswith("?")
 assert r["lines"][1]["fact"] == 7, "the lie that is still untold comes next"
 assert call("POST", "/api/reply", ask | dict(told=[1]))[1]["caught"] == [], "a lie nobody told cannot be caught"
 assert [l["who"] for l in call("POST", "/api/reply", ask | dict(text="सच में?"))[1]["lines"]] == ["old_woman", "woman"], "the last one to speak answers"
