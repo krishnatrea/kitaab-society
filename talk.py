@@ -119,7 +119,7 @@ def who_answers(scene, talk, text, lang="hi"):
     said = set(re.findall(r"[\w\u0900-\u0D7F]+", text.lower()))
     calls = {}
     for k in scene["tellers"]:
-        calls[k] = set((PEOPLE[k]["name"] + " " + PEOPLE[k]["name_hi"] + " " + tongue.name(k, lang, tongue.folk(scene)) + (" " + " ".join(CATALOG["folk"][scene["style"]]["names"][k]) if scene.get("folk") else "")).lower().split())
+        calls[k] = set((PEOPLE[k]["name"] + " " + PEOPLE[k]["name_hi"] + " " + tongue.name(k, lang) + " " + tongue.name(k, lang, tongue.folk(scene)) + (" " + " ".join(CATALOG["folk"][scene["style"]]["names"][k]) if scene.get("folk") else "")).lower().split())
     for k in scene["tellers"]:
         called = calls[k] - set().union(*(v for x, v in calls.items() if x != k))  # "babu" may be a part of both names
         if said & called or lang not in ("hi", "en") and any(w.startswith(re.sub(r"[^\w]$", "", c)) for w in said for c in called if len(c) > 3):  # other languages change the end of a name when you call someone

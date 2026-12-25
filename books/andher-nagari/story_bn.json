@@ -1,0 +1,492 @@
+{
+ "title": "अंधेर नगरी",
+ "title_en": "The Lawless City",
+ "by": "Bhartendu Harishchandra",
+ "kind": "story",
+ "unit": "page",
+ "link": "https://hi.wikisource.org/wiki/भारतेंदु-नाटकावली/८–अंधेर_नगरी_(चौथा_अंक)",
+ "scenes": [
+  {
+   "title": "ছাগলের ইনসাফ",
+   "about": "আন্দের নগরীর দরবারে এক লোক ইনসাফ চাইতে এল। ওর ছাগলটা দেওয়ালের নিচে চাপা পড়ে গেছে। রাজা দোষী খুঁজতে বেরোলেন, আর একেকজন একেকজনের ওপর দোষ চাপাতে লাগল।",
+   "style": "darbari",
+   "folk": true,
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    655,
+    659
+   ],
+   "tellers": [
+    "minister",
+    "maid"
+   ],
+   "know": {
+    "minister": "दरबार में सबसे आगे खड़े थे",
+    "maid": "परदे के पीछे से पंखा झलते हुए सब सुना"
+   },
+   "cast": {
+    "raja": {
+     "name": "রাজা",
+     "kaun": "अंधेर नगरी का चौपट राजा",
+     "look": "king",
+     "colour": 0
+    },
+    "mantri": {
+     "name": "মন্ত্রী",
+     "kaun": "राजा के मंत्री",
+     "look": "minister",
+     "colour": 1
+    },
+    "faryadi": {
+     "name": "ফরিয়াদী",
+     "kaun": "जिसकी बकरी दबी",
+     "look": "farmer",
+     "colour": 2
+    },
+    "kallu": {
+     "name": "কাল্লু বানিয়া",
+     "kaun": "जिसकी दीवार गिरी",
+     "look": "merchant",
+     "colour": 3
+    },
+    "bhishti": {
+     "name": "ভৃষ্টি",
+     "kaun": "मशक से पानी ढोने वाला",
+     "look": "worker",
+     "colour": 0
+    },
+    "kotwal": {
+     "name": "কোতোয়াল",
+     "kaun": "नगर का कोतवाल",
+     "look": "soldier",
+     "colour": 1
+    }
+   },
+   "facts": [
+    {
+     "id": 1,
+     "fact": "কাল্লু বানিয়ার দেওয়াল ভেঙে পড়ল আর ফরিয়াদীর ছাগল তার নিচে চাপা পড়ল।",
+     "rumour": null,
+     "book": {
+      "page": 656,
+      "mark": "महाराज! कल्लू बनियाँ की दीवार गिर पड़ी सो मेरी बकरी उसके नीचे दब",
+      "text": "फ०––महाराज! कल्लू बनियाँ की दीवार गिर पड़ी सो मेरी बकरी उसके नीचे दब गई। दोहाई है महाराज, न्याव हो।"
+     },
+     "fact_en": "Kallu Baniya's wall fell and the complainant's goat got crushed under it.",
+     "rumour_en": null
+    },
+    {
+     "id": 2,
+     "fact": "রাজা চাকরকে হুকুম দিলেন যে দেওয়ালটাকে ধরে নিয়ে এসো।",
+     "rumour": null,
+     "book": {
+      "page": 656,
+      "mark": "से) कल्लू बनिये की दीवार को अभी पकड़",
+      "text": "राजा––(नौकर से) कल्लू बनिये की दीवार को अभी पकड़ लाओ।"
+     },
+     "fact_en": "The King ordered the servant to go arrest the wall.",
+     "rumour_en": null
+    },
+    {
+     "id": 3,
+     "fact": "মন্ত্রী জানালেন যে দেওয়ালের ভাই তো আর ছেলে হয় না।",
+     "rumour": "মন্ত্রী দেওয়ালের ভাইকে, মানে পাশের দেওয়ালটাকে ধরে নিয়ে এলেন।",
+     "book": {
+      "page": 656,
+      "mark": "महाराज! दीवार ईट-चूने की होती है, उसको भाई बेटा नहीं",
+      "text": "मंत्री––महाराज! दीवार ईट-चूने की होती है, उसको भाई बेटा नहीं होता।"
+     },
+     "fact_en": "The Minister pointed out that a wall's brother isn't its son.",
+     "rumour_en": "The Minister brought the wall's brother—the wall right next to it.",
+     "true_shot": {
+      "place": "court",
+      "people": [
+       {
+        "who": "mantri",
+        "does": "talk"
+       }
+      ],
+      "things": [
+       "books"
+      ],
+      "mood": "idea"
+     },
+     "lie_shot": {
+      "place": "court",
+      "people": [
+       {
+        "who": "mantri",
+        "does": "give"
+       }
+      ],
+      "things": [
+       "bricks"
+      ],
+      "mood": "confused"
+     }
+    },
+    {
+     "id": 4,
+     "fact": "কারিগর দোষ চুন-মিস্ত্রির ওপর চাপাল যে সে দুর্বল চুন বানিয়েছে।",
+     "rumour": null,
+     "book": {
+      "page": 657,
+      "mark": "नहीं, चूनेवाले ने ऐसा बोदा चूना बनाया कि दीवार गिर",
+      "text": "कारीगर––महाराज, मेरा कुछ कसूर नहीं, चूनेवाले ने ऐसा बोदा चूना बनाया कि दीवार गिर पड़ी।"
+     },
+     "fact_en": "The mason blamed the lime-mixer for making the mortar too weak.",
+     "rumour_en": null
+    },
+    {
+     "id": 5,
+     "fact": "চুন-মিস্ত্রি বলল যে ভৃষ্টি চুনে জল বেশি দিয়ে দিয়েছিল।",
+     "rumour": null,
+     "book": {
+      "page": 657,
+      "mark": "भिश्ती ने चूने में पानी ढेर दे दिया",
+      "text": "चूनेवाला––महाराज! मेरा कुछ दोष नहीं; भिश्ती ने चूने में पानी ढेर दे दिया, इसी से चूना कमजोर हो गया होगा।"
+     },
+     "fact_en": "The lime-mixer said the Bhishti put too much water in the mix.",
+     "rumour_en": null
+    },
+    {
+     "id": 6,
+     "fact": "মেষপালক বলল যে কোতোয়ালের সওয়ারি দেখতে গিয়ে ছোট-বড় ভেড়ার খেয়াল ছিল না।",
+     "rumour": null,
+     "book": {
+      "page": 658,
+      "mark": "कोतवाल साहब की सवारी ॐ आई, सो उसके देखने में मैंने छोटी बड़ी भेड़ का खयाल नहीं किया",
+      "text": "गो गॅडेरिया––महाराज! उधर से कोतवाल साहब की सवारी ॐ आई, सो उसके देखने में मैंने छोटी बड़ी भेड़ का खयाल नहीं किया, मेरा कुछ कसूर नहीं।"
+     },
+     "fact_en": "The shepherd said he was distracted by the Kotwal's procession and ignored the sheep.",
+     "rumour_en": null
+    },
+    {
+     "id": 7,
+     "fact": "রাজা কোতোয়ালকে ফাঁসির হুকুম দিলেন আর দরবার শেষ করলেন।",
+     "rumour": "রাজা শেষমেশ ছাগলটাকেই দোষী সাব্যস্ত করলেন আর সবাইকে মিষ্টি খাইয়ে বিদায় করলেন।",
+     "book": {
+      "page": 659,
+      "mark": "जाओ, कोतवाल को अभी फॉसी दो। दरबार",
+      "text": "राजा––कुछ नहीं, महाराज महाराज ले जाओ, कोतवाल को अभी फॉसी दो। दरबार बरखास्त।"
+     },
+     "fact_en": "The King ordered the Kotwal to be hanged and adjourned the court.",
+     "rumour_en": "In the end, the King blamed the goat, gave everyone sweets, and sent them away.",
+     "true_shot": {
+      "place": "court",
+      "people": [
+       {
+        "who": "raja",
+        "does": "argue"
+       },
+       {
+        "who": "kotwal",
+        "does": "cry"
+       }
+      ],
+      "things": [],
+      "mood": "danger"
+     },
+     "lie_shot": {
+      "place": "court",
+      "people": [
+       {
+        "who": "raja",
+        "does": "laugh",
+        "holds": "plate"
+       },
+       {
+        "who": "kotwal",
+        "does": "eat"
+       }
+      ],
+      "things": [
+       "throne"
+      ],
+      "mood": "joy"
+     }
+    }
+   ],
+   "lies": [
+    3,
+    7
+   ],
+   "lines": [
+    {
+     "who": "minister",
+     "text": "হুজুর, গজব হয়ে গেল! কাল্লু বানিয়ার দেওয়াল ভেঙে পড়েছে আর এক গরিবের ছাগল তার নিচে চাপা পড়েছে।",
+     "fact": 1,
+     "lie": false,
+     "clip": null,
+     "en": "My lady, disaster! Kallu Baniya's wall collapsed and a poor man's goat got crushed under it.",
+     "shot": 0
+    },
+    {
+     "who": "maid",
+     "text": "বেচারা ছাগলটা! তা দরবারে এল কে? ছাগল নাকি দেওয়াল?",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Poor goat! But who showed up at court? The goat or the wall?",
+     "shot": 0
+    },
+    {
+     "who": "minister",
+     "text": "ওর মালিক এসেছে। আর রাজা সাহেব ফরমান দিলেন, ওই দেওয়ালটাকে এখনই ধরে নিয়ে এসো!",
+     "fact": 2,
+     "lie": false,
+     "clip": null,
+     "en": "The owner came. And the King commanded, 'Bring that wall here immediately!'",
+     "shot": 1
+    },
+    {
+     "who": "maid",
+     "text": "তওবা! দেওয়াল কি হেঁটে আসবে নাকি পালকিতে চেপে?",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Good grief! Does a wall walk here or arrive in a palanquin?",
+     "shot": 1
+    },
+    {
+     "who": "minister",
+     "text": "দেওয়াল তো এল না, তাই মন্ত্রী জি ওর ভাইকে ধরে নিয়ে এলেন। মানে পাশের দেওয়ালটাকে!",
+     "fact": 3,
+     "lie": true,
+     "clip": null,
+     "en": "The wall didn't show, so the Minister brought its brother—meaning, the wall next to it!",
+     "shot": 2
+    },
+    {
+     "who": "maid",
+     "text": "ওয়াল্লাহ! তাহলে তো ছাদ ওদের খালা আর দরজা জামাই হয়ে গেল!",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Good lord! At this rate, the roof is their aunt and the door is the son-in-law.",
+     "shot": 2
+    },
+    {
+     "who": "maid",
+     "text": "আমি পর্দার আড়ালে পাখা ঝলাচ্ছিলাম। কারিগর বলল, আমার দোষ নেই, চুন-মিস্ত্রি চুনটাই দুর্বল বানিয়েছে।",
+     "fact": 4,
+     "lie": false,
+     "clip": null,
+     "en": "I was fanning from behind the curtain. The mason said, 'Not my fault, the lime-mixer made the mortar too weak.'",
+     "shot": 3
+    },
+    {
+     "who": "minister",
+     "text": "চুন-মিস্ত্রি বলল, আমারও দোষ নেই, ভৃষ্টি জল বেশি দিয়ে দিয়েছিল।",
+     "fact": 5,
+     "lie": false,
+     "clip": null,
+     "en": "The lime-mixer said, 'Not mine either, the Bhishti added too much water.'",
+     "shot": 3
+    },
+    {
+     "who": "maid",
+     "text": "আমাদের বাওরচিখানাতেও তো এটাই হয়। ডাল পাতলা হলে দোষ কুয়োর!",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Same thing happens in our kitchen. If the dal is too thin, it's the well's fault.",
+     "shot": 3
+    },
+    {
+     "who": "minister",
+     "text": "তারপর মশক-ওয়ালা, তারপর মেষপালক। মেষপালক বলল, কোতোয়ালের সওয়ারি দেখতে গিয়ে ভেড়ার দিকে খেয়াল ছিল না!",
+     "fact": 6,
+     "lie": false,
+     "clip": null,
+     "en": "Then it was the water-carrier, then the shepherd. The shepherd said, 'I was so busy watching the Kotwal's parade that I lost track of the sheep!'",
+     "shot": 4
+    },
+    {
+     "who": "maid",
+     "text": "এই দেখুন! শুরু হয়েছিল ছাগল দিয়ে, পৌঁছে গেল ভেড়াতে। এবার উট কবে আসবে?",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Look at that! Started with a goat, ended up with sheep. When does the camel make an appearance?",
+     "shot": 4
+    },
+    {
+     "who": "minister",
+     "text": "আমি একদম সামনে দাঁড়িয়ে ছিলাম। ভয় হচ্ছিল যে পরের নম্বরটা আমার পাগড়ির না চলে আসে!",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "I was standing right at the front. I was terrified my turban would be next on the list.",
+     "shot": 4
+    },
+    {
+     "who": "maid",
+     "text": "কিন্তু শেষমেশ সব ঠিক হলো! রাজা সাহেব ছাগলটাকেই দোষী সাব্যস্ত করলেন, আর সবাইকে মিষ্টি খাইয়ে বিদায় করলেন।",
+     "fact": 7,
+     "lie": true,
+     "clip": null,
+     "en": "But a happy ending! The King found the goat guilty, fed everyone sweets, and sent them home.",
+     "shot": 5
+    },
+    {
+     "who": "minister",
+     "text": "মিষ্টি? আম্মা, তাই তো কোতোয়াল সাহেবের মুখটা কেমন অদ্ভুত দেখাচ্ছিল...",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Sweets? Oh, that explains why the Kotwal's face looked so weird...",
+     "shot": 5
+    }
+   ],
+   "pauses": [
+    5,
+    10
+   ],
+   "practice": null,
+   "think": {
+    "minister": {
+     "text": "হুমম... দাঁড়ান, একটু মনে করতে দিন...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
+    },
+    "maid": {
+     "text": "আরে, এটা তো ভাবতে হবে...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
+    }
+   },
+   "invite": {
+    "who": "maid",
+    "text": "আপনি বলুন তো, কখনো কি এমন হয়েছে যে ভুল অন্য কারোর ছিল, আর ঘুরেফিরে দোষ আপনার ওপর এল?",
+    "clip": null,
+    "en": "Tell me, has it ever happened that someone else messed up, but the blame circled back to you?"
+   },
+   "text": [
+    [
+     655,
+     "(राजा, मंत्री और नौकर लोग यथास्थान स्थित है)\n\nएक सेवक––(चिल्लाकर) पान खाइए, महाराज।\n\nराजा––(पीनक से चौंक के घबड़ाकर उठता है) क्या कहा?\n\nसुपनखा आई ए महाराज। (भागता है)।\n\nमंत्री––(राजा का हाथ पकड़कर) नहीं नहीं, यह कहता है कि पान खाइए महाराज।\n\nराजा––दुष्ट लुच्चा पाजी। नाहक हमको डरा दिया। मंत्री इसको सौ कोड़े लगें। मंत्री-महाराज! इसका क्या दोष है? न तमोली पान लगाकर देता, न यह पुकारता।\n\nराजा––अच्छा, तमोली को दो सौ कोड़े लगें।\n\nमंत्री––पर महाराज, आप पान खाइए सुनकर थोड़े ही डरे हैं, आप तो सुपनखा के नाम से डरे हैं, सुपनखा की सजा हो।\n\nराजा––(घबड़ाकर) फिर वही नाम? मंत्री तुम बड़े खराब आदमी हो। हम रानी से कह देंगे कि मंत्री बेर-बेर तुमको सौत बुलाने चाहता है। नौकर! नौकर! शराब––"
+    ],
+    [
+     656,
+     "दूसरा नौकर––(एक सुराही में से एक गिलास में शराब उमलकर देता है) लीजिए महाराज। पीजिए महाराज।\n\nराजा––(मुँह बना-बनाकर पीता है) और दे।\n\n(नेपथ्य में––'दुहाई है दुहाई का शब्द होता है)\n\nकौन चिल्लाता है-पकड़ लाभो।\n\n(दो नौकर एक फर्यादी को पकड़ लाते हैं)\n\nफ०––दोहाई है महाराज दोहाई है। हमारा न्याव होय।\n\nराजा––चुप रहो। तुम्हारा न्याव यहाँ ऐसा होगा कि जैसा जम के यहाँ भी न होगा––बोलो क्या हुआ?\n\nफ०––महाराज! कल्लू बनियाँ की दीवार गिर पड़ी सो मेरी बकरी उसके नीचे दब गई। दोहाई है महाराज, न्याव हो।\n\nराजा––(नौकर से) कल्लू बनिये की दीवार को अभी पकड़ लाओ।\n\nमंत्री––महाराज, दीवार नहीं लाई जा सकती।\n\nराजा––अच्छा, उसका भाई, लड़का, दोस्त, प्राशना जो हो उसको पकड़ लाओ।\n\nमंत्री––महाराज! दीवार ईट-चूने की होती है, उसको भाई बेटा नहीं होता।\n\nराजा––अच्छा, कल्लू बनिये को पकड़ लाभो। (नौकर"
+    ],
+    [
+     657,
+     "लोग दौड़कर बाहर से बनिये को पकड़ लाते हैं) क्यों बे बनिये! इसकी लरकी, नहीं बरकी क्यो दबकर मर गई?\n\nमंत्री––बरकी नहीं महाराज, बकरी।\n\nराजा––हॉ हॉ, बकरी क्यो मर गई––बोल, नहीं अभी फॉसी देता हूँ।\n\nकल्लू––महाराज! मेरा कुछ दोष नहीं। कारीगर ने ऐसी दीवार बनाई कि गिर पड़ी।\n\nराजा––अच्छा, इस मल्लू को छोड़ दो, कारीगर को पकड़ लायो। (कल्लू जाता है, लोग कारीगर को पकड़कर लाते है) क्यो बे कारीगर! इसकी बकरी किस तरह मर गई?\n\nकारीगर––महाराज, मेरा कुछ कसूर नहीं, चूनेवाले ने ऐसा बोदा चूना बनाया कि दीवार गिर पड़ी।\n\nराजा––अच्छा, इस कारीगर को बुलाओ, नहीं नहीं निकालो, उस चूनेवाले को बुलायो। (कारीगर निकाला जाता है, चूनेवाला पकड़कर लाया जाता है) क्यों बे खैर-सुपाड़ी चूनेवाले! इसकी कुबरी कैसे मर गई?\n\nचूनेवाला––महाराज! मेरा कुछ दोष नहीं; भिश्ती ने चूने में पानी ढेर दे दिया, इसी से चूना कमजोर हो गया होगा।"
+    ],
+    [
+     658,
+     "राजा––अच्छा, चुन्नीलाल को निकालो, भिश्ती को पकड़ो (चूनेवाला निकाला जाता है, भिश्ती लाया जाता है) क्यों बे भिश्ती! गंगा-जमुना की किश्ती! इतना पानी क्यो दिया कि इसकी बकरी गिर पड़ी और दीवार दब गई?\n\nभिश्ती––महाराज! गुलाम का कोई कसूर नहीं, कस्साई-मसक इतनी बड़ी बना दी कि उसमें पानी जादे आ गया।\n\nराजा––अच्छा, कस्साई को लाआ, भिश्ती निकालो। (लोग भिश्ती को निकालते हैं कस्साई को लाते हैं) क्यो बे कस्साई, मशक ऐसी क्यो बनाई कि दीवार लगाई बकरी दबाई?\n\nकस्साई––महाराज! गँड़ेरिया ने टके पर ऐसी बड़ी भेड़ मेरे हाथ बेची कि उसकी मशक बड़ी बन गई।\n\nराजा––अच्छा कस्साई को निकालो, डँगेरिए को लाओ।\n\n(कस्साई निकाला जाता है, गड़ेरिया आता है) क्यों बे ऊख पौंड़े के गँड़ेरिये, ऐसी बड़ी भेड़ क्यों बेचा कि बकरी मर गई?\n\nगो गॅडेरिया––महाराज! उधर से कोतवाल साहब की सवारी ॐ आई, सो उसके देखने में मैंने छोटी बड़ी भेड़ का खयाल नहीं किया, मेरा कुछ कसूर नहीं।\n\n.ना०-३६"
+    ],
+    [
+     659,
+     "राजा––अच्छा, इसको निकालो, कोतवाल को अभी सरब-मुहर पकड़ लायो। (गँड़ेरिया निकाला जाता है, कोत-वाल पकड़ा आता है) क्यो बे कोतवाल! तैने सवारी ऐसी धूम से क्यों निकाली कि गॅड़ेरिए ने घबड़ाकर बड़ी भेड़ बेची, जिससे बकरी गिरकर कल्लू बनियाँ दब गया?\n\nतवाल––महाराज महाराज! मैंने तो कोई कसूर नहीं किया, मैं तो शहर के इंतजाम के वास्ते जाता था।\n\n(आप ही आप) यह तो बड़ा गजब हुआ, ऐसा न हो कि यह बेवकूफ इस बात पर सारे नगर को फूँक दे या फॉसी दे। (कोतवाल से) यह नहीं, तुमने ऐसे धूम से सवारी क्यो निकाला?\n\nराजा––हाँ हाँ, यह नहीं, तुमने ऐसे धूम से सवारी क्यों निकाला कि उसकी बकरी दबी?\n\nकोतवाल––महाराज महाराज––\n\nराजा––कुछ नहीं, महाराज महाराज ले जाओ, कोतवाल को अभी फॉसी दो। दरबार बरखास्त।\n\n(लोग एक तरफ से कोतवाल को पकडकर ले जाते हैं, दूसरी ओर से मंत्री को पकडकर राजा जाते हैं)\n\n(जवनिका गिरती है)\n\n←\n\nचौथा अंक\n\nभारतेंदु-नाटकावली  (1935)\n\nद्वारा भारतेन्दु हरिश्चंद्र छठा अंक → 153497भारतेंदु-नाटकावली1935भारतेन्दु हरिश्चंद्र"
+    ]
+   ],
+   "title_en": "Justice for the Goat",
+   "missing": [
+    "holds: pot",
+    "things: rope",
+    "wanted: goat",
+    "wanted: sheep"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "people": [
+      {
+       "who": "faryadi",
+       "does": "cry"
+      }
+     ],
+     "things": [
+      "bricks"
+     ],
+     "mood": "sad"
+    },
+    {
+     "place": "court",
+     "people": [
+      {
+       "who": "raja",
+       "does": "argue"
+      },
+      {
+       "who": "bhishti",
+       "does": "bow"
+      }
+     ],
+     "things": [
+      "throne"
+     ],
+     "mood": "fight"
+    },
+    {
+     "place": "court",
+     "people": [
+      {
+       "who": "mantri",
+       "does": "give"
+      }
+     ],
+     "things": [
+      "bricks"
+     ],
+     "mood": "confused"
+    },
+    {
+     "place": "workshop",
+     "people": [
+      {
+       "who": "bhishti",
+       "does": "work"
+      }
+     ],
+     "things": [
+      "bricks"
+     ],
+     "mood": "fight"
+    },
+    {
+     "place": "street",
+     "people": [
+      {
+       "who": "kotwal",
+       "does": "walk",
+       "holds": "sword"
+      },
+      {
+       "who": "faryadi",
+       "does": "wow"
+      }
+     ],
+     "things": [
+      "horse"
+     ],
+     "mood": "gossip"
+    },
+    {
+     "place": "court",
+     "people": [
+      {
+       "who": "raja",
+       "does": "laugh",
+       "holds": "plate"
+      },
+      {
+       "who": "kotwal",
+       "does": "eat"
+      }
+     ],
+     "things": [
+      "throne"
+     ],
+     "mood": "joy"
+    }
+   ]
+  }
+ ],
+ "lang": "bn"
+}

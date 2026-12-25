@@ -198,7 +198,7 @@
    "lines": [
     {
      "who": "teen_girl",
-     "text": "మిశ్రా దాదా, విన్నారా? సునీత ఆంటీ తన పాత సోఫాని online లో అమ్ముతుంటే, మధ్యలో ఒక మోసగాడు దూరిపోయాడు!",
+     "text": "మిథిలేశ్ బాబా, విన్నారా? సునీత ఆంటీ తన పాత సోఫాని online లో అమ్ముతుంటే, మధ్యలో ఒక మోసగాడు దూరిపోయాడు!",
      "en": "Mishra dada, did you hear? Sunita aunty was selling her old sofa online, and a crook turned up!",
      "fact": 0,
      "lie": false,
@@ -252,7 +252,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "దాదా, అంటే హీరో అని! మీరు కూడా అంతేనండి.",
+     "text": "బాబా, అంటే హీరో అని! మీరు కూడా అంతేనండి.",
      "en": "Dada, it means hero! Honestly.",
      "fact": 0,
      "lie": false,
@@ -270,7 +270,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "వావ్ దాదా, ఎంత నిజాయితీ! నా 200 రూపాయలు పోయిన దీపావళి నుండి మీ దగ్గరే ఉన్నాయి.",
+     "text": "వావ్ బాబా, ఎంత నిజాయితీ! నా 200 రూపాయలు పోయిన దీపావళి నుండి మీ దగ్గరే ఉన్నాయి.",
      "en": "Wow dada, so honest! You have had my 200 rupees since last Diwali.",
      "fact": 0,
      "lie": false,
@@ -306,7 +306,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "దాదా, మోసపోయినట్లు అనిపిస్తే వెంటనే 1930 కి ఫోన్ చేయండి. నంబర్ ఇప్పుడే save చేసుకోండి!",
+     "text": "బాబా, మోసపోయినట్లు అనిపిస్తే వెంటనే 1930 కి ఫోన్ చేయండి. నంబర్ ఇప్పుడే save చేసుకోండి!",
      "en": "Dada, if you ever get cheated, call 1930 at once. Save the number right now!",
      "fact": 7,
      "lie": false,
@@ -458,7 +458,8 @@
      "en": "Hmm... wait, let me remember...",
      "clip": null
     }
-   }
+   },
+   "folk": true
   }
  ],
  "title_en": "The truth about UPI",

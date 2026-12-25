@@ -185,7 +185,7 @@
    "lines": [
     {
      "who": "barber",
-     "text": "ಛೋಟು, ಕೇಳಿದ್ಯಾ? ರವಿ ಮನೇಲಿ ಬಿರುಗಾಳಿ ಬಂದಿದೆ. ಅವನ ಅಕ್ಕ ಮೀನಾ ಅವನ ಕಣ್ಣು ತೆರೆಸಿದ್ದಾಳೆ.",
+     "text": "ಭೋಮ್ಬೋಲ್, ಕೇಳಿದ್ಯಾ? ರವಿ ಮನೇಲಿ ಬಿರುಗಾಳಿ ಬಂದಿದೆ. ಅವನ ಅಕ್ಕ ಮೀನಾ ಅವನ ಕಣ್ಣು ತೆರೆಸಿದ್ದಾಳೆ.",
      "en": "Chhotu, heard? Storm at Ravi's place. His sister Meena opened his eyes.",
      "fact": 0,
      "lie": false,
@@ -469,7 +469,8 @@
     "text": "ಅರೆ, ಹೀಗೆ ಸುಮ್ಮನೆ ಏನು ಕೇಳ್ತೀರಾ? ಇಲ್ಲಿ ಬನ್ನಿ, ಹೇಳಿ! ನಿಮ್ಮನೇಲಿ ಯಾರಾದ್ರೂ EMI ಮೇಲೆ ಏನಾದ್ರೂ ತಗೊಂಡಿದ್ದಾರಾ?",
     "en": "Why just listen quietly? Come here, tell us! Has anyone at your home bought something on EMI?",
     "clip": null
-   }
+   },
+   "folk": true
   }
  ],
  "title_en": "The truth about EMI",

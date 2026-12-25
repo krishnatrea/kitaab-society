@@ -198,7 +198,7 @@
    "lines": [
     {
      "who": "teen_girl",
-     "text": "मिश्रा दादा, ऐकलं का? सुनीता आंटी आपला जुना सोफा online विकत होत्या, आणि मध्येच एक ठग घुसला!",
+     "text": "मिथिलेश बाबा, ऐकलं का? सुनीता आंटी आपला जुना सोफा online विकत होत्या, आणि मध्येच एक ठग घुसला!",
      "en": "Mishra dada, did you hear? Sunita aunty was selling her old sofa online, and a crook turned up!",
      "fact": 0,
      "lie": false,
@@ -252,7 +252,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "दादा, म्हणजे हिरो! तुम्ही पण ना.",
+     "text": "बाबा, म्हणजे हिरो! तुम्ही पण ना.",
      "en": "Dada, it means hero! Honestly.",
      "fact": 0,
      "lie": false,
@@ -270,7 +270,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "वा दादा, किती प्रामाणिक आहात! माझे २०० रुपये तर मागच्या दिवाळीपासून तुमच्याकडेच आहेत.",
+     "text": "वा बाबा, किती प्रामाणिक आहात! माझे २०० रुपये तर मागच्या दिवाळीपासून तुमच्याकडेच आहेत.",
      "en": "Wow dada, so honest! You have had my 200 rupees since last Diwali.",
      "fact": 0,
      "lie": false,
@@ -306,7 +306,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "दादा, ठगी झाली तर लगेच १९३० वर फोन करा. नंबर आताच save करा!",
+     "text": "बाबा, ठगी झाली तर लगेच १९३० वर फोन करा. नंबर आताच save करा!",
      "en": "Dada, if you ever get cheated, call 1930 at once. Save the number right now!",
      "fact": 7,
      "lie": false,
@@ -458,7 +458,8 @@
      "en": "Hmm... wait, let me remember...",
      "clip": null
     }
-   }
+   },
+   "folk": true
   }
  ],
  "title_en": "The truth about UPI",

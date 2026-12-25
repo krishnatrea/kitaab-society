@@ -198,7 +198,7 @@
    "lines": [
     {
      "who": "teen_girl",
-     "text": "মিশরা দাদা, শুনলেন? সুনিতা আন্টি নিজের পুরনো সোফা online বিক্রি করছিলেন, আর মাঝখানে এক ঠগ ঢুকে পড়ল!",
+     "text": "মিথিলেশ বাবা, শুনলেন? সুনিতা আন্টি নিজের পুরনো সোফা online বিক্রি করছিলেন, আর মাঝখানে এক ঠগ ঢুকে পড়ল!",
      "en": "Mishra dada, did you hear? Sunita aunty was selling her old sofa online, and a crook turned up!",
      "fact": 0,
      "lie": false,
@@ -252,7 +252,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "দাদা, মানে হিরো! আপনিও না!",
+     "text": "বাবা, মানে হিরো! আপনিও না!",
      "en": "Dada, it means hero! Honestly.",
      "fact": 0,
      "lie": false,
@@ -270,7 +270,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "বাহ দাদা, কী সততা! আমার ২০০ টাকা তো গত দিওয়ালির থেকে আপনার কাছেই আছে।",
+     "text": "বাহ বাবা, কী সততা! আমার ২০০ টাকা তো গত দিওয়ালির থেকে আপনার কাছেই আছে।",
      "en": "Wow dada, so honest! You have had my 200 rupees since last Diwali.",
      "fact": 0,
      "lie": false,
@@ -306,7 +306,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "দাদা, ঠকানো হলে সঙ্গে সঙ্গে ১৯৩০-এ ফোন করবেন। নম্বরটা এখনই save করে নিন!",
+     "text": "বাবা, ঠকানো হলে সঙ্গে সঙ্গে ১৯৩০-এ ফোন করবেন। নম্বরটা এখনই save করে নিন!",
      "en": "Dada, if you ever get cheated, call 1930 at once. Save the number right now!",
      "fact": 7,
      "lie": false,
@@ -458,7 +458,8 @@
      "en": "Hmm... wait, let me remember...",
      "clip": null
     }
-   }
+   },
+   "folk": true
   }
  ],
  "title_en": "The truth about UPI",

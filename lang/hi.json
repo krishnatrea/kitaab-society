@@ -292,7 +292,16 @@
   "Mohalle ki bhasha": "मोहल्ले की भाषा",
   "Bhasha badlo": "भाषा बदलो",
   "Mohalla kis bhasha mein basaayein?": "मोहल्ला किस भाषा में बसाएँ?",
-  "Gapshap, awaazein aur jawab isi bhasha mein banenge. Kitaab kisi aur bhasha mein ho, tab bhi chalega.": "गपशप, आवाज़ें और जवाब इसी भाषा में बनेंगे। किताब किसी और भाषा में हो, तब भी चलेगा।"
+  "Gapshap, awaazein aur jawab isi bhasha mein banenge. Kitaab kisi aur bhasha mein ho, tab bhi chalega.": "गपशप, आवाज़ें और जवाब इसी भाषा में बनेंगे। किताब किसी और भाषा में हो, तब भी चलेगा।",
+  "Kahaniyan": "कहानियाँ",
+  "Har kahani ek alag lekhak ki, Bharat ke ek alag kone se.": "हर कहानी एक अलग लेखक की, भारत के एक अलग कोने से।",
+  "Kaam ki baatein": "काम की बातें",
+  "Roz ke kaam ki chhoti chhoti kitaabein.": "रोज़ के काम की छोटी छोटी किताबें।",
+  "{n} galiyan": "{n} गलियाँ",
+  "Asli kahani {x} mein hai. Uske panne Sarvam AI ne Hindi mein badle, phir humne jaanche.": "असली कहानी {x} में है। उसके पन्ने Sarvam AI ने हिंदी में बदले, फिर हमने जाँचे।",
+  "Page {a} se {b}": "पेज {a} से {b}",
+  "Hissa {a} se {b}": "हिस्सा {a} से {b}",
+  "Hissa {n}": "हिस्सा {n}"
  },
  "names": {
   "woman": "शर्मा आंटी",

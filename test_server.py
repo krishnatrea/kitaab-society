@@ -106,7 +106,8 @@ for b in json.loads((director.HERE / "books/shelf.json").read_text()):
     folder = director.HERE / b["book"]
     for x in json.loads((folder / "story.json").read_text())["scenes"]:
         clips = [l["clip"] for l in x["lines"]] + [y["clip"] for l in x["lines"] for a in l.get("asks", []) for y in (a, a["think"]) if "clip" in y] + [y["clip"] for y in [*x["think"].values(), x["invite"]]]
-        assert len(clips) >= 12 and all((folder / c).resolve().is_file() for c in clips), b["title"]
+        recorded = b["book"][6:] in ("nirmala", "emi-ka-sach", "upi-ka-sach")  # the others get their voices from the first listener
+        assert len(clips) >= 12 and all((folder / c).resolve().is_file() if c else not recorded for c in clips), b["title"]
         assert all(f["book"]["mark"] in dict(map(tuple, x["text"]))[f["book"]["page"]] for f in x["facts"])
         assert all("true_shot" in f and f["rumour"] for f in x["facts"] if f["id"] in x["lies"]) and (b["kind"] == "story" or len(x["practice"]["checks"]) == 3)
 # 3. Talking: the right neighbour answers, with a voice, and only lies already told can be caught.
@@ -193,6 +194,7 @@ for p in [p for p in server.MADE.iterdir() if p.name not in had]:
     shutil.rmtree(p)
 site.seen.clear()
 # 6. Every language: the whole page, both books, a live answer, practice, and a new book.
+assert tongue.mend("ठाकुर விஷ்வநாத்", "ta") == "டாகுர் விஷ்வநாத்" and tongue.mend("ਬਨिये ਦੀ", "pa") == "ਬਨਿਯੇ ਦੀ" and tongue.mend("ঠিক আছে।", "bn") == "ঠিক আছে।", "a letter from another script is turned"
 ui = json.loads((director.HERE / "lang/ui.json").read_text()); code_text = (director.HERE / "app.js").read_text() + (director.HERE / "index.html").read_text() + (director.HERE / "server.py").read_text()
 assert len(tongue.LANGS) == 11 and not [k for k in ui if k not in code_text and not k.startswith(("Page {", "Hissa {"))], [k for k in ui if k not in code_text]
 used = set(re.findall(r"(?<![\w$.])t\('([^']+)'", (director.HERE / "app.js").read_text())) | set(re.findall(r'data-t="([^"]+)"', (director.HERE / "index.html").read_text())); assert used <= set(ui), used - set(ui)
@@ -200,14 +202,15 @@ for k in tongue.LANGS:
     site.seen.clear()
     p = call("GET", f"/lang/{k}.json")[1]; assert set(p["ui"]) == set(ui) and all(p["ui"].values()) and len(p["names"]) >= 6, k
     if k != "hi":
-        for b in ("nirmala", "emi-ka-sach", "upi-ka-sach"):
+        for b in (x["book"][6:] for x in json.loads((director.HERE / "books/shelf.json").read_text())):
             hi, x = (json.loads((director.HERE / f"books/{b}/{n}.json").read_text()) for n in ("story", f"story_{k}"))
             assert call("GET", f"/books/{b}/story_{k}.json")[0] == 200 and x["lang"] == k and len(tongue.strings(hi)) == len(tongue.strings(x)) and all(tongue.speaks(w[i], k) for w, i in tongue.strings(x) if len(w[i]) > 25), (k, b)
             assert [l["fact"] for l in hi["scenes"][0]["lines"]] == [l["fact"] for l in x["scenes"][0]["lines"]] and hi["scenes"][0]["text"] == x["scenes"][0]["text"] and hi["scenes"][0]["lies"] == x["scenes"][0]["lies"]
     ai.said.clear(); code, r = call("POST", "/api/reply", ask | dict(lang=k)); assert code == 200 and len(r["lines"]) == 2 and all(tongue.speaks(l["text"], k) and l["audio"] for l in r["lines"]) and {l for _, l in ai.said} == {k}, (k, code, r)
     for a, b in director.TELLERS:
         va, vb = tongue.voice(a, k), tongue.voice(b, k); assert va["speaker"] != vb["speaker"], (k, a, b)
-    assert talk.who_answers(s, [], tongue.name("old_woman", k) + "!", k) == "old_woman", k
+    for art in ("", tongue.folk(s)):  # the everyday name and the one from the art's own place
+        assert all(talk.who_answers(s, [], tongue.name(w, k, art) + "!", k) == w for w in s["tellers"]), (k, art)
     assert call("POST", "/api/practice", dict(book="books/emi-ka-sach", scene=0, text="x", lang=k))[0] == 200
 assert talk.who_answers(s, [dict(who="old_woman", text="x")], "ആന്റീ, മായമില്ലായിരുന്നു", "ml") == "woman", "calling someone changes the end of the name"
 ai.stubborn = True

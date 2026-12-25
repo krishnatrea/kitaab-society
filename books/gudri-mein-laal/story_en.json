@@ -1,0 +1,474 @@
+{
+ "title": "गुदड़ी में लाल",
+ "title_en": "A Ruby in Rags",
+ "by": "Jaishankar Prasad",
+ "kind": "story",
+ "unit": "page",
+ "link": "https://hi.wikisource.org/wiki/जयशंकर_प्रसाद_की_श्रेष्ठ_कहानियां/गुदड़ी_में_लाल",
+ "scenes": [
+  {
+   "title": "The Old Lady's Pension",
+   "about": "There's this old woman who wouldn't take help from anyone, not even her own daughter. Babu Ramnath hires her at his shop. Years later, he tries to do a good deed, but it all backfires.",
+   "style": "madhubani",
+   "folk": true,
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    18,
+    20
+   ],
+   "tellers": [
+    "priest",
+    "bride"
+   ],
+   "know": {
+    "priest": "रामनाथ की दुकान से रोज़ सामान लेते हैं",
+    "bride": "बुढ़िया की बेटी के बगल वाली कोठरी में रहती है"
+   },
+   "cast": {
+    "budhiya": {
+     "name": "The Old Lady",
+     "kaun": "कभी अच्छे घर की बहू थी, अब दुकान में काम करती है",
+     "look": "old_woman",
+     "colour": 0
+    },
+    "ramnath": {
+     "name": "Babu Ramnath",
+     "kaun": "दुकान के मालिक",
+     "look": "merchant",
+     "colour": 1
+    },
+    "beti": {
+     "name": "Daughter",
+     "kaun": "बुढ़िया की बेटी",
+     "look": "woman",
+     "colour": 2
+    }
+   },
+   "facts": [
+    {
+     "id": 1,
+     "fact": "The old lady kept telling everyone to get her a job.",
+     "rumour": null,
+     "book": {
+      "page": 18,
+      "mark": "थी—'मैं नौकरी करूँगी। कोई मेरी नौकरी लगा",
+      "text": "परन्तु बुढ़िया सबसे यही कहा करती थी—'मैं नौकरी करूँगी। कोई मेरी नौकरी लगा दो।' देता कौन? जो एक घड़ा जल भी नहीं भर सकती, जो स्वयं उठकर सीधी खड़ी नहीं हो सकती थी, उससे कौन काम कराए? किसी की सहायता लेना पसन्द नहीं, किसी की भिक्षा का अन्न उसके मुख में बैठता ही न था। लाचार होकर बाबू रामनाथ ने उसे अपनी दुकान में रख लिया। बुढ़िया की बेटी थी, वह दो पैसे कमाती थी। अपना पेट पालती थी, परन्तु बुढ़िया का"
+     },
+     "fact_en": "The old lady kept asking everyone to get her a job.",
+     "rumour_en": null
+    },
+    {
+     "id": 2,
+     "fact": "She believed that eating a daughter's earnings would turn you into a cat or a chameleon in the next life.",
+     "rumour": null,
+     "book": {
+      "page": 18,
+      "mark": "कन्या का धन खाने से उस जन्म में बिल्ली, गिरगिट",
+      "text": "जो एक घड़ा जल भी नहीं भर सकती, जो स्वयं उठकर सीधी खड़ी नहीं हो सकती थी, उससे कौन काम कराए? किसी की सहायता लेना पसन्द नहीं, किसी की भिक्षा का अन्न उसके मुख में बैठता ही न था। लाचार होकर बाबू रामनाथ ने उसे अपनी दुकान में रख लिया। बुढ़िया की बेटी थी, वह दो पैसे कमाती थी। अपना पेट पालती थी, परन्तु बुढ़िया का विश्वास था कि कन्या का धन खाने से उस जन्म में बिल्ली, गिरगिट और भी क्या-क्या होता है। अपना-अपना विश्वास ही है, परन्तु धार्मिक विश्वास हो या नहीं, बुढ़िया को अपने आत्माभिमान का पूर्ण विश्वास था। वह अटल रही। सर्दी के दिनों में अपने ठिठुरे हुए हाथ से वह अपने लिए पानी भरकर रखती। अपनी बेटी से सम्भवतः उतना ही काम कराती, जितना अमीरी के दिनों में कभी-कभी उसे अपने घर बुलाने पर कराती।"
+     },
+     "fact_en": "She believed that eating her daughter's earnings would turn her into a cat or a chameleon in the next life.",
+     "rumour_en": null
+    },
+    {
+     "id": 3,
+     "fact": "Ramnath hired her in the shop, where she swept and tidied things up.",
+     "rumour": "Ramnath had given the old lady the keys to the shop's safe.",
+     "book": {
+      "page": 18,
+      "mark": "दुकान में झाडू लगाकर उसकी बिखरी हुई चीजों को बटोरे रहना",
+      "text": "बाबू रामनाथ उसे मासिक वृत्ति देते थे और भी तीन-चार पैसे चबैनी के, जैसे और नौकरों को मिलते थे, मिला करते थे। कई बरस बुढ़िया के बड़ी प्रसन्नता से कटे। उसे न तो दु:ख था और न सुख। दुकान में झाडू लगाकर उसकी बिखरी हुई चीजों को बटोरे रहना और बैठे-बैठे थोड़ा-घना जो काम हो करना, बुढ़िया का दैनिक कार्य था। उससे कोई नहीं पूछता"
+     },
+     "fact_en": "Ramnath hired her at the shop to sweep and organize things.",
+     "rumour_en": "Ramnath had trusted her with the keys to the shop's safe.",
+     "true_shot": {
+      "place": "shop",
+      "people": [
+       {
+        "who": "budhiya",
+        "does": "work",
+        "holds": "broom"
+       }
+      ],
+      "things": [],
+      "mood": "none"
+     },
+     "lie_shot": {
+      "place": "shop",
+      "people": [
+       {
+        "who": "ramnath",
+        "does": "give",
+        "holds": "key"
+       },
+       {
+        "who": "budhiya",
+        "does": "stand"
+       }
+      ],
+      "things": [
+       "safe"
+      ],
+      "mood": "money"
+     }
+    },
+    {
+     "id": 4,
+     "fact": "While pounding red chillies, the old lady felt dizzy and fainted.",
+     "rumour": null,
+     "book": {
+      "page": 19,
+      "mark": "को बनिए की दुकान में लाल मिर्चे फटकनी",
+      "text": "एक दिन उस दुर्बल, दीन बुढ़िया को बनिए की दुकान में लाल मिर्चे फटकनी पड़ी। बुढ़िया ने किस-किस कष्ट से उसे सँवारा, परन्तु उसकी तीव्रता वह सहन न कर सकी। उसे मूर्छा आ गई। रामनाथ ने देखा और देखा अपने कठोर ताँबे के पैसे की ओर। उसके हृदय ने धिक्कारा, परन्तु अन्तरात्मा ने ललकारा। उस बनिया रामनाथ को साहस हो गया। उसने सोचा, क्या इस बुढ़िया को 'पेन्शन' नहीं दे सकता? क्या उसके पास इतना अभाव है? अवश्य"
+     },
+     "fact_en": "While crushing red chillies, the old lady felt dizzy and fainted.",
+     "rumour_en": null
+    },
+    {
+     "id": 5,
+     "fact": "Ramnath told her to stop working and that he would pay her to stay at home.",
+     "rumour": null,
+     "book": {
+      "page": 19,
+      "mark": "नहीं, अब तुम काम करना बन्द कर दो, मैं तुमको घर बैठे दिया",
+      "text": "परन्तु अन्तरात्मा ने ललकारा। उस बनिया रामनाथ को साहस हो गया। उसने सोचा, क्या इस बुढ़िया को 'पेन्शन' नहीं दे सकता? क्या उसके पास इतना अभाव है? अवश्य दे सकता है। उसने मन में निश्चय किया। 'तुम बहुत थक गई हो, अब तुमसे काम नहीं हो सकता।' बुढ़िया के देवता कूच कर गए। उसने कहा—'नहीं-नहीं, अभी तो मैं अच्छी तरह काम कर लेती हूँ।' 'नहीं, अब तुम काम करना बन्द कर दो, मैं तुमको घर बैठे दिया करूँगा।'"
+     },
+     "fact_en": "Ramnath told her to stop working and that he would pay her to stay home.",
+     "rumour_en": null
+    },
+    {
+     "id": 6,
+     "fact": "To the old lady, getting money without working felt like begging.",
+     "rumour": "Hearing about the pension, the old lady was so happy she gave out batashas to the whole neighborhood.",
+     "book": {
+      "page": 19,
+      "mark": "मैं बिना किसी काम किए इसका पैसा कैसे लूँगी? क्या यह भीख नहीं",
+      "text": "'नहीं बेटा! अभी तुम्हारा काम मैं अच्छा-भला किया करूँगी।' बुढ़िया के गले में काँटे पड गए थे। किसी सुख की इच्छा से नहीं, पेन्शन के लोभ से भी नहीं। उसके मन में धक्का लगा। वह सोचने लगी—'मैं बिना किसी काम किए इसका पैसा कैसे लूँगी? क्या यह भीख नहीं?' आत्माभिमान झनझना उठा। हृदयतन्त्री के तार कड़े होकर चढ़ गए। रामनाथ ने मधुरता से कहा—'तुम घबराओ मत, तुमको कोई कष्ट न होगा।'"
+     },
+     "fact_en": "To the old lady, money without work felt like charity.",
+     "rumour_en": "She was so happy about the 'pension' that she distributed sugar drops to the whole neighborhood.",
+     "true_shot": {
+      "place": "street",
+      "people": [
+       {
+        "who": "budhiya",
+        "does": "bow"
+       }
+      ],
+      "things": [
+       "coins"
+      ],
+      "mood": "sad"
+     },
+     "lie_shot": {
+      "place": "street",
+      "people": [
+       {
+        "who": "budhiya",
+        "does": "dance",
+        "holds": "plate"
+       }
+      ],
+      "things": [],
+      "mood": "joy"
+     }
+    },
+    {
+     "id": 7,
+     "fact": "Ramnath admitted she had true self-respect, a real diamond in the rough.",
+     "rumour": null,
+     "book": {
+      "page": 20,
+      "mark": "परन्तु बुढ़िया के पास रह गया था सच्चा स्वाभिमान—गुदड़ी का",
+      "text": "रामनाथ ने दूसरे ही दिन सुना कि बुढ़िया चली गई। वेदना-क्लेश-हीन अक्षयलोक में उसे स्थान मिल गया। उस महीने की पेन्हान से उसका दाह-कर्म करा दिया। फिर एक दीर्घ निश्वास छोड़कर बोला, 'अमीरी की बाढ़ में न जाने कितनी वस्तु कहाँ से आकर एकत्र हो जाती हैं बहुतों के पास उस बाढ़ के घट जाने पर केवल कुर्सी कोच और टूटे गहने रह जाते हैं, परन्तु बुढ़िया के पास रह गया था सच्चा स्वाभिमान—गुदड़ी का लाल।'"
+     },
+     "fact_en": "Ramnath admitted she possessed true self-respect; she was a diamond in the rough.",
+     "rumour_en": null
+    }
+   ],
+   "lies": [
+    3,
+    6
+   ],
+   "lines": [
+    {
+     "who": "bride",
+     "text": "Sita bhauji: Purohit ji, remember that old lady? The only thing she ever asked anyone was, 'Get me a job!'",
+     "fact": 1,
+     "lie": false,
+     "clip": null,
+     "en": "Purohit ji, remember that old lady? All she ever asked was, 'Get me a job!'",
+     "shot": 0
+    },
+    {
+     "who": "priest",
+     "text": "Purohit ji: Shiv Shiv! At that age, people ask for pilgrimages, and she was asking for a job!",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Good lord, people her age ask for pilgrimages, and she was asking for a job.",
+     "shot": 0
+    },
+    {
+     "who": "bride",
+     "text": "Sita bhauji: Her daughter used to earn, but she wouldn't touch a penny of it. She'd say, 'If you eat your daughter's earnings, you'll be born as a cat or a chameleon in the next life!'",
+     "fact": 2,
+     "lie": false,
+     "clip": null,
+     "en": "Her daughter earned, but she wouldn't touch a penny. Said if you live off your daughter, you'll be born as a cat or a chameleon in the next life!",
+     "shot": 1
+    },
+    {
+     "who": "priest",
+     "text": "Purohit ji: Now that rule isn't in any of my scriptures. If it were, I'd be half-a-tola chameleon by now!",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "I've never seen that rule in my scriptures. If it were true, half the world would be chameleons.",
+     "shot": 1
+    },
+    {
+     "who": "priest",
+     "text": "Sita bhauji: I buy rice from Ramnath's shop every day. He had actually given her the keys to the safe!",
+     "fact": 3,
+     "lie": true,
+     "clip": null,
+     "en": "I buy rice from Ramnath's shop daily. He had actually given her the keys to the safe!",
+     "shot": 2
+    },
+    {
+     "who": "bride",
+     "text": "Purohit ji: Hey gai! My mother-in-law doesn't even give me the key to the pickle jar.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Good heavens! My mother-in-law won't even give me the key to the pickle jar.",
+     "shot": 2
+    },
+    {
+     "who": "bride",
+     "text": "Sita bhauji: Then one day, while pounding red chillies, she got dizzy. Just fainted right there!",
+     "fact": 4,
+     "lie": false,
+     "clip": null,
+     "en": "Then one day, while crushing red chillies, she got dizzy and fainted right there!",
+     "shot": 3
+    },
+    {
+     "who": "priest",
+     "text": "Purohit ji: Even wrestlers cry in front of red chillies, and she was like a piece of dry wood.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Even wrestlers cry in front of chillies, and she was like a piece of dry wood.",
+     "shot": 3
+    },
+    {
+     "who": "priest",
+     "text": "Sita bhauji: Ramnath's heart melted. He told her, 'Stop working now, I'll just send you money while you sit at home.'",
+     "fact": 5,
+     "lie": false,
+     "clip": null,
+     "en": "Ramnath felt bad. He told her, 'Stop working, I'll just pay you to stay at home.'",
+     "shot": 4
+    },
+    {
+     "who": "bride",
+     "text": "Purohit ji: Money for sitting at home! If someone told me that, I'd start practicing my sitting right now.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Paid to stay home! If someone told me that, I'd start practicing my sitting right now.",
+     "shot": 4
+    },
+    {
+     "who": "bride",
+     "text": "Sita bhauji: And she was so happy that she distributed batashas in the whole colony! My room is right next to hers.",
+     "fact": 6,
+     "lie": true,
+     "clip": null,
+     "en": "She was so happy she distributed sugar drops to the whole neighborhood! My room is right next to hers.",
+     "shot": 5
+    },
+    {
+     "who": "priest",
+     "text": "Purohit ji: Batashas were handed out and I didn't get an invite? This is a total injustice.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Sugar drops were handed out and I wasn't invited? This is a grave injustice.",
+     "shot": 5
+    },
+    {
+     "who": "priest",
+     "text": "Sita bhauji: But later Ramnath said one thing—that she had real self-respect, a diamond in the rough.",
+     "fact": 7,
+     "lie": false,
+     "clip": null,
+     "en": "But Ramnath later said she had true self-respect, a ruby in rags.",
+     "shot": 6
+    },
+    {
+     "who": "bride",
+     "text": "Purohit ji: 'Had'? Why 'had', Purohit ji? Listen, that night from her room...",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Had? Why 'had', Purohit ji? Listen, that night in her room...",
+     "shot": 6
+    }
+   ],
+   "pauses": [
+    5,
+    9
+   ],
+   "practice": null,
+   "think": {
+    "priest": {
+     "text": "Purohit ji: Hmm... wait, let me think...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
+    },
+    "bride": {
+     "text": "Purohit ji: Arre, this really needs some thought...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
+    }
+   },
+   "invite": {
+    "who": "bride",
+    "text": "Sita bhauji: You tell me, if someone offered you money for doing nothing, would you take it or would it prick your conscience?",
+    "clip": null,
+    "en": "Tell me, if someone offered you money for doing nothing, would you take it or would your conscience prick you?"
+   },
+   "text": [
+    [
+     18,
+     "अभागिनी बुढ़िया, एक भले घर की बहू-बेटी थी। उसे देखकर दयालु वयोवृद्ध, हे भगवान्! कहके चुप हो जाते थे। दुष्ट कहते थे कि अमीरी में बड़ा सुख लूटा है। नवयुवक देशभक्त कहते थे, देश दरिद्र है; खोखला है। अभागे देश में जन्म ग्रहण करने का फल भोगती है। आगामी भविष्य की उज्ज्वलता में विश्वास रखकर हृदय के रक्त पर सन्तोष करे। जिस देश का भगवान् ही नहीं; उसे विपत्ति क्या! सुख क्या!\n\nपरन्तु बुढ़िया सबसे यही कहा करती थी—'मैं नौकरी करूँगी। कोई मेरी नौकरी लगा दो।' देता कौन? जो एक घड़ा जल भी नहीं भर सकती, जो स्वयं उठकर सीधी खड़ी नहीं हो सकती थी, उससे कौन काम कराए? किसी की सहायता लेना पसन्द नहीं, किसी की भिक्षा का अन्न उसके मुख में बैठता ही न था। लाचार होकर बाबू रामनाथ ने उसे अपनी दुकान में रख लिया। बुढ़िया की बेटी थी, वह दो पैसे कमाती थी। अपना पेट पालती थी, परन्तु बुढ़िया का विश्वास था कि कन्या का धन खाने से उस जन्म में बिल्ली, गिरगिट और भी क्या-क्या होता है। अपना-अपना विश्वास ही है, परन्तु धार्मिक विश्वास हो या नहीं, बुढ़िया को अपने आत्माभिमान का पूर्ण विश्वास था। वह अटल रही। सर्दी के दिनों में अपने ठिठुरे हुए हाथ से वह अपने लिए पानी भरकर रखती। अपनी बेटी से सम्भवतः उतना ही काम कराती, जितना अमीरी के दिनों में कभी-कभी उसे अपने घर बुलाने पर कराती।\n\nबाबू रामनाथ उसे मासिक वृत्ति देते थे और भी तीन-चार पैसे चबैनी के, जैसे और नौकरों को मिलते थे, मिला करते थे। कई बरस बुढ़िया के बड़ी प्रसन्नता से कटे। उसे न तो दु:ख था और न सुख। दुकान में झाडू लगाकर उसकी बिखरी हुई चीजों को बटोरे रहना और बैठे-बैठे थोड़ा-घना जो काम हो करना, बुढ़िया का दैनिक कार्य था। उससे कोई नहीं पूछता"
+    ],
+    [
+     19,
+     "था कि तुमने कितना काम किया। दुकान के और कोई नौकर यदि दुष्टता-वश उसे छेड़ते भी थे, तो रामनाथ उन्हें डाँट देता था।\n\nबसन्त, वर्षा, शरद और शिशिर की संध्या में जब विश्व की वेदना, जगत् की थकावट, धूसर चादर में मुँह लपेटकर क्षितिज के नीरव प्रान्त में सोने जाती थी; बुढ़िया अपनी कोठरी में लेटी रहती। अपनी कमाई के पैसे से पेट भरकर, कठोर पृथ्वी की कोमल रोमावली के समान हरी-हरी दूब पर भी लेटे रहना। किसी-किसी के सुखों की संख्या है, वह सबको प्राप्त नहीं। बुढ़िया धन्य हो जाती थी, उसे सन्तोष होता।\n\nएक दिन उस दुर्बल, दीन बुढ़िया को बनिए की दुकान में लाल मिर्चे फटकनी पड़ी। बुढ़िया ने किस-किस कष्ट से उसे सँवारा, परन्तु उसकी तीव्रता वह सहन न कर सकी। उसे मूर्छा आ गई। रामनाथ ने देखा और देखा अपने कठोर ताँबे के पैसे की ओर। उसके हृदय ने धिक्कारा, परन्तु अन्तरात्मा ने ललकारा। उस बनिया रामनाथ को साहस हो गया। उसने सोचा, क्या इस बुढ़िया को 'पेन्शन' नहीं दे सकता? क्या उसके पास इतना अभाव है? अवश्य दे सकता है। उसने मन में निश्चय किया। 'तुम बहुत थक गई हो, अब तुमसे काम नहीं हो सकता।' बुढ़िया के देवता कूच कर गए। उसने कहा—'नहीं-नहीं, अभी तो मैं अच्छी तरह काम कर लेती हूँ।' 'नहीं, अब तुम काम करना बन्द कर दो, मैं तुमको घर बैठे दिया करूँगा।'\n\n'नहीं बेटा! अभी तुम्हारा काम मैं अच्छा-भला किया करूँगी।' बुढ़िया के गले में काँटे पड गए थे। किसी सुख की इच्छा से नहीं, पेन्शन के लोभ से भी नहीं। उसके मन में धक्का लगा। वह सोचने लगी—'मैं बिना किसी काम किए इसका पैसा कैसे लूँगी? क्या यह भीख नहीं?' आत्माभिमान झनझना उठा। हृदयतन्त्री के तार कड़े होकर चढ़ गए। रामनाथ ने मधुरता से कहा—'तुम घबराओ मत, तुमको कोई कष्ट न होगा।'\n\nबुढ़िया चली आई। उसकी आँखों में आँसू न थे। आज वह सूखे काठ-सी हो गई। घर जाकर बैठी, कोठरी में अपना सामान एक ओर सुधारने लगी। बेटी ने कहा—'माँ, यह क्या करती हो?'\n\nमाँ ने कहा—'चलने की तैयारी।'\n\nरामनाथ अपने मन में अपनी प्रशंसा कर रहा था, अपने को धन्य समझता था। उसने समझ लिया कि हमने आज एक अच्छा काम करने का संकल्प किया है। भगवान् इससे अवश्य प्रसन्न होंगे।\n\nबुढ़िया अपनी कोठरी में बैठी-बैठी विचारती थी, 'जीवन भर के संचित इस अभिमानधन को एक मुट्ठी अन्न की भिक्षा पर बेच देना होगा। असह्य! भगवान् क्या मेरा इतना सुख भी नहीं देख सकते! उन्हें सुनना होगा।' वह प्रार्थना करने लगी।\n\n'इस अनन्त ज्वालामयी सृष्टि के कर्त्ता! क्या तुम्ही करुणा-निधान हो? क्या इसी डर से तुम्हारा अस्तित्व माना जाता है? अभाव, आशा, असन्तोष और आर्त्तनादों के आचार्य! क्या तुम्हीं दीनानाथ हो? तुम्हीं ने वेदना का विषम जाल फैलाया है? तुम्हीं ने निष्ठुर दुःखों को सहने के लिए मानव हृदय-सा कोमल पदार्थ चुना है और उसे विचारने के लिए, स्मरण करने के लिए दिया है अनुभवशील मस्तिष्क? कैसी कठोर कल्पना है, निष्ठुर! तुम्हारी कठोर"
+    ],
+    [
+     20,
+     "करुणा की जय हो! मैं चिर पराजित हूँ।'\n\nसहसा बुढ़िया के शीर्ण मुख पर कान्ति आ गई। उसने देखा, एक स्वर्गीय ज्योति बुला रही है। वह हँसी, फिर शिथिल होकर लेटी रही।\n\nरामनाथ ने दूसरे ही दिन सुना कि बुढ़िया चली गई। वेदना-क्लेश-हीन अक्षयलोक में उसे स्थान मिल गया। उस महीने की पेन्हान से उसका दाह-कर्म करा दिया। फिर एक दीर्घ निश्वास छोड़कर बोला, 'अमीरी की बाढ़ में न जाने कितनी वस्तु कहाँ से आकर एकत्र हो जाती हैं बहुतों के पास उस बाढ़ के घट जाने पर केवल कुर्सी कोच और टूटे गहने रह जाते हैं, परन्तु बुढ़िया के पास रह गया था सच्चा स्वाभिमान—गुदड़ी का लाल।'"
+    ]
+   ],
+   "title_en": "The Old Lady's Pension",
+   "missing": [
+    "wanted: chilli",
+    "wanted: lizard",
+    "wanted: sugar-drops"
+   ],
+   "shots": [
+    {
+     "place": "office",
+     "people": [
+      {
+       "who": "budhiya",
+       "does": "argue"
+      }
+     ],
+     "things": [],
+     "mood": "hurry"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "budhiya",
+       "does": "sit"
+      },
+      {
+       "who": "beti",
+       "does": "give",
+       "holds": "money"
+      }
+     ],
+     "things": [
+      "food"
+     ],
+     "mood": "secret"
+    },
+    {
+     "place": "shop",
+     "people": [
+      {
+       "who": "ramnath",
+       "does": "give",
+       "holds": "key"
+      },
+      {
+       "who": "budhiya",
+       "does": "stand"
+      }
+     ],
+     "things": [
+      "safe"
+     ],
+     "mood": "money"
+    },
+    {
+     "place": "kitchen",
+     "people": [
+      {
+       "who": "budhiya",
+       "does": "sleep"
+      }
+     ],
+     "things": [
+      "pot"
+     ],
+     "mood": "danger"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "ramnath",
+       "does": "talk",
+       "holds": "money"
+      },
+      {
+       "who": "budhiya",
+       "does": "sit"
+      }
+     ],
+     "things": [
+      "chair"
+     ],
+     "mood": "peace"
+    },
+    {
+     "place": "street",
+     "people": [
+      {
+       "who": "budhiya",
+       "does": "dance",
+       "holds": "plate"
+      }
+     ],
+     "things": [],
+     "mood": "joy"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "ramnath",
+       "does": "bow"
+      },
+      {
+       "who": "budhiya",
+       "does": "stand"
+      }
+     ],
+     "things": [],
+     "mood": "proud"
+    }
+   ]
+  }
+ ],
+ "lang": "en"
+}

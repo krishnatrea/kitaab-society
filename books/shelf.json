@@ -9,6 +9,32 @@
   "face": [
    "look",
    "bride"
+  ],
+  "by_hi": "प्रेमचंद"
+ },
+ {
+  "book": "books/kabuliwala",
+  "title": "काबुलीवाला",
+  "title_en": "Kabuliwala",
+  "by": "Rabindranath Tagore",
+  "by_hi": "रवींद्रनाथ ठाकुर",
+  "kind": "story",
+  "style": "kalighat",
+  "face": [
+   "look",
+   "girl"
+  ]
+ },
+ {
+  "book": "books/genz-slang",
+  "title": "GenZ slang का सच",
+  "title_en": "The truth about GenZ slang",
+  "by": "Kitaab Society",
+  "kind": "skill",
+  "style": "darbari",
+  "face": [
+   "look",
+   "teen_girl"
   ]
  },
  {
@@ -33,6 +59,231 @@
   "face": [
    "hold",
    "phone"
+  ]
+ },
+ {
+  "book": "books/tokri-bhar-mitti",
+  "title": "एक टोकरी भर मिट्टी",
+  "title_en": "A Basketful of Earth",
+  "by": "Madhavrao Sapre",
+  "by_hi": "माधवराव सप्रे",
+  "kind": "story",
+  "style": "gond",
+  "face": [
+   "hold",
+   "basket"
+  ]
+ },
+ {
+  "book": "books/kadamb-ke-phool",
+  "title": "कदम्ब के फूल",
+  "title_en": "Kadamba Flowers",
+  "by": "Subhadra Kumari Chauhan",
+  "by_hi": "सुभद्रा कुमारी चौहान",
+  "kind": "story",
+  "style": "gond",
+  "face": [
+   "hold",
+   "flower"
+  ]
+ },
+ {
+  "book": "books/aanke-baanke-rajput",
+  "title": "आंके-बांके राजपूत",
+  "title_en": "The Dashing Rajputs",
+  "by": "Acharya Chatursen",
+  "by_hi": "आचार्य चतुरसेन",
+  "kind": "story",
+  "style": "phad",
+  "face": [
+   "look",
+   "soldier"
+  ]
+ },
+ {
+  "book": "books/billesur-bakriha",
+  "title": "बिल्लेसुर बकरिहा",
+  "title_en": "Billesur, the Goat Keeper",
+  "by": "Suryakant Tripathi Nirala",
+  "by_hi": "सूर्यकांत त्रिपाठी निराला",
+  "kind": "story",
+  "style": "darbari",
+  "face": [
+   "look",
+   "worker"
+  ]
+ },
+ {
+  "book": "books/andher-nagari",
+  "title": "अंधेर नगरी",
+  "title_en": "The Lawless City",
+  "by": "Bhartendu Harishchandra",
+  "by_hi": "भारतेंदु हरिश्चंद्र",
+  "kind": "story",
+  "style": "darbari",
+  "face": [
+   "look",
+   "king"
+  ]
+ },
+ {
+  "book": "books/moonchh",
+  "title": "मूँछ",
+  "title_en": "The Moustache",
+  "by": "Vishwambharnath Sharma Kaushik",
+  "by_hi": "विश्वंभरनाथ शर्मा कौशिक",
+  "kind": "story",
+  "style": "darbari",
+  "face": [
+   "look",
+   "old_man"
+  ]
+ },
+ {
+  "book": "books/chandrakanta-santati",
+  "title": "चन्द्रकान्ता सन्तति",
+  "title_en": "The Children of Chandrakanta",
+  "by": "Devaki Nandan Khatri",
+  "by_hi": "देवकीनंदन खत्री",
+  "kind": "story",
+  "style": "madhubani",
+  "face": [
+   "hold",
+   "sword"
+  ]
+ },
+ {
+  "book": "books/gudri-mein-laal",
+  "title": "गुदड़ी में लाल",
+  "title_en": "A Ruby in Rags",
+  "by": "Jaishankar Prasad",
+  "by_hi": "जयशंकर प्रसाद",
+  "kind": "story",
+  "style": "madhubani",
+  "face": [
+   "look",
+   "old_woman"
+  ]
+ },
+ {
+  "book": "books/diddubatu",
+  "title": "दिद्दुबाटु: सुधार",
+  "title_en": "Diddubatu: The Reform",
+  "by": "Gurajada Apparao",
+  "by_hi": "गुरजाडा अप्पाराव",
+  "kind": "story",
+  "style": "cheriyal",
+  "face": [
+   "hold",
+   "letter"
+  ]
+ },
+ {
+  "book": "books/bijli-ka-bill",
+  "title": "बिजली के bill का सच",
+  "title_en": "The truth about the electricity bill",
+  "by": "Kitaab Society",
+  "kind": "skill",
+  "style": "cheriyal",
+  "face": [
+   "thing",
+   "lamp"
+  ]
+ },
+ {
+  "book": "books/naukri-ka-jhansa",
+  "title": "नक़ली नौकरी का सच",
+  "title_en": "The truth about fake jobs",
+  "by": "Kitaab Society",
+  "kind": "skill",
+  "style": "phad",
+  "face": [
+   "hold",
+   "laptop"
+  ]
+ },
+ {
+  "book": "books/daag-ka-ilaaj",
+  "title": "दाग का इलाज",
+  "title_en": "How to beat a stain",
+  "by": "Kitaab Society",
+  "kind": "skill",
+  "style": "kalighat",
+  "face": [
+   "hold",
+   "bottle"
+  ]
+ },
+ {
+  "book": "books/pehli-baar-khana",
+  "title": "पहली बार खाना",
+  "title_en": "Cooking for the first time",
+  "by": "Kitaab Society",
+  "kind": "skill",
+  "style": "gond",
+  "face": [
+   "hold",
+   "ladle"
+  ]
+ },
+ {
+  "book": "books/dawai-ka-label",
+  "title": "दवाई के label का सच",
+  "title_en": "The truth about medicine labels",
+  "by": "Kitaab Society",
+  "kind": "skill",
+  "style": "cheriyal",
+  "face": [
+   "look",
+   "doctor"
+  ]
+ },
+ {
+  "book": "books/interview-ki-taiyari",
+  "title": "Interview की तैयारी",
+  "title_en": "Getting ready for an interview",
+  "by": "Kitaab Society",
+  "kind": "skill",
+  "style": "phad",
+  "face": [
+   "hold",
+   "book"
+  ]
+ },
+ {
+  "book": "books/mol-bhav",
+  "title": "मोल भाव का सच",
+  "title_en": "The truth about bargaining",
+  "by": "Kitaab Society",
+  "kind": "skill",
+  "style": "kalighat",
+  "face": [
+   "hold",
+   "bag"
+  ]
+ },
+ {
+  "book": "books/chot-lage-to",
+  "title": "चोट लगे तो",
+  "title_en": "When someone gets hurt",
+  "by": "Kitaab Society",
+  "kind": "skill",
+  "style": "gond",
+  "face": [
+   "look",
+   "nurse"
+  ]
+ },
+ {
+  "book": "books/grahak-ka-haq",
+  "title": "ग्राहक का हक़",
+  "title_en": "Your rights as a buyer",
+  "by": "Kitaab Society",
+  "kind": "skill",
+  "style": "madhubani",
+  "face": [
+   "hold",
+   "coin"
   ]
  }
 ]

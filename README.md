@@ -16,7 +16,7 @@ Built for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackath
 
 | Part | State |
 | --- | --- |
-| Website (`index.html`, `app.js`, `app.css`) | Playable, with one story (*Nirmala*) and two skill books (*EMI ka sach*, *UPI ka sach*). All are fully recorded in Hindi, so they run with no AI calls |
+| Website (`index.html`, `app.js`, `app.css`) | Playable, with 23 books on the shelf: 11 stories by 11 authors and 12 skill books, each in 11 languages. *Nirmala*, *EMI ka sach* and *UPI ka sach* are fully recorded in Hindi. The other 20 get their voices when somebody first listens, and show captions until then |
 | Server (`server.py`, `talk.py`): spoken and typed talk, your own book, skill practice | Built. The recorded gossip opens each lane; once you speak, both neighbours answer you live and carry on from what you said. Go quiet and the recorded gossip continues. One exchange costs about 0.45 credits |
 | Director (`director.py`): turns a short book into gossip scenes | Made the *EMI ka sach* lane live with Gemma 4. We then corrected one truth card, one line and the practice by hand |
 | Your own PDF (`pdf.js`) and the crew that plans its lanes | Built. It shows which pages were read, and proof on a picture of the real page |
@@ -35,7 +35,7 @@ The first scene covers pages 10–15 of *Nirmala*. We corrected two facts and ch
 
 ## Try it
 
-**The website:** this needs only Python, no key. The recorded book plays in full; live talk and new books stay off.
+**The website:** this needs only Python, no key. The three recorded books play in full, the others play as captions; live talk and new books stay off.
 
 ```bash
 python3 server.py       # then open http://localhost:8130
@@ -84,7 +84,7 @@ uv run --env-file .env gossip_test.py chat    # press Enter to listen, or type t
 
 The script adds up what it spends.
 
-To rebuild the first book from its recorded scene, run `python3 build_page.py` and then `python3 first_book.py`. They make no Sarvam calls.
+To rebuild the first book from its recorded scene, run `python3 build_page.py` and then `python3 first_book.py`. They make no Sarvam calls. This gives the first version: the one on the shelf has since got its Mithila names, a few new lines and their voices, and `first_book.py` would undo that.
 
 To make another book and put it on the shelf (about 3 credits):
 
@@ -97,6 +97,24 @@ uv run --env-file .env add_book.py emi-ka-sach --by "Kitaab Society"
 
 - *EMI ka sach* is a short chapter written for this project with AI help. It teaches general money sense and is not financial advice.
 - *Nirmala* is by Premchand. The text comes from [Hindi Wikisource](https://hi.wikisource.org/wiki/निर्मला), which marks it as public domain in India.
+- Ten more stories, each by a different author and painted in an art from one region. The pages come from Hindi, Bengali and Telugu Wikisource. All ten authors died more than 60 years ago, which is the usual term in India:
+
+| Story | Author (died) | Art |
+|---|---|---|
+| [A Basketful of Earth](https://hi.wikisource.org/wiki/माधवराव_सप्रे_की_कहानियाँ) | Madhavrao Sapre (1926) | Gond |
+| [Kadamba Flowers](https://hi.wikisource.org/wiki/बिखरे_मोती/कदम्ब_के_फूल) | Subhadra Kumari Chauhan (1948) | Gond |
+| [The Dashing Rajputs](https://hi.wikisource.org/wiki/कहानी_खत्म_हो_गई/आंके-बांके_राजपूत) | Acharya Chatursen (1960) | Phad |
+| [Billesur, the Goat Keeper](https://hi.wikisource.org/wiki/बिल्लेसुर_बकरिहा/२) | Suryakant Tripathi Nirala (1961) | Court style |
+| [The Lawless City](https://hi.wikisource.org/wiki/भारतेंदु-नाटकावली/८–अंधेर_नगरी_(चौथा_अंक)) | Bhartendu Harishchandra (1885) | Court style |
+| [The Moustache](https://hi.wikisource.org/wiki/रक्षा_बंधन/२३—मूंछें) | Vishwambharnath Sharma Kaushik (1945) | Court style |
+| [The Children of Chandrakanta](https://hi.wikisource.org/wiki/चन्द्रकान्ता_सन्तति_5/20.4) | Devaki Nandan Khatri (1913) | Madhubani |
+| [A Ruby in Rags](https://hi.wikisource.org/wiki/जयशंकर_प्रसाद_की_श्रेष्ठ_कहानियां/गुदड़ी_में_लाल) | Jaishankar Prasad (1937) | Madhubani |
+| [Kabuliwala](https://bn.wikisource.org/wiki/গল্পগুচ্ছ_(প্রথম_খণ্ড)/কাবুলিওয়ালা) | Rabindranath Tagore (1941) | Kalighat |
+| [Diddubatu: The Reform](https://te.wikisource.org/wiki/దిద్దుబాటు) | Gurajada Apparao (1915) | Cheriyal |
+
+- *Kabuliwala* (Bengali) and *Diddubatu* (Telugu) were turned into Hindi by Sarvam, and we then checked them against the original page by page. The original text sits beside each book as `original_bn.txt` and `original_te.txt`, and the site says so on the page.
+- Ten more skill books were written for this project with AI help: *The truth about GenZ slang*, *The truth about the electricity bill*, *The truth about fake jobs*, *How to beat a stain*, *Cooking for the first time*, *The truth about medicine labels*, *Getting ready for an interview*, *The truth about bargaining*, *When someone gets hurt*, *Your rights as a buyer*. They teach everyday sense and are not medical, legal or financial advice.
+- For these 20 books the gossip lines were written with Claude, not by the director. Sarvam wrote the English, staged the pictures and translated every book into the other languages (`story_<language>.json` beside each book). Plain code checked that every quote is really on its page.
 - The art is drawn in code. It is inspired by living traditions and does not copy any real painting. Thank you to the artist communities who keep them alive. The site credits the style of every lane and links to these sources:
 
 | In the site | Tradition | Read more |
@@ -115,13 +133,13 @@ A first visit opens on one big painted gate (`#/shuru`, or tap the name on any p
 
 ## The library
 
-`#/library` keeps everything in one place: our books, the books you made or opened, the six arts on a gallery wall (each linked to its sources and to the books painted in it), and the grand Kaavad: one carved door at a time, with a wall that keeps each of the 30 surprises you have found, here or in a lane. Books stand in arched wall niches on a carved plank, under a string of marigolds, and a cover is painted in the art of its lane. Books that people bring are never listed for others; they are seen only by somebody who has the link.
+`#/library` keeps everything in one place: a shelf of stories, a shelf of skills, the books you made or opened, the six arts on a gallery wall (each linked to its sources and to the books painted in it), and the grand Kaavad: one carved door at a time, with a wall that keeps each of the 30 surprises you have found, here or in a lane. Books stand in arched wall niches on a carved plank, under a string of marigolds, and a cover is painted in the art of its lane. Books that people bring are never listed for others; they are seen only by somebody who has the link.
 
 Each art has a page of its own (`#/kala/gond`, for example) with where it comes from, its colours and border, and all 194 drawings in that style: 34 characters, 20 actions, 30 places, 60 things, 30 objects to hold and 20 moods.
 
 ## Neighbours from where the art comes from
 
-Every art has its own 34 people (`folk` in `library/catalog.js`): Khiroda thakuma in Kalighat, Venkat Rao garu in Cheriyal, Phulwati bai in Gond, Janki maiya in Madhubani, Mirza sahab in the court style, Bhopa baba in Phad. New lanes use these names and a light touch of how that place talks. In Hindi, Kalighat and Cheriyal also get Bengali and Telugu voices, so the accent is real. Sarvam has no voices for Mithila, the Gond villages or Awadh, so there the words carry it. Books made before this keep their old names, because their voices already say them. Names in the other scripts are spelled from the Hindi by code, except Bengali names in Kalighat and Telugu names in Cheriyal, which are written by hand.
+Every art has its own 34 people (`folk` in `library/catalog.js`): Khiroda thakuma in Kalighat, Venkat Rao garu in Cheriyal, Phulwati bai in Gond, Janki maiya in Madhubani, Mirza sahab in the court style, Bhopa baba in Phad. The shelf books and all new lanes use these names and a light touch of how that place talks. In Hindi, Kalighat and Cheriyal also get Bengali and Telugu voices, so the accent is real. Sarvam has no voices for Mithila, the Gond villages or Awadh, so there the words carry it. Books made before this keep their old names, because their voices already say them. Names in the other scripts are spelled from the Hindi by code, except Bengali names in Kalighat and Telugu names in Cheriyal, which are written by hand.
 
 A new book asks one thing first: which language the mohalla should speak. It is made only in that language, and a friend reading in another one gets a button to hear it in its own.
 

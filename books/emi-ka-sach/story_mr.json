@@ -185,7 +185,7 @@
    "lines": [
     {
      "who": "barber",
-     "text": "छोटू, ऐकलंस? रवीच्या घरी वादळ आलंय. त्याच्या बहिणीने, मीनाने, त्याचे डोळे उघडले.",
+     "text": "भोम्बोल, ऐकलंस? रवीच्या घरी वादळ आलंय. त्याच्या बहिणीने, मीनाने, त्याचे डोळे उघडले.",
      "en": "Chhotu, heard? Storm at Ravi's place. His sister Meena opened his eyes.",
      "fact": 0,
      "lie": false,
@@ -469,7 +469,8 @@
     "text": "अरे, असं गुपचूप काय ऐकायचं? इकडे ये, सांग! तुझ्या घरी कोणी EMI वर काही घेतलंय?",
     "en": "Why just listen quietly? Come here, tell us! Has anyone at your home bought something on EMI?",
     "clip": null
-   }
+   },
+   "folk": true
   }
  ],
  "title_en": "The truth about EMI",

@@ -292,7 +292,16 @@
   "Mohalle ki bhasha": "ಮೊಹಲ್ಲಾದ ಭಾಷೆ",
   "Bhasha badlo": "ಭಾಷೆ ಬದಲಿಸಿ",
   "Mohalla kis bhasha mein basaayein?": "ಮೊಹಲ್ಲಾ ಯಾವ ಭಾಷೆಯಲ್ಲಿರಲಿ?",
-  "Gapshap, awaazein aur jawab isi bhasha mein banenge. Kitaab kisi aur bhasha mein ho, tab bhi chalega.": "ಗಪಸಪ್, ಧ್ವನಿ ಮತ್ತು ಉತ್ತರಗಳು ಈ ಭಾಷೆಯಲ್ಲೇ ಇರುತ್ತವೆ. ಪುಸ್ತಕ ಬೇರೆ ಭಾಷೆಯಲ್ಲಿದ್ದರೂ ಪರವಾಗಿಲ್ಲ."
+  "Gapshap, awaazein aur jawab isi bhasha mein banenge. Kitaab kisi aur bhasha mein ho, tab bhi chalega.": "ಗಪಸಪ್, ಧ್ವನಿ ಮತ್ತು ಉತ್ತರಗಳು ಈ ಭಾಷೆಯಲ್ಲೇ ಇರುತ್ತವೆ. ಪುಸ್ತಕ ಬೇರೆ ಭಾಷೆಯಲ್ಲಿದ್ದರೂ ಪರವಾಗಿಲ್ಲ.",
+  "Page {a} se {b}": "ಪುಟ {a} ರಿಂದ {b}",
+  "Hissa {a} se {b}": "ಭಾಗ {a} ರಿಂದ {b}",
+  "Hissa {n}": "ಭಾಗ {n}",
+  "Kahaniyan": "ಕಥೆಗಳು",
+  "Har kahani ek alag lekhak ki, Bharat ke ek alag kone se.": "ಭಾರತದ ವಿವಿಧ ಮೂಲೆಗಳಿಂದ, ಬೇರೆ ಬೇರೆ ಲೇಖಕರು ಬರೆದ ಕಥೆಗಳು.",
+  "Kaam ki baatein": "ಉಪಯುಕ್ತ ಕೌಶಲಗಳು",
+  "Roz ke kaam ki chhoti chhoti kitaabein.": "ದೈನಂದಿನ ಜೀವನದ ಸಣ್ಣ ಪುಸ್ತಕಗಳು.",
+  "{n} galiyan": "{n} ಗಲ್ಲಿಗಳು",
+  "Asli kahani {x} mein hai. Uske panne Sarvam AI ne Hindi mein badle, phir humne jaanche.": "ಅಸಲಿ ಕಥೆಯು {x} ನಲ್ಲಿದೆ. Sarvam AI ಇದನ್ನು ಹಿಂದಿಗೆ ಅನುವಾದಿಸಿತು, ನಂತರ ನಾವು ಅದನ್ನು ಪರಿಶೀಲಿಸಿದ್ದೇವೆ."
  },
  "names": {
   "woman": "ಶರ್ಮಾ ಆಂಟಿ",
@@ -305,7 +314,27 @@
  "books": {
   "books/nirmala": "ನಿರ್ಮಲಾ",
   "books/emi-ka-sach": "EMI ಅಸಲಿ ಸತ್ಯ",
-  "books/upi-ka-sach": "UPI ಅಸಲಿ ಸತ್ಯ"
+  "books/upi-ka-sach": "UPI ಅಸಲಿ ಸತ್ಯ",
+  "books/tokri-bhar-mitti": "ಒಂದು ಬುಟ್ಟಿ ಮಣ್ಣು",
+  "books/kadamb-ke-phool": "ಕದಂಬದ ಹೂವುಗಳು",
+  "books/aanke-baanke-rajput": "ಶೌರ್ಯವಂತ ರಜಪೂತರು",
+  "books/billesur-bakriha": "ಬಿಲ್ಲೆಸೂರ್ ಬಕರಿಹಾ",
+  "books/andher-nagari": "ಅಂಧೇರ್ ನಗರಿ",
+  "books/moonchh": "ಮೀಸೆ",
+  "books/chandrakanta-santati": "ಚಂದ್ರಕಾಂತ ಸಂತತಿ",
+  "books/gudri-mein-laal": "ಗುದರಿಯೊಳಗಿನ ರತ್ನ",
+  "books/kabuliwala": "ಕಾಬುಲಿವಾಲಾ",
+  "books/diddubatu": "ದಿದ್ದುಬಾಟು: ಸುಧಾರಣೆ",
+  "books/genz-slang": "GenZ slang ನ ಸತ್ಯ",
+  "books/bijli-ka-bill": "Electricity bill ನ ಸತ್ಯ",
+  "books/naukri-ka-jhansa": "ನಕಲಿ ಕೆಲಸಗಳ ಸತ್ಯ",
+  "books/daag-ka-ilaaj": "ಕಲೆಗಳನ್ನು ತೆಗೆಯುವ ವಿಧಾನ",
+  "books/pehli-baar-khana": "ಮೊದಲ ಬಾರಿ ಅಡುಗೆ ಮಾಡುವುದು",
+  "books/dawai-ka-label": "Medicine label ನ ಸತ್ಯ",
+  "books/interview-ki-taiyari": "Interview ತಯಾರಿ",
+  "books/mol-bhav": "ಬೆಲೆದರದ ಚೌಕಾಸಿಯ ಸತ್ಯ",
+  "books/chot-lage-to": "ಗಾಯವಾದಾಗ",
+  "books/grahak-ka-haq": "ಗ್ರಾಹಕರ ಹಕ್ಕುಗಳು"
  },
  "folk": {
   "madhubani": {

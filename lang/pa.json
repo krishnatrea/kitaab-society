@@ -292,7 +292,16 @@
   "Mohalle ki bhasha": "ਮੁਹੱਲੇ ਦੀ ਭਾਸ਼ਾ",
   "Bhasha badlo": "ਭਾਸ਼ਾ ਬਦਲੋ",
   "Mohalla kis bhasha mein basaayein?": "ਮੁਹੱਲਾ ਕਿਸ ਭਾਸ਼ਾ ਵਿੱਚ ਵਸਾਈਏ?",
-  "Gapshap, awaazein aur jawab isi bhasha mein banenge. Kitaab kisi aur bhasha mein ho, tab bhi chalega.": "ਗੱਪ-ਸ਼ੱਪ, ਆਵਾਜ਼ਾਂ ਤੇ ਜਵਾਬ ਇਸੇ ਭਾਸ਼ਾ ਵਿੱਚ ਹੋਣਗੇ। ਕਿਤਾਬ ਕਿਸੇ ਹੋਰ ਭਾਸ਼ਾ ਵਿੱਚ ਹੋਵੇ, ਤਾਂ ਵੀ ਚੱਲੇਗਾ।"
+  "Gapshap, awaazein aur jawab isi bhasha mein banenge. Kitaab kisi aur bhasha mein ho, tab bhi chalega.": "ਗੱਪ-ਸ਼ੱਪ, ਆਵਾਜ਼ਾਂ ਤੇ ਜਵਾਬ ਇਸੇ ਭਾਸ਼ਾ ਵਿੱਚ ਹੋਣਗੇ। ਕਿਤਾਬ ਕਿਸੇ ਹੋਰ ਭਾਸ਼ਾ ਵਿੱਚ ਹੋਵੇ, ਤਾਂ ਵੀ ਚੱਲੇਗਾ।",
+  "Page {a} se {b}": "ਪੇਜ {a} ਤੋਂ {b}",
+  "Hissa {a} se {b}": "ਹਿੱਸਾ {a} ਤੋਂ {b}",
+  "Hissa {n}": "ਹਿੱਸਾ {n}",
+  "Kahaniyan": "ਕਹਾਣੀਆਂ",
+  "Har kahani ek alag lekhak ki, Bharat ke ek alag kone se.": "ਹਰ ਕਹਾਣੀ ਇੱਕ ਵੱਖਰੇ ਲੇਖਕ ਦੀ, ਭਾਰਤ ਦੇ ਇੱਕ ਵੱਖਰੇ ਕੋਨੇ ਤੋਂ।",
+  "Kaam ki baatein": "ਕੰਮ ਦੀਆਂ ਗੱਲਾਂ",
+  "Roz ke kaam ki chhoti chhoti kitaabein.": "ਰੋਜ਼ਾਨਾ ਜ਼ਿੰਦਗੀ ਲਈ ਛੋਟੀਆਂ-ਛੋਟੀਆਂ ਕਿਤਾਬਾਂ।",
+  "{n} galiyan": "{n} ਗਲੀਆਂ",
+  "Asli kahani {x} mein hai. Uske panne Sarvam AI ne Hindi mein badle, phir humne jaanche.": "ਅਸਲੀ ਕਹਾਣੀ {x} ਵਿੱਚ ਹੈ। ਉਸਦੇ ਪੰਨੇ Sarvam AI ਨੇ ਹਿੰਦੀ ਵਿੱਚ ਬਦਲੇ, ਫਿਰ ਅਸੀਂ ਉਹਨਾਂ ਦੀ ਜਾਂਚ ਕੀਤੀ।"
  },
  "names": {
   "woman": "ਸ਼ਰਮਾ ਆਂਟੀ",
@@ -305,7 +314,27 @@
  "books": {
   "books/nirmala": "ਨਿਰਮਲਾ",
   "books/emi-ka-sach": "EMI ਦਾ ਸੱਚ",
-  "books/upi-ka-sach": "UPI ਦਾ ਸੱਚ"
+  "books/upi-ka-sach": "UPI ਦਾ ਸੱਚ",
+  "books/tokri-bhar-mitti": "ਇੱਕ ਟੋਕਰੀ ਭਰ ਮਿੱਟੀ",
+  "books/kadamb-ke-phool": "ਕਦਮ ਦੇ ਫੁੱਲ",
+  "books/aanke-baanke-rajput": "ਆਂਕੇ-ਬਾਂਕੇ ਰਾਜਪੂਤ",
+  "books/billesur-bakriha": "ਬਿਲ੍ਹੇਸੁਰ ਬਕਰੀਹਾ",
+  "books/andher-nagari": "ਅੰਧੇਰ ਨਗਰੀ",
+  "books/moonchh": "ਮੁੱਛ",
+  "books/chandrakanta-santati": "ਚੰਦਰਕਾਂਤਾ ਸੰਤਤੀ",
+  "books/gudri-mein-laal": "ਗੁਦੜੀ ਦਾ ਲਾਲ",
+  "books/kabuliwala": "ਕਾਬੂਲੀਵਾਲਾ",
+  "books/diddubatu": "ਦਿੱਦੂਬਾਟੂ: ਸੁਧਾਰ",
+  "books/genz-slang": "GenZ slang ਦਾ ਸੱਚ",
+  "books/bijli-ka-bill": "ਬਿਜਲੀ ਦੇ bill ਦਾ ਸੱਚ",
+  "books/naukri-ka-jhansa": "ਨਕਲੀ ਨੌਕਰੀ ਦਾ ਸੱਚ",
+  "books/daag-ka-ilaaj": "ਦਾਗ ਦਾ ਇਲਾਜ",
+  "books/pehli-baar-khana": "ਪਹਿਲੀ ਵਾਰ ਖਾਣਾ ਬਣਾਉਣਾ",
+  "books/dawai-ka-label": "ਦਵਾਈ ਦੇ label ਦਾ ਸੱਚ",
+  "books/interview-ki-taiyari": "Interview ਦੀ ਤਿਆਰੀ",
+  "books/mol-bhav": "ਮੋਲ-ਭਾਅ ਦਾ ਸੱਚ",
+  "books/chot-lage-to": "ਚੋਟ ਲੱਗਣ ਤੇ",
+  "books/grahak-ka-haq": "ਗਾਹਕ ਦਾ ਹੱਕ"
  },
  "folk": {
   "madhubani": {

@@ -197,23 +197,25 @@
    "lines": [
     {
      "who": "woman",
-     "text": "दादी, उदयभानु वकील साहब के घर युद्ध छिड़ा है। बेटी की शादी है और budget पर ठन गई है!",
-     "en": "Dadi, war has broken out at Udaybhanu the lawyer's house. It's their daughter's wedding, and they're fighting over the budget!",
+     "text": "मइया, उदयभानु वकील साहब के घर युद्ध छिड़ा है। बेटी की शादी है और budget पर ठन गई है!",
+     "en": "Maiya, war has broken out at Udaybhanu the lawyer's house. It's their daughter's wedding, and they're fighting over the budget!",
      "fact": 4,
      "shot": 0,
-     "clip": "../nirmala-2/line_00.mp3",
+     "clip": "s0_00_madhubani.mp3",
      "lie": false,
-     "asks": []
+     "asks": [],
+     "mono": true
     },
     {
      "who": "old_woman",
-     "text": "किसे युद्ध? युद्ध नहीं, शोर है। मेरे कान बज रहे हैं।",
+     "text": "की भेल? युद्ध नहीं, शोर है। मेरे कान बज रहे हैं।",
      "en": "War with whom? That's no war, it's noise. My ears are ringing.",
      "fact": 2,
      "shot": 1,
-     "clip": "../nirmala-2/line_01.mp3",
+     "clip": "s0_01_madhubani.mp3",
      "lie": false,
-     "asks": []
+     "asks": [],
+     "mono": true
     },
     {
      "who": "woman",
@@ -247,16 +249,16 @@
     },
     {
      "who": "old_woman",
-     "text": "सही तो है। हमारे यहाँ भी पनीर कम था, तो साला साढ़े तीन साल तक ताना मारा।",
+     "text": "नीक कहा। हमारे यहाँ भी पनीर कम था, तो साला साढ़े तीन साल तक ताना मारा।",
      "en": "She's right. We ran short of paneer once, and got taunted for three and a half years.",
      "fact": 5,
      "shot": 3,
-     "clip": "../nirmala-2/line_05.mp3",
+     "clip": "s0_05_madhubani.mp3",
      "lie": false,
      "asks": [
       {
-       "say": "दादी, कल्याणी भाभी कितने में शादी निपटाना चाहती थीं?",
-       "en": "Dadi, how much did Kalyani bhabhi want to spend?",
+       "say": "मइया, कल्याणी भाभी कितने में शादी निपटाना चाहती थीं?",
+       "en": "Maiya, how much did Kalyani bhabhi want to spend?",
        "who": "old_woman",
        "think": {
         "text": "रुको, पहले चश्मा लगा लूँ...",
@@ -267,7 +269,8 @@
        "text_en": "Five thousand, child, five thousand! How much did you blow on your own wedding?",
        "clip": "../nirmala-2/reply_05.mp3"
       }
-     ]
+     ],
+     "mono": true
     },
     {
      "who": "woman",
@@ -309,8 +312,8 @@
      "lie": false,
      "asks": [
       {
-       "say": "आंटी, मिलावट नहीं थी। घी पर तो बस बहस हुई थी।",
-       "en": "Aunty, it wasn't adulterated. They only argued about the ghee.",
+       "say": "काकी, मिलावट नहीं थी। घी पर तो बस बहस हुई थी।",
+       "en": "Kaki, it wasn't adulterated. They only argued about the ghee.",
        "who": "woman",
        "think": {
         "text": "हाय राम, ये तुमने क्या पूछ लिया!",
@@ -323,8 +326,8 @@
        "catches": 3
       },
       {
-       "say": "हाँ आंटी, घी तो पक्का मिलावटी होगा!",
-       "en": "Yes aunty, it must be adulterated!",
+       "say": "हाँ काकी, घी तो पक्का मिलावटी होगा!",
+       "en": "Yes kaki, it must be adulterated!",
        "who": "old_woman",
        "think": {
         "text": "हम्म... याद करने दो बेटा...",
@@ -347,13 +350,14 @@
     },
     {
      "who": "old_woman",
-     "text": "कहाँ गईं?",
+     "text": "हे गै, कहाँ गईं?",
      "en": "Where did she go?",
      "fact": 6,
      "shot": 6,
-     "clip": "../nirmala-2/line_11.mp3",
+     "clip": "s0_11_madhubani.mp3",
      "lie": false,
-     "asks": []
+     "asks": [],
+     "mono": true
     },
     {
      "who": "woman",
@@ -572,7 +576,8 @@
      15,
      "मेरा घर ही न सँभलेगा? मैं अकेले ऐसे-ऐसे दस घर सँभाल सकता हूँ।\n\nकल्याणी--कौन! अगर आज के महीनवें दिन मिट्टी में न मिल जाय, तो कहना कोई कहती थी।  \n\nयह कहते-कहते कल्याणी का चेहरा तमतमा उठा। वह झमक कर उठी; और कमरे से द्वार की ओर चली। वकील साहब मुक़दमों में तो खूब मीन-मेख निकालते थे;लेकिन खियों के स्वभाव का उन्हें कुछ यों ही सा ज्ञान था। यही एक ऐसी विद्या है, जिसमें आदमी बूढ़ा होने पर भी कोरा रह जाता है। अगर अब भी वह नरम पड़ जाते; और कल्याणी का हाथ पकड़ कर विठा लेते, तो शायद वह रुक जाती, लेकिन आप से यह तो नहो सका; उलटे चलते-चलाते एक और चर्का दिया।\n\nबोले--मैके का घमण्ड होगा।\n\nकल्याणी ने द्वार पर रुक कर पति की ओर लाल-लाल नेत्रों से देखा; और बफर कर बोली--मैके वाले मेरी तक़दीर के साथी नहीं हैं; और न मैं इतनी नीच हूँ कि उनकी रोटियों पर जा पडूँ।\n\nउदयभानु--तब कहाँ जा रही हो?\n\nकल्याणी--तुम यह पूछने वाले कौन होते हो? ईश्वर की सृष्टि में असंख्य प्राणियों के लिए जगह है, क्या मेरे ही लिए जगह नहीं है?\n\nयह कह कर कल्याणी कमरे के बाहर निकल गई। आँगन में"
     ]
-   ]
+   ],
+   "folk": true
   }
  ]
 }

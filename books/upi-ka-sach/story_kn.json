@@ -198,7 +198,7 @@
    "lines": [
     {
      "who": "teen_girl",
-     "text": "Mishra dada, ಕೇಳಿದ್ರಾ? ಸುನೀತಾ ಆಂಟಿ ತಮ್ಮ ಹಳೇ ಸೋಫಾ online ಮಾರ್ತಿದ್ರು, ಮಧ್ಯದಾಗ ಒಬ್ಬ ಸ್ಕ್ಯಾಮರ್ ಎಂಟ್ರಿ ಕೊಟ್ಟಿದ್ದಾನಂತೆ!",
+     "text": "ಮಿಥಿಲೇಶ್ ಬಾಬಾ, ಕೇಳಿದ್ರಾ? ಸುನೀತಾ ಆಂಟಿ ತಮ್ಮ ಹಳೇ ಸೋಫಾ online ಮಾರ್ತಿದ್ರು, ಮಧ್ಯದಾಗ ಒಬ್ಬ ಸ್ಕ್ಯಾಮರ್ ಎಂಟ್ರಿ ಕೊಟ್ಟಿದ್ದಾನಂತೆ!",
      "en": "Mishra dada, did you hear? Sunita aunty was selling her old sofa online, and a crook turned up!",
      "fact": 0,
      "lie": false,
@@ -252,7 +252,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "ದಾದಾ, ಅಂದ್ರೆ ಹೀರೋ ಅಂತ! ನೀವು ಕೂಡ ಅಲ್ವಾ.",
+     "text": "ಬಾಬಾ, ಅಂದ್ರೆ ಹೀರೋ ಅಂತ! ನೀವು ಕೂಡ ಅಲ್ವಾ.",
      "en": "Dada, it means hero! Honestly.",
      "fact": 0,
      "lie": false,
@@ -270,7 +270,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "ವಾಹ್ ದಾದಾ, ಎಂತಾ ಪ್ರಾಮಾಣಿಕತೆ! ನನ್ನ 200 ರೂಪಾಯಿ ಕಳೆದ ದೀವಾಳಿ ಇಂದ ನಿಮ್ಮ ಹತ್ತಿರ ಇದೆ.",
+     "text": "ವಾಹ್ ಬಾಬಾ, ಎಂತಾ ಪ್ರಾಮಾಣಿಕತೆ! ನನ್ನ 200 ರೂಪಾಯಿ ಕಳೆದ ದೀವಾಳಿ ಇಂದ ನಿಮ್ಮ ಹತ್ತಿರ ಇದೆ.",
      "en": "Wow dada, so honest! You have had my 200 rupees since last Diwali.",
      "fact": 0,
      "lie": false,
@@ -306,7 +306,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "ದಾದಾ, ಯಾರಾದ್ರೂ ಮೋಸ ಮಾಡಿದ್ರೆ ತಕ್ಷಣ 1930 ಗೆ ಫೋನ್ ಮಾಡಿ. ನಂಬರ್ ಈಗಲೇ save ಮಾಡಿಕೊಳ್ಳಿ!",
+     "text": "ಬಾಬಾ, ಯಾರಾದ್ರೂ ಮೋಸ ಮಾಡಿದ್ರೆ ತಕ್ಷಣ 1930 ಗೆ ಫೋನ್ ಮಾಡಿ. ನಂಬರ್ ಈಗಲೇ save ಮಾಡಿಕೊಳ್ಳಿ!",
      "en": "Dada, if you ever get cheated, call 1930 at once. Save the number right now!",
      "fact": 7,
      "lie": false,
@@ -458,7 +458,8 @@
      "en": "Hmm... wait, let me remember...",
      "clip": null
     }
-   }
+   },
+   "folk": true
   }
  ],
  "title_en": "The truth about UPI",

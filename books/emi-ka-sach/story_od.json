@@ -185,7 +185,7 @@
    "lines": [
     {
      "who": "barber",
-     "text": "ଛୋଟୁ, ଶୁଣିଲୁ? ରବି ଘରେ ଝଡ଼ ଆସିଛି। ତା ଭଉଣୀ ମୀନା ତା ଆଖି ଖୋଲିଦେଇଛି।",
+     "text": "ଭୋମ୍ବୋଲ, ଶୁଣିଲୁ? ରବି ଘରେ ଝଡ଼ ଆସିଛି। ତା ଭଉଣୀ ମୀନା ତା ଆଖି ଖୋଲିଦେଇଛି।",
      "en": "Chhotu, heard? Storm at Ravi's place. His sister Meena opened his eyes.",
      "fact": 0,
      "lie": false,
@@ -469,7 +469,8 @@
     "text": "ଆରେ, ଏମିତି ଚୁପଚାପ କ'ଣ ଶୁଣୁଛ? ଏଠିକି ଆସ, କୁହ! ତୁମ ଘରେ କେହି EMI ରେ କିଛି ନେଇଛନ୍ତି କି?",
     "en": "Why just listen quietly? Come here, tell us! Has anyone at your home bought something on EMI?",
     "clip": null
-   }
+   },
+   "folk": true
   }
  ],
  "title_en": "The truth about EMI",

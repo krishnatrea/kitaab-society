@@ -292,7 +292,16 @@
   "Mohalle ki bhasha": "Mohalla's language",
   "Bhasha badlo": "Change language",
   "Mohalla kis bhasha mein basaayein?": "Which language should the mohalla speak?",
-  "Gapshap, awaazein aur jawab isi bhasha mein banenge. Kitaab kisi aur bhasha mein ho, tab bhi chalega.": "The gossip, voices and replies are made in this language. The book itself can be in another one."
+  "Gapshap, awaazein aur jawab isi bhasha mein banenge. Kitaab kisi aur bhasha mein ho, tab bhi chalega.": "The gossip, voices and replies are made in this language. The book itself can be in another one.",
+  "Kahaniyan": "Stories",
+  "Har kahani ek alag lekhak ki, Bharat ke ek alag kone se.": "Every story by a different writer, from a different corner of India.",
+  "Kaam ki baatein": "Skills",
+  "Roz ke kaam ki chhoti chhoti kitaabein.": "Small books for everyday life.",
+  "{n} galiyan": "{n} lanes",
+  "Asli kahani {x} mein hai. Uske panne Sarvam AI ne Hindi mein badle, phir humne jaanche.": "The original story is in {x}. Sarvam AI turned its pages into Hindi, then we checked them.",
+  "Page {a} se {b}": "Pages {a} to {b}",
+  "Hissa {a} se {b}": "Parts {a} to {b}",
+  "Hissa {n}": "Part {n}"
  },
  "names": {
   "woman": "Sharma aunty",
@@ -305,6 +314,26 @@
  "books": {
   "books/nirmala": "Nirmala",
   "books/emi-ka-sach": "The truth about EMI",
-  "books/upi-ka-sach": "The truth about UPI"
+  "books/upi-ka-sach": "The truth about UPI",
+  "books/tokri-bhar-mitti": "A Basketful of Earth",
+  "books/kadamb-ke-phool": "Kadamba Flowers",
+  "books/aanke-baanke-rajput": "The Dashing Rajputs",
+  "books/billesur-bakriha": "Billesur, the Goat Keeper",
+  "books/andher-nagari": "The Lawless City",
+  "books/moonchh": "The Moustache",
+  "books/chandrakanta-santati": "The Children of Chandrakanta",
+  "books/gudri-mein-laal": "A Ruby in Rags",
+  "books/kabuliwala": "Kabuliwala",
+  "books/diddubatu": "Diddubatu: The Reform",
+  "books/genz-slang": "The truth about GenZ slang",
+  "books/bijli-ka-bill": "The truth about the electricity bill",
+  "books/naukri-ka-jhansa": "The truth about fake jobs",
+  "books/daag-ka-ilaaj": "How to beat a stain",
+  "books/pehli-baar-khana": "Cooking for the first time",
+  "books/dawai-ka-label": "The truth about medicine labels",
+  "books/interview-ki-taiyari": "Getting ready for an interview",
+  "books/mol-bhav": "The truth about bargaining",
+  "books/chot-lage-to": "When someone gets hurt",
+  "books/grahak-ka-haq": "Your rights as a buyer"
  }
 }

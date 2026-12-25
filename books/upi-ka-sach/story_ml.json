@@ -198,7 +198,7 @@
    "lines": [
     {
      "who": "teen_girl",
-     "text": "മിശ്ര ദാദ, കേട്ടോ? സുനീത ആന്റി പഴയ സോഫ online-ൽ വിൽക്കാൻ നോക്കിയതാ, അപ്പോഴാണ് ഒരു തട്ടിപ്പുകാരൻ ഇടയിൽ കയറി വന്നത്!",
+     "text": "മിഥിലേശ് ബാബാ, കേട്ടോ? സുനീത ആന്റി പഴയ സോഫ online-ൽ വിൽക്കാൻ നോക്കിയതാ, അപ്പോഴാണ് ഒരു തട്ടിപ്പുകാരൻ ഇടയിൽ കയറി വന്നത്!",
      "en": "Mishra dada, did you hear? Sunita aunty was selling her old sofa online, and a crook turned up!",
      "fact": 0,
      "lie": false,
@@ -252,7 +252,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "ദാദ, അതായത് ഹീറോ! നിങ്ങൾക്കും ഇത് ഒന്നും മനസ്സിലാവില്ല.",
+     "text": "ബാബാ, അതായത് ഹീറോ! നിങ്ങൾക്കും ഇത് ഒന്നും മനസ്സിലാവില്ല.",
      "en": "Dada, it means hero! Honestly.",
      "fact": 0,
      "lie": false,
@@ -270,7 +270,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "വാവ് ദാദ, എന്ത് സത്യസന്ധത! എന്റെ 200 രൂപ കഴിഞ്ഞ ദീപാവലി മുതൽ നിങ്ങളുടെ കയ്യിലുണ്ട്.",
+     "text": "വാവ് ബാബാ, എന്ത് സത്യസന്ധത! എന്റെ 200 രൂപ കഴിഞ്ഞ ദീപാവലി മുതൽ നിങ്ങളുടെ കയ്യിലുണ്ട്.",
      "en": "Wow dada, so honest! You have had my 200 rupees since last Diwali.",
      "fact": 0,
      "lie": false,
@@ -306,7 +306,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "ദാദ, തട്ടിപ്പ് നടന്നാൽ ഉടനെ 1930-ൽ വിളിക്കണം. ആ നമ്പർ ഇപ്പോൾ തന്നെ save ചെയ്തോ!",
+     "text": "ബാബാ, തട്ടിപ്പ് നടന്നാൽ ഉടനെ 1930-ൽ വിളിക്കണം. ആ നമ്പർ ഇപ്പോൾ തന്നെ save ചെയ്തോ!",
      "en": "Dada, if you ever get cheated, call 1930 at once. Save the number right now!",
      "fact": 7,
      "lie": false,
@@ -458,7 +458,8 @@
      "en": "Hmm... wait, let me remember...",
      "clip": null
     }
-   }
+   },
+   "folk": true
   }
  ],
  "title_en": "The truth about UPI",

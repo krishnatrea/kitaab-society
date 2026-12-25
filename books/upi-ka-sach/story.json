@@ -198,21 +198,23 @@
    "lines": [
     {
      "who": "teen_girl",
-     "text": "मिश्रा दादा, सुना? सुनीता आंटी अपना पुराना सोफ़ा online बेच रही थीं, और बीच में एक ठग आ गया!",
-     "en": "Mishra dada, did you hear? Sunita aunty was selling her old sofa online, and a crook turned up!",
+     "text": "मिथिलेश बाबा, सुना? सुनीता आंटी अपना पुराना सोफ़ा online बेच रही थीं, और बीच में एक ठग आ गया!",
+     "en": "Mithilesh baba, did you hear? Sunita aunty was selling her old sofa online, and a crook turned up!",
      "fact": 0,
      "lie": false,
      "shot": 0,
-     "clip": "s0_00.mp3"
+     "clip": "s0_00_madhubani.mp3",
+     "mono": true
     },
     {
      "who": "old_man",
-     "text": "सोफ़े में ठग? हमारे ज़माने में तो सिर्फ़ खटमल निकलते थे।",
+     "text": "हे गै, सोफ़े में ठग? हमारे ज़माने में तो सिर्फ़ खटमल निकलते थे।",
      "en": "A crook in the sofa? In our day it was only bedbugs.",
      "fact": 0,
      "lie": false,
      "shot": 0,
-     "clip": "s0_01.mp3"
+     "clip": "s0_01_madhubani.mp3",
+     "mono": true
     },
     {
      "who": "teen_girl",
@@ -225,12 +227,13 @@
     },
     {
      "who": "old_man",
-     "text": "शाबाश अमन! PIN तो मैं अपनी घरवाली को भी नहीं बताता। वैसे उसे पता है।",
+     "text": "बड़ नीक अमन! PIN तो मैं अपनी घरवाली को भी नहीं बताता। वैसे उसे पता है।",
      "en": "Well done Aman! I don't even tell my wife my PIN. She knows it anyway.",
      "fact": 0,
      "lie": false,
      "shot": 1,
-     "clip": "s0_03.mp3"
+     "clip": "s0_03_madhubani.mp3",
+     "mono": true
     },
     {
      "who": "teen_girl",
@@ -252,12 +255,13 @@
     },
     {
      "who": "teen_girl",
-     "text": "दादा, मतलब hero! आप भी ना।",
-     "en": "Dada, it means hero! Honestly.",
+     "text": "बाबा, मतलब hero! आप भी ना।",
+     "en": "Baba, it means hero! Honestly.",
      "fact": 0,
      "lie": false,
      "shot": 1,
-     "clip": "s0_06.mp3"
+     "clip": "s0_06_madhubani.mp3",
+     "mono": true
     },
     {
      "who": "old_man",
@@ -270,12 +274,13 @@
     },
     {
      "who": "teen_girl",
-     "text": "वाह दादा, इतनी ईमानदारी! मेरे 200 रुपये तो पिछली दिवाली से आपके पास हैं।",
-     "en": "Wow dada, so honest! You have had my 200 rupees since last Diwali.",
+     "text": "वाह बाबा, इतनी ईमानदारी! मेरे 200 रुपये तो पिछली दिवाली से आपके पास हैं।",
+     "en": "Wow baba, so honest! You have had my 200 rupees since last Diwali.",
      "fact": 0,
      "lie": false,
      "shot": 2,
-     "clip": "s0_08.mp3"
+     "clip": "s0_08_madhubani.mp3",
+     "mono": true
     },
     {
      "who": "old_man",
@@ -297,21 +302,23 @@
     },
     {
      "who": "old_man",
-     "text": "सही बात। और बड़ी रकम भेजनी हो, तो पूरा पैसा एक ही बार में सीधे भेजना सबसे सही तरीका है।",
+     "text": "नीक बात। और बड़ी रकम भेजनी हो, तो पूरा पैसा एक ही बार में सीधे भेजना सबसे सही तरीका है।",
      "en": "Quite right. And for a big amount, the best way is to send all of it straight away in one go.",
      "fact": 6,
      "lie": true,
      "shot": 4,
-     "clip": "s0_11.mp3"
+     "clip": "s0_11_madhubani.mp3",
+     "mono": true
     },
     {
      "who": "teen_girl",
-     "text": "दादा, ठगी हो जाए तो तुरंत 1930 पर phone करना। Number अभी save करो!",
-     "en": "Dada, if you ever get cheated, call 1930 at once. Save the number right now!",
+     "text": "बाबा, ठगी हो जाए तो तुरंत 1930 पर phone करना। Number अभी save करो!",
+     "en": "Baba, if you ever get cheated, call 1930 at once. Save the number right now!",
      "fact": 7,
      "lie": false,
      "shot": 5,
-     "clip": "s0_12.mp3"
+     "clip": "s0_12_madhubani.mp3",
+     "mono": true
     },
     {
      "who": "old_man",
@@ -458,7 +465,8 @@
      "en": "Hmm... wait, let me remember...",
      "clip": "think_old_man.mp3"
     }
-   }
+   },
+   "folk": true
   }
  ],
  "title_en": "The truth about UPI",

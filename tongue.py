@@ -90,9 +90,37 @@ def fill(book, texts, lang):
     return dict(new, lang=lang)
 
 
+# Letters some scripts do not have, by their place in the block: the nearest one that they do.
+NEAR = {**{x: 0x15 for x in (0x16, 0x17, 0x18)}, 0x1B: 0x1A, 0x1D: 0x1C, **{x: 0x1F for x in (0x20, 0x21, 0x22)}, **{x: 0x24 for x in (0x25, 0x26, 0x27)}, **{x: 0x2A for x in (0x2B, 0x2C, 0x2D)}, 0x35: 0x2C, 0x33: 0x32, 0x37: 0x36, 0x36: 0x38, 0x45: 0x47, 0x49: 0x4B, 0x46: 0x47, 0x4A: 0x4B, 0x0E: 0x0F, 0x12: 0x13, 0x01: 0x02}
+
+
+def stray(text, lang):
+    """Letters of another Indian script: a word the AI forgot to turn."""
+    low = 0x900 if lang == "en" else int(LANGS[lang]["script"].split("-")[0], 16)
+    return [c for c in text if 0x900 <= ord(c) <= 0xDFF and not low <= ord(c) <= low + 0x7F and c not in "।॥"]
+
+
+def mend(text, lang):
+    """Turn stray letters into this script. The Indian scripts follow one order, so the same letter has the same place in each. No AI."""
+    if lang == "en" or not stray(text, lang):
+        return text
+    low, bad, out = int(LANGS[lang]["script"].split("-")[0], 16), set(stray(text, lang)), []
+    for i, c in enumerate(text):
+        at = ord(c) % 0x80
+        if c not in bad or ord(c) >= 0xD80:  # Sinhala keeps another order
+            out.append(c); continue
+        while at in NEAR and not unicodedata.name(chr(low + at), ""):
+            at = NEAR[at]
+        new = chr(low + at)
+        out.append("ம்" if lang == "ta" and at == 0x02 else new if unicodedata.name(new, "") else "")
+        if lang in ("ta", "te", "kn", "ml") and 0x15 <= at <= 0x39 and not text[i + 1:i + 2].isalpha() and not unicodedata.category(text[i + 1:i + 2] or " ").startswith("M"):
+            out.append(chr(low + 0x4D))  # the south writes a closed last letter with a mark
+    return "".join(out)
+
+
 def translate(ai, book, lang):
     """One question for each lane. Plain code checks that nothing is missing and the script is right."""
-    language, texts = LANGS[lang]["english"], []
+    language, texts, asked = LANGS[lang]["english"], [], set()
     for s in book["scenes"]:
         src = {str(i): w[k] for i, (w, k) in enumerate(strings(dict(scenes=[s])), 1)}
 
@@ -101,14 +129,19 @@ def translate(ai, book, lang):
             bad = [k for k, t in got.items() if not t or not speaks(t, lang) and speaks(src[k], "hi")]
             if bad:
                 raise director.Problem(f"these numbers are empty or not in {language} script: {', '.join(bad[:8])}")
+            far = [k for k, t in got.items() if any(unicodedata.category(c) == "Lo" and not 0x900 <= ord(c) <= 0xDFF for c in t)]
+            if far and s["title"] not in asked:  # Burmese or Korean letters slip in now and then. Asked about once, never a reason to lose the book
+                asked.add(s["title"])
+                raise director.Problem(f"these numbers have letters from a foreign script: {', '.join(far[:8])}. Use only {language} letters")
             return list(got.values())
         texts += director.ask(ai, "translate", f"You write funny neighbourhood gossip in {language}, the way people really talk at home, never bookish. You turn Hindi gossip into {language}.",
-            f"""Put each numbered sentence into spoken {language}, in {language} script. Everyday English words may stay in English, as people say them.
+            f"""Put each numbered sentence into spoken {language}, in {language} script, people's names too. Everyday English words may stay in English, as people say them.
 Keep every fact, number and name exactly the same. A joke should be funny in {language}, so change the wording if needed, but never what happened.
 The two gossiping neighbours are: {', '.join(f"{name(k, art=folk(s))} = {name(k, lang, folk(s))}" for k in s['tellers'])}. Use these names.{f" They come from {CATALOG['styles'][s['style']]}: keep a light touch of that place in how they talk." if folk(s) else ""}
 Nobody knows if the listener is a man or a woman, so do not show it.
 
 {json.dumps(src, ensure_ascii=False, indent=0)}""", '{"1": "...", "2": "..."}', check, max_tokens=8000, temperature=0.4)
+    texts = [mend(t, lang) for t in texts]
     new, first = fill(book, texts, lang), {}
     for old, s in zip(book["scenes"], new["scenes"]):
         if old.get("mohalla"):  # lanes of one mohalla were translated apart, but its name must stay the same

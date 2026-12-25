@@ -198,7 +198,7 @@
    "lines": [
     {
      "who": "teen_girl",
-     "text": "Mishra dada, did you hear? Sunita aunty was selling her old sofa online, and some scammer tried to play her!",
+     "text": "Mithilesh baba, did you hear? Sunita aunty was selling her old sofa online, and some scammer tried to play her!",
      "en": "Mishra dada, did you hear? Sunita aunty was selling her old sofa online, and a crook turned up!",
      "fact": 0,
      "lie": false,
@@ -252,7 +252,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "Dada, I mean he's a hero! You're hopeless.",
+     "text": "Baba, I mean he's a hero! You're hopeless.",
      "en": "Dada, it means hero! Honestly.",
      "fact": 0,
      "lie": false,
@@ -270,7 +270,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "Wow dada, such honesty! By the way, you've had my 200 rupees since last Diwali.",
+     "text": "Wow baba, such honesty! By the way, you've had my 200 rupees since last Diwali.",
      "en": "Wow dada, so honest! You have had my 200 rupees since last Diwali.",
      "fact": 0,
      "lie": false,
@@ -306,7 +306,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "Dada, if you get scammed, call 1930 immediately. Save the number right now!",
+     "text": "Baba, if you get scammed, call 1930 immediately. Save the number right now!",
      "en": "Dada, if you ever get cheated, call 1930 at once. Save the number right now!",
      "fact": 7,
      "lie": false,
@@ -458,7 +458,8 @@
      "en": "Hmm... wait, let me remember...",
      "clip": null
     }
-   }
+   },
+   "folk": true
   }
  ],
  "title_en": "The truth about UPI",

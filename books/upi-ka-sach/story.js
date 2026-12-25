@@ -193,24 +193,29 @@ window.STORY = {
    "invite": {
     "who": "old_man",
     "text": "अरे तुम भी सुनो! क्या तुम्हारे साथ भी कभी ऐसा कोई अजीब फोन आया है?",
-    "en": "Hey, you listen too! Have you ever received such a strange phone call?"
+    "en": "Hey, you listen too! Have you ever received such a strange phone call?",
+    "clip": "s0_invite.mp3"
    },
    "lines": [
     {
      "who": "teen_girl",
-     "text": "मिश्रा दादा, सुना? सुनीता आंटी अपना पुराना सोफ़ा online बेच रही थीं, और बीच में एक ठग आ गया!",
-     "en": "Mishra dada, did you hear? Sunita aunty was selling her old sofa online, and a crook turned up!",
+     "text": "मिथिलेश बाबा, सुना? सुनीता आंटी अपना पुराना सोफ़ा online बेच रही थीं, और बीच में एक ठग आ गया!",
+     "en": "Mithilesh baba, did you hear? Sunita aunty was selling her old sofa online, and a crook turned up!",
      "fact": 0,
      "lie": false,
-     "shot": 0
+     "shot": 0,
+     "clip": "s0_00_madhubani.mp3",
+     "mono": true
     },
     {
      "who": "old_man",
-     "text": "सोफ़े में ठग? हमारे ज़माने में तो सिर्फ़ खटमल निकलते थे।",
+     "text": "हे गै, सोफ़े में ठग? हमारे ज़माने में तो सिर्फ़ खटमल निकलते थे।",
      "en": "A crook in the sofa? In our day it was only bedbugs.",
      "fact": 0,
      "lie": false,
-     "shot": 0
+     "shot": 0,
+     "clip": "s0_01_madhubani.mp3",
+     "mono": true
     },
     {
      "who": "teen_girl",
@@ -218,15 +223,18 @@ window.STORY = {
      "en": "He sent a QR code and said enter your PIN to get the money. Aman stopped her! You never need a PIN to receive money.",
      "fact": 1,
      "lie": false,
-     "shot": 1
+     "shot": 1,
+     "clip": "s0_02.mp3"
     },
     {
      "who": "old_man",
-     "text": "शाबाश अमन! PIN तो मैं अपनी घरवाली को भी नहीं बताता। वैसे उसे पता है।",
+     "text": "बड़ नीक अमन! PIN तो मैं अपनी घरवाली को भी नहीं बताता। वैसे उसे पता है।",
      "en": "Well done Aman! I don't even tell my wife my PIN. She knows it anyway.",
      "fact": 0,
      "lie": false,
-     "shot": 1
+     "shot": 1,
+     "clip": "s0_03_madhubani.mp3",
+     "mono": true
     },
     {
      "who": "teen_girl",
@@ -234,7 +242,8 @@ window.STORY = {
      "en": "Then the crook sent a fake screenshot. Aman said the bank's app tells you if money came, not a screenshot. Main character energy!",
      "fact": 2,
      "lie": false,
-     "shot": 1
+     "shot": 1,
+     "clip": "s0_04.mp3"
     },
     {
      "who": "old_man",
@@ -242,15 +251,18 @@ window.STORY = {
      "en": "Main character? Isn't he the boy from the grocer's shop?",
      "fact": 0,
      "lie": false,
-     "shot": 1
+     "shot": 1,
+     "clip": "s0_05.mp3"
     },
     {
      "who": "teen_girl",
-     "text": "दादा, मतलब hero! आप भी ना।",
-     "en": "Dada, it means hero! Honestly.",
+     "text": "बाबा, मतलब hero! आप भी ना।",
+     "en": "Baba, it means hero! Honestly.",
      "fact": 0,
      "lie": false,
-     "shot": 1
+     "shot": 1,
+     "clip": "s0_06_madhubani.mp3",
+     "mono": true
     },
     {
      "who": "old_man",
@@ -258,15 +270,18 @@ window.STORY = {
      "en": "Learn this from me. If someone's money reaches you by mistake, send it back yourself at once.",
      "fact": 3,
      "lie": true,
-     "shot": 2
+     "shot": 2,
+     "clip": "s0_07.mp3"
     },
     {
      "who": "teen_girl",
-     "text": "वाह दादा, इतनी ईमानदारी! मेरे 200 रुपये तो पिछली दिवाली से आपके पास हैं।",
-     "en": "Wow dada, so honest! You have had my 200 rupees since last Diwali.",
+     "text": "वाह बाबा, इतनी ईमानदारी! मेरे 200 रुपये तो पिछली दिवाली से आपके पास हैं।",
+     "en": "Wow baba, so honest! You have had my 200 rupees since last Diwali.",
      "fact": 0,
      "lie": false,
-     "shot": 2
+     "shot": 2,
+     "clip": "s0_08_madhubani.mp3",
+     "mono": true
     },
     {
      "who": "old_man",
@@ -274,7 +289,8 @@ window.STORY = {
      "en": "Oh, leave that! Verma ji got a call from a fake bank man. Real bank people never ask for a PIN or OTP.",
      "fact": 4,
      "lie": false,
-     "shot": 3
+     "shot": 3,
+     "clip": "s0_09.mp3"
     },
     {
      "who": "teen_girl",
@@ -282,23 +298,28 @@ window.STORY = {
      "en": "And digital arrest? Aman says there is no such thing in the law.",
      "fact": 5,
      "lie": false,
-     "shot": 3
+     "shot": 3,
+     "clip": "s0_10.mp3"
     },
     {
      "who": "old_man",
-     "text": "सही बात। और बड़ी रकम भेजनी हो, तो पूरा पैसा एक ही बार में सीधे भेजना सबसे सही तरीका है।",
+     "text": "नीक बात। और बड़ी रकम भेजनी हो, तो पूरा पैसा एक ही बार में सीधे भेजना सबसे सही तरीका है।",
      "en": "Quite right. And for a big amount, the best way is to send all of it straight away in one go.",
      "fact": 6,
      "lie": true,
-     "shot": 4
+     "shot": 4,
+     "clip": "s0_11_madhubani.mp3",
+     "mono": true
     },
     {
      "who": "teen_girl",
-     "text": "दादा, ठगी हो जाए तो तुरंत 1930 पर phone करना। Number अभी save करो!",
-     "en": "Dada, if you ever get cheated, call 1930 at once. Save the number right now!",
+     "text": "बाबा, ठगी हो जाए तो तुरंत 1930 पर phone करना। Number अभी save करो!",
+     "en": "Baba, if you ever get cheated, call 1930 at once. Save the number right now!",
      "fact": 7,
      "lie": false,
-     "shot": 5
+     "shot": 5,
+     "clip": "s0_12_madhubani.mp3",
+     "mono": true
     },
     {
      "who": "old_man",
@@ -306,7 +327,8 @@ window.STORY = {
      "en": "Done. I saved it under Bedbug. Now listen, what came out of that sofa...",
      "fact": 0,
      "lie": false,
-     "shot": 5
+     "shot": 5,
+     "clip": "s0_13.mp3"
     }
    ],
    "pauses": [
@@ -432,8 +454,22 @@ window.STORY = {
      5,
      "पैसा भेजते समय भी एक आदत डालो। Number या QR डालने के बाद screen पर नाम आता है। PIN डालने से पहले वह नाम पढ़ो और दुकानदार से पूछ लो। नाम अलग हो तो रुक जाओ। पहली बार किसी को बड़ी रकम भेजनी हो, तो पहले 1 रुपया भेजकर पूछ लो कि मिला या नहीं।\n\nऔर अगर ठगी हो ही जाए, तो शर्म में चुप मत बैठो। तुरंत 1930 पर phone करो, या cybercrime.gov.in पर शिकायत लिखो, और अपने bank को बताओ। जितनी जल्दी बताओगे, पैसा रोकने का मौक़ा उतना ज़्यादा है, क्योंकि ठग पैसा जल्दी जल्दी दूसरे खातों में घुमा देता है। शिकायत का number और लेनदेन का number सँभालकर रखो।"
     ]
-   ]
+   ],
+   "think": {
+    "teen_girl": {
+     "text": "हम्म... रुको, ज़रा याद करने दो...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": "think_teen_girl.mp3"
+    },
+    "old_man": {
+     "text": "हम्म... रुको, ज़रा याद करने दो...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": "think_old_man.mp3"
+    }
+   },
+   "folk": true
   }
  ],
- "title_en": "The truth about UPI"
+ "title_en": "The truth about UPI",
+ "by": "Kitaab Society"
 };

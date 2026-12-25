@@ -292,7 +292,16 @@
   "Mohalle ki bhasha": "मोहल्ल्याची भाषा",
   "Bhasha badlo": "भाषा बदला",
   "Mohalla kis bhasha mein basaayein?": "मोहल्ला कोणत्या भाषेत असावा?",
-  "Gapshap, awaazein aur jawab isi bhasha mein banenge. Kitaab kisi aur bhasha mein ho, tab bhi chalega.": "गप्पा, आवाज आणि उत्तरं याच भाषेत असतील. पुस्तक दुसऱ्या भाषेत असलं तरी चालेल."
+  "Gapshap, awaazein aur jawab isi bhasha mein banenge. Kitaab kisi aur bhasha mein ho, tab bhi chalega.": "गप्पा, आवाज आणि उत्तरं याच भाषेत असतील. पुस्तक दुसऱ्या भाषेत असलं तरी चालेल.",
+  "Kahaniyan": "गोष्टी",
+  "Har kahani ek alag lekhak ki, Bharat ke ek alag kone se.": "भारताच्या वेगवेगळ्या कोपऱ्यांतील वेगवेगळ्या लेखकांच्या गोष्टी.",
+  "Kaam ki baatein": "उपयुक्त कौशल्ये",
+  "Roz ke kaam ki chhoti chhoti kitaabein.": "दैनंदिन जीवनासाठी छोटी छोटी पुस्तके.",
+  "{n} galiyan": "{n} गल्ल्या",
+  "Asli kahani {x} mein hai. Uske panne Sarvam AI ne Hindi mein badle, phir humne jaanche.": "मूळ गोष्ट {x} मध्ये आहे. Sarvam AI ने तिचे हिंदीत भाषांतर केले आणि आम्ही ते तपासले.",
+  "Page {a} se {b}": "पेज {a} ते {b}",
+  "Hissa {a} se {b}": "भाग {a} ते {b}",
+  "Hissa {n}": "भाग {n}"
  },
  "names": {
   "woman": "शर्मा आंटी",
@@ -305,7 +314,27 @@
  "books": {
   "books/nirmala": "निर्मला",
   "books/emi-ka-sach": "EMI चं खरं रूप",
-  "books/upi-ka-sach": "UPI चं खरं रूप"
+  "books/upi-ka-sach": "UPI चं खरं रूप",
+  "books/tokri-bhar-mitti": "एक टोपली भर माती",
+  "books/kadamb-ke-phool": "कदंबची फुले",
+  "books/aanke-baanke-rajput": "रुबाबदार राजपूत",
+  "books/billesur-bakriha": "बिल्लेसुर बकरिहा",
+  "books/andher-nagari": "अंधेर नगरी",
+  "books/moonchh": "मिशा",
+  "books/chandrakanta-santati": "चन्द्रकान्ता सन्तति",
+  "books/gudri-mein-laal": "गुदडीतील हिरा",
+  "books/kabuliwala": "काबुलीवाला",
+  "books/diddubatu": "दिद्दुबाटु: सुधार",
+  "books/genz-slang": "GenZ slang चे सत्य",
+  "books/bijli-ka-bill": "वीजबिलाचे सत्य",
+  "books/naukri-ka-jhansa": "बनावट नोकऱ्यांचे सत्य",
+  "books/daag-ka-ilaaj": "डाग काढण्याचे उपाय",
+  "books/pehli-baar-khana": "पहिल्यांदा स्वयंपाक करणे",
+  "books/dawai-ka-label": "औषधाच्या label चे सत्य",
+  "books/interview-ki-taiyari": "Interview ची तयारी",
+  "books/mol-bhav": "भावतडजोडीचे सत्य",
+  "books/chot-lage-to": "जखम झाली तर",
+  "books/grahak-ka-haq": "ग्राहकाचे हक्क"
  },
  "folk": {
   "madhubani": {

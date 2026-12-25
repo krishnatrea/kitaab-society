@@ -198,7 +198,7 @@
    "lines": [
     {
      "who": "teen_girl",
-     "text": "ਮਿਸ਼ਰਾ ਦਾਦਾ, ਸੁਣਿਆ? ਸੁਨੀਤਾ ਆਂਟੀ ਆਪਣਾ ਪੁਰਾਣਾ ਸੋਫ਼ਾ online ਵੇਚ ਰਹੇ ਸੀ, ਤੇ ਵਿਚਾਲੇ ਇੱਕ ਠੱਗ ਆ ਗਿਆ!",
+     "text": "ਮਿਥਿਲੇਸ਼ ਬਾਬਾ, ਸੁਣਿਆ? ਸੁਨੀਤਾ ਆਂਟੀ ਆਪਣਾ ਪੁਰਾਣਾ ਸੋਫ਼ਾ online ਵੇਚ ਰਹੇ ਸੀ, ਤੇ ਵਿਚਾਲੇ ਇੱਕ ਠੱਗ ਆ ਗਿਆ!",
      "en": "Mishra dada, did you hear? Sunita aunty was selling her old sofa online, and a crook turned up!",
      "fact": 0,
      "lie": false,
@@ -252,7 +252,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "ਦਾਦਾ, ਮਤਲਬ hero! ਤੁਸੀਂ ਵੀ ਨਾ।",
+     "text": "ਬਾਬਾ, ਮਤਲਬ hero! ਤੁਸੀਂ ਵੀ ਨਾ।",
      "en": "Dada, it means hero! Honestly.",
      "fact": 0,
      "lie": false,
@@ -270,7 +270,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "ਵਾਹ ਦਾਦਾ, ਇੰਨੀ ਇਮਾਨਦਾਰੀ! ਮੇਰੇ 200 ਰੁਪਏ ਤਾਂ ਪਿਛਲੀ ਦੀਵਾਲੀ ਤੋਂ ਤੁਹਾਡੇ ਕੋਲ ਹਨ।",
+     "text": "ਵਾਹ ਬਾਬਾ, ਇੰਨੀ ਇਮਾਨਦਾਰੀ! ਮੇਰੇ 200 ਰੁਪਏ ਤਾਂ ਪਿਛਲੀ ਦੀਵਾਲੀ ਤੋਂ ਤੁਹਾਡੇ ਕੋਲ ਹਨ।",
      "en": "Wow dada, so honest! You have had my 200 rupees since last Diwali.",
      "fact": 0,
      "lie": false,
@@ -306,7 +306,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "ਦਾਦਾ, ਠੱਗੀ ਹੋ ਜਾਵੇ ਤਾਂ ਤੁਰੰਤ 1930 ਤੇ phone ਕਰਨਾ। Number ਹੁਣੇ save ਕਰੋ!",
+     "text": "ਬਾਬਾ, ਠੱਗੀ ਹੋ ਜਾਵੇ ਤਾਂ ਤੁਰੰਤ 1930 ਤੇ phone ਕਰਨਾ। Number ਹੁਣੇ save ਕਰੋ!",
      "en": "Dada, if you ever get cheated, call 1930 at once. Save the number right now!",
      "fact": 7,
      "lie": false,
@@ -458,7 +458,8 @@
      "en": "Hmm... wait, let me remember...",
      "clip": null
     }
-   }
+   },
+   "folk": true
   }
  ],
  "title_en": "The truth about UPI",

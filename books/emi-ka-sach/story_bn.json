@@ -185,7 +185,7 @@
    "lines": [
     {
      "who": "barber",
-     "text": "ছোটু, শুনেছিস? রবির বাড়িতে ঝড় উঠেছে। ওর বোন মীনা ওর চোখ খুলে দিয়েছে।",
+     "text": "ভোম্বল, শুনেছিস? রবির বাড়িতে ঝড় উঠেছে। ওর বোন মীনা ওর চোখ খুলে দিয়েছে।",
      "en": "Chhotu, heard? Storm at Ravi's place. His sister Meena opened his eyes.",
      "fact": 0,
      "lie": false,
@@ -469,7 +469,8 @@
     "text": "আরে, এমন চুপচাপ কী শুনছ? এদিকে এসো, বলো! তোমার বাড়িতে কেউ EMI-তে কিছু নিয়েছে?",
     "en": "Why just listen quietly? Come here, tell us! Has anyone at your home bought something on EMI?",
     "clip": null
-   }
+   },
+   "folk": true
   }
  ],
  "title_en": "The truth about EMI",

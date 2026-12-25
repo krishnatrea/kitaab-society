@@ -292,7 +292,16 @@
   "Mohalle ki bhasha": "ମହଲ୍ଲା ଭାଷା",
   "Bhasha badlo": "ଭାଷା ବଦଳାନ୍ତୁ",
   "Mohalla kis bhasha mein basaayein?": "ମହଲ୍ଲା କେଉଁ ଭାଷାରେ ରହିବ?",
-  "Gapshap, awaazein aur jawab isi bhasha mein banenge. Kitaab kisi aur bhasha mein ho, tab bhi chalega.": "ଗପସପ, ଶବ୍ଦ ଆଉ ଉତ୍ତର ସବୁ ଏହି ଭାଷାରେ ହେବ। ବହି ଅନ୍ୟ ଭାଷାରେ ଥିଲେ ବି ଚଳିବ।"
+  "Gapshap, awaazein aur jawab isi bhasha mein banenge. Kitaab kisi aur bhasha mein ho, tab bhi chalega.": "ଗପସପ, ଶବ୍ଦ ଆଉ ଉତ୍ତର ସବୁ ଏହି ଭାଷାରେ ହେବ। ବହି ଅନ୍ୟ ଭାଷାରେ ଥିଲେ ବି ଚଳିବ।",
+  "Kahaniyan": "ଗଳ୍ପାବଳୀ",
+  "Har kahani ek alag lekhak ki, Bharat ke ek alag kone se.": "ପ୍ରତିଟି ଗଳ୍ପ ଭାରତର ବିଭିନ୍ନ କୋଣରୁ ଭିନ୍ନ ଭିନ୍ନ ଲେଖକଙ୍କ ଦ୍ୱାରା ଲିଖିତ।",
+  "Kaam ki baatein": "କାମର କଥା",
+  "Roz ke kaam ki chhoti chhoti kitaabein.": "ଦୈନନ୍ଦିନ ଜୀବନ ପାଇଁ ଛୋଟ ଛୋଟ ବହି।",
+  "{n} galiyan": "{n} ଗଳି",
+  "Asli kahani {x} mein hai. Uske panne Sarvam AI ne Hindi mein badle, phir humne jaanche.": "ଅସଲି ଗଳ୍ପ {x} ରେ ଅଛି। Sarvam AI ଏହାର ପୃଷ୍ଠାଗୁଡ଼ିକୁ ହିନ୍ଦୀରେ ଅନୁବାଦ କରିଛି, ପରେ ଆମେ ତାହାକୁ ଯାଞ୍ଚ କରିଛୁ।",
+  "Page {a} se {b}": "ପୃଷ୍ଠା {a} ରୁ {b}",
+  "Hissa {a} se {b}": "ଭାଗ {a} ରୁ {b}",
+  "Hissa {n}": "ଭାଗ {n}"
  },
  "names": {
   "woman": "ଶର୍ମା ଆଣ୍ଟି",
@@ -305,7 +314,27 @@
  "books": {
   "books/nirmala": "ନିର୍ମଳା",
   "books/emi-ka-sach": "EMI ର ସତ କଥା",
-  "books/upi-ka-sach": "UPI ର ସତ କଥା"
+  "books/upi-ka-sach": "UPI ର ସତ କଥା",
+  "books/tokri-bhar-mitti": "ଏକ ଟୋକେରୀ ମାଟି",
+  "books/kadamb-ke-phool": "କଦମ୍ବ ଫୁଲ",
+  "books/aanke-baanke-rajput": "ଆଙ୍କେ-ବାଙ୍କେ ରାଜପୁତ",
+  "books/billesur-bakriha": "ବିଲେସୁର ବକରିହା",
+  "books/andher-nagari": "ଅନ୍ଧେର ନଗରୀ",
+  "books/moonchh": "ମୁଛ",
+  "books/chandrakanta-santati": "ଚନ୍ଦ୍ରକାନ୍ତା ସନ୍ତତି",
+  "books/gudri-mein-laal": "ଗୁଦଡ଼ିରେ ଲାଲ",
+  "books/kabuliwala": "କାବୁଲିୱାଲା",
+  "books/diddubatu": "ଦିଦ୍ଦୁବାଟୁ: ସୁଧାର",
+  "books/genz-slang": "GenZ slang ର ସତ୍ୟତା",
+  "books/bijli-ka-bill": "ବିଜୁଳି bill ର ସତ୍ୟତା",
+  "books/naukri-ka-jhansa": "ନକଲି ଚାକିରିର ସତ୍ୟତା",
+  "books/daag-ka-ilaaj": "ଦାଗର ଚିକିତ୍ସା",
+  "books/pehli-baar-khana": "ପ୍ରଥମ ଥର ଖାଦ୍ୟ ପ୍ରସ୍ତୁତି",
+  "books/dawai-ka-label": "ଔଷଧ label ର ସତ୍ୟତା",
+  "books/interview-ki-taiyari": "Interview ପ୍ରସ୍ତୁତି",
+  "books/mol-bhav": "ମୂଲଚାଲର ସତ୍ୟତା",
+  "books/chot-lage-to": "ଚୋଟ ଲାଗିଲେ",
+  "books/grahak-ka-haq": "ଗ୍ରାହକର ଅଧିକାର"
  },
  "folk": {
   "madhubani": {

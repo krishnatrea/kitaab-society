@@ -292,7 +292,16 @@
   "Mohalle ki bhasha": "మొహల్లా భాష",
   "Bhasha badlo": "భాష మార్చు",
   "Mohalla kis bhasha mein basaayein?": "మొహల్లా ఏ భాషలో ఉండాలి?",
-  "Gapshap, awaazein aur jawab isi bhasha mein banenge. Kitaab kisi aur bhasha mein ho, tab bhi chalega.": "ముచ్చట్లు, మాటలు, సమాధానాలు ఈ భాషలోనే ఉంటాయి. పుస్తకం వేరే భాషలో ఉన్నా పర్వాలేదు."
+  "Gapshap, awaazein aur jawab isi bhasha mein banenge. Kitaab kisi aur bhasha mein ho, tab bhi chalega.": "ముచ్చట్లు, మాటలు, సమాధానాలు ఈ భాషలోనే ఉంటాయి. పుస్తకం వేరే భాషలో ఉన్నా పర్వాలేదు.",
+  "Kahaniyan": "కథలు",
+  "Har kahani ek alag lekhak ki, Bharat ke ek alag kone se.": "భారతదేశంలోని వివిధ ప్రాంతాల నుండి, వేర్వేరు రచయితల కథలు.",
+  "Kaam ki baatein": "ఉపయోగకరమైన విషయాలు",
+  "Roz ke kaam ki chhoti chhoti kitaabein.": "రోజువారీ జీవితానికి ఉపయోగపడే చిన్న పుస్తకాలు.",
+  "{n} galiyan": "{n} వీధులు",
+  "Asli kahani {x} mein hai. Uske panne Sarvam AI ne Hindi mein badle, phir humne jaanche.": "అసలు కథ {x} లో ఉంది. దాని పేజీలను Sarvam AI హిందీలోకి మార్చింది, తర్వాత మేము వాటిని సరిచూశాము.",
+  "Page {a} se {b}": "పేజీ {a} నుండి {b}",
+  "Hissa {a} se {b}": "భాగం {a} నుండి {b}",
+  "Hissa {n}": "భాగం {n}"
  },
  "names": {
   "woman": "శర్మ ఆంటీ",
@@ -305,7 +314,27 @@
  "books": {
   "books/nirmala": "నిర్మల",
   "books/emi-ka-sach": "EMI అసలు నిజం",
-  "books/upi-ka-sach": "UPI అసలు నిజం"
+  "books/upi-ka-sach": "UPI అసలు నిజం",
+  "books/tokri-bhar-mitti": "ఒక బుట్ట నిండా మట్టి",
+  "books/kadamb-ke-phool": "కదంబ పూలు",
+  "books/aanke-baanke-rajput": "ఆంకే-బాంకే రాజపుత్రులు",
+  "books/billesur-bakriha": "బిల్లేసుర్ బకరిహా",
+  "books/andher-nagari": "అంధేర్ నగరీ",
+  "books/moonchh": "మీసాలు",
+  "books/chandrakanta-santati": "చంద్రకాంత సంతతి",
+  "books/gudri-mein-laal": "గుదరిలో రత్నం",
+  "books/kabuliwala": "కాబూలీవాలా",
+  "books/diddubatu": "దిద్దుబాటు: సంస్కరణ",
+  "books/genz-slang": "GenZ slang వెనుక ఉన్న నిజం",
+  "books/bijli-ka-bill": "కరెంట్ bill వెనుక ఉన్న నిజం",
+  "books/naukri-ka-jhansa": "నకిలీ ఉద్యోగాల వెనుక ఉన్న నిజం",
+  "books/daag-ka-ilaaj": "మరకల నివారణ",
+  "books/pehli-baar-khana": "మొదటిసారి వంట చేయడం",
+  "books/dawai-ka-label": "మందుల label వెనుక ఉన్న నిజం",
+  "books/interview-ki-taiyari": "Interview కోసం సిద్ధమవ్వడం",
+  "books/mol-bhav": "బేరసారాల వెనుక ఉన్న నిజం",
+  "books/chot-lage-to": "గాయాలైనప్పుడు",
+  "books/grahak-ka-haq": "వినియోగదారుని హక్కులు"
  },
  "folk": {
   "madhubani": {

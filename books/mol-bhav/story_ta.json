@@ -1,0 +1,493 @@
+{
+ "title": "मोल भाव का सच",
+ "title_en": "The truth about bargaining",
+ "by": "Kitaab Society",
+ "kind": "skill",
+ "unit": "page",
+ "scenes": [
+  {
+   "title": "கடைசி விலை என்ன?",
+   "about": "கடியாஹாட் மார்க்கெட்ல ரிணிக்கு ஒரு பேக் ரொம்ப பிடிச்சிருந்தது, அதை பார்த்த கடைக்காரருக்கு அவளோட சந்தோஷம் தெரிஞ்சுடுச்சு. விலை 900 ரூபாய்னு சொன்னாரு. அப்போதான் நம்ம புலா மாஷீ களத்துக்கு இறங்குனாங்க.",
+   "style": "kalighat",
+   "folk": true,
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    1,
+    5
+   ],
+   "tellers": [
+    "merchant",
+    "woman"
+   ],
+   "know": {
+    "merchant": "झोले वाली दुकान के बगल में इनकी दुकान है",
+    "woman": "रिनी की बुआ के साथ बाज़ार गई थीं"
+   },
+   "cast": {
+    "rini": {
+     "name": "ரிணி",
+     "kaun": "जिसे झोला पसंद आया",
+     "look": "teen_girl",
+     "colour": 0
+    },
+    "bua": {
+     "name": "புலா மாஷீ",
+     "kaun": "रिनी की बुआ, मोल भाव में पक्की",
+     "look": "woman",
+     "colour": 1
+    },
+    "dukandar": {
+     "name": "கடைக்காரர்",
+     "kaun": "झोले वाला",
+     "look": "merchant",
+     "colour": 2
+    },
+    "amma": {
+     "name": "வயசான பாட்டி",
+     "kaun": "नींबू बेचने वाली",
+     "look": "old_woman",
+     "colour": 3
+    }
+   },
+   "facts": [
+    {
+     "id": 1,
+     "fact": "பிடிச்ச பொருள் கிடைச்ச உடனே ரொம்ப சந்தோஷத்தை காட்டக்கூடாது.",
+     "rumour": null,
+     "book": {
+      "page": 1,
+      "mark": "नियम: पसंद आई चीज़ पर तुरंत ख़ुशी मत",
+      "text": "पहला नियम: पसंद आई चीज़ पर तुरंत ख़ुशी मत दिखाओ। पहले तीन चार दुकानों में वैसी ही चीज़ का दाम पूछो। दो दुकान आगे वैसा ही झोला 500 में मिल रहा था। अब रिनी को पता था कि सही दाम कहाँ के आसपास है।"
+     },
+     "fact_en": "Never show excitement for something you like.",
+     "rumour_en": null
+    },
+    {
+     "id": 2,
+     "fact": "ரெண்டு கடை தள்ளி அதே மாதிரி பேக் 500 ரூபாய்க்கு கிடைச்சது.",
+     "rumour": null,
+     "book": {
+      "page": 1,
+      "mark": "पूछो। दो दुकान आगे वैसा ही झोला 500 में मिल रहा",
+      "text": "पहला नियम: पसंद आई चीज़ पर तुरंत ख़ुशी मत दिखाओ। पहले तीन चार दुकानों में वैसी ही चीज़ का दाम पूछो। दो दुकान आगे वैसा ही झोला 500 में मिल रहा था। अब रिनी को पता था कि सही दाम कहाँ के आसपास है।"
+     },
+     "fact_en": "The same bag was available for 500 two shops away.",
+     "rumour_en": null
+    },
+    {
+     "id": 3,
+     "fact": "நம்ம விலையை சொல்லிட்டு அப்படியே அமைதியா இருக்கணும்.",
+     "rumour": "விலையை குறைக்கறதுக்காக புலா மாஷீ மார்க்கெட் நடுவுல சத்தமா பாட்டு பாடினாங்க.",
+     "book": {
+      "page": 2,
+      "mark": "नियम: अपना दाम बोलकर चुप हो",
+      "text": "दूसरा नियम: अपना दाम बोलकर चुप हो जाओ। चुप्पी में सामने वाला खुद नीचे आता है। पर इतना कम भी मत बोलो कि उसकी मेहनत का अपमान लगे।"
+     },
+     "fact_en": "State your price and then stay silent.",
+     "rumour_en": "Bua sang loudly in the middle of the market to get the price down.",
+     "true_shot": {
+      "place": "shop",
+      "people": [
+       {
+        "who": "rini",
+        "does": "talk"
+       }
+      ],
+      "things": [],
+      "mood": "peace"
+     },
+     "lie_shot": {
+      "place": "market",
+      "people": [
+       {
+        "who": "bua",
+        "does": "dance"
+       }
+      ],
+      "things": [],
+      "mood": "fight"
+     }
+    },
+    {
+     "id": 4,
+     "fact": "நாலு அடி நடந்த உடனே கடைக்காரர் 500 ரூபாய்க்கு கூப்பிட்டாரு.",
+     "rumour": null,
+     "book": {
+      "page": 3,
+      "mark": "दीदी, 500 में ले जाओ",
+      "text": "बुआ ने मुस्कुराकर धन्यवाद कहा और चल पड़ीं। चार क़दम गई थीं कि पीछे से आवाज़ आई, \"दीदी, 500 में ले जाओ!\" जाने को तैयार रहना सबसे बड़ी ताक़त है। पर नाटक तभी करो जब सच में छोड़ सकते हो। वह न बुलाए और तुम खुद लौटो, तो फिर दाम उसका चलेगा।"
+     },
+     "fact_en": "The shopkeeper called her back for 500 after just four steps.",
+     "rumour_en": null
+    },
+    {
+     "id": 5,
+     "fact": "460 ரூபாய்க்கு டீல் முடிஞ்சது, நூலையும் சரி பண்ணிட்டாங்க.",
+     "rumour": null,
+     "book": {
+      "page": 3,
+      "mark": "दो।\" बात 460 पर पक्की",
+      "text": "बुआ ने झोले की सिलाई देखी, chain तीन बार खोली और बंद की। एक जगह धागा निकला था। उन्होंने वह दिखाया और बोलीं, \"450, और यह धागा भी ठीक कर दो।\" बात 460 पर पक्की हुई।"
+     },
+     "fact_en": "The deal was closed at 460, and she got the thread fixed too.",
+     "rumour_en": null
+    },
+    {
+     "id": 6,
+     "fact": "எலுமிச்சை பாட்டிக்கு புலா மாஷீ முழு விலையும் கொடுத்தாங்க.",
+     "rumour": "எலுமிச்சை பாட்டி கிட்ட இருந்து புலா மாஷீ பத்து ரூபாய்க்கு மொத்த கூடையையும் வாங்கிட்டாங்க.",
+     "book": {
+      "page": 4,
+      "mark": "और अम्मा को पूरे दाम",
+      "text": "रिनी को जोश आ गया। आगे एक बूढ़ी अम्मा ज़मीन पर बैठकर नींबू बेच रही थीं, दस रुपये के तीन। रिनी बोली, \"दस के छह दो!\" बुआ ने उसे रोक दिया और अम्मा को पूरे दाम दिए। \"पाँच रुपये से तेरा कुछ नहीं बनेगा, उसका दिन बन जाएगा,\" उन्होंने कहा।"
+     },
+     "fact_en": "Bua paid the lemon lady the full price.",
+     "rumour_en": "Bua got the whole basket from the lemon lady for ten rupees.",
+     "true_shot": {
+      "place": "market",
+      "people": [
+       {
+        "who": "bua",
+        "does": "give",
+        "holds": "money"
+       },
+       {
+        "who": "amma",
+        "does": "give",
+        "holds": "basket"
+       }
+      ],
+      "things": [],
+      "mood": "none"
+     },
+     "lie_shot": {
+      "place": "market",
+      "people": [
+       {
+        "who": "bua",
+        "does": "give",
+        "holds": "coin"
+       },
+       {
+        "who": "amma",
+        "does": "give",
+        "holds": "basket"
+       }
+      ],
+      "things": [],
+      "mood": "money"
+     }
+    },
+    {
+     "id": 7,
+     "fact": "MRP-க்கு மேல யாரும் காசு வாங்க முடியாது.",
+     "rumour": null,
+     "book": {
+      "page": 5,
+      "mark": "MRP से ज़्यादा कोई नहीं ले सकता",
+      "text": "Fixed price वाली दुकान में दाम कम नहीं होता, पर दूसरी चीज़ माँग सकते हो: मुफ़्त delivery, साथ में cover, या दो लेने पर छूट। Packet वाली चीज़ पर MRP छपी होती है। MRP से ज़्यादा कोई नहीं ले सकता, पर उससे कम में बेचना दुकानदार की मर्ज़ी है।"
+     },
+     "fact_en": "No one can charge more than the MRP.",
+     "rumour_en": null
+    }
+   ],
+   "lies": [
+    3,
+    6
+   ],
+   "lines": [
+    {
+     "who": "merchant",
+     "text": "புலா மாஷீ, என் பக்கத்து கடையில ரிணி ஒரு பேக்-அ பார்த்துட்டு, 'இதைத்தான் தேடிட்டு இருந்தேன்'னு கத்துனா. அடப்பாவமே, சந்தோஷத்தை இப்படி வெளிப்படையா காட்டக்கூடாது!",
+     "fact": 1,
+     "lie": false,
+     "clip": null,
+     "en": "Listen Mashie, Rini saw a bag at the shop next to mine and screamed, 'This is exactly what I was looking for!' Never show your excitement.",
+     "shot": 0
+    },
+    {
+     "who": "woman",
+     "text": "ஐயோ அம்மா! அந்த நிமிஷமே அந்த பேக் விலை தானா ரெண்டு மடங்கு ஏறிருக்க போகுது.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Oh god! The price must have doubled the second she said that.",
+     "shot": 0
+    },
+    {
+     "who": "merchant",
+     "text": "900 ரூபாய்! கடைக்காரரோட மனசுக்குள்ள அப்பவே இனிப்பு விநியோகம் ஆகி இருக்கும்.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "900 rupees! The shopkeeper probably started celebrating in his head.",
+     "shot": 1
+    },
+    {
+     "who": "woman",
+     "text": "நான் புலா மாஷீ கூடத்தான் இருந்தேன். ரெண்டு கடை தள்ளி அதே பேக் 500 ரூபாய்க்கு தொங்குச்சு!",
+     "fact": 2,
+     "lie": false,
+     "clip": null,
+     "en": "I was with Bua. Two shops down, the same bag was hanging for 500!",
+     "shot": 2
+    },
+    {
+     "who": "merchant",
+     "text": "அது என் மாச்சான் கடை. அவருக்கு விலை எல்லாம் சரியா ஞாபகம் இருக்காது, அதான் கம்மி.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "That's my brother-in-law's shop. He forgets his prices, that's why it's cheap.",
+     "shot": 2
+    },
+    {
+     "who": "woman",
+     "text": "அப்புறம் புலா மாஷீ விலையை குறைக்கறதுக்காக மார்க்கெட் நடுவுல சத்தமா பாட்டு பாட ஆரம்பிச்சாங்க! மொத்த கடியாஹாட்டே அப்படியே நின்னுடுச்சு.",
+     "fact": 3,
+     "lie": true,
+     "clip": null,
+     "en": "Then, to crash the price, Bua started singing loudly in the middle of the market! All of Gariahat came to a standstill.",
+     "shot": 3
+    },
+    {
+     "who": "merchant",
+     "text": "தருண்! என் கஸ்டமர்ஸ் எல்லாம் இப்படி பாட்டு பாட ஆரம்பிச்சா, நானே காசு கொடுத்து அவங்கள அனுப்பி வைப்பேன்.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Terrific! If my customers started singing, I'd pay them to leave.",
+     "shot": 3
+    },
+    {
+     "who": "merchant",
+     "text": "அப்புறம் நாலு அடி நடந்த உடனே பின்னாடி இருந்து சத்தம் கேட்டுச்சு, 'தீதி, 500 ரூபாய்க்கு எடுத்துக்கோங்க'னு!",
+     "fact": 4,
+     "lie": false,
+     "clip": null,
+     "en": "And she had barely walked four steps when a voice called out, 'Didi, take it for 500!'",
+     "shot": 4
+    },
+    {
+     "who": "woman",
+     "text": "என் வீட்டுக்காரரும் இதே மாதிரிதான். நான் பிறந்த வீட்டுக்கு போக நாலு அடி நடந்தாலே, அவர் பாத்திரம் எல்லாம் கழுவி முடிச்சிருவாரு.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "My husband is the same. The moment I take four steps toward my parents' house, the dishes suddenly get washed.",
+     "shot": 4
+    },
+    {
+     "who": "woman",
+     "text": "கடைசியில 460 ரூபாய்க்கு டீல் முடிஞ்சது, அதுவும் அந்த பிரிஞ்சிருந்த நூலை ஃப்ரீயா சரி பண்ணி கொடுத்தாரு!",
+     "fact": 5,
+     "lie": false,
+     "clip": null,
+     "en": "Finally, they settled on 460, and she even got a loose thread fixed for free!",
+     "shot": 4
+    },
+    {
+     "who": "merchant",
+     "text": "அரே பாபா! கடைக்காரர் கடையை சாத்திட்டு டீ குடிக்க போயிருப்பாரு போலயே.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Good lord! The shopkeeper must have closed shop and gone for tea after that.",
+     "shot": 5
+    },
+    {
+     "who": "merchant",
+     "text": "ஆனா நிஜமான ஆட்டம் அந்த எலுமிச்சை பாட்டிய கூடத்தான் நடந்துச்சு. வெறும் பத்து ரூபாய்க்கு மொத்த கூடையையும் தூக்கிட்டு வந்துட்டாங்க!",
+     "fact": 6,
+     "lie": true,
+     "clip": null,
+     "en": "But the real game was with the lemon lady. Bua got the whole basket for ten rupees!",
+     "shot": 6
+    },
+    {
+     "who": "woman",
+     "text": "மொத்த கூடையுமா? அப்போ புலா மாஷீ பேக்-ல இருந்து ஏன் எலுமிச்சை வாசனை வரல?",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "The whole basket? Then why didn't Bua's bag smell like lemons?",
+     "shot": 7
+    },
+    {
+     "who": "merchant",
+     "text": "நானும் அதைத்தான் யோசிச்சுட்டு இருந்தேன். அந்த பாட்டியோ நாள் முழுக்க சிரிச்சுக்கிட்டே இருந்தாங்க...",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "That's exactly what I was wondering. And that old lady was smiling all day...",
+     "shot": 7
+    }
+   ],
+   "pauses": [
+    4,
+    8
+   ],
+   "practice": {
+    "task": "சரி, நான் கடைக்காரர்னு நினைச்சுக்கோங்க, இந்த பேக்-க்கு 900 ரூபாய் கேக்குறேன். என்கிட்ட பேரம் பேசுங்க பாப்போம்.",
+    "checks": [
+     "உங்க விலையை தெளிவா சொல்லுங்க",
+     "விலை கம்மியா இருக்கணும்னு ஒரு காரணம் சொல்லுங்க, வேற கடை விலையை சொல்ற மாதிரி",
+     "மரியாதையா பேசுங்க, அவங்கள அவமானப்படுத்தாதீங்க"
+    ]
+   },
+   "think": {
+    "merchant": {
+     "text": "ஹ்ம்ம்... இருங்க, கொஞ்சம் யோசிச்சு சொல்றேன்...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
+    },
+    "woman": {
+     "text": "அட, இத யோசிக்கணுமே...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
+    }
+   },
+   "invite": {
+    "who": "woman",
+    "text": "நீங்க சொல்லுங்க, மார்க்கெட்ல எப்பவாது செம டீல் அடிச்சிருக்கீங்களா, இல்ல பயங்கரமா ஏமாந்துருக்கீங்களா?",
+    "clip": null,
+    "en": "You tell me, what's the best deal you've ever scored, or when did you get totally ripped off?"
+   },
+   "text": [
+    [
+     1,
+     "कोलकाता के गड़ियाहाट बाज़ार में रिनी को एक झोला पसंद आया। उसने दूर से ही कहा, \"वाह, यही तो मैं ढूँढ रही थी!\" दुकानदार ने सुन लिया और दाम बोला, 900 रुपये। रिनी की बुआ ने माथा पकड़ लिया। \"तूने अपना पत्ता पहले ही खोल दिया।\"\n\nपहला नियम: पसंद आई चीज़ पर तुरंत ख़ुशी मत दिखाओ। पहले तीन चार दुकानों में वैसी ही चीज़ का दाम पूछो। दो दुकान आगे वैसा ही झोला 500 में मिल रहा था। अब रिनी को पता था कि सही दाम कहाँ के आसपास है।"
+    ],
+    [
+     2,
+     "बुआ लौटकर उसी दुकान पर गईं, क्योंकि उसका रंग अच्छा था। उन्होंने पूछा, \"आख़िरी दाम क्या है?\" दुकानदार बोला, \"आपके लिए 750।\" बुआ ने 350 कहा। दुकानदार ने सीने पर हाथ रखा, जैसे दिल का दौरा पड़ा हो। बुआ चुप रहीं। दस सेकंड की चुप्पी के बाद वह खुद बोला, \"अच्छा, 600।\"\n\nदूसरा नियम: अपना दाम बोलकर चुप हो जाओ। चुप्पी में सामने वाला खुद नीचे आता है। पर इतना कम भी मत बोलो कि उसकी मेहनत का अपमान लगे।"
+    ],
+    [
+     3,
+     "बुआ ने मुस्कुराकर धन्यवाद कहा और चल पड़ीं। चार क़दम गई थीं कि पीछे से आवाज़ आई, \"दीदी, 500 में ले जाओ!\" जाने को तैयार रहना सबसे बड़ी ताक़त है। पर नाटक तभी करो जब सच में छोड़ सकते हो। वह न बुलाए और तुम खुद लौटो, तो फिर दाम उसका चलेगा।\n\nबुआ ने झोले की सिलाई देखी, chain तीन बार खोली और बंद की। एक जगह धागा निकला था। उन्होंने वह दिखाया और बोलीं, \"450, और यह धागा भी ठीक कर दो।\" बात 460 पर पक्की हुई।"
+    ],
+    [
+     4,
+     "रिनी को जोश आ गया। आगे एक बूढ़ी अम्मा ज़मीन पर बैठकर नींबू बेच रही थीं, दस रुपये के तीन। रिनी बोली, \"दस के छह दो!\" बुआ ने उसे रोक दिया और अम्मा को पूरे दाम दिए। \"पाँच रुपये से तेरा कुछ नहीं बनेगा, उसका दिन बन जाएगा,\" उन्होंने कहा।\n\nतीसरा नियम: मोल भाव दाम का होता है, इंसान का नहीं। छोटे बेचने वाले से दो चार रुपये के लिए मत लड़ो। और हाथ से बनी चीज़ हो तो पूछो कि बनाने में कितने दिन लगे।"
+    ],
+    [
+     5,
+     "Fixed price वाली दुकान में दाम कम नहीं होता, पर दूसरी चीज़ माँग सकते हो: मुफ़्त delivery, साथ में cover, या दो लेने पर छूट। Packet वाली चीज़ पर MRP छपी होती है। MRP से ज़्यादा कोई नहीं ले सकता, पर उससे कम में बेचना दुकानदार की मर्ज़ी है।\n\nआख़िरी नियम: दाम पक्का हो जाए तो लो। हाँ कहकर मुकर जाना बुरी बात है। और bill ज़रूर माँगो, क्योंकि चीज़ ख़राब निकली तो bill ही तुम्हारा सबूत है। घर पहुँचकर रिनी ने बुआ से कहा, \"आज बर्तन तुम धो लो?\" बुआ बोलीं, \"आख़िरी दाम बता।\""
+    ]
+   ],
+   "title_en": "What's your final price?",
+   "missing": [],
+   "shots": [
+    {
+     "place": "shop",
+     "people": [
+      {
+       "who": "rini",
+       "does": "wow",
+       "holds": "bag"
+      }
+     ],
+     "things": [],
+     "mood": "joy"
+    },
+    {
+     "place": "shop",
+     "people": [
+      {
+       "who": "dukandar",
+       "does": "laugh",
+       "holds": "money"
+      }
+     ],
+     "things": [],
+     "mood": "money"
+    },
+    {
+     "place": "market",
+     "people": [
+      {
+       "who": "bua",
+       "does": "stand"
+      }
+     ],
+     "things": [
+      "stall"
+     ],
+     "mood": "none"
+    },
+    {
+     "place": "market",
+     "people": [
+      {
+       "who": "bua",
+       "does": "dance"
+      }
+     ],
+     "things": [],
+     "mood": "fight"
+    },
+    {
+     "place": "market",
+     "people": [
+      {
+       "who": "dukandar",
+       "does": "give",
+       "holds": "bag"
+      },
+      {
+       "who": "bua",
+       "does": "walk"
+      }
+     ],
+     "things": [],
+     "mood": "money"
+    },
+    {
+     "place": "shop",
+     "people": [
+      {
+       "who": "dukandar",
+       "does": "eat",
+       "holds": "cup"
+      }
+     ],
+     "things": [
+      "kettle"
+     ],
+     "mood": "peace"
+    },
+    {
+     "place": "market",
+     "people": [
+      {
+       "who": "bua",
+       "does": "give",
+       "holds": "coin"
+      },
+      {
+       "who": "amma",
+       "does": "give",
+       "holds": "basket"
+      }
+     ],
+     "things": [],
+     "mood": "money"
+    },
+    {
+     "place": "market",
+     "people": [
+      {
+       "who": "bua",
+       "does": "walk",
+       "holds": "bag"
+      }
+     ],
+     "things": [],
+     "mood": "question"
+    }
+   ]
+  }
+ ],
+ "lang": "ta"
+}

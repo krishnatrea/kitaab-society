@@ -185,7 +185,7 @@
    "lines": [
     {
      "who": "barber",
-     "text": "சோட்டு, கேட்டியா? ரவி வீட்ல புயல் அடிச்சிருக்கு. அவன் அக்கா மீனா அவன் கண்ணைத் திறந்துட்டா.",
+     "text": "போம்போல், கேட்டியா? ரவி வீட்ல புயல் அடிச்சிருக்கு. அவன் அக்கா மீனா அவன் கண்ணைத் திறந்துட்டா.",
      "en": "Chhotu, heard? Storm at Ravi's place. His sister Meena opened his eyes.",
      "fact": 0,
      "lie": false,
@@ -469,7 +469,8 @@
     "text": "அட, இப்படி அமைதியா என்ன கேக்கறீங்க? இங்க வாங்க, சொல்லுங்க! உங்க வீட்ல யாராவது EMI-ல ஏதாவது வாங்கியிருக்காங்களா?",
     "en": "Why just listen quietly? Come here, tell us! Has anyone at your home bought something on EMI?",
     "clip": null
-   }
+   },
+   "folk": true
   }
  ],
  "title_en": "The truth about EMI",

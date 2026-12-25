@@ -30,9 +30,9 @@
    "facts": [
     {
      "id": 1,
-     "fact": "ପଇସା ପାଇବା ପାଇଁ UPI PIN ḍାଳିବା କିମ୍ବା QR code scan କରିବାର ଆବଶ୍ୟକତା ନଥାଏ।",
+     "fact": "ପଇସା ପାଇବା ପାଇଁ UPI PIN ଡାଳିବା କିମ୍ବା QR code scan କରିବାର ଆବଶ୍ୟକତା ନଥାଏ।",
      "fact_en": "There is no need to enter a UPI PIN or scan a QR code to receive money.",
-     "rumour": "ପଇସା account ରେ ମଗାଇବା ପାଇଁ QR code scan କରି PIN ḍାଳିବାକୁ ପଡ଼େ।",
+     "rumour": "ପଇସା account ରେ ମଗାଇବା ପାଇଁ QR code scan କରି PIN ଡାଳିବାକୁ ପଡ଼େ।",
      "rumour_en": "To get money into the account, one must scan a QR code and enter the PIN.",
      "book": {
       "page": 1,
@@ -173,9 +173,9 @@
     }
    ],
    "practice": {
-    "task": "କଳ୍ପନା କର ତୁମକୁ ୬,୦୦୦ ଟଙ୍କାର ସୋଫା ବିକିବାକୁ ଅଛି ଆଉ କିଣା ୱାଲି ତୁମକୁ ପଇସା ପଠାଇବା ପାଇଁ QR code scan କରି PIN ḍାଳିବାକୁ କହୁଛି। ୩୦ ସେକେଣ୍ଡରେ କହିକି ଦେଖ ତୁମେ ତାକୁ କେମିତି ମନା କରିବ ଆଉ କ’ଣ ଯୁକ୍ତି ଦେବ।",
+    "task": "କଳ୍ପନା କର ତୁମକୁ ୬,୦୦୦ ଟଙ୍କାର ସୋଫା ବିକିବାକୁ ଅଛି ଆଉ କିଣା ୱାଲି ତୁମକୁ ପଇସା ପଠାଇବା ପାଇଁ QR code scan କରି PIN ଡାଳିବାକୁ କହୁଛି। ୩୦ ସେକେଣ୍ଡରେ କହିକି ଦେଖ ତୁମେ ତାକୁ କେମିତି ମନା କରିବ ଆଉ କ’ଣ ଯୁକ୍ତି ଦେବ।",
     "checks": [
-     "PIN ନ ḍାଳିବା କଥା କହିଲେ",
+     "PIN ନ ଡାଳିବା କଥା କହିଲେ",
      "ପଇସା ପାଇବାର ନିୟମ କହିଲେ",
      "ସଫା ମନା କଲେ"
     ]
@@ -198,7 +198,7 @@
    "lines": [
     {
      "who": "teen_girl",
-     "text": "ମିଶ୍ର ଦାଦା, ଶୁଣିଲେ? ସୁନିତା ଆଣ୍ଟି ନିଜ ପୁରୁଣା ସୋଫା online ବିକୁଥିଲେ, ଆଉ ମଝିରେ ଜଣେ ଠକ ପଡ଼ିଗଲା!",
+     "text": "ମିଥିଲେଶ ବାବା, ଶୁଣିଲେ? ସୁନିତା ଆଣ୍ଟି ନିଜ ପୁରୁଣା ସୋଫା online ବିକୁଥିଲେ, ଆଉ ମଝିରେ ଜଣେ ଠକ ପଡ଼ିଗଲା!",
      "en": "Mishra dada, did you hear? Sunita aunty was selling her old sofa online, and a crook turned up!",
      "fact": 0,
      "lie": false,
@@ -216,7 +216,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "ସେ ଗୋଟେ QR code ପଠେଇଲା, କହିଲା PIN ḍାଲନ୍ତୁ, ପଇସା ଆସିବ। ଅମନ ତାଙ୍କୁ ରୋକିଦେଲା! ପଇସା ପାଇବା ପାଇଁ PIN ଦରକାର ହୁଏନି।",
+     "text": "ସେ ଗୋଟେ QR code ପଠେଇଲା, କହିଲା PIN ଡାଲନ୍ତୁ, ପଇସା ଆସିବ। ଅମନ ତାଙ୍କୁ ରୋକିଦେଲା! ପଇସା ପାଇବା ପାଇଁ PIN ଦରକାର ହୁଏନି।",
      "en": "He sent a QR code and said enter your PIN to get the money. Aman stopped her! You never need a PIN to receive money.",
      "fact": 1,
      "lie": false,
@@ -252,7 +252,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "ଦାଦା, ମାନେ hero! ଆପଣ ବି ନା।",
+     "text": "ବାବା, ମାନେ hero! ଆପଣ ବି ନା।",
      "en": "Dada, it means hero! Honestly.",
      "fact": 0,
      "lie": false,
@@ -270,7 +270,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "ୱାଃ ଦାଦା, ଏତେ ସାଧୁତା! ମୋ ୨୦୦ ଟଙ୍କା ତ ଗତ ଦିୱାଲିରୁ ଆପଣଙ୍କ ପାଖରେ ଅଛି।",
+     "text": "ୱାଃ ବାବା, ଏତେ ସାଧୁତା! ମୋ ୨୦୦ ଟଙ୍କା ତ ଗତ ଦିୱାଲିରୁ ଆପଣଙ୍କ ପାଖରେ ଅଛି।",
      "en": "Wow dada, so honest! You have had my 200 rupees since last Diwali.",
      "fact": 0,
      "lie": false,
@@ -306,7 +306,7 @@
     },
     {
      "who": "teen_girl",
-     "text": "ଦାଦା, ଠକାମି ହୋଇଗଲେ ତୁରନ୍ତ 1930 ରେ phone କରିବେ। Number ଏବେ save କରିଦିଅନ୍ତୁ!",
+     "text": "ବାବା, ଠକାମି ହୋଇଗଲେ ତୁରନ୍ତ 1930 ରେ phone କରିବେ। Number ଏବେ save କରିଦିଅନ୍ତୁ!",
      "en": "Dada, if you ever get cheated, call 1930 at once. Save the number right now!",
      "fact": 7,
      "lie": false,
@@ -458,7 +458,8 @@
      "en": "Hmm... wait, let me remember...",
      "clip": null
     }
-   }
+   },
+   "folk": true
   }
  ],
  "title_en": "The truth about UPI",

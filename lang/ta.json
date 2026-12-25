@@ -292,7 +292,16 @@
   "Mohalle ki bhasha": "மொஹல்லா மொழி",
   "Bhasha badlo": "மொழியை மாத்துங்க",
   "Mohalla kis bhasha mein basaayein?": "மொஹல்லா எந்த மொழியில இருக்கணும்?",
-  "Gapshap, awaazein aur jawab isi bhasha mein banenge. Kitaab kisi aur bhasha mein ho, tab bhi chalega.": "கிசுகிசு, சத்தங்கள் மற்றும் பதில்கள் இந்த மொழியிலதான் இருக்கும். புத்தகம் வேற மொழியில இருந்தாலும் பரவாயில்லை."
+  "Gapshap, awaazein aur jawab isi bhasha mein banenge. Kitaab kisi aur bhasha mein ho, tab bhi chalega.": "கிசுகிசு, சத்தங்கள் மற்றும் பதில்கள் இந்த மொழியிலதான் இருக்கும். புத்தகம் வேற மொழியில இருந்தாலும் பரவாயில்லை.",
+  "Kahaniyan": "கதைகள்",
+  "Har kahani ek alag lekhak ki, Bharat ke ek alag kone se.": "இந்தியாவின் வெவ்வேறு மூலைகளிலிருந்து வெவ்வேறு எழுத்தாளர்களின் கதைகள்.",
+  "Kaam ki baatein": "பயனுள்ள குறிப்புகள்",
+  "Roz ke kaam ki chhoti chhoti kitaabein.": "தினசரி வாழ்க்கைக்குத் தேவையான சிறிய புத்தகங்கள்.",
+  "{n} galiyan": "{n} தெருக்கள்",
+  "Asli kahani {x} mein hai. Uske panne Sarvam AI ne Hindi mein badle, phir humne jaanche.": "அசல் கதை {x}-இல் உள்ளது. அதன் பக்கங்களை Sarvam AI இந்தியில் மொழிபெயர்த்தது, பின்னர் நாங்கள் சரிபார்த்தோம்.",
+  "Page {a} se {b}": "பக்கம் {a} முதல் {b} வரை",
+  "Hissa {a} se {b}": "பகுதி {a} முதல் {b} வரை",
+  "Hissa {n}": "பகுதி {n}"
  },
  "names": {
   "woman": "ஷர்மா ஆன்ட்டி",
@@ -305,7 +314,27 @@
  "books": {
   "books/nirmala": "நிர்மலா",
   "books/emi-ka-sach": "EMI-யின் உண்மை",
-  "books/upi-ka-sach": "UPI-யின் உண்மை"
+  "books/upi-ka-sach": "UPI-யின் உண்மை",
+  "books/tokri-bhar-mitti": "ஒரு கூடை மண்",
+  "books/kadamb-ke-phool": "கடம்ப மலர்கள்",
+  "books/aanke-baanke-rajput": "வீர ராஜபுத்திரர்கள்",
+  "books/billesur-bakriha": "பில்லெசூர் ஆடு மேய்ப்பவர்",
+  "books/andher-nagari": "அண்டேர் நகரி",
+  "books/moonchh": "மீசை",
+  "books/chandrakanta-santati": "சந்திரகாந்த சந்ததி",
+  "books/gudri-mein-laal": "கூடையில் முத்து",
+  "books/kabuliwala": "காபுலிவாலா",
+  "books/diddubatu": "தித்துபாட்டு: சீர்திருத்தம்",
+  "books/genz-slang": "GenZ slang-இன் உண்மை",
+  "books/bijli-ka-bill": "மின்சார bill-இன் உண்மை",
+  "books/naukri-ka-jhansa": "போலி வேலைகளின் உண்மை",
+  "books/daag-ka-ilaaj": "கறையை நீக்குவது எப்படி",
+  "books/pehli-baar-khana": "முதல்முறை சமையல்",
+  "books/dawai-ka-label": "மருந்து label-இன் உண்மை",
+  "books/interview-ki-taiyari": "Interview தயாரிப்பு",
+  "books/mol-bhav": "பேரம் பேசுதலின் உண்மை",
+  "books/chot-lage-to": "காயம் ஏற்பட்டால்",
+  "books/grahak-ka-haq": "வாடிக்கையாளரின் உரிமைகள்"
  },
  "folk": {
   "madhubani": {

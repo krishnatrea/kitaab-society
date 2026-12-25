@@ -291,5 +291,14 @@
  "Mohalle ki bhasha": "Mohalla's language",
  "Bhasha badlo": "Change language",
  "Mohalla kis bhasha mein basaayein?": "Which language should the mohalla speak?",
- "Gapshap, awaazein aur jawab isi bhasha mein banenge. Kitaab kisi aur bhasha mein ho, tab bhi chalega.": "The gossip, voices and replies are made in this language. The book itself can be in another one."
+ "Gapshap, awaazein aur jawab isi bhasha mein banenge. Kitaab kisi aur bhasha mein ho, tab bhi chalega.": "The gossip, voices and replies are made in this language. The book itself can be in another one.",
+ "Kahaniyan": "Stories",
+ "Har kahani ek alag lekhak ki, Bharat ke ek alag kone se.": "Every story by a different writer, from a different corner of India.",
+ "Kaam ki baatein": "Skills",
+ "Roz ke kaam ki chhoti chhoti kitaabein.": "Small books for everyday life.",
+ "{n} galiyan": "{n} lanes",
+ "Asli kahani {x} mein hai. Uske panne Sarvam AI ne Hindi mein badle, phir humne jaanche.": "The original story is in {x}. Sarvam AI turned its pages into Hindi, then we checked them.",
+ "Page {a} se {b}": "Pages {a} to {b}",
+ "Hissa {a} se {b}": "Parts {a} to {b}",
+ "Hissa {n}": "Part {n}"
 }

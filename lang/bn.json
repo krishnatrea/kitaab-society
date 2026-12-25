@@ -292,7 +292,16 @@
   "Mohalle ki bhasha": "মহল্লার ভাষা",
   "Bhasha badlo": "ভাষা বদলাও",
   "Mohalla kis bhasha mein basaayein?": "মহল্লা কোন ভাষায় বসাবো?",
-  "Gapshap, awaazein aur jawab isi bhasha mein banenge. Kitaab kisi aur bhasha mein ho, tab bhi chalega.": "গল্পগুজব, আওয়াজ আর উত্তর এই ভাষাতেই হবে। বই অন্য কোনো ভাষায় হলেও চলবে।"
+  "Gapshap, awaazein aur jawab isi bhasha mein banenge. Kitaab kisi aur bhasha mein ho, tab bhi chalega.": "গল্পগুজব, আওয়াজ আর উত্তর এই ভাষাতেই হবে। বই অন্য কোনো ভাষায় হলেও চলবে।",
+  "Kahaniyan": "গল্প",
+  "Har kahani ek alag lekhak ki, Bharat ke ek alag kone se.": "প্রতিটি গল্প আলাদা লেখকের, ভারতের আলাদা আলাদা প্রান্ত থেকে।",
+  "Kaam ki baatein": "দরকারী কথা",
+  "Roz ke kaam ki chhoti chhoti kitaabein.": "প্রতিদিনের কাজের ছোট ছোট বই।",
+  "{n} galiyan": "{n}টি গলি",
+  "Asli kahani {x} mein hai. Uske panne Sarvam AI ne Hindi mein badle, phir humne jaanche.": "আসল গল্পটি {x} ভাষায়। Sarvam AI তার পাতাগুলো হিন্দিতে অনুবাদ করেছে, তারপর আমরা যাচাই করেছি।",
+  "Page {a} se {b}": "পৃষ্ঠা {a} থেকে {b}",
+  "Hissa {a} se {b}": "অংশ {a} থেকে {b}",
+  "Hissa {n}": "অংশ {n}"
  },
  "names": {
   "woman": "শর্মা আন্টি",
@@ -305,7 +314,27 @@
  "books": {
   "books/nirmala": "নির্মলা",
   "books/emi-ka-sach": "EMI-এর আসল কথা",
-  "books/upi-ka-sach": "UPI-এর আসল কথা"
+  "books/upi-ka-sach": "UPI-এর আসল কথা",
+  "books/tokri-bhar-mitti": "এক ঝুড়ি মাটি",
+  "books/kadamb-ke-phool": "কদম ফুল",
+  "books/aanke-baanke-rajput": "আঁকে-বাঁকে রাজপুত",
+  "books/billesur-bakriha": "বিল্লেসুর বকরিহা",
+  "books/andher-nagari": "অন্ধের নগরী",
+  "books/moonchh": "গোঁফ",
+  "books/chandrakanta-santati": "চন্দ্রকান্তা সন্ততি",
+  "books/gudri-mein-laal": "গুদড়ির লাল",
+  "books/kabuliwala": "কাবুলিওয়ালা",
+  "books/diddubatu": "দিদ্দুবাটু: সংস্কার",
+  "books/genz-slang": "GenZ slang-এর সত্যি কথা",
+  "books/bijli-ka-bill": "বিদ্যুতের bill-এর সত্যি কথা",
+  "books/naukri-ka-jhansa": "নকল চাকরির সত্যি কথা",
+  "books/daag-ka-ilaaj": "দাগ দূর করার উপায়",
+  "books/pehli-baar-khana": "প্রথমবার রান্না",
+  "books/dawai-ka-label": "ওষুধের label-এর সত্যি কথা",
+  "books/interview-ki-taiyari": "Interview-এর প্রস্তুতি",
+  "books/mol-bhav": "দরদাম করার সত্যি কথা",
+  "books/chot-lage-to": "চোট লাগলে",
+  "books/grahak-ka-haq": "ক্রেতার অধিকার"
  },
  "folk": {
   "madhubani": {

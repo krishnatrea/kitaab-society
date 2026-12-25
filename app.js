@@ -148,7 +148,7 @@ async function load(path) {
   if (!books.has(path)) { let r = mem.lang === 'hi' ? null : await fetch(`${path}/story_${mem.lang}.json`); const other = r && !r.ok; if (!r?.ok) r = await fetch(path + '/story.json'); if (!r.ok) throw Error(r.status === 404 ? '404' : 'net'); books.set(path, {...await r.json(), other}); }
   return books.get(path);
 }
-const unit = (b, a, z = a) => t((b.unit === 'page' ? 'Page' : 'Hissa') + (z > a ? ' {a} se {b}' : ' {n}'), {n: a, a, b: z}), note = (path, i) => mem.notes[`${path}/${i}`];
+const unit = (b, a, z = a) => t(b.unit === 'page' ? z > a ? 'Page {a} se {b}' : 'Page {n}' : z > a ? 'Hissa {a} se {b}' : 'Hissa {n}', {n: a, a, b: z}), note = (path, i) => mem.notes[`${path}/${i}`];
 const logo = () => { const h = el('h1'), a = el('a', 'logo', 'Kitaab Society'); a.href = '#/'; h.append(a); return h; };
 const mast = () => { const m = el('div', 'mast'), l = logo(), x = el('span'); x.innerHTML = crown; l.firstChild.prepend(x.firstChild); m.append(l, languages()); return m; };  // the phone's header; a computer has the bar
 // The top of a page: its name in the sky, a street below it, and maybe something standing in that street.
@@ -171,12 +171,13 @@ const STYLES = Object.keys(ART.STYLE), sum = x => [...x].reduce((a, c) => (a * 3
 const FACES = [['thing', 'peacock'], ['look', 'woman'], ['thing', 'elephant'], ['look', 'old_man'], ['thing', 'parrot'], ['look', 'teen_girl'], ['thing', 'boat'], ['look', 'king']];
 function cover(b) {  // the jacket is painted in the art style of the book's lane; a book somebody brought gets one of the five
   const n = sum(b.book), style = b.style || STYLES[n % 5] /* a book made before we kept its art: the first five, so its cover never changes */, st = ART.STYLE[style], [kind, what] = b.face || FACES[n % FACES.length], x = el('span', 'cover');
-  x.innerHTML = `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${st.air(false, false)}</svg><span class="face ${kind}">${bare(ART[kind](style, what), kind === 'hold' && HAND)}</span><svg viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">${st.border}</svg>`; x.append(el('b', '', titleOf(b))); return x;
+  x.innerHTML = `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${st.air(false, false)}</svg><span class="face ${kind}">${bare(ART[kind](style, what), kind === 'hold' && HAND)}</span><svg viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">${st.border}</svg>`; const name = el('b', '', titleOf(b)); if (Math.max(...titleOf(b).split(/\s+/).map(w => w.length)) > 7) name.className = 'long'; x.append(name); return x;
 }
 function niche(inside, label, go, on) { const x = go ? button('', go, 'niche') : el('div', 'niche decor'), a = el('span', 'arch'); a.append(inside); x.append(a, el('small', '', label || '')); if (on) x.setAttribute('aria-current', 'page'); if (!go) x.setAttribute('aria-hidden', 'true'); return x; }
 const DECOR = ['pot', 'lamp', 'plant', 'peacock', 'elephant', 'drum'], decor = i => { const p = el('span', 'thing'); p.innerHTML = bare(ART.thing(STYLES[(i + Math.floor(i / 6)) % STYLES.length], DECOR[i % 6]), i % 6 < 3 && '-58 -98 116 102'); return niche(p); };
 const special = (html, label, hash, on) => { const p = el('span', 'thing'); p.innerHTML = html; return niche(p, label, () => { location.hash = hash; }, on); };
-const bookIn = (b, on) => { const x = niche(cover(b), t(b.kind === 'skill' ? 'Kaam ki baat' : 'Kahani'), () => { location.hash = '#/' + b.book; }, on); x.title = titleOf(b); return x; };
+const writer = b => mem.lang === 'hi' && b.by_hi || b.by;
+const bookIn = (b, on, label) => { const x = niche(cover(b), label || t(b.kind === 'skill' ? 'Kaam ki baat' : 'Kahani'), () => { location.hash = '#/' + b.book; }, on); x.title = titleOf(b); return x; };
 const rack = (items, label, cls = '') => { const w = el('div', 'rack ' + cls), n = el('nav', 'niches'); n.setAttribute('aria-label', label); n.append(...items); w.append(el('div', 'toran'), n); return w; };
 const full = list => { let i = 0; while (list.length % 6) list.push(decor(i++)); return list; };  // no arch stays empty
 const loadShelf = async () => { await Promise.race([synced ??= sync(), sleep(1500)]); shelfList ??= await fetch('books/shelf.json').then(r => r.json()).catch(() => []); };
@@ -212,11 +213,14 @@ async function library() {
     if (here.length) { const p = el('p', '', t('Is kala mein') + ': '); here.forEach((b, i) => { const l = el('a', '', titleOf(b)); l.href = '#/' + b.book; p.append(i ? ', ' : '', l); }); cap.append(p); } x.append(a, cap); return x;
   }));
     const own = [...mem.made.map(b => bookIn(b)), special(bare(ART.thing('madhubani', 'gift'), true), t('+ Apni kitaab'), '#/nayi'), special(bare(ART.hold('kalighat', 'letter'), HAND), t('+ Kaam ki baat'), '#/roz')];
-  lib.append(sky(t('Library'), t('Har kitaab ek mohalla hai. Koi bhi kitaab uthao.')), band('', '', rack(full(shelfList.map(b => bookIn(b))), t('Kitaabein'))),
-    part(t('Tumhari kitaabein'), t('Jo kitaabein tumne banayi ya kisi ke link se kholi. Yeh sirf tumhe yahan dikhti hain.'), rack(full(own), t('Tumhari kitaabein'))),
+  const mine = part(t('Tumhari kitaabein'), t('Jo kitaabein tumne banayi ya kisi ke link se kholi. Yeh sirf tumhe yahan dikhti hain.'), rack(full(own), t('Tumhari kitaabein')));
+  lib.append(sky(t('Library'), t('Har kitaab ek mohalla hai. Koi bhi kitaab uthao.')), 
+    part(t('Kahaniyan'), t('Har kahani ek alag lekhak ki, Bharat ke ek alag kone se.'), rack(full(shelfList.filter(b => b.kind !== 'skill').map(b => bookIn(b, '', writer(b)))), t('Kahaniyan'), 'names')),
+    part(t('Kaam ki baatein'), t('Roz ke kaam ki chhoti chhoti kitaabein.'), rack(full(shelfList.filter(b => b.kind === 'skill').map(b => bookIn(b))), t('Kaam ki baatein'))),
+    mine,
     part(t('Kala ki deewar'), t('Galiyan in chheh kalaon mein bani hain. Tasveer chhookar jaano ki kala kahan se aayi.'), wall),
     part(t('Kaavad ke darwaze'), t('{n} darwaze, {n} surprise. Chhookar kholo!', {n: ALL}), kaavad(true)));
-  if (mem.made.some(m => m.own)) lib.children[2].firstChild.append(button(t('Mera shelf'), () => { location.hash = '#/mera'; }, 'soft'));
+  if (mem.made.some(m => m.own)) mine.firstChild.append(button(t('Mera shelf'), () => { location.hash = '#/mera'; }, 'soft'));
   page(t('Library'), lib);
 }
 async function home(path) {
@@ -228,8 +232,9 @@ async function home(path) {
   if (!b) top = sky(t('यह किताब नहीं मिली। शायद link अधूरा है।'));
   else {
     if (path.startsWith('made/') && !mem.made.some(m => m.book === path)) { mem.made.push({book: path, title: b.title, kind: b.kind}); keep(); }
-    const c = [], about = [b.by, b.kind === 'skill' ? 'Learn a skill' : 'A story', `${b.scenes.length} ${b.scenes.length > 1 ? 'lanes' : 'lane'}`].filter(Boolean).join(' · ');
+    const c = [], about = [writer({...b, by_hi: shelfList?.find(x => x.book === path)?.by_hi}), t(b.kind === 'skill' ? 'Kaam ki baat' : 'Kahani'), b.scenes.length > 1 && t('{n} galiyan', {n: b.scenes.length})].filter(Boolean).join(' · ');
     if (b.other && !b.made) c.push(el('p', '', t('Yeh kitaab abhi is bhasha mein nahi hai, isliye Hindi mein hai.')));
+    if (b.from) c.push(el('p', 'sub', t('Asli kahani {x} mein hai. Uske panne Sarvam AI ne Hindi mein badle, phir humne jaanche.', {x: LANGS[b.from].name})));
     if (b.made && b.made !== mem.lang && LANGS[b.made]) { const x = LANGS[b.made].name; c.push(el('p', '', t('Yeh mohalla {x} mein bana hai.', {x})), button(t('{x} mein suno', {x}), () => smooth(async () => { await speakIn(b.made); await route(); }), 'green')); }
     if (path.startsWith('made/')) { const r = el('div', 'row'); r.append(button(t('Link bhejo'), x => sendLink(x, b.title, location.href), 'soft'), myBook(path) ? eraser(path) : button(t('Shelf se hatao'), () => forget(path), 'soft')); c.push(r); }
     b.scenes.forEach((s, i) => {
@@ -564,7 +569,7 @@ async function lane(p, i) {
   if (!mem.seen) { mem.seen = true; keep(); }
   const me = ++view; run++; let b; try { b = await load(p); } catch {} if (me !== view) return; if (!b?.scenes[i]) return void (location.hash = '#/');
   path = p; story = b; idx = i; scene = b.scenes[i]; shown = null; st = {marks: [], caught: [], fell: [], pages: [], ...note(p, i)}; checkServer().then(() => { if (me === view) voices(0); });
-  $('laneT').textContent = scene.title; $('laneS').textContent = `${b.title}, ${unit(b, ...scene.pages)}`; document.title = `${scene.title} · Kitaab Society`;
+  $('laneT').textContent = scene.title; $('laneS').textContent = `${titleOf({book: path, title: b.title})}, ${unit(b, ...scene.pages)}`; document.title = `${scene.title} · Kitaab Society`;
   ['a', 'b'].forEach((s, n) => { const k = scene.tellers[n]; $(s).className = 'sit'; $(s).innerHTML = ART.teller(scene.style, k, n * 2); $(s).append(el('span', '', nb(k))); });
   $('pic').className = ''; $('pic').innerHTML = pair(x => inner(x, scene), 'in') + (ctx ? '' : pop(doorOf(p, i), scene.style) + pair(x => leaf(x, doorOf(p, i)), 'out')); picture(scene.shots[0]);
   $('home').hidden = true; $('lane').hidden = false; $('pause').hidden = true; $('me').hidden = true; $('wait').hidden = true;
@@ -716,7 +721,7 @@ async function practice(me) {
 // ================= the real page, and the secret diary =================
 let at = 0, looking = 0;
 function openPage(k, hit) {
-  const [num, text] = scene.text[k]; at = k; add('pages', num); $('bookT').textContent = unit(story, num); $('bookS').textContent = [story.title, story.by].filter(Boolean).join(', ') + (mem.lang === 'hi' ? '' : '. ' + t('Yeh asli panna hai, kitaab ki apni bhasha mein.'));
+  const [num, text] = scene.text[k]; at = k; add('pages', num); $('bookT').textContent = unit(story, num); $('bookS').textContent = [titleOf({book: path, title: story.title}), story.by].filter(Boolean).join(', ') + (story.from ? '. ' + t('Asli kahani {x} mein hai. Uske panne Sarvam AI ne Hindi mein badle, phir humne jaanche.', {x: LANGS[story.from].name}) : mem.lang === 'hi' ? '' : '. ' + t('Yeh asli panna hai, kitaab ki apni bhasha mein.'));
   $('page').lang = /[\u0900-\u097f]/.test(text) ? 'hi' : ''; $('bookF').hidden = true;
   const i = hit ? text.indexOf(hit) : -1; if (i < 0) $('page').textContent = text; else $('page').replaceChildren(text.slice(0, i), el('mark', '', hit), text.slice(i + hit.length));
   $('prevP').disabled = k === 0; $('nextP').disabled = k === scene.text.length - 1; $('prevP').hidden = $('nextP').hidden = false; $('shot').replaceChildren();
