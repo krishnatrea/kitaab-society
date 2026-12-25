@@ -46,7 +46,7 @@ The site is then at `https://kitaab-society.fly.dev`.
 
 `https://kitaab-society.fly.dev/#/judge/CODE`, with the `KITAAB_JUDGE` value from `.env` as `CODE`. The page remembers the code and removes it from the address bar.
 
-- 10 of the 30 credits a day are only for people with this link, so visitors cannot use them all up.
+- 10 of the 60 credits a day are only for people with this link, so visitors cannot use them all up.
 - Judges get five times the usual hourly limits, and do not wait behind a visitor's new book.
 - Share it only with judges. If it leaks, change the code and repeat step 4 without `--stage`.
 
