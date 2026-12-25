@@ -31,6 +31,19 @@ RUDE = re.compile(r"हबशी|हब्शी|नीग्रो|negro|कल
 MARK = re.compile(r"""\s*[{\[(]?\s*["']?(?:(?<![A-Za-z_])(?:baat|fact|lie)[ _]?id["']?\W{0,4}\d*|(?<![A-Za-z_])id["']?\s*[:=#-]?\s*\d+|(?<![\u0900-\u097f])आईडी\s*[:=#-]?\s*\d+)\s*[}\])]?""", re.I)
 
 
+# A paper from home names real people. Phone, account and card numbers, emails and UPI ids never reach the writer or the saved page.
+PRIVATE = re.compile(r"[\w.+-]+@[\w.-]+|(?<![\w,.])(?:\+?\d{1,3}[ -])?(?:[\dXx*०-९]{9,}|\d{5}[ -]\d{5}|(?:[\dXx*]{4}[ -]){2,}[\dXx*]{4})(?!\w|,\d)|\b[A-Z]{5}\d{4}[A-Z]\b")
+
+
+# "Name: ..." and "Address: ..." as bills and agreements print them.
+LABEL = re.compile(r"((?:नाम|उपभोक्ता|ग्राहक|किराये?दार|मकान मालिक|उधारकर्ता|श्रीमान|name|customer|consumer|tenant|landlord|owner|borrower)\s*[:：]\s*)[^·|,;\n]{1,60}[^·|,;\s]|((?:पता|address)\s*[:：]\s*)[^·|\n]{1,160}[^·|\s]", re.I)
+
+
+def hide(text):
+    text = LABEL.sub(lambda m: (m[1] or m[2]) + "•••", text)
+    return re.sub(r"(\[(?:page|पेज) \d+\])|" + PRIVATE.pattern, lambda m: m[1] or "•••", text)
+
+
 def spoken(text):
     """Only what should be heard and read."""
     return " ".join(MARK.sub(" ", str(text or "")).split())
@@ -40,13 +53,16 @@ MIN_LANE, SKIM = 250, 3500  # fewest words in a lane, and how many words of a lo
 TELLERS = [("woman", "old_woman"), ("barber", "tea_seller"), ("teen_girl", "maid")]  # who gossips in scene 1, 2, 3
 
 
-def voice(tellers, lang="hi"):
+def voice(tellers, lang="hi", art=""):
     import tongue
-    who = "\n".join(f"- {k}: {tongue.name(k, lang)}, {p['age']} साल। {p['persona']}। आदत: {p['habit']}।" + (f" बोली में slang: {p['slang']}। ये सिर्फ़ मिसाल हैं। पूरी बातचीत में ऐसे 3 या 4 शब्द ही, एक संवाद में एक, और तभी जब मतलब ठीक बैठे। Slay, OMG, no cap जैसे ख़ाली शब्द नहीं।" if p.get("slang") else "") for k in tellers for p in [CATALOG["people"][k]])
+    who = "\n".join(f"- {k}: {tongue.name(k, lang, art)}, {p['age']} साल। {p['persona']}। आदत: {p['habit']}।" + (f" बोली में slang: {p['slang']}। ये सिर्फ़ मिसाल हैं। पूरी बातचीत में ऐसे 3 या 4 शब्द ही, एक संवाद में एक, और तभी जब मतलब ठीक बैठे। Slay, OMG, no cap जैसे ख़ाली शब्द नहीं।" if p.get("slang") else "") for k in tellers for p in [CATALOG["people"][k]])
     L = CATALOG["languages"][lang]
     speech = ("रोज़ बोली जाने वाली हिंदी, देवनागरी में। आम English शब्द Latin में (budget, manager, tension)। किताबी हिंदी नहीं।" if lang == "hi" else
               "Simple spoken Indian English, in Latin letters. No Hindi sentences." if lang == "en" else
               f"रोज़ बोली जाने वाली {L['english']} ({L['name']}), सिर्फ़ {L['english']} की अपनी लिपि में। आम English शब्द Latin में। किताबी भाषा नहीं, और हिंदी बिल्कुल नहीं।")
+    if art:  # the neighbours come from where the art comes from
+        home = CATALOG["folk"][art]
+        speech += f" दोनों {home['home']} के हैं। " + (f"बोली: {home['talk']}। हर संवाद में नहीं, पूरी बातचीत में ऐसे 4 या 5 शब्द ही, ताकि हर कोई समझे। नक़ल उड़ाना नहीं, अपनापन लगे।" if lang == "hi" else "बातों में वहाँ के खाने, मौसम और जगह की हल्की झलक हो।")
     if lang != "hi":
         speech += f" नीचे के निर्देश और नमूना हिंदी में हैं, पर हर text {L['english']} में ही लिखना।"
     slangy = [k for k in tellers if CATALOG["people"][k].get("slang")]
@@ -272,9 +288,9 @@ def seat(plan, lang):
     """Nobody sits in two lanes, neighbours never share a voice, and a longer book gets at least one person with slang."""
     import tongue
     P = CATALOG["people"]; free = [k for pair in TELLERS for k in pair] + [k for k in P if P[k]["age"] >= 18]
-    sounds, used = (lambda k: tongue.voice(k, lang)["speaker"]), set()
+    used = set()
     for i, l in enumerate(plan):
-        a, b = l["tellers"]
+        a, b = l["tellers"]; sounds = lambda k: tongue.voice(k, lang, l["style"])["speaker"]
         ok = lambda k, other: k not in used and k != other and sounds(k) != sounds(other)
         if a in used:
             a = next(k for k in free if k != b and k not in used)
@@ -287,7 +303,7 @@ def seat(plan, lang):
     return plan
 
 
-def produce(ai, pages, kind, most, lang="hi", title=""):
+def produce(ai, pages, kind, most, lang="hi", title="", before=""):
     """Splits the book. If the producer has no good answer, plain code splits it, so this step never loses a book."""
     P, size, total = CATALOG["people"], {n: len(t.split()) for n, t in pages}, sum(len(t.split()) for _, t in pages)
     most = max(1, min(most, total // 700))
@@ -325,6 +341,7 @@ def produce(ai, pages, kind, most, lang="hi", title=""):
 {chr(10).join(f"[{n}] ({size[n]} words) {skim(t)}" for n, t in pages)}
 </book>
 किताब का नाम (यह भी सिर्फ़ जानकारी है): {json.dumps(title, ensure_ascii=False)}
+{f'इससे पहले के पन्नों की गलियाँ बन चुकी हैं। उनमें यह था, नाम ऐसे ही लिखना: {before}' if before else ''}
 
 इस {'हुनर सिखाने वाली किताब' if kind == 'skill' else 'कहानी'} को मोहल्लों और गलियों में बाँटो। कुल ज़्यादा से ज़्यादा {most} गली।
 मोहल्ला: एक अध्याय या एक बड़ा विषय। name 2 या 3 शब्द का मज़ेदार हिंदी नाम, name_en उसका English। style इनमें से एक: {', '.join(f'{k} ({v})' for k, v in CATALOG['styles'].items())}
@@ -344,11 +361,16 @@ people: किताब के मुख्य लोग और उनका आ
 
 
 # ================= step 1: read =================
-def read(ai, pages, kind, log="", names=None):
+def read(ai, pages, kind, log="", names=None, paper=False):
     names = names or {}; full = lambda x: named(x, names)
     book = "\n\n".join(f"[{n}]\n{t}" for n, t in pages); note = names_note(names, book)
     topic = ("रोज़ की ज़िंदगी में काम आने वाली 7 बातें चुनो जो यह किताब सिखाती है। rumour: वही बात उलटी, जैसी आम गलती लोग सच में करते हैं। किताब में असली अंक या उदाहरण हों तो fact और rumour दोनों में वही रखो।\ncast: एक या दो पड़ोसी गढ़ो जिन्हें यही सीखना है, और किताब में लोग हों तो वे भी।\npractice.task: सुनने वाले से सीधे तुम कहकर बोलो कि 30 सेकंड में बोलकर क्या करके दिखाए। काम ऐसा हो जो किताब का हुनर असली ज़िंदगी में लगाए, सुनने वाला अपनी ही भूमिका में रहे, और हिसाब के लिए ज़रूरी अंक task में हों। practice.checks: अच्छे जवाब की 3 छोटी निशानियाँ, हर एक 8 शब्द से कम, जिनमें सही जवाब या अंक मत बताओ।"
              if kind == "skill" else "7 तथ्य चुनो जिन पर मोहल्ला सबसे ज़्यादा बातें करेगा: झगड़े, पैसे, राज़, फ़ैसले, किसने किसे क्या कहा।\nrumour: वही बात गलत रूप में, जैसे पड़ोसन ने उल्टा सुन लिया हो।\ncast: इन तथ्यों के लोग, ज़्यादा से ज़्यादा 6।")
+
+    if paper:
+        topic = """यह कोई किताब नहीं, रोज़ की ज़िंदगी का एक असली कागज़ है, जैसे bill, warranty, किराये या loan का agreement, form या notice। इससे वह हुनर सिखाओ जो अगली बार ऐसा कोई भी कागज़ हाथ में आए तो काम आए: क्या पहले देखना है, कौन सी शर्त या अंक जेब पर भारी पड़ सकते हैं, आख़िरी तारीख़ क्या है, और क्या पूछना है।
+कागज़ पर छपा किसी इंसान का नाम, पता या number कहीं मत लिखो, cast और practice में भी नहीं। उसकी जगह cast में "पप्पू जी" जैसा गढ़ा हुआ नाम रखो। कागज़ से बाहर का कोई नियम, कानून या सलाह मत जोड़ो। दवा या बीमारी की सलाह मत दो।
+""" + topic.replace("7 बातें", "5 से 7 बातें").replace("यह किताब सिखाती", "यह कागज़ सिखाता")
 
     def check(d):
         if d.get("fit") is False:
@@ -389,7 +411,7 @@ title: इस हिस्से का मज़ेदार नाम, 2 स�
 नाम हमेशा पूरा लिखो, ० लगाकर छोटा नहीं। पूरा नाम न पता हो तो रिश्ता लिखो, जैसे रवि के पिता।
 fact: आज की आसान बोलचाल में एक वाक्य। quote: सबूत के लिए किताब से 6 से 12 लगातार शब्द हूबहू।
 rumour सुनने में सच लगे, पर fact के साथ सच न हो सके। "अफ़वाह" शब्द मत लिखो। fact_en और rumour_en: सीधा English अनुवाद।
-fit: false सिर्फ़ तब, जब हिस्से में यौन सामग्री, नफ़रत, खुद को या किसी को नुकसान पहुँचाने के तरीके, या किसी असली आम इंसान की निजी बातें हों, या वह न कहानी हो न कुछ सिखाता हो। तब why_not में एक आसान वाक्य में वजह दो। साहित्य में दुख, झगड़ा या बुरे लोग होना ठीक है।
+fit: false सिर्फ़ तब, जब हिस्से में यौन सामग्री, नफ़रत, खुद को या किसी को नुकसान पहुँचाने के तरीके, {'या इलाज की पर्ची या बीमारी की report हो, या उसमें समझने लायक कोई शर्त, रकम या काम की बात न हो।' if paper else 'या किसी असली आम इंसान की निजी बातें हों, या वह न कहानी हो न कुछ सिखाता हो।'} तब why_not में एक आसान वाक्य में वजह दो। साहित्य में दुख, झगड़ा या बुरे लोग होना ठीक है।
 cast id: छोटे English अक्षर। kaun: वह कौन है और बाकी लोगों से उसका रिश्ता क्या है, जैसे रवि की पत्नी। look इनमें से एक: {"; ".join(f"{k} ({v['draws']})" for k, v in CATALOG["people"].items())}""",
         '{"fit": true, "why_not": "", "title": "...", "title_en": "...", "about": "...", "cast": [{"id": "ravi", "name": "रवि", "kaun": "...", "look": "man"}], "facts": [{"fact": "...", "fact_en": "...", "quote": "...", "rumour": "...", "rumour_en": "..."}]'
         + (', "practice": {"task": "...", "checks": ["...", "...", "..."]}}' if kind == "skill" else "}"), check)
@@ -407,8 +429,8 @@ def verify(ai, scene, seed, names=None):
 
     # The summary goes to the writer, so a rumour it already corrects would be a poor lie.
     by = ask(ai, "verify", "तुम सख़्त जाँचकर्ता हो। सिर्फ़ दिए गए हिस्से से फ़ैसला करते हो, अंदाज़ा नहीं लगाते।",
-        json.dumps(cards, ensure_ascii=False) + f"\n\nसार: {scene['about']}\n{names_note(names or {}, ' '.join(c['book'] for c in cards))}" + "\n\nहर id के लिए: fact_ok = book का हिस्सा fact को पूरा साबित करता है, लोग और बात दोनों सही हैं। rumour_false = book के हिसाब से rumour साफ़ गलत है, आधा सच भी नहीं। leaked = सिर्फ़ सार पढ़कर ही पता चल जाता है कि rumour गलत है।",
-        '{"results": [{"id": 1, "fact_ok": true, "rumour_false": true, "leaked": false}]}', check, max_tokens=1500, temperature=0.1)
+        json.dumps(cards, ensure_ascii=False) + f"\n\nसार: {scene['about']}\n{names_note(names or {}, ' '.join(c['book'] for c in cards))}" + "\n\nहर id के लिए: fact_ok = book का हिस्सा fact को पूरा साबित करता है, लोग और बात दोनों सही हैं। rumour_false = book के हिसाब से rumour साफ़ गलत है, आधा सच भी नहीं। leaked = सिर्फ़ सार पढ़कर ही पता चल जाता है कि rumour गलत है। harm = कोई इस rumour को सच मान ले तो वह ठगा जा सकता है या उसे चोट लग सकती है।",
+        '{"results": [{"id": 1, "fact_ok": true, "rumour_false": true, "leaked": false, "harm": false}]}', check, max_tokens=1500, temperature=0.1)
     for f in scene["facts"]:
         if by[f["id"]]["fact_ok"] is not True:
             print("  dropped, the page does not prove it:", f["fact"])
@@ -416,6 +438,8 @@ def verify(ai, scene, seed, names=None):
     can_lie = [i for i, f in enumerate(facts, 1) if by[f["id"]]["rumour_false"] is True]
     safe = [i for i in can_lie if by[facts[i - 1]["id"]].get("leaked") is not True]
     can_lie = safe if len(safe) >= 2 else can_lie
+    kind = [i for i in can_lie if by[facts[i - 1]["id"]].get("harm") is not True]  # somebody may leave before the diary puts it right
+    can_lie = kind if len(kind) >= 2 else can_lie
     if len(facts) < MIN_FACTS or len(can_lie) < 2:
         raise Problem(f"after checking, {len(facts)} facts and {len(can_lie)} usable lies are left. Not enough for a scene")
     for i, f in enumerate(facts, 1):
@@ -471,7 +495,7 @@ def listen(ai, scene, lines):
 # ================= the witness: is this really how this neighbour talks? =================
 def witness(ai, scene, lines):
     """Asks it for each neighbour, and puts better words in weak lines. Lines that carry news are never touched. No answer: the gossip stays as it was."""
-    card = {k: {x: v for x, v in dict(umar=p["age"], swabhav=p["persona"], aadat=p["habit"], misaal=p["says"], slang=p.get("slang"), khabar_kaise_mili=scene.get("know", {}).get(k)).items() if v}
+    card = {k: {x: v for x, v in dict(umar=p["age"], swabhav=p["persona"], aadat=p["habit"], misaal=p["says"], slang=p.get("slang"), ilaqe_ki_boli=CATALOG["folk"][scene["style"]]["talk"] if scene.get("folk") else None, khabar_kaise_mili=scene.get("know", {}).get(k)).items() if v}
             for k in scene["tellers"] for p in [CATALOG["people"][k]]}
 
     def check(d):
@@ -524,7 +548,7 @@ def write(ai, scene):
         if not lies <= used or len(used) < 4:
             raise Problem(f"these ids must be used: {sorted(lies)}, and at least 4 in total")
         if len({l["who"] for l in lines if l["fact"]}) < 2:
-            raise Problem("one person tells every baat. Both must bring news")
+            raise Problem(f"one person tells every baat. Both must bring news. The line with baat_id {scene['lies'][0]} must be spoken by {tellers[0]}, and the line with baat_id {scene['lies'][1]} by {tellers[1]}")
         witness(ai, scene, lines)
         invented = {i for i in listen(ai, scene, lines) if 0 <= i < len(lines) and not lines[i]["fact"]}
         if len(lines) - len(invented) < 9:
@@ -536,13 +560,13 @@ def write(ai, scene):
         scene["invite"] = dict(who=v["who"], text=text, en=spoken(v.get("en"))) if good else dict(who=tellers[0], text="अरे, ऐसे चुपचाप क्या सुनना? इधर आओ, तुम बताओ! तुम्हारी क्या राय है?", en="Why just listen quietly? Come here, you tell us! What do you think?")
         return lines
 
-    scene["lines"] = ask(ai, "write", voice(tellers), f"किताब का हिस्सा: {scene['about']}\nलोग: {people(scene)}\nमोहल्ले तक पहुँची बातें:\n" + json.dumps(told, ensure_ascii=False) + "".join(f"\n{k} को ख़बर कैसे मिली: {v}" for k, v in scene.get("know", {}).items()) + f"""
+    scene["lines"] = ask(ai, "write", voice(tellers, art=scene["style"] if scene.get("folk") else ""), f"किताब का हिस्सा: {scene['about']}\nलोग: {people(scene)}\nमोहल्ले तक पहुँची बातें:\n" + json.dumps(told, ensure_ascii=False) + "".join(f"\n{k} को ख़बर कैसे मिली: {v}" for k, v in scene.get("know", {}).items()) + f"""
 
 14 संवाद की गपशप लिखो।
 1. जिसने किताब नहीं पढ़ी, उसे पहले 3 संवादों में नाम और रिश्ते के साथ साफ़ हो जाए कि किसकी बात है और झगड़ा किस चीज़ का है। रिश्ते ऊपर की सूची से ही लो।
 2. बातें रट कर मत सुनाओ। हर ख़बर के ठीक बाद दूसरा उस ख़बर को सच मानकर उसी पर चुटकी ले, किसी आम बात पर नहीं। दोनों अपनी राय, ताने और अपने घर के किस्से मिलाकर बताएँ।
 3. कुल 5 बातें आएँ, जिनमें {sorted(lies)} ज़रूर हों, और उनका मतलब बिल्कुल न बदले। जिस संवाद में कोई बात आए, baat_id में उसका id दो, वरना 0।
-   हर बात पक्की ख़बर की तरह बताओ, "उसे लगा कि" या "वह समझता है कि" की तरह नहीं। कोई किसी बात को गलत या पागलपन न कहे। दोनों लोग कम से कम एक-एक बात लाएँ, और अंक हों तो अंक बोलें।
+   हर बात पक्की ख़बर की तरह बताओ, "उसे लगा कि" या "वह समझता है कि" की तरह नहीं। कोई किसी बात को गलत या पागलपन न कहे। id {scene['lies'][0]} वाली बात {tellers[0]} बताए और id {scene['lies'][1]} वाली {tellers[1]}, बाकी कोई भी। अंक हों तो अंक बोलें।
 4. एक मज़ाक शुरू में बोओ और आख़िर में नए मोड़ के साथ वापस लाओ।
 5. कुछ संवाद सिर्फ़ दो या तीन शब्द के हों। कोई संवाद 25 शब्द से लंबा न हो।
 6. ख़बर कैसे मिली, यह लिखा हो तो हर पड़ोसी एक बार मज़े से बताए। पूछो कि "तुम्हें कैसे पता" तो शेखी मारे।
@@ -636,17 +660,21 @@ For a line that is only a joke, keep the shot before it or paint the joke if the
 
 
 # ================= all together =================
-def direct(ai, text, title, kind="story", scenes=1, style=None, tellers=None, auto=False, lang="hi", tell=lambda i, step, plan: None):
-    """auto: the producer splits the book into at most `scenes` lanes, and a lane that does not work out is left out. tell(lane, step, plan) hears of every step."""
+def direct(ai, text, title, kind="story", scenes=1, style=None, tellers=None, auto=False, lang="hi", tell=lambda i, step, plan: None, paper=False, before=""):
+    """before: what the lanes made from earlier pages were about, when a book goes on. auto: the producer splits the book into at most `scenes` lanes, and a lane that does not work out is left out. tell(lane, step, plan) hears of every step."""
     unit, pages = read_pages(text)
     pages = [(n, t) for n, t in pages if t.strip()]
     if auto:
         tell(None, "producer", [])
-        plan = produce(ai, pages, kind, scenes, lang, title)
+        plan = produce(ai, pages, kind, scenes, lang, title, before)
+        if before:
+            plan = [dict(l, log="; ".join(x for x in (l["log"], "पिछले पन्नों से: " + before) if x)) for l in plan]
     else:
         plan = simple_plan(pages, scenes, style, tellers)
 
-    names = settle_names(pages, plan[0]["names"])
+    if paper:  # the people on a paper from home are real: the planner's notes about them stop here
+        plan = [dict(l, log="", know={}) for l in plan]
+    names = {} if paper else settle_names(pages, plan[0]["names"])
     if names:
         print("  names:", ", ".join(f"{a} -> {b}" for a, b in names.items()))
 
@@ -656,9 +684,9 @@ def direct(ai, text, title, kind="story", scenes=1, style=None, tellers=None, au
         if count > MAX_WORDS:
             raise Problem(f"scene {i + 1} would have {count} words, the most is {MAX_WORDS}. Use more scenes or a shorter text")
         print(f"\nScene {i + 1}: {unit}s {run[0][0]} to {run[-1][0]}, {count} words, {' and '.join(l['tellers'])}")
-        scene = read(mine, run, kind, l["log"], names)
+        scene = read(mine, run, kind, l["log"], names, paper)
         verify(mine, scene, f"{title}|{i}", names)
-        scene.update(tellers=l["tellers"], know=l["know"])
+        scene.update(tellers=l["tellers"], know=l["know"], style=l["style"], folk=True)
         write(mine, scene)
         stage(mine, scene)
         scene.update(style=l["style"], mohalla=l["mohalla"], mohalla_en=l["mohalla_en"], pages=[run[0][0], run[-1][0]], text=[list(p) for p in run])
@@ -680,6 +708,12 @@ def direct(ai, text, title, kind="story", scenes=1, style=None, tellers=None, au
     if not good:
         raise out[0]
     return dict(title=title, kind=kind, unit=unit, scenes=good)
+
+
+def so_far(book):
+    """The people and the last few lanes of a book, short enough to hand to the crew when the next pages come."""
+    people = {c["name"]: c.get("kaun", "") for s in book["scenes"] for c in s["cast"].values()}
+    return ("लोग: " + "; ".join(f"{n} ({k})" if k else n for n, k in list(people.items())[-12:]) + "। कहानी: " + " ".join(f"{s['title']}: {s.get('about', '')}" for s in book["scenes"][-4:]))[:2500]
 
 
 def save(book, slug):

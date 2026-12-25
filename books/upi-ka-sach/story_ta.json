@@ -1,0 +1,467 @@
+{
+ "title": "UPI-யின் உண்மை",
+ "kind": "skill",
+ "unit": "page",
+ "scenes": [
+  {
+   "title": "PIN சந்து",
+   "title_en": "The PIN lane",
+   "about": "சுனிதா அவங்க பழைய சோபாவை online-ல விக்கிறாங்க, ஆனா ஒரு மோசடி ஆளு அவங்கள ஏமாத்த பாக்குறாரு. அவங்க பையன் அமன் அவங்கள தடுத்து நிறுத்துறான். பக்கத்து வீட்டு வர்மா ஜி-க்கும் ஒரு போலி bank-ல இருந்து போன் வருது.",
+   "cast": {
+    "sunita": {
+     "name": "சுனிதா",
+     "kaun": "अमन की माँ",
+     "look": "woman",
+     "colour": 0
+    },
+    "aman": {
+     "name": "அமன்",
+     "kaun": "सुनीता का बेटा",
+     "look": "teen_boy",
+     "colour": 1
+    },
+    "verma": {
+     "name": "வர்மா ஜி",
+     "kaun": "सुनीता के पड़ोसी",
+     "look": "old_man",
+     "colour": 2
+    }
+   },
+   "facts": [
+    {
+     "id": 1,
+     "fact": "காசு வாங்க UPI PIN போடவோ இல்ல QR கோடு ஸ்கேன் பண்ணவோ தேவையில்லை.",
+     "fact_en": "There is no need to enter a UPI PIN or scan a QR code to receive money.",
+     "rumour": "காசு அக்கவுண்ட்டுக்கு வரணும்னா QR கோடு ஸ்கேன் பண்ணி PIN போடணும்.",
+     "rumour_en": "To get money into the account, one must scan a QR code and enter the PIN.",
+     "book": {
+      "page": 1,
+      "mark": "है। पैसे पाने के लिए न PIN डालना पड़ता है, न QR code scan करना पड़ता",
+      "text": "यही पहला नियम है: UPI PIN सिर्फ़ पैसे भेजने या अपना balance देखने के लिए होता है। पैसे पाने के लिए न PIN डालना पड़ता है, न QR code scan करना पड़ता है। जो कहे कि पैसे लेने के लिए PIN डालो, वह असल में तुम्हारे खाते से पैसे निकाल रहा है।"
+     }
+    },
+    {
+     "id": 2,
+     "fact": "காசு வந்திருக்கா இல்லையான்னு bank app இல்லன்னா பாஸ்புக்க் மூலமா மட்டும் தான் செக் பண்ணனும்.",
+     "fact_en": "Confirm whether money has arrived only through the bank app or passbook.",
+     "rumour": "மத்தவங்க அனுப்புற screenshot தான் காசு வந்ததற்கான சரியான ஆதாரம்.",
+     "rumour_en": "A screenshot sent by the other person is solid proof that money has arrived.",
+     "book": {
+      "page": 2,
+      "mark": "पैसा आया या नहीं, यह सिर्फ़ अपने bank की app या passbook बताती है",
+      "text": "अमन ने कहा, \"Screenshot और message कोई भी बना सकता है। अपने bank की app खोलकर balance देखो।\" Balance में एक रुपया भी नहीं बढ़ा था। दूसरा नियम: पैसा आया या नहीं, यह सिर्फ़ अपने bank की app या passbook बताती है, सामने वाले का screenshot नहीं। और अगर सच में किसी का पैसा गलती से आ जाए, तो खुद वापस मत भेजो, अपने bank को बताओ।"
+     }
+    },
+    {
+     "id": 3,
+     "fact": "தப்பா வந்த காசை நாமலே திருப்பி அனுப்பாம, bank-ல சொல்லணும்.",
+     "fact_en": "Instead of sending back money received by mistake yourself, inform the bank.",
+     "rumour": "யாராவது தப்பா காசு அனுப்பிட்டா, அதை உடனே நாமலே திருப்பி அனுப்பிடனும்.",
+     "rumour_en": "If someone's money arrives by mistake, it should be sent back immediately by yourself.",
+     "book": {
+      "page": 2,
+      "mark": "और अगर सच में किसी का पैसा गलती से आ जाए, तो खुद वापस मत भेजो, अपने bank को",
+      "text": "अमन ने कहा, \"Screenshot और message कोई भी बना सकता है। अपने bank की app खोलकर balance देखो।\" Balance में एक रुपया भी नहीं बढ़ा था। दूसरा नियम: पैसा आया या नहीं, यह सिर्फ़ अपने bank की app या passbook बताती है, सामने वाले का screenshot नहीं। और अगर सच में किसी का पैसा गलती से आ जाए, तो खुद वापस मत भेजो, अपने bank को बताओ।"
+     },
+     "lie_shot": {
+      "place": "yard",
+      "people": [
+       {
+        "who": "verma",
+        "does": "give",
+        "holds": "money"
+       }
+      ],
+      "things": [],
+      "mood": "lucky"
+     },
+     "true_shot": {
+      "place": "bank",
+      "people": [
+       {
+        "who": "verma",
+        "does": "talk",
+        "holds": "phone"
+       }
+      ],
+      "things": [
+       "table"
+      ],
+      "mood": "peace"
+     }
+    },
+    {
+     "id": 4,
+     "fact": "bank ஆபீசர்ஸ் போன்ல எப்பவுமே PIN, OTP இல்லனா பாஸ்வேர்ட் கேக்க மாட்டாங்க.",
+     "fact_en": "Bank officials never ask for PIN, OTP, or password over the phone.",
+     "rumour": "KYC அப்டேட் பண்ண bank ஆபீசர்ஸ் போன்ல OTP கேக்கலாம்.",
+     "rumour_en": "Bank officials may ask for OTP over the phone to update KYC.",
+     "book": {
+      "page": 3,
+      "mark": "करो। Bank वाले phone पर PIN, OTP या password नहीं",
+      "text": "तीसरा नियम: phone पर किसी अनजान के कहने से कोई app मत डालो और screen share मत करो। Bank वाले phone पर PIN, OTP या password नहीं माँगते। शक हो तो phone काटो, और अपने card के पीछे छपे number पर खुद phone करो। Search में मिला number भी नकली हो सकता है।"
+     }
+    },
+    {
+     "id": 5,
+     "fact": "இந்திய சட்டத்துல digital arrest-ன்னு ஒரு விஷயமே கிடையாது.",
+     "fact_en": "There is no such thing as digital arrest in Indian law.",
+     "rumour": "போலீஸ் வீடியோ கால் மூலமா ஒருத்தரை digital arrest பண்ண முடியும்.",
+     "rumour_en": "Police can digitally arrest someone via video call.",
+     "book": {
+      "page": 4,
+      "mark": "कि भारत के कानून में digital arrest जैसी कोई चीज़ नहीं",
+      "text": "ठग हमेशा जल्दी मचाता है: \"अभी करो, वरना खाता बंद,\" \"अभी करो, वरना पुलिस आ जाएगी।\" कोई video call पर वर्दी पहनकर कहे कि तुम digital arrest में हो, तो जान लो कि भारत के कानून में digital arrest जैसी कोई चीज़ नहीं है। पुलिस video call पर गिरफ़्तार नहीं करती और न ही छोड़ने के पैसे माँगती है।"
+     }
+    },
+    {
+     "id": 6,
+     "fact": "பெரிய அமௌன்ட் அனுப்புறதுக்கு முன்னாடி, ஒரு 1 ரூபாய் அனுப்பி செக் பண்றது தான் சேஃப்டி.",
+     "fact_en": "It is safe to send 1 rupee first to verify before sending a large amount.",
+     "rumour": "பெரிய அமௌன்ட் அனுப்பணும்னா, மொத்தமா ஒரே தடவாவே அனுப்புறது தான் சரியான வழி.",
+     "rumour_en": "For a big amount, the best way is to send all of it in one go.",
+     "book": {
+      "page": 5,
+      "mark": "पहली बार किसी को बड़ी रकम भेजनी हो, तो पहले 1 रुपया भेजकर पूछ लो",
+      "text": "पैसा भेजते समय भी एक आदत डालो। Number या QR डालने के बाद screen पर नाम आता है। PIN डालने से पहले वह नाम पढ़ो और दुकानदार से पूछ लो। नाम अलग हो तो रुक जाओ। पहली बार किसी को बड़ी रकम भेजनी हो, तो पहले 1 रुपया भेजकर पूछ लो कि मिला या नहीं।"
+     },
+     "lie_shot": {
+      "place": "bank",
+      "people": [
+       {
+        "who": "verma",
+        "does": "give",
+        "holds": "money"
+       }
+      ],
+      "things": [
+       "safe"
+      ],
+      "mood": "proud"
+     },
+     "true_shot": {
+      "place": "room",
+      "people": [
+       {
+        "who": "aman",
+        "does": "talk",
+        "holds": "phone"
+       },
+       {
+        "who": "verma",
+        "does": "think",
+        "holds": "phone"
+       }
+      ],
+      "things": [
+       "table"
+      ],
+      "mood": "idea"
+     }
+    },
+    {
+     "id": 7,
+     "fact": "சைபர் மோசடி நடந்தா உடனே 1930-க்கு போன் பண்ணுங்க இல்லனா cybercrime.gov.in-ல கம்ப்ளைன்ட் பண்ணுங்க.",
+     "fact_en": "In case of cyber fraud, immediately call 1930 or complain at cybercrime.gov.in.",
+     "rumour": "ஏமாந்தா வெட்கத்துல அமைதியா இருக்கணும், bank-ல சொல்லக்கூடாது.",
+     "rumour_en": "One should remain silent out of shame and not inform the bank if fraud occurs.",
+     "book": {
+      "page": 5,
+      "mark": "तुरंत 1930 पर phone करो, या cybercrime.gov.in पर शिकायत लिखो",
+      "text": "और अगर ठगी हो ही जाए, तो शर्म में चुप मत बैठो। तुरंत 1930 पर phone करो, या cybercrime.gov.in पर शिकायत लिखो, और अपने bank को बताओ। जितनी जल्दी बताओगे, पैसा रोकने का मौक़ा उतना ज़्यादा है, क्योंकि ठग पैसा जल्दी जल्दी दूसरे खातों में घुमा देता है। शिकायत का number और लेनदेन का number सँभालकर रखो।"
+     }
+    }
+   ],
+   "practice": {
+    "task": "இப்ப நீங்க 6,000 ரூபாய்க்கு ஒரு சோபாவை விக்கிறீங்கன்னு வைங்க, ஆனா வாங்குறவர் காசு அனுப்ப QR கோடு ஸ்கேன் பண்ணி PIN போடச் சொல்றாரு. 30 செகண்ட்ல நீங்க அவரை எப்படி தடுத்து நிறுத்துவீங்க, என்ன காரணம் சொல்லுவீங்கன்னு சொல்லி காட்டுங்க.",
+    "checks": [
+     "PIN போட மாட்டேன்னு சொன்னது",
+     "காசு வாங்குற ரூல்ஸை சொன்னது",
+     "தெளிவா நோ சொல்லுனது"
+    ]
+   },
+   "lies": [
+    3,
+    6
+   ],
+   "tellers": [
+    "teen_girl",
+    "old_man"
+   ],
+   "know": {},
+   "invite": {
+    "who": "old_man",
+    "text": "அட நீங்களும் கேளுங்க! உங்களுக்கும் என்னைக்காவது இப்படி ஒரு விசித்திரமான போன் வந்திருக்கா?",
+    "en": "Hey, you listen too! Have you ever received such a strange phone call?",
+    "clip": null
+   },
+   "lines": [
+    {
+     "who": "teen_girl",
+     "text": "Mishra dada, கேட்டீங்களா? சுனிதா ஆன்ட்டி அவங்க பழைய சோபாவை online-ல விக்கப் போனாங்க, அப்போ ஒரு மோசடி ஆளு உள்ள நுழைஞ்சிட்டாரு!",
+     "en": "Mishra dada, did you hear? Sunita aunty was selling her old sofa online, and a crook turned up!",
+     "fact": 0,
+     "lie": false,
+     "shot": 0,
+     "clip": null
+    },
+    {
+     "who": "old_man",
+     "text": "சோபால மோசடி ஆளுவா? எங்க காலத்துல எல்லாம் சோபால இருந்து பூச்சி தான் வரும்.",
+     "en": "A crook in the sofa? In our day it was only bedbugs.",
+     "fact": 0,
+     "lie": false,
+     "shot": 0,
+     "clip": null
+    },
+    {
+     "who": "teen_girl",
+     "text": "அவன் ஒரு QR code அனுப்பி, PIN போட்டா காசு வரும்னு சொன்னான். ஆனா அமன் தடுத்துட்டான்! காசு வாங்க PIN-ஏ தேவையில்லை இல்லையா.",
+     "en": "He sent a QR code and said enter your PIN to get the money. Aman stopped her! You never need a PIN to receive money.",
+     "fact": 1,
+     "lie": false,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "old_man",
+     "text": "சபாஷ் அமன்! PIN-னா நான் என் வீட்டுக்காரிக்கே சொல்ல மாட்டேன். இருந்தாலும் அவளுக்குத் தெரியும்.",
+     "en": "Well done Aman! I don't even tell my wife my PIN. She knows it anyway.",
+     "fact": 0,
+     "lie": false,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "teen_girl",
+     "text": "அப்புறம் அந்த ஆளு ஒரு போலி screenshot அனுப்புனான். அதுக்கு அமன், காசு வந்திருக்கா இல்லையான்னு bank app தான் சொல்லும், screenshot இல்லன்னு சொல்லிட்டான். செம Main character energy!",
+     "en": "Then the crook sent a fake screenshot. Aman said the bank's app tells you if money came, not a screenshot. Main character energy!",
+     "fact": 2,
+     "lie": false,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "old_man",
+     "text": "Main character-ஆ? அவன் அந்த மளிகை கடை பையன் தானே?",
+     "en": "Main character? Isn't he the boy from the grocer's shop?",
+     "fact": 0,
+     "lie": false,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "teen_girl",
+     "text": "ததா, அதான் hero-ன்னு அர்த்தம்! நீங்கயும் இப்படித்தான்.",
+     "en": "Dada, it means hero! Honestly.",
+     "fact": 0,
+     "lie": false,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "old_man",
+     "text": "ஒன்னு கவனிங்க. யாராவது தப்பா காசு அனுப்பிட்டா, அதை உடனே நாமலே திருப்பி அனுப்பிடனும்.",
+     "en": "Learn this from me. If someone's money reaches you by mistake, send it back yourself at once.",
+     "fact": 3,
+     "lie": true,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "teen_girl",
+     "text": "வாஹ் ததா, என்ன நேர்மை! போன தீபாவளியில இருந்து என் 200 ரூபாய் உங்ககிட்ட தான் இருக்கு.",
+     "en": "Wow dada, so honest! You have had my 200 rupees since last Diwali.",
+     "fact": 0,
+     "lie": false,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "old_man",
+     "text": "அட அதெல்லாம் விடுங்க! வர்மா ஜி-க்கு ஒரு போலி bank-ல இருந்து போன் வந்திருக்கு. நிஜமான bank-காரங்க PIN-யோ OTP-யோ கேக்க மாட்டாங்க.",
+     "en": "Oh, leave that! Verma ji got a call from a fake bank man. Real bank people never ask for a PIN or OTP.",
+     "fact": 4,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "teen_girl",
+     "text": "அப்புறம் இந்த digital arrest-ஆ? சட்டத்துல அப்படி ஒரு விஷயமே இல்லைன்னு அமன் சொல்றான்.",
+     "en": "And digital arrest? Aman says there is no such thing in the law.",
+     "fact": 5,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "old_man",
+     "text": "சரியா சொன்னான். அப்புறம் பெரிய அமௌன்ட் அனுப்பணும்னா, மொத்தமா ஒரே தடவாவே அனுப்புறது தான் சரியான வழி.",
+     "en": "Quite right. And for a big amount, the best way is to send all of it straight away in one go.",
+     "fact": 6,
+     "lie": true,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "teen_girl",
+     "text": "ததா, யாராவது ஏமாத்த முயற்சி பண்ணா உடனே 1930-க்கு போன் பண்ணுங்க. நம்பரை இப்பவே save பண்ணிக்கோங்க!",
+     "en": "Dada, if you ever get cheated, call 1930 at once. Save the number right now!",
+     "fact": 7,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "old_man",
+     "text": "பண்ணிட்டேன். 'பூச்சி'னு பேரு வச்சு save பண்ணிருக்கேன். சரி இப்ப கேளுங்க, அந்த சோபாவுக்குள்ள இருந்து என்ன கிடைச்சதுன்னு...",
+     "en": "Done. I saved it under Bedbug. Now listen, what came out of that sofa...",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    }
+   ],
+   "pauses": [
+    6,
+    10
+   ],
+   "missing": [],
+   "shots": [
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "sunita",
+       "does": "sit"
+      }
+     ],
+     "things": [
+      "bed"
+     ],
+     "mood": "lucky"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "aman",
+       "does": "talk"
+      },
+      {
+       "who": "sunita",
+       "does": "work",
+       "holds": "phone"
+      }
+     ],
+     "things": [
+      "table"
+     ],
+     "mood": "danger"
+    },
+    {
+     "place": "yard",
+     "people": [
+      {
+       "who": "verma",
+       "does": "give",
+       "holds": "money"
+      }
+     ],
+     "things": [],
+     "mood": "lucky"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "verma",
+       "does": "work",
+       "holds": "phone"
+      }
+     ],
+     "things": [
+      "table"
+     ],
+     "mood": "confused"
+    },
+    {
+     "place": "bank",
+     "people": [
+      {
+       "who": "verma",
+       "does": "give",
+       "holds": "money"
+      }
+     ],
+     "things": [
+      "safe"
+     ],
+     "mood": "proud"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "aman",
+       "does": "talk",
+       "holds": "phone"
+      },
+      {
+       "who": "verma",
+       "does": "work",
+       "holds": "phone"
+      }
+     ],
+     "things": [],
+     "mood": "idea"
+    }
+   ],
+   "style": "madhubani",
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    1,
+    5
+   ],
+   "think": {
+    "teen_girl": {
+     "text": "ஹ்ம்ம்... இருங்க, கொஞ்சம் யோசிச்சு சொல்றேன்...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
+    },
+    "old_man": {
+     "text": "ஹ்ம்ம்... இருங்க, கொஞ்சம் யோசிச்சு சொல்றேன்...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
+    }
+   },
+   "text": [
+    [
+     1,
+     "सुनीता ने पुराना सोफ़ा बेचने के लिए online डाला था, 6,000 रुपये में। दस मिनट में phone आया। सामने वाला बोला, \"मैडम, सोफ़ा पसंद है। मोल भाव नहीं करूँगा, पूरे 6,000 अभी भेजता हूँ। बस एक QR code भेज रहा हूँ, उसे scan करके अपना PIN डाल दीजिए, पैसे आपके खाते में आ जाएँगे।\" सुनीता खुश हो गई। उसका बेटा अमन पास बैठा था। उसने phone पर हाथ रख दिया और कहा, \"माँ, रुको। पैसे लेने के लिए PIN कभी नहीं लगता।\"\n\nयही पहला नियम है: UPI PIN सिर्फ़ पैसे भेजने या अपना balance देखने के लिए होता है। पैसे पाने के लिए न PIN डालना पड़ता है, न QR code scan करना पड़ता है। जो कहे कि पैसे लेने के लिए PIN डालो, वह असल में तुम्हारे खाते से पैसे निकाल रहा है।"
+    ],
+    [
+     2,
+     "सामने वाला माना नहीं। दो मिनट बाद उसने एक screenshot भेजा और बोला, \"देखिए, मैंने गलती से 16,000 भेज दिए। 10,000 वापस कर दीजिए।\" Message भी आया, जिसमें लिखा था कि 16,000 रुपये जमा हो गए। सुनीता घबरा गई कि किसी का पैसा रखना ठीक नहीं।\n\nअमन ने कहा, \"Screenshot और message कोई भी बना सकता है। अपने bank की app खोलकर balance देखो।\" Balance में एक रुपया भी नहीं बढ़ा था। दूसरा नियम: पैसा आया या नहीं, यह सिर्फ़ अपने bank की app या passbook बताती है, सामने वाले का screenshot नहीं। और अगर सच में किसी का पैसा गलती से आ जाए, तो खुद वापस मत भेजो, अपने bank को बताओ।"
+    ],
+    [
+     3,
+     "अगले दिन पड़ोस के वर्मा जी के साथ और बड़ी बात हुई। किसी ने bank वाला बनकर phone किया, \"आपका KYC ख़त्म हो गया है, आज रात खाता बंद हो जाएगा। मदद के लिए यह app डाल लीजिए।\" वह app screen share करने वाली थी। Screen share चालू हो तो सामने वाला तुम्हारा OTP और PIN अपनी screen पर देख सकता है।\n\nतीसरा नियम: phone पर किसी अनजान के कहने से कोई app मत डालो और screen share मत करो। Bank वाले phone पर PIN, OTP या password नहीं माँगते। शक हो तो phone काटो, और अपने card के पीछे छपे number पर खुद phone करो। Search में मिला number भी नकली हो सकता है।"
+    ],
+    [
+     4,
+     "ठग हमेशा जल्दी मचाता है: \"अभी करो, वरना खाता बंद,\" \"अभी करो, वरना पुलिस आ जाएगी।\" कोई video call पर वर्दी पहनकर कहे कि तुम digital arrest में हो, तो जान लो कि भारत के कानून में digital arrest जैसी कोई चीज़ नहीं है। पुलिस video call पर गिरफ़्तार नहीं करती और न ही छोड़ने के पैसे माँगती है।\n\nचौथा नियम: जहाँ डर और जल्दी दोनों साथ हों, वहाँ दस मिनट रुको और घर के किसी आदमी से बात करो। असली bank और असली पुलिस दस मिनट रुक सकते हैं, ठग नहीं रुक सकता।"
+    ],
+    [
+     5,
+     "पैसा भेजते समय भी एक आदत डालो। Number या QR डालने के बाद screen पर नाम आता है। PIN डालने से पहले वह नाम पढ़ो और दुकानदार से पूछ लो। नाम अलग हो तो रुक जाओ। पहली बार किसी को बड़ी रकम भेजनी हो, तो पहले 1 रुपया भेजकर पूछ लो कि मिला या नहीं।\n\nऔर अगर ठगी हो ही जाए, तो शर्म में चुप मत बैठो। तुरंत 1930 पर phone करो, या cybercrime.gov.in पर शिकायत लिखो, और अपने bank को बताओ। जितनी जल्दी बताओगे, पैसा रोकने का मौक़ा उतना ज़्यादा है, क्योंकि ठग पैसा जल्दी जल्दी दूसरे खातों में घुमा देता है। शिकायत का number और लेनदेन का number सँभालकर रखो।"
+    ]
+   ]
+  }
+ ],
+ "title_en": "The truth about UPI",
+ "by": "Kitaab Society",
+ "lang": "ta"
+}

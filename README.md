@@ -16,10 +16,11 @@ Built for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackath
 
 | Part | State |
 | --- | --- |
-| Website (`index.html`, `app.js`, `app.css`) | Playable, with one story (*Nirmala*) and one skill book (*EMI ka sach*). Both are fully recorded, so they run with no AI calls |
+| Website (`index.html`, `app.js`, `app.css`) | Playable, with one story (*Nirmala*) and two skill books (*EMI ka sach*, *UPI ka sach*). All are fully recorded in Hindi, so they run with no AI calls |
 | Server (`server.py`, `talk.py`): spoken and typed talk, your own book, skill practice | Built. The recorded gossip opens each lane; once you speak, both neighbours answer you live and carry on from what you said. Go quiet and the recorded gossip continues. One exchange costs about 0.45 credits |
 | Director (`director.py`): turns a short book into gossip scenes | Made the *EMI ka sach* lane live with Gemma 4. We then corrected one truth card, one line and the practice by hand |
-| Your own PDF (`pdf.js`) and the crew that plans its lanes | Built and tested with a pretend AI, not yet with the real one |
+| Your own PDF (`pdf.js`) and the crew that plans its lanes | Built. It shows which pages were read, and proof on a picture of the real page |
+| Everyday skill: a photo of a bill, a rent agreement or a notice becomes a lane | Built, and tried with the real AI on a sample electricity bill |
 | Art library (`library/`, `library.html`): 34 people, 20 actions, 30 places, 60 things, 30 held items and 20 moods in 5 styles | Drawn. Each person has a persona and a Sarvam voice picked by name, not listened to yet |
 | Spending (`purse.py`) | No limit on the total. Every call reserves its worst cost first, and one day or one book cannot pass its own safety limit. Past the day's limit, live talk rests until tomorrow and saved books keep playing |
 
@@ -30,7 +31,7 @@ The first scene covers pages 10–15 of *Nirmala*. We corrected two facts and ch
 - **Token Factory:** Gemma 4 writes the gossip and the live replies.
 - **Bulbul v4 Flash:** gives each aunty a voice.
 - **Saaras v4:** turns what you say into text for the mic, and was used to check that the recorded speech is clear.
-- **Document AI (Parse):** reads scanned PDF pages, in all 11 languages, when you bring your own book.
+- **Document AI (Parse):** reads scanned PDF pages and photos of papers, in all 11 languages. Its boxes show where on the page each proof is.
 
 ## Try it
 
@@ -96,11 +97,52 @@ uv run --env-file .env add_book.py emi-ka-sach --by "Kitaab Society"
 
 - *EMI ka sach* is a short chapter written for this project with AI help. It teaches general money sense and is not financial advice.
 - *Nirmala* is by Premchand. The text comes from [Hindi Wikisource](https://hi.wikisource.org/wiki/निर्मला), which marks it as public domain in India.
-- The art is drawn in code and inspired by Kaavad (Rajasthan), Madhubani (Bihar), Kalighat (Kolkata), Gond (Madhya Pradesh), Cheriyal (Telangana), and Mughal and Awadh court painting. Thank you to the artist communities who keep these traditions alive.
+- The art is drawn in code. It is inspired by living traditions and does not copy any real painting. Thank you to the artist communities who keep them alive. The site credits the style of every lane and links to these sources:
+
+| In the site | Tradition | Read more |
+|---|---|---|
+| Doors and the secret diary | Kaavad, Bassi, Rajasthan | [Sahapedia](https://www.rajasthanroyals.com/foundation/sahapedia/articles/the-evolving-storyline-of-rajasthans-kaavad), [Dastkari Haat Samiti](https://artsandculture.google.com/story/vQURJaBq1nucIQ) |
+| `madhubani` | Madhubani (Mithila), Bihar | [IBEF](https://www.ibef.org/experience-india/products/madhubani-paintings) |
+| `kalighat` | Kalighat, Kolkata | [V&A](https://www.vam.ac.uk/articles/kalighat-painting) |
+| `gond` | Gond, Madhya Pradesh | [Dastkari Haat Samiti](https://artsandculture.google.com/story/qQXB3W6Bvy1rIQ) |
+| `cheriyal` | Cheriyal scrolls, Telangana | [Incredible India](https://incredibleindia.gov.in/en/telangana/cheriyal-paintings) |
+| `darbari` | Mughal and Awadh court painting | [V&A](https://www.vam.ac.uk/articles/the-arts-of-the-mughal-empire), [LACMA](https://collections.lacma.org/object/30039) |
+
+## The front gate
+
+A first visit opens on one big painted gate (`#/shuru`, or tap the name on any page). Behind it, two neighbours say two real lines of *Nirmala*. Below it the page tells what we make, how it works, the five art styles and what we hope to build next. Anyone who has been here before goes straight to their books, and a shared link always opens its own book.
+
+## The library
+
+`#/library` keeps everything in one place: our books, the books you made or opened, the five arts on a gallery wall (each linked to its sources and to the books painted in it), and the grand Kaavad: one carved door at a time, with a wall that keeps each of the 30 surprises you have found, here or in a lane. Books stand in arched wall niches on a carved plank, under a string of marigolds, and a cover is painted in the art of its lane. Books that people bring are never listed for others; they are seen only by somebody who has the link.
+
+Each art has a page of its own (`#/kala/gond`, for example) with where it comes from, its colours and border, and all 194 drawings in that style: 34 characters, 20 actions, 30 places, 60 things, 30 objects to hold and 20 moods.
+
+## Neighbours from where the art comes from
+
+Every art has its own 34 people (`folk` in `library/catalog.js`): Khiroda thakuma in Kalighat, Venkat Rao garu in Cheriyal, Phulwati bai in Gond, Janki maiya in Madhubani, Mirza sahab in the court style. New lanes use these names and a light touch of how that place talks. In Hindi, Kalighat and Cheriyal also get Bengali and Telugu voices, so the accent is real. Sarvam has no voices for Mithila, the Gond villages or Awadh, so there the words carry it. Books made before this keep their old names, because their voices already say them. Names in the other scripts are spelled from the Hindi by code, except Bengali names in Kalighat and Telugu names in Cheriyal, which are written by hand.
+
+A new book asks one thing first: which language the mohalla should speak. It is made only in that language, and a friend reading in another one gets a button to hear it in its own.
+
+## Thirty doors, thirty surprises
+
+A Kaavad is a storytelling shrine with doors behind doors, and so is every lane here. Six paintings (elephants, peacocks, a sun with a moustache, trains, a haveli, a tree of birds) in five colour sets make 30 doors, no two alike. Before you go in, a neighbour leans out of a little window and gives you a taste of the gossip. When the outer doors open, a surprise bursts out, a different one for each of the 30. The inner doors are painted with the people of that lane. Catch every lie without doubting the truth, and the door turns to gold. All of it is drawn in code.
 
 ## From a PDF to a neighbourhood
 
-Choose a PDF and pick up to 30 pages. The phone reads the file itself, and only the text of those pages is sent. Many Hindi PDFs lose letters when their text is copied, and old books are scans, so such pages are read as pictures instead (OCR). When live talk is on, a picture of each chosen page goes to Sarvam's Document AI (0.5 credits a page; it always leaves enough credits for the book itself). Otherwise, or if Document AI fails, the phone reads them with Tesseract (free, a few minutes). Then a crew takes over:
+Choose a PDF and pick up to 30 pages. The phone reads the file itself, and only the text of those pages is sent. Many Hindi PDFs lose letters when their text is copied, and old books are scans, so such pages are read as pictures instead (OCR). When live talk is on, a picture of each chosen page goes to Sarvam's Document AI (0.5 credits a page; it always leaves enough credits for the book itself). Otherwise, or if Document AI fails, the phone reads them with Tesseract (free, a few minutes).
+
+**You see what was read.** Every page gets a mark: read, read but unclear, blank, no words found, or did not open. Tap a page to compare its picture with the words we got, and read only the missed pages again. A file with a password, a damaged file, an empty file, or a file that is not really a PDF each gets its own message.
+
+**Proof on the real page.** When you check a fact, you see a picture of that page with the words marked. These pictures stay in the browser that made the book. A friend who opens your link sees the same page as text.
+
+**Next pages, when you want them.** A book starts with up to 30 pages. At the end, whoever brought it can read the next pages, and the new lanes join the same book. The crew is told who the people are and what happened before. The PDF waits in that browser and is never uploaded; on another phone you choose the same file again.
+
+**Your shelf.** The browser that makes a book holds a secret key, and the server keeps only its hash. That key is needed to add pages or to delete a book, and the server checks it each time. "Mera shelf" gives two links: one for friends, who can listen but change nothing and never see papers from home, and a private one for your own second phone. Deleting removes the lanes, the page text and the voices from the site, for everybody.
+
+**A paper from home.** "Kaam ki baat" takes photos or a PDF of something from daily life. It needs only 100 words and always ends with practice. Phone, account and card numbers, and names and addresses with a label, are masked before the gossip is written. The photo itself does go to Document AI, so the page asks you to cover private details first.
+
+Then a crew takes over:
 
 | Who | What they do |
 | --- | --- |

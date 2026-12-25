@@ -4,13 +4,35 @@
   "title": "निर्मला",
   "title_en": "Nirmala",
   "by": "Premchand",
-  "kind": "story"
+  "kind": "story",
+  "style": "madhubani",
+  "face": [
+   "look",
+   "bride"
+  ]
  },
  {
   "book": "books/emi-ka-sach",
   "title": "EMI का सच",
   "title_en": "The truth about EMI",
   "by": "Kitaab Society",
-  "kind": "skill"
+  "kind": "skill",
+  "style": "kalighat",
+  "face": [
+   "hold",
+   "money"
+  ]
+ },
+ {
+  "book": "books/upi-ka-sach",
+  "title": "UPI का सच",
+  "title_en": "The truth about UPI",
+  "by": "Kitaab Society",
+  "kind": "skill",
+  "style": "madhubani",
+  "face": [
+   "hold",
+   "phone"
+  ]
  }
 ]
