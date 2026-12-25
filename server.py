@@ -81,7 +81,7 @@ class Site:
     def status(self, who=""):
         left = purse.left() - (0 if judge(who) else JUDGE_KEEP)
         live = bool(self.ai) and left > 0.3
-        return dict(live=live, books=int(min(MAX_SCENES, max(0, (left - KEEP) // PER_SCENE))) if self.ai else 0, words=MAX_WORDS, least=MIN_WORDS, paper=MIN_PAPER)
+        return dict(live=live, books=int(min(MAX_SCENES, max(0, (left - KEEP) / PER_SCENE))) if self.ai else 0, words=MAX_WORDS, least=MIN_WORDS, paper=MIN_PAPER)
 
     def find(self, name, lang="hi"):
         if not re.fullmatch(r"books/[a-z0-9-]+|made/[A-Za-z0-9_-]{16}", str(name)):
@@ -386,5 +386,5 @@ if __name__ == "__main__":
         settle(ROOT)
     port, site = int(os.environ.get("PORT", 8130)), Site()
     s = site.status()
-    print(f"Kitaab Society: http://localhost:{port}   live talk {'on' if s['live'] else 'off'}, new books {'on' if s['books'] else 'off'}, {purse.spent(purse.today()):.2f} credits used today, at most {purse.DAY:g} a day", flush=True)
+    print(f"Kitaab Society: http://localhost:{port}   live talk {'on' if s['live'] else 'off'}, new books {'on' if s['books'] else 'off'}, {purse.spent(purse.today()):.2f} credits used today, {f'at most {purse.DAY:g} a day' if purse.DAY < float('inf') else 'no daily limit'}", flush=True)
     serve(site, port, os.environ.get("HOST", "127.0.0.1")).serve_forever()

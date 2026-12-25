@@ -46,7 +46,7 @@ The site is then at `https://kitaab-society.fly.dev`.
 
 `https://kitaab-society.fly.dev/#/judge/CODE`, with the `KITAAB_JUDGE` value from `.env` as `CODE`. The page remembers the code and removes it from the address bar.
 
-- 10 of the 60 credits a day are only for people with this link, so visitors cannot use them all up.
+- The live site has no daily credit limit. If you set one, `KITAAB_JUDGE_KEEP` of those credits a day are only for people with this link.
 - Judges get five times the usual hourly limits, and do not wait behind a visitor's new book.
 - Share it only with judges. If it leaks, change the code and repeat step 4 without `--stage`.
 
@@ -56,7 +56,7 @@ The site is then at `https://kitaab-society.fly.dev`.
 | --- | --- |
 | Put up a new version | `fly deploy --ha=false`. Not while a book is being made: that book would be lost |
 | See errors | `fly logs`. What people say and their addresses are never logged |
-| Change the credits a day | Edit `KITAAB_DAILY` in `fly.toml`, then deploy |
+| Set a daily credit limit | `KITAAB_DAILY` in `fly.toml` is `inf` (no limit). Write a number instead, then deploy |
 | Stop spending at once | `fly secrets unset SARVAM_API_KEY`. Recorded books still play |
 | Take it all down | `fly apps destroy kitaab-society`. This deletes the site and its books for good |
 

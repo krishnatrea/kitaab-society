@@ -208,9 +208,9 @@ async function library() {
   const me = ++view; await loadShelf(); if (me !== view) return;
   const lib = el('div', 'land library'), part = (title, text, ...x) => band('', title, el('p', '', text), ...x);
   const cast = {a: {look: 'woman', colour: 0}, b: {look: 'old_man', colour: 2}}, shot = {place: 'room', people: [{who: 'a', does: 'talk'}, {who: 'b', does: 'think'}], things: [], mood: 'none'};
-  const wall = el('div', 'gallery'); wall.append(...STYLES.map(k => {
-    const x = el('figure', 'frame'), a = el('a'), pic = el('span', 'canvas'), cap = el('figcaption'), here = shelfList.filter(b => b.style === k); a.href = '#/kala/' + k; pic.innerHTML = ART.scene(k, cast, shot); pic.setAttribute('aria-hidden', 'true'); a.append(pic, el('b', '', craft(k).name())); cap.append(el('span', 'where', craft(k).place()));
-    if (here.length) { const p = el('p', '', t('Is kala mein') + ': '); here.forEach((b, i) => { const l = el('a', '', titleOf(b)); l.href = '#/' + b.book; p.append(i ? ', ' : '', l); }); cap.append(p); } x.append(a, cap); return x;
+  const wall = el('div', 'gallery wall'); wall.append(...STYLES.map(k => {
+    const x = el('figure', 'frame'), a = el('a'), pic = el('span', 'canvas'), cap = el('figcaption'), here = shelfList.filter(b => b.style === k); a.href = '#/kala/' + k; pic.innerHTML = ART.scene(k, cast, shot); pic.setAttribute('aria-hidden', 'true'); a.append(pic); a.setAttribute('aria-label', craft(k).name()); const name = el('a', 'name', craft(k).name()); name.href = a.href; cap.append(name, el('span', 'where', craft(k).place()));
+    if (here.length) { const p = el('p', 'tags'); p.setAttribute('aria-label', t('Is kala mein')); here.forEach(b => { const l = el('a', '', titleOf(b)); l.href = '#/' + b.book; p.append(l); }); cap.append(p); } x.append(a, cap); return x;
   }));
     const own = [...mem.made.map(b => bookIn(b)), special(bare(ART.thing('madhubani', 'gift'), true), t('+ Apni kitaab'), '#/nayi'), special(bare(ART.hold('kalighat', 'letter'), HAND), t('+ Kaam ki baat'), '#/roz')];
   const mine = part(t('Tumhari kitaabein'), t('Jo kitaabein tumne banayi ya kisi ke link se kholi. Yeh sirf tumhe yahan dikhti hain.'), rack(full(own), t('Tumhari kitaabein')));

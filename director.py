@@ -701,7 +701,7 @@ def direct(ai, text, title, kind="story", scenes=1, style=None, tellers=None, au
 
     if not auto:
         return dict(title=title, kind=kind, unit=unit, scenes=[make(i, l) for i, l in enumerate(plan)])
-    side = max(1, int(min(len(plan), purse.left() // 2.5)))  # every call sets aside its worst cost, so with few credits the lanes go one by one
+    side = max(1, int(min(len(plan), purse.left() / 2.5)))  # every call sets aside its worst cost, so with few credits the lanes go one by one
     with ThreadPoolExecutor(side) as pool:
         out = list(pool.map(safe, range(len(plan)), plan))
     good = [s for s in out if isinstance(s, dict)]

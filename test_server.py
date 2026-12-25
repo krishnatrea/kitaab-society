@@ -194,6 +194,8 @@ for p in [p for p in server.MADE.iterdir() if p.name not in had]:
     shutil.rmtree(p)
 site.seen.clear()
 # 6. Every language: the whole page, both books, a live answer, practice, and a new book.
+was, purse.DAY = purse.DAY, float("inf"); r = call("GET", "/api/status")[1]; purse.DAY = was
+assert r["live"] and r["books"] >= 1, "no daily limit leaves new books on"
 assert tongue.mend("ठाकुर விஷ்வநாத்", "ta") == "டாகுர் விஷ்வநாத்" and tongue.mend("ਬਨिये ਦੀ", "pa") == "ਬਨਿਯੇ ਦੀ" and tongue.mend("ঠিক আছে।", "bn") == "ঠিক আছে।", "a letter from another script is turned"
 ui = json.loads((director.HERE / "lang/ui.json").read_text()); code_text = (director.HERE / "app.js").read_text() + (director.HERE / "index.html").read_text() + (director.HERE / "server.py").read_text()
 assert len(tongue.LANGS) == 11 and not [k for k in ui if k not in code_text and not k.startswith(("Page {", "Hissa {"))], [k for k in ui if k not in code_text]
