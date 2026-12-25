@@ -107,20 +107,21 @@ uv run --env-file .env add_book.py emi-ka-sach --by "Kitaab Society"
 | `gond` | Gond, Madhya Pradesh | [Dastkari Haat Samiti](https://artsandculture.google.com/story/qQXB3W6Bvy1rIQ) |
 | `cheriyal` | Cheriyal scrolls, Telangana | [Incredible India](https://incredibleindia.gov.in/en/telangana/cheriyal-paintings) |
 | `darbari` | Mughal and Awadh court painting | [V&A](https://www.vam.ac.uk/articles/the-arts-of-the-mughal-empire), [LACMA](https://collections.lacma.org/object/30039) |
+| `phad` | Phad, Shahpura and Bhilwara, Rajasthan | [Impart, MAP Academy](https://imp-art.org/articles/phad-painting/) |
 
 ## The front gate
 
-A first visit opens on one big painted gate (`#/shuru`, or tap the name on any page). Behind it, two neighbours say two real lines of *Nirmala*. Below it the page tells what we make, how it works, the five art styles and what we hope to build next. Anyone who has been here before goes straight to their books, and a shared link always opens its own book.
+A first visit opens on one big painted gate (`#/shuru`, or tap the name on any page). Behind it, two neighbours say two real lines of *Nirmala*. Below it the page tells what we make, how it works, the six art styles and what we hope to build next. Anyone who has been here before goes straight to their books, and a shared link always opens its own book.
 
 ## The library
 
-`#/library` keeps everything in one place: our books, the books you made or opened, the five arts on a gallery wall (each linked to its sources and to the books painted in it), and the grand Kaavad: one carved door at a time, with a wall that keeps each of the 30 surprises you have found, here or in a lane. Books stand in arched wall niches on a carved plank, under a string of marigolds, and a cover is painted in the art of its lane. Books that people bring are never listed for others; they are seen only by somebody who has the link.
+`#/library` keeps everything in one place: our books, the books you made or opened, the six arts on a gallery wall (each linked to its sources and to the books painted in it), and the grand Kaavad: one carved door at a time, with a wall that keeps each of the 30 surprises you have found, here or in a lane. Books stand in arched wall niches on a carved plank, under a string of marigolds, and a cover is painted in the art of its lane. Books that people bring are never listed for others; they are seen only by somebody who has the link.
 
 Each art has a page of its own (`#/kala/gond`, for example) with where it comes from, its colours and border, and all 194 drawings in that style: 34 characters, 20 actions, 30 places, 60 things, 30 objects to hold and 20 moods.
 
 ## Neighbours from where the art comes from
 
-Every art has its own 34 people (`folk` in `library/catalog.js`): Khiroda thakuma in Kalighat, Venkat Rao garu in Cheriyal, Phulwati bai in Gond, Janki maiya in Madhubani, Mirza sahab in the court style. New lanes use these names and a light touch of how that place talks. In Hindi, Kalighat and Cheriyal also get Bengali and Telugu voices, so the accent is real. Sarvam has no voices for Mithila, the Gond villages or Awadh, so there the words carry it. Books made before this keep their old names, because their voices already say them. Names in the other scripts are spelled from the Hindi by code, except Bengali names in Kalighat and Telugu names in Cheriyal, which are written by hand.
+Every art has its own 34 people (`folk` in `library/catalog.js`): Khiroda thakuma in Kalighat, Venkat Rao garu in Cheriyal, Phulwati bai in Gond, Janki maiya in Madhubani, Mirza sahab in the court style, Bhopa baba in Phad. New lanes use these names and a light touch of how that place talks. In Hindi, Kalighat and Cheriyal also get Bengali and Telugu voices, so the accent is real. Sarvam has no voices for Mithila, the Gond villages or Awadh, so there the words carry it. Books made before this keep their old names, because their voices already say them. Names in the other scripts are spelled from the Hindi by code, except Bengali names in Kalighat and Telugu names in Cheriyal, which are written by hand.
 
 A new book asks one thing first: which language the mohalla should speak. It is made only in that language, and a friend reading in another one gets a button to hear it in its own.
 

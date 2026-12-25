@@ -46,7 +46,7 @@ def speaks(text, lang):
 def voice(who, lang, art=""):
     """A native voice, kept at the person's own speed. Neighbours who sit together never share one.
 
-    In Hindi, people of an art from Bengal or Telangana get a voice from there, so the accent is real. Sarvam has none for Mithila, the Gond villages or Awadh.
+    In Hindi, people of an art from Bengal or Telangana get a voice from there, so the accent is real. Sarvam has none for Mithila, the Gond villages, Awadh or Rajasthan.
     """
     v, home = CATALOG["people"][who]["voice"], CATALOG["folk"][art]["voices"] if art else ""
     if lang == "hi" and not home:

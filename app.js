@@ -150,7 +150,14 @@ async function load(path) {
 }
 const unit = (b, a, z = a) => t((b.unit === 'page' ? 'Page' : 'Hissa') + (z > a ? ' {a} se {b}' : ' {n}'), {n: a, a, b: z}), note = (path, i) => mem.notes[`${path}/${i}`];
 const logo = () => { const h = el('h1'), a = el('a', 'logo', 'Kitaab Society'); a.href = '#/'; h.append(a); return h; };
-const topCard = () => { const w = el('div'); w.innerHTML = crown; const c = el('div', 'card top'); c.append(logo(), el('p', '', t('Kitaab aapki, gapshap mohalle ki.')), el('p', 't', 'Your book becomes a neighbourhood that gossips about it.'), languages()); w.append(c); return w; };
+const mast = () => { const m = el('div', 'mast'), l = logo(), x = el('span'); x.innerHTML = crown; l.firstChild.prepend(x.firstChild); m.append(l, languages()); return m; };  // the phone's header; a computer has the bar
+// The top of a page: its name in the sky, a street below it, and maybe something standing in that street.
+function sky(title, text, styles, stand, ...rest) {
+  const h = el('header', 'hero page' + (stand?.matches('.gali,.show') ? '' : ' low') + (title.length > 22 ? ' long' : '')), road = el('div', 'street'), top = el('div', 'front'), low = el('div', 'pitch'); road.innerHTML = street(styles); top.append(el('h2', 'line', title)); if (text) top.append(el('p', 'under', text));
+  low.append(...rest); h.append(road, mast(), top, ...(stand ? [stand] : []), low); return h;
+}
+const page = (name, ...x) => { $('home').replaceChildren(...x); $('home').hidden = false; $('lane').hidden = true; document.title = `${name} · Kitaab Society`; scrollTo({top: 0, behavior: 'instant'}); };
+const band = (id, title, ...x) => { const s = el('section', 'band'), w = el('div', 'part'); if (id) s.id = id; if (title) w.append(el('h2', '', title)); w.append(...x); s.append(w); return s; };
 // On a computer: one bar on top of every page instead of the signboard card. The phone never sees it.
 function menu() {
   const nav = el('nav'), here = location.hash, link = (label, hash, cls = '') => { const a = el('a', cls, t(label)); a.href = hash; if (here === hash || hash === '#/kala' && here.startsWith('#/kala/')) a.setAttribute('aria-current', 'page'); return a; }, home = logo(), pic = el('span');
@@ -163,14 +170,15 @@ const bare = (svg, near) => svg.replace(/background:[^;]*;border-radius:8px/, ''
 const STYLES = Object.keys(ART.STYLE), sum = x => [...x].reduce((a, c) => (a * 31 + c.charCodeAt()) >>> 0, 7), titleOf = b => pack.books?.[b.book] || b.title;
 const FACES = [['thing', 'peacock'], ['look', 'woman'], ['thing', 'elephant'], ['look', 'old_man'], ['thing', 'parrot'], ['look', 'teen_girl'], ['thing', 'boat'], ['look', 'king']];
 function cover(b) {  // the jacket is painted in the art style of the book's lane; a book somebody brought gets one of the five
-  const n = sum(b.book), style = b.style || STYLES[n % 5], st = ART.STYLE[style], [kind, what] = b.face || FACES[n % FACES.length], x = el('span', 'cover');
+  const n = sum(b.book), style = b.style || STYLES[n % 5] /* a book made before we kept its art: the first five, so its cover never changes */, st = ART.STYLE[style], [kind, what] = b.face || FACES[n % FACES.length], x = el('span', 'cover');
   x.innerHTML = `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${st.air(false, false)}</svg><span class="face ${kind}">${bare(ART[kind](style, what), kind === 'hold' && HAND)}</span><svg viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">${st.border}</svg>`; x.append(el('b', '', titleOf(b))); return x;
 }
 function niche(inside, label, go, on) { const x = go ? button('', go, 'niche') : el('div', 'niche decor'), a = el('span', 'arch'); a.append(inside); x.append(a, el('small', '', label || '')); if (on) x.setAttribute('aria-current', 'page'); if (!go) x.setAttribute('aria-hidden', 'true'); return x; }
-const DECOR = ['pot', 'lamp', 'plant', 'peacock', 'elephant', 'drum'], decor = i => { const p = el('span', 'thing'); p.innerHTML = bare(ART.thing(STYLES[i % 5], DECOR[i % 6]), i % 6 < 3 && '-58 -98 116 102'); return niche(p); };
+const DECOR = ['pot', 'lamp', 'plant', 'peacock', 'elephant', 'drum'], decor = i => { const p = el('span', 'thing'); p.innerHTML = bare(ART.thing(STYLES[(i + Math.floor(i / 6)) % STYLES.length], DECOR[i % 6]), i % 6 < 3 && '-58 -98 116 102'); return niche(p); };
 const special = (html, label, hash, on) => { const p = el('span', 'thing'); p.innerHTML = html; return niche(p, label, () => { location.hash = hash; }, on); };
 const bookIn = (b, on) => { const x = niche(cover(b), t(b.kind === 'skill' ? 'Kaam ki baat' : 'Kahani'), () => { location.hash = '#/' + b.book; }, on); x.title = titleOf(b); return x; };
 const rack = (items, label, cls = '') => { const w = el('div', 'rack ' + cls), n = el('nav', 'niches'); n.setAttribute('aria-label', label); n.append(...items); w.append(el('div', 'toran'), n); return w; };
+const full = list => { let i = 0; while (list.length % 6) list.push(decor(i++)); return list; };  // no arch stays empty
 const loadShelf = async () => { await Promise.race([synced ??= sync(), sleep(1500)]); shelfList ??= await fetch('books/shelf.json').then(r => r.json()).catch(() => []); };
 let shelfList;
 async function shelf(on) {
@@ -182,49 +190,48 @@ async function shelf(on) {
 // The grand Kaavad: one carved door at a time, and a wall that keeps every surprise you have found, here or in a lane.
 const fit = v => { const b = v.getBBox(), side = Math.max(b.width, b.height, 34) * 1.16; v.setAttribute('viewBox', [b.x + b.width / 2 - side / 2, b.y + b.height / 2 - side / 2, side, side].join(' ')); };
 const found = c => { if (!mem.doors.includes(c)) { mem.doors.push(c); keep(); } };
-const prizeOf = c => bare(ART[SURPRISE[c][0]](STYLES[c % 5], SURPRISE[c][1])), prizeName = c => { const [kind, what] = SURPRISE[c]; return kind === 'look' ? (mem.lang === 'hi' ? PEOPLE[what].name_hi : name(what)) : mem.lang === 'hi' ? WORDS[kind + 's'][what] : what; };
+const prizeOf = c => bare(ART[SURPRISE[c][0]](STYLES[c % STYLES.length], SURPRISE[c][1])), prizeName = c => { const [kind, what] = SURPRISE[c]; return kind === 'look' ? (mem.lang === 'hi' ? PEOPLE[what].name_hi : name(what)) : mem.lang === 'hi' ? WORDS[kind + 's'][what] : what; };
 const spire = `<svg class="spire" viewBox="0 0 400 74" preserveAspectRatio="none" aria-hidden="true"><path d="M4 74V58H40V44H92V30H146Q170 28 200 4Q230 28 254 30H308V44H360V58H396V74z" fill="#f2b21c" stroke="${K}" stroke-width="3"/><path d="M18 74V66H54V52H106V39H150Q176 37 200 17Q224 37 250 39H294V52H346V66H382V74z" fill="#c4231c" stroke="${K}" stroke-width="2"/>${petals(200, 52, 10, 13, 4.5, 8, '#f2b21c')}${dot(200, 52, 6, '#fff3d0', `stroke="${K}"`)}${[[130, 58], [270, 58], [84, 64], [316, 64]].map(([x, y]) => petals(x, y - 1, 8, 4.5, 2, 3.2, '#fff3d0', K, .8) + dot(x, y - 1, 2.4, '#f2b21c')).join('')}</svg>`;
 function kaavad(wall) {
-  const w = el('div', 'grand'), stage = button('', () => open(), 'kstage'), says = el('p', 'found1'), count = el('p', 'tally'), grid = el('div', 'finds'), row = el('div', 'turn'); let c = 0, tick = 0;
+  const w = el('div', 'grand' + (wall ? ' walled' : '')), stage = button('', () => open(), 'kstage'), says = el('p', 'found1'), count = el('p', 'tally'), grid = el('div', 'finds'), row = el('div', 'turn'); let c = 0, tick = 0;
   says.setAttribute('aria-live', 'polite'); const top = el('div'); top.innerHTML = spire;
   const tally = () => { const k = mem.doors.length; count.textContent = k >= ALL ? t('Sab {n} surprise mil gaye! Mohalla tumhe salaam karta hai.', {n: ALL}) : t('{k} / {n} surprise mile', {k, n: ALL}); w.classList.toggle('full', k >= ALL); };
   const tile = i => { const x = grid.children[i]; if (!x) return; const got = mem.doors.includes(i); x.className = 'find' + (got ? ' got' : '') + (i === c ? ' now' : ''); x.setAttribute('aria-label', t('Darwaza {n}', {n: i + 1}) + (got ? ': ' + prizeName(i) : '')); if (got !== (x.got ?? null)) { x.got = got; x.innerHTML = got ? prizeOf(i) : pair(s => leaf(s, i), 'out'); if (got && x.isConnected) fit(x.firstChild); } };
-  const show = i => { const was = c; c = (i + ALL) % ALL; tick++; const st = ART.STYLE[STYLES[c % 5]]; stage.className = 'kstage'; stage.innerHTML = `<span class="room"><svg viewBox="0 0 400 300" preserveAspectRatio="none">${st.air(false, false)}</svg><span class="treasure">${prizeOf(c)}</span></span>` + pair(s => leaf(s, c), 'out'); stage.setAttribute('aria-expanded', false); stage.setAttribute('aria-label', `${t('Darwaza {n}', {n: c + 1})}, ${t('Darwaza kholo')}`); says.textContent = t('Darwaza {n}', {n: c + 1}); tile(was); tile(c); };
-  const open = async () => { if (stage.classList.contains('wide')) return show(c + 1); const me = ++tick; fit(stage.querySelector('.treasure svg')); stage.querySelector('.leaf').insertAdjacentHTML('beforebegin', pop(c, STYLES[c % 5])); stage.offsetWidth; stage.classList.add('ajar', 'wide'); stage.setAttribute('aria-expanded', true); await sleep(calm ? 0 : 2500); if (me !== tick) return; stage.classList.add('won'); found(c); tally(); tile(c); says.textContent = t('Mila: {x}', {x: prizeName(c)}); };
+  const show = i => { const was = c; c = (i + ALL) % ALL; tick++; const st = ART.STYLE[STYLES[c % STYLES.length]]; stage.className = 'kstage'; stage.innerHTML = `<span class="room"><svg viewBox="0 0 400 300" preserveAspectRatio="none">${st.air(false, false)}</svg><span class="treasure">${prizeOf(c)}</span></span>` + pair(s => leaf(s, c), 'out'); stage.setAttribute('aria-expanded', false); stage.setAttribute('aria-label', `${t('Darwaza {n}', {n: c + 1})}, ${t('Darwaza kholo')}`); says.textContent = t('Darwaza {n}', {n: c + 1}); tile(was); tile(c); };
+  const open = async () => { if (stage.classList.contains('wide')) return show(c + 1); const me = ++tick; fit(stage.querySelector('.treasure svg')); stage.querySelector('.leaf').insertAdjacentHTML('beforebegin', pop(c, STYLES[c % STYLES.length])); stage.offsetWidth; stage.classList.add('ajar', 'wide'); stage.setAttribute('aria-expanded', true); await sleep(calm ? 0 : 2500); if (me !== tick) return; stage.classList.add('won'); found(c); tally(); tile(c); says.textContent = t('Mila: {x}', {x: prizeName(c)}); };
   row.append(button('◀', () => show(c - 1), 'soft'), says, button('▶', () => show(c + 1), 'soft')); row.firstChild.setAttribute('aria-label', t('Pichla')); row.lastChild.setAttribute('aria-label', t('Agla darwaza'));
   const frame = el('div', 'kframe'); frame.append(top.firstChild, stage); w.append(frame, row, count); if (wall) { grid.append(...SURPRISE.map((_, i) => button('', () => { show(i); w.scrollIntoView({block: 'nearest'}); }))); w.append(grid); }
   const first = SURPRISE.findIndex((_, i) => !mem.doors.includes(i)); show(Math.max(0, first)); tally(); if (wall) { SURPRISE.forEach((_, i) => tile(i)); requestAnimationFrame(() => grid.querySelectorAll('.got svg').forEach(fit)); } return w;
 }
 async function library() {
   const me = ++view; await loadShelf(); if (me !== view) return;
-  const lib = el('div', 'lib'), full = list => { let i = 0; while (list.length % 6) list.push(decor(i++)); return list; }, part = (title, text, ...x) => { const p = el('section', 'hall'); p.append(el('h2', '', title), el('p', '', text), ...x); return p; };
+  const lib = el('div', 'land library'), part = (title, text, ...x) => band('', title, el('p', '', text), ...x);
   const cast = {a: {look: 'woman', colour: 0}, b: {look: 'old_man', colour: 2}}, shot = {place: 'room', people: [{who: 'a', does: 'talk'}, {who: 'b', does: 'think'}], things: [], mood: 'none'};
   const wall = el('div', 'gallery'); wall.append(...STYLES.map(k => {
     const x = el('figure', 'frame'), a = el('a'), pic = el('span', 'canvas'), cap = el('figcaption'), here = shelfList.filter(b => b.style === k); a.href = '#/kala/' + k; pic.innerHTML = ART.scene(k, cast, shot); pic.setAttribute('aria-hidden', 'true'); a.append(pic, el('b', '', craft(k).name())); cap.append(el('span', 'where', craft(k).place()));
     if (here.length) { const p = el('p', '', t('Is kala mein') + ': '); here.forEach((b, i) => { const l = el('a', '', titleOf(b)); l.href = '#/' + b.book; p.append(i ? ', ' : '', l); }); cap.append(p); } x.append(a, cap); return x;
   }));
     const own = [...mem.made.map(b => bookIn(b)), special(bare(ART.thing('madhubani', 'gift'), true), t('+ Apni kitaab'), '#/nayi'), special(bare(ART.hold('kalighat', 'letter'), HAND), t('+ Kaam ki baat'), '#/roz')];
-  lib.append(part(t('Library'), t('Har kitaab ek mohalla hai. Koi bhi kitaab uthao.'), rack(full(shelfList.map(b => bookIn(b))), t('Kitaabein'))),
+  lib.append(sky(t('Library'), t('Har kitaab ek mohalla hai. Koi bhi kitaab uthao.')), band('', '', rack(full(shelfList.map(b => bookIn(b))), t('Kitaabein'))),
     part(t('Tumhari kitaabein'), t('Jo kitaabein tumne banayi ya kisi ke link se kholi. Yeh sirf tumhe yahan dikhti hain.'), rack(full(own), t('Tumhari kitaabein'))),
-    part(t('Kala ki deewar'), t('Galiyan in paanch kalaon mein bani hain. Tasveer chhookar jaano ki kala kahan se aayi.'), wall),
+    part(t('Kala ki deewar'), t('Galiyan in chheh kalaon mein bani hain. Tasveer chhookar jaano ki kala kahan se aayi.'), wall),
     part(t('Kaavad ke darwaze'), t('{n} darwaze, {n} surprise. Chhookar kholo!', {n: ALL}), kaavad(true)));
-  if (mem.made.some(m => m.own)) lib.children[1].append(button(t('Mera shelf'), () => { location.hash = '#/mera'; }, 'soft'));
-  $('home').replaceChildren(topCard(), lib); $('home').hidden = false; $('lane').hidden = true; document.title = `${t('Library')} · Kitaab Society`; scrollTo({top: 0, behavior: 'instant'});
+  if (mem.made.some(m => m.own)) lib.children[2].firstChild.append(button(t('Mera shelf'), () => { location.hash = '#/mera'; }, 'soft'));
+  page(t('Library'), lib);
 }
 async function home(path) {
   if (!mem.seen) { mem.seen = true; keep(); }
   const me = ++view; let b;
   try { b = await load(path); } catch (e) { b = null; if (e.message === '404' && mem.made.some(m => m.book === path)) { mem.made = mem.made.filter(m => m.book !== path); keep(); PDF.drop(path); PDF.hold(path); } }  // its owner erased it
-  const side = el('div', 'side'), galis = el('div', 'galis'), parts = [topCard(), await shelf(path), side, galis], streaks = habit(); if (me !== view) return; if (streaks) side.append(streaks);
+  const galis = el('div', 'galis'), near = await shelf(path), streaks = habit(), land = el('div', 'land book'); let top; if (me !== view) return;
   if (b) { mem.last = path; keep(); }
-  if (!b) side.append(Object.assign(el('div', 'card about'), {textContent: t('यह किताब नहीं मिली। शायद link अधूरा है।')}));
+  if (!b) top = sky(t('यह किताब नहीं मिली। शायद link अधूरा है।'));
   else {
     if (path.startsWith('made/') && !mem.made.some(m => m.book === path)) { mem.made.push({book: path, title: b.title, kind: b.kind}); keep(); }
-    const c = el('div', 'card about'); c.append(el('h2', '', b.title), el('div', 't', [b.by, b.kind === 'skill' ? 'Learn a skill' : 'A story', `${b.scenes.length} ${b.scenes.length > 1 ? 'lanes' : 'lane'}`].filter(Boolean).join(' · ')));
-    if (b.other && !b.made) c.append(el('p', '', t('Yeh kitaab abhi is bhasha mein nahi hai, isliye Hindi mein hai.')));
-    if (b.made && b.made !== mem.lang && LANGS[b.made]) { const x = LANGS[b.made].name; c.append(el('p', '', t('Yeh mohalla {x} mein bana hai.', {x})), button(t('{x} mein suno', {x}), () => smooth(async () => { await speakIn(b.made); await route(); }), 'green')); }
-    if (path.startsWith('made/')) { const r = el('div', 'row'); r.append(button(t('Link bhejo'), x => sendLink(x, b.title, location.href), 'soft'), myBook(path) ? eraser(path) : button(t('Shelf se hatao'), () => forget(path), 'soft')); c.append(r); }
-    side.append(c);
+    const c = [], about = [b.by, b.kind === 'skill' ? 'Learn a skill' : 'A story', `${b.scenes.length} ${b.scenes.length > 1 ? 'lanes' : 'lane'}`].filter(Boolean).join(' · ');
+    if (b.other && !b.made) c.push(el('p', '', t('Yeh kitaab abhi is bhasha mein nahi hai, isliye Hindi mein hai.')));
+    if (b.made && b.made !== mem.lang && LANGS[b.made]) { const x = LANGS[b.made].name; c.push(el('p', '', t('Yeh mohalla {x} mein bana hai.', {x})), button(t('{x} mein suno', {x}), () => smooth(async () => { await speakIn(b.made); await route(); }), 'green')); }
+    if (path.startsWith('made/')) { const r = el('div', 'row'); r.append(button(t('Link bhejo'), x => sendLink(x, b.title, location.href), 'soft'), myBook(path) ? eraser(path) : button(t('Shelf se hatao'), () => forget(path), 'soft')); c.push(r); }
     b.scenes.forEach((s, i) => {
       if (s.mohalla && s.mohalla !== b.scenes[i - 1]?.mohalla) { const m = el('div', 'mohalla'); m.append(el('h3', '', s.mohalla)); if (s.mohalla_en && mem.lang !== 'en') m.append(el('p', 't', s.mohalla_en)); galis.append(m); }
       const n = note(path, i), gold = golden(s, n), door = doorOf(path, i), box = el('div', 'kaavad'), d = el('button', 'tier' + (gold ? ' gold' : n?.done ? ' open' : '')); d.type = 'button';
@@ -234,12 +241,14 @@ async function home(path) {
       d.onclick = async () => { unlock(); const go = () => { location.hash = `#/${path}/${i}`; }; if (box.classList.contains('going')) return go(); if (!n?.done && !calm) { d.querySelector('.leaf').insertAdjacentHTML('beforebegin', pair(x => inner(x, s), 'in') + pop(door, s.style)); d.offsetWidth; found(door); box.classList.add('going'); d.classList.add('ajar'); await sleep(3100); if (me !== view) return; } go(); };
       const beam = el('div', 'beam'); beam.append(el('b', '', s.title), el('span', '', `${unit(b, ...s.pages)} · ${s.tellers.map(k => name(k, artOf(s))).join(' · ')}`)); const art = button(artLine(s.style), () => { location.hash = '#/kala/' + (CRAFT[s.style] ? s.style : 'madhubani'); }, 'art');
       box.append(d); if (!n?.done) box.append(...peek(s));
-      const gali = el('div', 'gali'); gali.append(box, beam, art); galis.append(gali);
+      const gali = el('div', 'gali'); gali.append(box, beam); if (b.scenes.length > 1) gali.append(art); else c.unshift(...[s.about && el('p', 'tale', s.about), art].filter(Boolean)); galis.append(gali);
     });
     const m = myBook(path); if (nextFrom(m)) galis.append(more(m));
+    const one = b.scenes.length === 1, arts = [...new Set(b.scenes.map(s => s.style))].filter(k => ART.STYLE[k]), jacket = [...shelfList, ...mem.made].find(x => x.book === path);
+    top = sky(b.title, about, arts.length ? arts : STYLES, one ? galis.querySelector('.gali') : jacket && cover(jacket), ...c);
   }
-  parts.push(button('🎨 ' + t('Hamari kala kahan se aayi'), () => location.hash = '#/kala', 'art'));
-  $('home').replaceChildren(...parts); $('home').hidden = false; $('lane').hidden = true; document.title = (b ? b.title + ' · ' : '') + 'Kitaab Society'; scrollTo({top: 0, behavior: 'instant'});
+  land.append(top); if (galis.children.length) land.append(band('', '', galis)); const foot = band('', t('Kitaabein'), near); if (streaks) foot.firstChild.prepend(streaks); foot.firstChild.append(button('🎨 ' + t('Hamari kala kahan se aayi'), () => location.hash = '#/kala', 'art')); land.append(foot);
+  $('home').replaceChildren(land); $('home').hidden = false; $('lane').hidden = true; document.title = (b ? b.title + ' · ' : '') + 'Kitaab Society'; scrollTo({top: 0, behavior: 'instant'});
 }
 
 const forget = path => { mem.made = mem.made.filter(m => m.book !== path); PDF.drop(path); PDF.hold(path); keep(); location.hash = '#/library'; };
@@ -260,13 +269,13 @@ function gate(side) {
   return `<svg viewBox="0 0 215 648" preserveAspectRatio="${side === 'l' ? 'xMax' : 'xMin'}YMid slice" aria-hidden="true"><rect width="215" height="648" fill="#f2b21c"/>${cut(18, DOOR.rail.draw(side), 18, 120)}${cut(97, h, 17, 94)}${side === 'r' ? `<g transform="translate(215) scale(-1 1)">${sun}</g>` : sun}${cut(478, h, 118, 94)}${cut(557, h, 320, 94)}<path d="M${side === 'l' ? 213.5 : 1.5} 0V648" stroke="${K}" stroke-width="3"/>${dot(side === 'l' ? 203 : 12, 516, 9, '#fff3d0', `stroke="${K}" stroke-width="3"`)}</svg>`;
 }
 let opened = false, hushNow = () => {};
-// One street through all five arts: every house, tree, cart and neighbour is drawn by its own art, on one ground line.
-function street() {
-  const raw = svg => svg.replace(/^<svg[^>]*>|<\/svg>\s*$/g, ''), at = (x, k, g) => `<g transform="translate(${x} 236) scale(${k})">${g}</g>`, S = ART.STYLE;
-  const home = (k, x, i, z = 1.75) => at(x, z, S[k].own.house(S[k], i)), temple = (k, x) => at(x, 1.65, S[k].own.temple(S[k])), thing = (k, what, x, z = 1) => at(x, z, raw(ART.thing(k, what))), who = (k, what, x, turn = 1) => at(x, `${.62 * turn} .62`, raw(ART.look(k, what)));
-  return `<svg viewBox="0 0 2000 280" aria-hidden="true">${thing('madhubani', 'tree', 60, 1.25)}${home('madhubani', 190, 1)}${temple('madhubani', 350)}${home('kalighat', 510, 3, 1.6)}${thing('kalighat', 'tree', 620, 1.2)}${home('gond', 735, 0)}${thing('gond', 'tree', 875, 1.3)}${temple('cheriyal', 1000)}${home('cheriyal', 1150, 1)}${thing('cheriyal', 'tree', 1270, 1.2)}${home('gond', 1390, 2)}${home('darbari', 1540, 1, 1.6)}${thing('darbari', 'tree', 1650, 1.15)}${temple('darbari', 1770)}${home('madhubani', 1920, 0)}
+// One street through all six arts: every house, tree, cart and neighbour is drawn by its own art, on one ground line.
+function street(arts = STYLES) {
+  const raw = svg => svg.replace(/^<svg[^>]*>|<\/svg>\s*$/g, ''), at = (x, k, g) => `<g transform="translate(${x} 236) scale(${k})">${g}</g>`, S = ART.STYLE, as = k => arts[STYLES.indexOf(k) % arts.length];
+  const home = (k, x, i, z = 1.75) => at(x, z, S[as(k)].own.house(S[as(k)], i)), temple = (k, x) => at(x, 1.65, S[as(k)].own.temple(S[as(k)])), thing = (k, what, x, z = 1) => at(x, z, raw(ART.thing(as(k), what))), who = (k, what, x, turn = 1) => at(x, `${.62 * turn} .62`, raw(ART.look(as(k), what)));
+  return `<svg viewBox="0 0 2000 280" aria-hidden="true">${thing('madhubani', 'tree', 60, 1.25)}${home('madhubani', 190, 1)}${temple('madhubani', 350)}${home('kalighat', 510, 3, 1.6)}${thing('kalighat', 'tree', 620, 1.2)}${home('gond', 735, 0)}${thing('gond', 'tree', 875, 1.3)}${temple('cheriyal', 1000)}${home('cheriyal', 1150, 1)}${thing('cheriyal', 'tree', 1270, 1.2)}${home('phad', 1390, 0)}${home('darbari', 1540, 1, 1.6)}${thing('darbari', 'tree', 1650, 1.15)}${temple('darbari', 1770)}${home('madhubani', 1920, 0)}
 <rect y="234" width="2000" height="46" fill="#1f7a4a"/><path d="M0 235H2000" stroke="${K}" stroke-width="4"/>${rep(84, i => `<circle cx="${12 + i * 24}" cy="257" r="4.500" fill="#f2b21c"/>`)}
-${who('madhubani', 'old_woman', 268)}${thing('madhubani', 'cow', 118, .72)}${thing('kalighat', 'stall', 440, .82)}${who('kalighat', 'man', 556, -1)}${thing('gond', 'peacock', 668, .8)}${who('gond', 'teen_girl', 806)}${who('gond', 'old_man', 930, -1)}${thing('cheriyal', 'cart', 1085, .8)}${who('cheriyal', 'woman', 1212)}${thing('gond', 'tiger', 1320, .75)}${who('darbari', 'queen', 1462)}${thing('darbari', 'elephant', 1610, .9)}${who('darbari', 'man', 1712, -1)}${who('madhubani', 'woman', 1850)}</svg>`;
+${who('madhubani', 'old_woman', 268)}${thing('madhubani', 'cow', 118, .72)}${thing('kalighat', 'stall', 440, .82)}${who('kalighat', 'man', 556, -1)}${thing('gond', 'peacock', 668, .8)}${who('gond', 'teen_girl', 806)}${who('gond', 'old_man', 930, -1)}${thing('phad', 'cart', 1085, .8)}${who('cheriyal', 'woman', 1212)}${who('phad', 'man', 1312)}${who('phad', 'old_woman', 1352, -1)}${who('darbari', 'queen', 1462)}${thing('darbari', 'elephant', 1610, .9)}${who('darbari', 'man', 1712, -1)}${who('madhubani', 'woman', 1850)}</svg>`;
 }
 async function landing() {
   const me = ++view; let b; try { b = await load('books/nirmala'); } catch {} if (me !== view) return; if (!b) return home('books/nirmala');
@@ -292,7 +301,6 @@ async function landing() {
     }, 'knock'); door.append(win, bubble, go);
   }
   const p = (x, cls = '') => el('p', cls, x), box2 = (cls, ...x) => { const d = el('div', cls); d.append(...x); return d; }, draw = (cls, html) => { const d = el('div', cls); d.innerHTML = html; d.setAttribute('aria-hidden', 'true'); return d; };
-  const band = (id, title, ...x) => { const s = el('section', 'band'), w = el('div', 'part'); s.id = id; w.append(el('h2', '', title), ...x); s.append(w); return s; };
   // a real page beside what the neighbours make of it
   const l = s.lines.find(x => !x.lie && x.who !== s.lines[0].who) || s.lines[0], f = s.facts.find(x => x.id === l.fact), paper = el('blockquote', 'leafpage'), words = el('p'), at = f ? f.book.text.indexOf(f.book.mark) : -1;
   if (at >= 0) words.append(f.book.text.slice(0, at), el('mark', '', f.book.mark), f.book.text.slice(at + f.book.mark.length)); else words.textContent = s.text[0][1].slice(0, 240);
@@ -300,8 +308,8 @@ async function landing() {
   const talk2 = box2('gossip', ...[s.lines[0], l].map(x => { const n = Math.max(0, s.tellers.indexOf(x.who)), d = box2('says'), w = el('div'); d.innerHTML = ART.teller(s.style, x.who, n * 2); w.append(el('b', '', name(x.who, artOf(s))), p(x.text)); d.append(w); return d; }));
   const step = (svg, title, text) => { const x = el('li'); x.append(draw('icon', svg), el('h3', '', title), p(text)); return x; }, steps = el('ol', 'steps');
   steps.append(step(bare(ART.thing('kalighat', 'books'), '-44 -62 88 63'), t('1. Kitaab lao'), t('Hamari kitaab chuno, apni PDF lao, ya bijli ke bill ki photo kheencho.')), step(ART.teller('madhubani', 'old_woman', 2) + ART.teller('madhubani', 'woman', 0), t('2. Gapshap suno'), t('Padosi tumhari bhasha mein baat karte hain. Gyarah bhashayein hain.')), step(ART.teller('gond', 'watchman', 1), t('3. Jhooth pakdo'), t('Padosi kabhi kabhi galat bolte hain. Shaq karo, phir asli panne par saboot dekho.')));
-  // five tall walls, one for each art, with two of its own people
-  const PAIR = {madhubani: ['woman', 'old_man'], kalighat: ['old_woman', 'man'], gond: ['teen_girl', 'watchman'], cheriyal: ['king', 'queen'], darbari: ['queen', 'king']};
+  // six tall walls, one for each art, with two of its own people
+  const PAIR = {madhubani: ['woman', 'old_man'], kalighat: ['old_woman', 'man'], gond: ['teen_girl', 'watchman'], cheriyal: ['king', 'queen'], darbari: ['queen', 'king'], phad: ['woman', 'old_man']};
   const panes = box2('panes', ...STYLES.map(k => { const a = el('a', 'pane'), st = ART.STYLE[k]; a.href = '#/kala/' + k; a.append(draw('air', `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice">${st.air(false, false)}</svg>`), draw('folk2', PAIR[k].map(x => bare(ART.look(k, ART.has.people[x] ? x : 'woman'))).join('')), box2('plate', el('b', '', craft(k).name()), el('span', '', craft(k).place()))); return a; }));
   const dream = el('ul', 'dream'); [['Sabki library', 'Abhi library mein hamari aur tumhari kitaabein hain. Aage un sab ki bhi, jo apni kitaab baantna chahein.'], ['Aur kalayein', 'Bharat ki aur kalayein, har ek apni jagah aur apni pehchaan ke saath.'], ['Kalakaron ke saath', 'Hum chahte hain ki asli kalakar hamare saath galiyan rangein, apne naam ke saath.']].forEach(([a, x]) => { const li = el('li'); li.append(el('h3', '', t(a)), p(t(x))); dream.append(li); });
   const foot = el('footer', 'foot1'); foot.append(button('🎨 ' + t('Hamari kala kahan se aayi'), goTo('#/kala'), 'art'), p(t('Sarvam ki AI awaazon ke saath, Sarvam Year-End Hackathon ke liye banaya.')), p('Prashant & Harshit'));
@@ -325,66 +333,65 @@ const CRAFT = {
   gond: {name: () => t('Gond kala'), place: () => t('Madhya Pradesh'), about: () => t('Pardhan Gond kalakaron ki kala, jise Jangarh Singh Shyam ne duniya tak pahunchaya. Pehchaan: godne jaise baareek bindu aur chhoti lakeerein.'), links: [['Dastkari Haat Samiti, Google Arts & Culture', 'https://artsandculture.google.com/story/qQXB3W6Bvy1rIQ']]},
   cheriyal: {name: () => t('Cheriyal scroll chitrakala'), place: () => t('Cheriyal, Telangana'), about: () => t('Khadi ke lambe kapde par lok kathayein, film ki reel ki tarah ek ke baad ek drishya. Pehchaan: laal zameen aur saaf, chatak rang.'), links: [['Incredible India', 'https://incredibleindia.gov.in/en/telangana/cheriyal-paintings']]},
   darbari: {name: () => t('Mughal aur Awadh ki darbari chitrakala'), place: () => t('Uttar Bharat'), about: () => t('Shahi karkhanon mein Hindustani aur Irani ustaad saath milkar banate the. Baad mein yeh Lucknow aur Faizabad mein bhi phali phooli. Pehchaan: side se dikhta chehra, mehrab aur baareek phool.'), links: [['Victoria and Albert Museum', 'https://www.vam.ac.uk/articles/the-arts-of-the-mughal-empire'], ['Los Angeles County Museum of Art', 'https://collections.lacma.org/object/30039']]},
+  phad: {name: () => t('Phad chitrakala'), place: () => t('Shahpura aur Bhilwara, Rajasthan'), about: () => t('Lok devta Pabuji aur Devnarayan ki gaathayein, lambe kapde par. Bhopa raat bhar iske saamne gaakar kahani sunata hai. Pehchaan: narangi chehre, laal kinara aur kahani ka sabse bada paatra beech mein.'), links: [['Impart, MAP Academy', 'https://imp-art.org/articles/phad-painting/']]},
   kaavad: {name: () => t('Kaavad, kahani kehne wala darwaza'), place: () => t('Bassi, Rajasthan'), about: () => t('Lakdi ka rangeen mandir jiske darwaze ek ek karke khulte hain aur kahani aage badhti hai. Usme ek gupt paat bhi hota hai. Hamari galiyon ke darwaze aur gupt panna yahin se aaye.'), links: [['Sahapedia, Royal Rajasthan Foundation', 'https://www.rajasthanroyals.com/foundation/sahapedia/articles/the-evolving-storyline-of-rajasthans-kaavad'], ['Dastkari Haat Samiti, Google Arts & Culture', 'https://artsandculture.google.com/story/vQURJaBq1nucIQ']]},
 };
 const craft = style => CRAFT[style] || CRAFT.madhubani, artLine = style => `🎨 ${craft(style).name()}, ${craft(style).place()}`;
 function sources(c) { const p = el('p', 'src', t('Aur jaano') + ': '); c.links.forEach(([who, url], i) => { const a = el('a', '', who); a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; p.append(i ? ', ' : '', a); }); return p; }
-const artPage = () => shelfPage(t('Hamari kala kahan se aayi'), async () => {
-  const c = el('div', 'card about'); c.append(el('h2', '', t('Hamari kala kahan se aayi')), el('p', '', t('Yeh tasveerein humne code se banayi hain, Bharat ki in paramparaon se seekhkar. Yeh kisi asli chitra ki nakal nahi hain. In kalakaron ko shukriya.')));
+async function artPage() {
+  const me = ++view, near = await shelf(), land = el('div', 'land arts'); if (me !== view) return;
   const cast = {a: {look: 'woman', colour: 0}, b: {look: 'old_man', colour: 2}}, shot = {place: 'room', people: [{who: 'a', does: 'talk'}, {who: 'b', does: 'think'}], things: [], mood: 'none'};
-  return [c, ...Object.entries(CRAFT).map(([k, x]) => {
-    const d = el('div', 'card about craft'), pic = el('div', 'sample'); d.id = 'kala-' + k; pic.setAttribute('aria-hidden', 'true');
-    pic.innerHTML = k === 'kaavad' ? `<div class="doors">${leaf('l', 0)}${leaf('r', 0)}</div>` : ART.scene(k, cast, shot); d.append(pic, el('h2', '', x.name()), el('p', 'where', x.place()), el('p', '', x.about()), sources(x)); if (ART.STYLE[k]) d.append(button(t('Is kala ki poori duniya dekho'), () => { location.hash = '#/kala/' + k; }, 'green')); return d;
-  })];
-});
+  land.append(sky(t('Hamari kala kahan se aayi'), t('Yeh tasveerein humne code se banayi hain, Bharat ki in paramparaon se seekhkar. Yeh kisi asli chitra ki nakal nahi hain. In kalakaron ko shukriya.')), ...Object.entries(CRAFT).map(([k, x]) => {
+    const pic = el('div', 'canvas'), text = el('div', 'craft'); pic.setAttribute('aria-hidden', 'true'); pic.innerHTML = k === 'kaavad' ? `<div class="doors">${leaf('l', 0)}${leaf('r', 0)}</div>` : ART.scene(k, cast, shot);
+    text.append(el('h2', '', x.name()), el('p', 'where', x.place()), el('p', '', x.about()), sources(x)); if (ART.STYLE[k]) text.append(button(t('Is kala ki poori duniya dekho'), () => { location.hash = '#/kala/' + k; }, 'green')); return band('kala-' + k, '', pic, text);
+  }), band('', t('Kitaabein'), near)); page(t('Hamari kala kahan se aayi'), land);
+}
 
 // ---------- the whole world of one art: everything the art library draws in it ----------
 // A picture is drawn only when you scroll near it: there are 194 of them. Small things are cropped to their own edges.
 const drawer = new IntersectionObserver(all => { for (const {isIntersecting, target: x} of all) if (isIntersecting) { drawer.unobserve(x); x.innerHTML = x.draw(); if (x.crop) fit(x.firstChild); } }, {rootMargin: '500px'});
 function artWorld(k) {
-  ++view; drawer.disconnect(); const st = ART.STYLE[k], c = craft(k), lib = el('div', 'lib world'), hi = mem.lang === 'hi', nav = el('nav', 'jump'); nav.setAttribute('aria-label', c.name());
-  const cast = {a: {look: 'woman', colour: 0}, b: {look: 'old_man', colour: 2}}, hero = el('div', 'card about craft'), pic = el('div', 'sample'); pic.setAttribute('aria-hidden', 'true');
+  ++view; drawer.disconnect(); const st = ART.STYLE[k], c = craft(k), lib = el('div', 'land world'), hi = mem.lang === 'hi', nav = el('nav', 'jump'); nav.setAttribute('aria-label', c.name());
+  const cast = {a: {look: 'woman', colour: 0}, b: {look: 'old_man', colour: 2}}, pic = el('div', 'canvas show'); pic.setAttribute('aria-hidden', 'true');
   pic.innerHTML = ART.scene(k, cast, {place: 'village', people: [{who: 'a', does: 'talk'}, {who: 'b', does: 'wow'}], things: ['peacock'], mood: 'gossip'});
-  const hall = (id, title, count, body) => { const p = el('section', 'hall'); p.id = id; p.append(el('h2', '', title + (count ? ` (${count})` : '')), body); lib.append(p); nav.append(button(title, () => p.scrollIntoView(), 'soft')); };
+  const hall = (id, title, count, body) => { const p = band(id, title + (count ? ` (${count})` : ''), body); lib.append(p); nav.append(button(title, () => p.scrollIntoView(), 'soft')); };
   const grid = (cls, keys, draw, label, crop) => { const g = el('div', 'cells ' + cls); g.append(...keys.map((x, i) => { const f = el('figure', 'cell'), d = el('div', 'art2'); d.draw = () => draw(x, i); d.crop = crop; d.setAttribute('aria-hidden', 'true'); drawer.observe(d); f.append(d, label(x)); return f; })); return g; };
   const word = kind => x => el('figcaption', '', hi ? WORDS[kind][x] : x.replace(/_/g, ' ')), who = Object.keys(PEOPLE), keys = kind => Object.keys(WORDS[kind]);
   const total = who.length + Object.values(WORDS).reduce((a, x) => a + Object.keys(x).length, 0);
-  hero.append(pic, el('h2', '', c.name()), el('p', 'where', c.place()), el('p', '', c.about()), sources(c), el('p', 'sub', t('Is kala se seekhkar humne {n} tasveerein banayi hain. Sab code se bani hain, kisi asli chitra ki nakal nahi.', {n: total}))); lib.append(hero, nav);
+  lib.append(sky(c.name(), c.place(), [k], pic, el('p', 'tale', c.about()), sources(c), el('p', 'sub', t('Is kala se seekhkar humne {n} tasveerein banayi hain. Sab code se bani hain, kisi asli chitra ki nakal nahi.', {n: total}))), nav);
   const look = el('div', 'palette'), dots = el('div', 'dyes'), edge = el('div', 'edge'); dots.setAttribute('aria-hidden', 'true'); edge.setAttribute('aria-hidden', 'true');
   dots.append(...[...new Set([...st.c, ...st.skin, st.gold, st.leaf, st.wood, st.pale, st.ink])].map(x => { const d = el('i'); d.style.background = x; return d; })); edge.innerHTML = `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet">${st.air(false, false)}${st.border}</svg>${ART.teller(k, 'woman', 0)}${ART.teller(k, 'man', 2)}`; look.append(edge, dots);
   hall('rang', t('Rang aur kinara'), 0, look);
   hall('log', t('Kirdaar'), who.length, grid('folk', who, x => ART.look(k, x), x => { const f = el('figcaption', '', name(x, k)); if (hi) f.append(el('small', '', PEOPLE[x].persona)); return f; }));
-  lib.lastChild.children[0].after(el('p', '', t('Yeh sab {place} ke log hain. Inke naam aur bolne ka andaaz wahin ka hai.', {place: c.place()})));
+  lib.lastChild.querySelector('h2').after(el('p', '', t('Yeh sab {place} ke log hain. Inke naam aur bolne ka andaaz wahin ka hai.', {place: c.place()})));
   hall('kaam', t('Kya karte hain'), 20, grid('wide', keys('actions'), (x, i) => ART.scene(k, {a: {look: who[(i * 5) % who.length], colour: i}, b: {look: who[(i * 5 + 3) % who.length], colour: i + 2}}, {place: 'room', people: [{who: 'b', does: 'stand'}, {who: 'a', does: x}], things: [], mood: 'none'}), word('actions')));
   hall('jagah', t('Jagahein'), 30, grid('wide', keys('places'), x => ART.scene(k, cast, {place: x, people: [], things: [], mood: 'none'}), word('places')));
   hall('cheez', t('Cheezein'), 60, grid('small', keys('things'), x => ART.thing(k, x), word('things'), true));
   hall('haath', t('Haath mein'), 30, grid('small', keys('holds'), x => ART.hold(k, x), word('holds'), true));
   hall('bhaav', t('Bhaav'), 20, grid('small', keys('moods'), x => ART.mood(k, x), word('moods'), true));
   const more = el('div', 'gallery four'); more.append(...STYLES.filter(x => x !== k).map(x => { const f = el('figure', 'frame'), a = el('a'), p = el('span', 'canvas'); a.href = '#/kala/' + x; p.innerHTML = ART.scene(x, cast, {place: 'room', people: [{who: 'a', does: 'talk'}, {who: 'b', does: 'think'}], things: [], mood: 'none'}); p.setAttribute('aria-hidden', 'true'); a.append(p, el('b', '', craft(x).name())); f.append(a); return f; }));
-  hall('aur', t('Aur kalayein'), 0, more); lib.append(button('📚 ' + t('Poori library'), () => { location.hash = '#/library'; }, 'soft'));
-  $('home').replaceChildren(topCard(), lib); $('home').hidden = false; $('lane').hidden = true; document.title = `${c.name()} · Kitaab Society`; scrollTo({top: 0, behavior: 'instant'});
+  hall('aur', t('Aur kalayein'), 0, more); lib.lastChild.firstChild.append(button('📚 ' + t('Poori library'), () => { location.hash = '#/library'; }, 'soft'));
+  page(c.name(), lib);
 }
 
 // ================= my shelf, and somebody else's =================
-function cards(list) { return list.map(b => { const c = el('div', 'card about'); c.append(el('h2', '', b.title), el('div', 't', b.kind === 'skill' ? 'Learn a skill' : 'A story'), button(t('Kholo'), () => location.hash = '#/' + b.book, 'green')); return c; }); }
-async function shelfPage(name, parts, on) { const me = ++view, top = [topCard(), await shelf(on)], rest = await parts(); if (me !== view) return; const grid = el('div', 'cards'); grid.append(...rest); $('home').replaceChildren(...top, grid); $('home').hidden = false; $('lane').hidden = true; document.title = `${name} · Kitaab Society`; scrollTo({top: 0, behavior: 'instant'}); }
+// Each of these pages is a sky (what it says, what you can press), then its bands, then the shelf.
+async function shelfPage(name, parts, on) {
+  const me = ++view, near = await shelf(on), {says, press = [], books, more = []} = await parts(), land = el('div', 'land mine'); if (me !== view) return;
+  land.append(sky(name, says, STYLES, null, ...press)); if (books?.length) land.append(band('', '', rack(full(books.map(b => bookIn(b))), name))); if (more.length) land.append(band('', '', ...more)); land.append(band('', t('Kitaabein'), near)); page(name, land);
+}
 const myShelf = () => shelfPage(t('Mera shelf'), async () => {
-  synced = sync(); await synced; const c = el('div', 'card about'), row = el('div', 'row'), mine = mem.made.filter(m => m.own); c.append(el('h2', '', t('Mera shelf')));
-  if (!mine.length) { c.append(el('p', '', t('Abhi yahan tumhari koi kitaab nahi hai.'))); return [c]; }
+  synced = sync(); await synced; const mine = mem.made.filter(m => m.own), tip = el('div', 'card about'); if (!mine.length) return {says: t('Abhi yahan tumhari koi kitaab nahi hai.')};
   const open = lookAt && mine.some(m => !m.paper && m.own === mem.keys[0]);
-  c.append(el('p', '', t('Dost ko dekhne wala link bhejo: woh sab sun sakta hai, par naye panne jodna ya mitana nahi. Ghar ke kagaz usme nahi dikhte.')));
-  if (open) row.append(button(t('Dekhne wala link bhejo'), x => sendLink(x, 'Kitaab Society', address('#/shelf/' + lookAt)), 'green')); c.append(row);
-  c.append(el('p', 'sub tip', t('Apne doosre phone ke liye alag link hai. Woh kisi ko mat dena: jiske paas hoga, woh kitaabein mita bhi sakta hai.')), button(t('Mere doosre phone ka link'), x => navigator.clipboard.writeText(address('#/mera/' + mem.keys[0])).then(() => x.textContent = t('Link copy ho gaya'), () => {}), 'soft'));
-  return [c, ...cards(mine)];
+  tip.append(el('p', '', t('Apne doosre phone ke liye alag link hai. Woh kisi ko mat dena: jiske paas hoga, woh kitaabein mita bhi sakta hai.')), button(t('Mere doosre phone ka link'), x => navigator.clipboard.writeText(address('#/mera/' + mem.keys[0])).then(() => x.textContent = t('Link copy ho gaya'), () => {}), 'soft'));
+  return {says: t('Dost ko dekhne wala link bhejo: woh sab sun sakta hai, par naye panne jodna ya mitana nahi. Ghar ke kagaz usme nahi dikhte.'), press: open ? [button(t('Dekhne wala link bhejo'), x => sendLink(x, 'Kitaab Society', address('#/shelf/' + lookAt)), 'green')] : [], books: mine, more: [tip]};
 }, 'mera');
 const theirShelf = id => shelfPage(t('Dost ka shelf'), async () => {
-  const c = el('div', 'card about'); c.append(el('h2', '', t('Dost ka shelf'))); let list = [];
-  try { const r = await fetch('api/shelf/' + id); if (!r.ok) throw 0; list = (await r.json()).books; c.append(el('p', '', t(list.length ? 'Sab suno. Naye panne jodna aur mitana sirf kitaab laane wale ke haath mein hai.' : 'Is shelf par abhi koi kitaab nahi hai.'))); } catch { c.append(el('p', 'err', t('मोहल्ले से संपर्क टूट गया। फिर से कोशिश करो।'))); }
-  return [c, ...cards(list)];
+  try { const r = await fetch('api/shelf/' + id); if (!r.ok) throw 0; const books = (await r.json()).books; return {says: t(books.length ? 'Sab suno. Naye panne jodna aur mitana sirf kitaab laane wale ke haath mein hai.' : 'Is shelf par abhi koi kitaab nahi hai.'), books}; } catch { return {says: t('मोहल्ले से संपर्क टूट गया। फिर से कोशिश करो।')}; }
 });
 // Opening the private link takes a yes: with somebody else's link, your next books would land on their shelf.
-const takeShelf = key => shelfPage(t('Mera shelf'), async () => {
-  const c = el('div', 'card about'); c.append(el('h2', '', t('Yeh shelf is phone par kholein?')), el('p', '', t('Haan tabhi bolo jab yeh link tumne khud apne doosre phone se bheja ho.')), button(t('Haan, yeh mera hai'), async () => { mem.keys = mem.made.some(m => m.own) ? [...new Set([...mem.keys, key])] : [key]; keep(); history.replaceState(null, '', '#/mera'); myShelf(); }, 'green'), button(t('Nahi'), () => { history.replaceState(null, '', '#/library'); route(); }, 'soft')); return [c];
+const takeShelf = key => shelfPage(t('Yeh shelf is phone par kholein?'), async () => {
+  const row = el('div', 'row'); row.append(button(t('Haan, yeh mera hai'), async () => { mem.keys = mem.made.some(m => m.own) ? [...new Set([...mem.keys, key])] : [key]; keep(); history.replaceState(null, '', '#/mera'); myShelf(); }, 'green'), button(t('Nahi'), () => { history.replaceState(null, '', '#/library'); route(); }, 'soft')); return {says: t('Haan tabhi bolo jab yeh link tumne khud apne doosre phone se bheja ho.'), press: [row]};
 });
 
 // ================= bring your own book, or a paper from home =================
@@ -394,12 +401,12 @@ const READ = ['text', 'sarvam', 'phone', 'weak'];
 const WHY = {locked: 'इस PDF पर password है। password हटाकर, या print से नई PDF बनाकर दो।', broken: 'यह PDF टूटी हुई है या अधूरी download हुई है। इसे फिर से download करके आज़माओ।', notpdf: 'यह file असल में PDF नहीं है, चाहे नाम में .pdf हो।', empty: 'यह file खाली है।', big: 'यह file 200 MB से बड़ी है। सिर्फ़ ज़रूरी पन्नों की PDF दो।', photo: 'यह photo नहीं खुली। JPG या PNG में दो।', net: 'पन्ने पढ़ने का औज़ार नहीं आया। internet देखकर फिर से कोशिश करो।', odd: 'यह file पढ़ने में कुछ गड़बड़ हो गई। दूसरी file आज़माओ।'};
 const oops = x => WHY[x instanceof PDF.Bad && WHY[x.message] ? x.message : 'odd'];
 async function newBook(paper, more) {  // more: the book on my shelf that these pages continue
-  const me = ++view, tab = more ? more.book : paper ? 'roz' : 'new'; await checkServer(); const top = topCard(), sh = await shelf(tab), head = more ? `${more.title}: ${t('agle panne')}` : t(paper ? 'Roz ki zindagi se seekho' : 'Apni kitaab laao'); if (me !== view) return;
-  const box = el('div', 'desk'); $('home').replaceChildren(top, sh, box); $('home').hidden = false; $('lane').hidden = true; document.title = `${head} · Kitaab Society`; scrollTo({top: 0, behavior: 'instant'});
+  const me = ++view, tab = more ? more.book : paper ? 'roz' : 'new'; await checkServer(); const near = await shelf(tab), head = more ? `${more.title}: ${t('agle panne')}` : t(paper ? 'Roz ki zindagi se seekho' : 'Apni kitaab laao'); if (me !== view) return;
+  const box = el('div', 'desk'), land = el('div', 'land make'), says = paper ? t('Bijli ka bill, warranty card, kiraye ya loan ke kagaz, koi notice: photo kheecho ya PDF do. Padosi uspar gapshap karenge, aur tum aisa har kagaz samajhna seekhoge.') : more ? t('Nayi galiyan isi kitaab ke ant mein judengi.') : t('PDF do aur 20 se 30 panne chuno. Mohalle, galiyan aur padosi khud ban jayenge.');
+  land.append(sky(head, mem.job ? '' : says), band('', '', box), band('', t('Kitaabein'), near)); page(head, land);
   if (mem.job) return watch(box, me);
   const f = el('form', 'card'), least = paper ? server.paper : server.least;
-  f.innerHTML = `<div><h2>${head}</h2><p class="sub">${paper ? t('Bijli ka bill, warranty card, kiraye ya loan ke kagaz, koi notice: photo kheecho ya PDF do. Padosi uspar gapshap karenge, aur tum aisa har kagaz samajhna seekhoge.') : more ? t('Nayi galiyan isi kitaab ke ant mein judengi.') : t('PDF do aur 20 se 30 panne chuno. Mohalle, galiyan aur padosi khud ban jayenge.')}</p>
-${paper ? `<p class="sub tip">${t('Photo lene se pehle naam, pata aur account number ungli ya kagaz se dhak do.')}</p>` : ''}
+  f.innerHTML = `<div>${paper ? `<p class="sub tip">${t('Photo lene se pehle naam, pata aur account number ungli ya kagaz se dhak do.')}</p>` : ''}
 <label class="btn green">${paper ? t('Photo ya PDF chuno') : t('PDF ya .txt file chuno')}<input type="file" ${paper ? 'accept="image/*,.pdf,application/pdf" multiple' : 'accept=".pdf,application/pdf,.txt,text/plain"'} class="file"></label></div>
 <div id="pdf" hidden><div id="range"><h3>${t('Kaunse panne?')}</h3><div class="row"><label>${t('Is panne se')}<input name="from" type="number" inputmode="numeric" min="1"></label><label>${t('Is panne tak')}<input name="to" type="number" inputmode="numeric" min="1"></label></div><p class="sub" id="picked"></p></div><div class="ends"><div></div><div></div></div>
 <div id="report" hidden><b id="sum" role="status"></b><div class="chips"></div><ul class="bad"></ul><p class="sub">${t('Kisi panne par dabao: asli tasveer aur padhe gaye shabd saath dikhenge.')}</p><p class="sub tip" id="sure" hidden>${t('Tasveer se padhe ank galat ho sakte hain. Rakam aur tareekh asli panne se mila lo.')}</p><button type="button" class="soft" id="retry" hidden>${t('Chhoote panne phir se padho')}</button></div></div>
@@ -493,7 +500,7 @@ ${paper ? `<p class="sub tip">${t('Photo lene se pehle naam, pata aur account nu
 const CREW = {'गलियाँ बाँटी जा रही हैं': ['Producer', 0], 'किताब पढ़ी जा रही है': ['Director', .1], 'हर बात का सबूत ढूँढा जा रहा है': ['Fact checker', .35], 'गपशप लिखी जा रही है': ['Director', .45], 'गवाह बोली परख रहा है': ['Gawah', .65], 'झूठ और सच की आख़िरी जाँच': ['Fact checker', .75], 'तस्वीरें बन रही हैं': ['Director', .85], 'गली तैयार': ['', 1], 'यह गली नहीं बनी': ['', 1]};
 async function watch(box, me) {
   const c = el('div', 'card about'), bar = el('div', 'bar'), fill = el('i'), step = el('p'), duo = el('div'), list = el('ul', 'crew'); step.setAttribute('aria-live', 'polite'); bar.append(fill);
-  box.classList.add('busy'); duo.innerHTML = ART.scene('darbari', {a: {look: 'librarian', colour: 0}, b: {look: 'teacher', colour: 2}}, {place: 'library', people: [{who: 'a', does: 'read'}, {who: 'b', does: 'think'}], things: [], mood: 'idea'});
+  box.classList.add('busy'); document.querySelector('.make .under')?.remove(); duo.innerHTML = ART.scene('darbari', {a: {look: 'librarian', colour: 0}, b: {look: 'teacher', colour: 2}}, {place: 'library', people: [{who: 'a', does: 'read'}, {who: 'b', does: 'think'}], things: [], mood: 'idea'});
   c.append(el('h2', '', mem.job.title), step, list, bar, el('p', 't', t('This takes a few minutes. You can close the page and come back.'))); box.append(duo, c);
   for (let miss = 0; me === view;) {
     let j; try { const r = await fetch('api/jobs/' + mem.job.id); j = r.status === 404 ? {state: 'failed', why: 'server बंद हो गया था, किताब पूरी नहीं हुई।'} : await r.json(); miss = 0; } catch { if (++miss > 20) j = {state: 'failed', why: 'server से संपर्क नहीं हो पा रहा।'}; }
@@ -763,7 +770,7 @@ function route() {
   else if (go?.[1] === 'kala' && ART.STYLE[go[2]]) return artWorld(go[2]);
   else if (go?.[1] === 'kala') return artPage().then(() => go[2] && document.getElementById('kala-' + go[2])?.scrollIntoView({block: 'start'}));
   else if (go) { const [, where, id] = go, m = where === 'aage' && myBook('made/' + id); if (where === 'mera') return id ? takeShelf(id) : myShelf(); if (where === 'shelf' && id) return theirShelf(id); return nextFrom(m) ? newBook(false, m) : home(id ? 'made/' + id : 'books/nirmala'); }
-  else if (/^#\/library(\/darwaze)?$/.test(location.hash)) return library().then(() => location.hash.endsWith('darwaze') && document.querySelector('.grand')?.closest('.hall').scrollIntoView());
+  else if (/^#\/library(\/darwaze)?$/.test(location.hash)) return library().then(() => location.hash.endsWith('darwaze') && document.querySelector('.grand')?.closest('.band').scrollIntoView());
   else if (location.hash === '#/nayi') return newBook(); else if (location.hash === '#/roz') return newBook(true); return m && m[2] ? lane(m[1], +m[2]) : home(m ? m[1] : 'books/nirmala');
 }
 const invited = location.hash.match(/^#\/judge\/([\w-]{8,64})$/); if (invited) { mem.judge = invited[1]; keep(); history.replaceState(null, '', '#/'); }
