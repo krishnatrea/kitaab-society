@@ -87,7 +87,7 @@ class Sarvam(director.Sarvam):
         with self.pay(step, director.top_cost(system, user, max_tokens)) as bill:
             r = client.chat.completions_v2(model=director.MODEL, max_tokens=max_tokens, temperature=temperature,
                 messages=[{"role": "system", "content": system}, {"role": "user", "content": user}])
-            bill((r.usage.prompt_tokens * director.PRICE_IN + r.usage.completion_tokens * director.PRICE_OUT) / 1e6)
+            bill(director.cost(director.MODEL, r.usage.prompt_tokens, r.usage.completion_tokens))
         return r.choices[0].message.content or ""
 
     def say(self, who, text, lang="hi", art=""):

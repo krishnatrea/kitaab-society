@@ -28,7 +28,7 @@ The first scene covers pages 10–15 of *Nirmala*. We corrected two facts and ch
 
 ## Sarvam products used so far
 
-- **Token Factory:** Gemma 4 writes the gossip and the live replies.
+- **Token Factory:** Gemma 4 writes the gossip and the live replies. Sarvam 105B Conversations, Sarvam's own model, translates new books; Gemma 4 takes over a lane it cannot do.
 - **Bulbul v4 Flash:** gives each aunty a voice.
 - **Saaras v4:** turns what you say into text for the mic, and was used to check that the recorded speech is clear.
 - **Document AI (Parse):** reads scanned PDF pages and photos of papers, in all 11 languages. Its boxes show where on the page each proof is.
@@ -114,7 +114,7 @@ uv run --env-file .env add_book.py emi-ka-sach --by "Kitaab Society"
 
 - *Kabuliwala* (Bengali) and *Diddubatu* (Telugu) were turned into Hindi by Sarvam, and we then checked them against the original page by page. The original text sits beside each book as `original_bn.txt` and `original_te.txt`, and the site says so on the page.
 - Ten more skill books were written for this project with AI help: *The truth about GenZ slang*, *The truth about the electricity bill*, *The truth about fake jobs*, *How to beat a stain*, *Cooking for the first time*, *The truth about medicine labels*, *Getting ready for an interview*, *The truth about bargaining*, *When someone gets hurt*, *Your rights as a buyer*. They teach everyday sense and are not medical, legal or financial advice.
-- For these 20 books the gossip lines were written with Claude, not by the director. Sarvam wrote the English, staged the pictures and translated every book into the other languages (`story_<language>.json` beside each book). Plain code checked that every quote is really on its page.
+- For these 20 books the gossip lines were written with Claude, not by the director. Gemma 4, on Sarvam's API, wrote the English, staged the pictures and translated every book into the other languages (`story_<language>.json` beside each book). Plain code checked that every quote is really on its page.
 - The art is drawn in code. It is inspired by living traditions and does not copy any real painting. Thank you to the artist communities who keep them alive. The site credits the style of every lane and links to these sources:
 
 | In the site | Tradition | Read more |
@@ -180,7 +180,7 @@ The whole site works in 11 languages: Hindi, English, Bengali, Marathi, Telugu, 
 
 - `lang/ui.json` lists every sentence on the page. `lang/xx.json` has the same sentences in each language, Hindi included, and the neighbours' names.
 - `books/*/story_xx.json` is a whole book in another language. The real page is never translated, so readers always see the book's own words.
-- `tongue.py` picks a voice for each language, refuses answers in the wrong script, and translates new books.
+- `tongue.py` picks a voice for each language and translates new books. It refuses answers in the wrong script, and Hindi that is only spelt in another script.
 - Live talk listens, answers and speaks in the language you picked. The saved books have recorded voices in Hindi only; in other languages the voices are made when the first person listens. To record them ahead of time:
 
 ```bash

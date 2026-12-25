@@ -23,7 +23,9 @@ import purse
 
 HERE = Path(__file__).parent
 CATALOG = json.loads((HERE / "library/catalog.js").read_text().split("window.CATALOG =", 1)[1].strip().rstrip(";"))
-MODEL, PRICE_IN, PRICE_OUT = "gemma4", 35, 90  # credits per million tokens, from Sarvam's pricing page
+MODEL = "gemma4"  # writes the gossip and the live talk
+MODELS = {"translate": "sarvam-105b-conversations"}  # steps that another model does
+PRICES = {"gemma4": (35, 90), "sarvam-105b-conversations": (10, 25)}  # credits per million tokens in and out, from Sarvam's pricing page
 MAX_WORDS, MIN_FACTS = 2500, 4
 # Old books insult people's skin, body, race and caste. Such lines stay on the real page, but nobody in the mohalla repeats them.
 RUDE = re.compile(r"हबशी|हब्शी|नीग्रो|negro|कलूट|(?<![\u0900-\u097f])(काल|गोर|साँवल|सांवल)[ेाी]\s+(रंग|चमड़ी|आदमी|औरत|मुँह)|रंग[^।,]{0,14}(?<![\u0900-\u097f])(काल|गोर|साँवल|सांवल)[ेाी]|(?<![\u0900-\u097f])मोट[ेाी]\s+(हैं|है|थे|था|थी|आदमी|औरत|पेट|शरीर)|अछूत|नीच जात|नीची जात|छोटी जात|चमार|भंगी", re.I)
@@ -94,8 +96,12 @@ class Unfit(Exception):
 
 
 # ================= talking to the AI =================
-def top_cost(system, user, max_tokens):
-    return (len((system + user).encode()) * PRICE_IN + max_tokens * PRICE_OUT) / 1e6  # a token is never shorter than a byte
+def cost(model, tokens_in, tokens_out):
+    return (tokens_in * PRICES[model][0] + tokens_out * PRICES[model][1]) / 1e6
+
+
+def top_cost(system, user, max_tokens, model=MODEL):
+    return cost(model, len((system + user).encode()), max_tokens)  # a token is never shorter than a byte
 
 
 class Sarvam:
@@ -114,17 +120,18 @@ class Sarvam:
             yield both
 
     def __call__(self, step, system, user, max_tokens, temperature):
-        key = hashlib.sha256(f"{MODEL}|{system}|{user}|{temperature}".encode()).hexdigest()[:12]
+        model = MODELS.get(step, MODEL)
+        key = hashlib.sha256(f"{model}|{system}|{user}|{temperature}".encode()).hexdigest()[:12]
         saved = self.folder / f"{step}_{key}.txt"
         if saved.exists():
             return saved.read_text()
         if not self.client:
             from sarvamai import SarvamAI
             self.client = SarvamAI(api_subscription_key=os.environ["SARVAM_API_KEY"], timeout=90)
-        with self.pay(f"director {step}", top_cost(system, user, max_tokens)) as bill:
-            r = self.client.chat.completions_v2(model=MODEL, max_tokens=max_tokens, temperature=temperature,
+        with self.pay(f"director {step}", top_cost(system, user, max_tokens, model)) as bill:
+            r = self.client.chat.completions_v2(model=model, max_tokens=max_tokens, temperature=temperature,
                 messages=[{"role": "system", "content": system}, {"role": "user", "content": user}])
-            bill((r.usage.prompt_tokens * PRICE_IN + r.usage.completion_tokens * PRICE_OUT) / 1e6)
+            bill(cost(model, r.usage.prompt_tokens, r.usage.completion_tokens))
         text = r.choices[0].message.content or ""
         self.folder.mkdir(parents=True, exist_ok=True)
         saved.write_text(text)

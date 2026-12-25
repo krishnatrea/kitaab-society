@@ -22,10 +22,13 @@ SKILL = dict(practice=dict(task="30 सेकंड में अपना म�
 
 
 class Pretend:
-    slow, broke, prompts, stubborn, said = 0.0, False, [], False, []
+    slow, broke, prompts, stubborn, said, mute = 0.0, False, [], False, [], False
 
     def __call__(self, step, system, user, max_tokens, temperature):
         time.sleep(self.slow); self.prompts.append((step, user))
+        if step == "translate" and self.mute:
+            return "no JSON here"
+        step = step.removesuffix("_backup")
         if self.broke:
             raise purse.Broke("test")
         read = t.READ | (SKILL if "practice" in user else {})
@@ -194,8 +197,21 @@ for p in [p for p in server.MADE.iterdir() if p.name not in had]:
     shutil.rmtree(p)
 site.seen.clear()
 # 6. Every language: the whole page, both books, a live answer, practice, and a new book.
+fake, small = Pretend(), json.loads((director.HERE / "books/genz-slang/story.json").read_text()); fake.mute, fake.prompts = True, []
+assert len(tongue.translate(fake, small, "ta")["scenes"]) == 1 and [s for s, _ in fake.prompts] == ["translate", "translate", "translate_backup"], "the backup model does a lane that Sarvam's own model could not"
+hindi = [w[k] for w, k in tongue.strings(small)]
+assert tongue.respelt(hindi, ["".join(chr(ord(c) + 0x200) if 0x900 <= ord(c) <= 0x94D else c for c in x) for x in hindi], "od") and tongue.respelt(hindi, hindi, "mr"), "Hindi in Odia letters is no translation"
+class Named(Pretend):
+    def __call__(self, step, system, user, *_):
+        return json.dumps({str(i): f"{tongue.name(small['scenes'][0]['tellers'][0], 'ta', tongue.folk(small['scenes'][0]))}: {LINE['ta']}" for i in range(1, 200)})
+assert all(l["text"] == LINE["ta"] for l in tongue.translate(Named(), small, "ta")["scenes"][0]["lines"]), "the speaker's name is not part of what they say"
+assert director.MODELS["translate"] in director.PRICES and "translate_backup" not in director.MODELS
 was, purse.DAY = purse.DAY, float("inf"); r = call("GET", "/api/status")[1]; purse.DAY = was
 assert r["live"] and r["books"] >= 1, "no daily limit leaves new books on"
+for b in json.loads((director.HERE / "books/shelf.json").read_text()):
+    h = [w[k] for w, k in tongue.strings(json.loads((director.HERE / b["book"] / "story.json").read_text()))]
+    for l in tongue.LANGS.keys() - {"hi"}:
+        assert not tongue.respelt(h, [w[k] for w, k in tongue.strings(json.loads((director.HERE / b["book"] / f"story_{l}.json").read_text()))], l), (b["book"], l, "is a real translation")
 assert tongue.mend("ठाकुर விஷ்வநாத்", "ta") == "டாகுர் விஷ்வநாத்" and tongue.mend("ਬਨिये ਦੀ", "pa") == "ਬਨਿਯੇ ਦੀ" and tongue.mend("ঠিক আছে।", "bn") == "ঠিক আছে।", "a letter from another script is turned"
 ui = json.loads((director.HERE / "lang/ui.json").read_text()); code_text = (director.HERE / "app.js").read_text() + (director.HERE / "index.html").read_text() + (director.HERE / "server.py").read_text()
 assert len(tongue.LANGS) == 11 and not [k for k in ui if k not in code_text and not k.startswith(("Page {", "Hissa {"))], [k for k in ui if k not in code_text]
