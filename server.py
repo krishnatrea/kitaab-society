@@ -25,8 +25,10 @@ JUDGE = os.environ.get("KITAAB_JUDGE", "").strip()
 JUDGE_KEEP = float(os.environ.get("KITAAB_JUDGE_KEEP", 10.0)) if JUDGE else 0.0
 PER_SCENE = 1.2  # a new lane, without voices. Those are made when somebody listens
 MIN_WORDS, MAX_WORDS, MAX_SCENES = 250, 16000, 4  # 30 full pages
-OPEN = re.compile(r"(index\.html|(app|pdf)\.js|app\.css|library\.html|stage\.html|art-map\.html|library/[a-z]+\.js|books/shelf\.json|lang/[a-z]{2}\.json|books/[a-z0-9-]+/[a-z0-9_]+\.(json|js|mp3)|made/[A-Za-z0-9_-]{16}/(story(_[a-z]{2})?\.json|[a-z0-9_]+\.mp3))")
-TYPES = {".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json; charset=utf-8", ".mp3": "audio/mpeg"}
+MIN_PAPER = 100  # a bill or a notice is short
+MAX_LANES = 40  # in one book, however often its owner adds the next pages
+OPEN = re.compile(r"(index\.html|(app|pdf)\.js|app\.css|library\.html|stage\.html|art-map\.html|library/[a-z]+\.js|library/icon/(icon\.svg|icon-\d{2,3}\.png|site\.json)|books/shelf\.json|lang/[a-z]{2}\.json|books/[a-z0-9-]+/[a-z0-9_]+\.(json|js|mp3)|made/[A-Za-z0-9_-]{16}/(story(_[a-z]{2})?\.json|[a-z0-9_]+\.mp3))")
+TYPES = {".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json; charset=utf-8", ".mp3": "audio/mpeg", ".svg": "image/svg+xml", ".png": "image/png"}
 SOUNDS = {"audio/webm": "webm", "audio/mp4": "mp4", "audio/ogg": "ogg", "audio/wav": "wav"}
 STEPS = {"producer": "गलियाँ बाँटी जा रही हैं", "witness": "गवाह बोली परख रहा है", "done": "गली तैयार", "left": "यह गली नहीं बनी", "read": "किताब पढ़ी जा रही है", "verify": "हर बात का सबूत ढूँढा जा रहा है", "write": "गपशप लिखी जा रही है", "listen": "झूठ और सच की आख़िरी जाँच", "stage": "तस्वीरें बन रही हैं", "translate": "दूसरी भाषा में लिखा जा रहा है"}
 
@@ -35,6 +37,18 @@ class No(Exception):
     """A polite refusal the page can show."""
     def __init__(self, code, why):
         super().__init__(why); self.code, self.why = code, why
+
+
+KEY = re.compile(r"[A-Za-z0-9_-]{32,64}")
+
+
+def seal(key):
+    return hashlib.sha256(key.encode()).hexdigest()
+
+
+def look(owner):
+    """The name of a shelf for visitors. It gives no way back to the key."""
+    return hashlib.sha256(b"look " + owner.encode()).hexdigest()[:24]
 
 
 def judge(who):
@@ -67,7 +81,7 @@ class Site:
     def status(self, who=""):
         left = purse.left() - (0 if judge(who) else JUDGE_KEEP)
         live = bool(self.ai) and left > 0.3
-        return dict(live=live, books=int(min(MAX_SCENES, max(0, (left - KEEP) // PER_SCENE))) if self.ai else 0, words=MAX_WORDS, least=MIN_WORDS)
+        return dict(live=live, books=int(min(MAX_SCENES, max(0, (left - KEEP) / PER_SCENE))) if self.ai else 0, words=MAX_WORDS, least=MIN_WORDS, paper=MIN_PAPER)
 
     def find(self, name, lang="hi"):
         if not re.fullmatch(r"books/[a-z0-9-]+|made/[A-Za-z0-9_-]{16}", str(name)):
@@ -134,15 +148,69 @@ class Site:
         if kind.split(";")[0].strip() != "image/jpeg" or len(image) < 2000:
             raise No(400, "यह पन्ना पढ़ा नहीं गया।")
         self.live(who); self.limit(who, "read", 60, 3600)
-        return dict(text=self.ai.read(image, lang, KEEP + BOOK + (0 if judge(who) else JUDGE_KEEP))[:20000])
+        return dict(lines=self.ai.read(image, lang, KEEP + BOOK + (0 if judge(who) else JUDGE_KEEP))[:400])
+
+    # ---- whose book it is. A browser makes a long secret key; only its hash is kept, in a file that is never handed out
+    def owned(self, d):
+        """The folder and the record of a book, if this key made it. Everybody else may listen, never change."""
+        name, key = str(d.get("book")), str(d.get("key"))
+        file = MADE / name[5:] / "owner.json"
+        if not re.fullmatch(r"made/[A-Za-z0-9_-]{16}", name) or not file.is_file():
+            raise No(403, "यह सिर्फ़ किताब लाने वाला कर सकता है।")
+        rec = json.loads(file.read_text())
+        if not KEY.fullmatch(key) or not hmac.compare_digest(rec["owner"], seal(key)):
+            raise No(403, "यह सिर्फ़ किताब लाने वाला कर सकता है।")
+        return file.parent, rec
+
+    def records(self):
+        for file in sorted(MADE.glob("*/owner.json"), key=lambda p: p.stat().st_mtime):
+            try:
+                if (file.parent / "story.json").exists():
+                    yield f"made/{file.parent.name}", json.loads(file.read_text())
+            except (OSError, ValueError):  # erased this very moment
+                continue
+
+    def mine(self, d, who):
+        """Every book this key made, and the name of the shelf that others may look at."""
+        key = str(d.get("key")); self.limit(who, "shelf", 300, 3600)
+        if not KEY.fullmatch(key):
+            raise No(400, "बात समझ नहीं आई।")
+        me = seal(key)
+        return dict(look=look(me), books=[dict(book=b, **{k: r[k] for k in ("title", "kind", "paper", "last", "count")}) for b, r in self.records() if hmac.compare_digest(r["owner"], me)])
+
+    def shelf(self, name, who):
+        """What a visitor sees. Papers from home are never on it."""
+        self.limit(who, "shelf", 300, 3600)
+        return dict(books=[dict(book=b, title=r["title"], kind=r["kind"]) for b, r in self.records() if not r["paper"] and hmac.compare_digest(look(r["owner"]), name)])
+
+    def erase(self, d, who):
+        """Gone from the disk: the lanes, the page text and the voices."""
+        folder, _ = self.owned(d)
+        with self.lock:
+            if any(j.get("more") == d["book"] and j["state"] == "making" for j in self.jobs.values()):
+                raise No(409, "इस किताब की नई गलियाँ अभी बन रही हैं। उसके बाद मिटाना।")
+        with self.voicing:  # not while a voice is being written into it
+            shutil.rmtree(folder)
+        return dict(gone=True)
 
     def make(self, d, who):
+        folder, rec = self.owned(d | dict(book=d["more"])) if d.get("more") else (None, None)
+        if rec:  # the next pages of a book that is already there
+            d = d | dict(title=rec["title"], kind=rec["kind"], lang=rec["lang"], paper=False)
+            old = json.loads((folder / "story.json").read_text())
+            if rec["paper"] or not rec["last"] or min((n for n, _ in director.read_pages(str(d.get("text", "")))[1]), default=0) <= rec["last"]:
+                raise No(400, "ये पन्ने इस किताब में पहले से हैं।")
+            if len(old["scenes"]) >= MAX_LANES:
+                raise No(400, "इस किताब में बहुत गलियाँ हो गईं। आगे के पन्नों की नई किताब बनाओ।")
         title, text, kind = " ".join(str(d.get("title", "")).split())[:80], str(d.get("text", "")).strip(), d.get("kind")
-        count = len(text.split())
+        paper = d.get("paper") is True  # something from daily life, such as a bill: always a skill, never a story
+        if paper:
+            kind, text = "skill", director.hide(text)
+        count, least = len(text.split()), MIN_PAPER if paper else MIN_WORDS
         if not title or kind not in ("story", "skill") or d.get("allowed") is not True:
             raise No(400, "किताब का नाम, हिस्सा और इजाज़त, तीनों चाहिए।")
-        if not MIN_WORDS <= count <= MAX_WORDS:
-            raise No(400, f"इसमें {count} शब्द हैं। {MIN_WORDS} से {MAX_WORDS} शब्द चाहिए।")
+        if not least <= count <= MAX_WORDS:
+            raise No(400, f"इसमें {count} शब्द हैं। {least} से {MAX_WORDS} शब्द चाहिए।")
         scenes = self.status(who)["books"]  # the producer may use fewer
         if not scenes:
             raise No(503, "अभी नई किताब के लिए credits कम हैं।")
@@ -153,36 +221,65 @@ class Site:
             self.limit(who, "make", 3, 86400)
         except No:
             making.release(); raise
-        name = secrets.token_urlsafe(12)
-        job = self.jobs[name] = dict(state="making", step=STEPS["producer"], lanes=[], book="", why="")
-        threading.Thread(target=self.work, args=(name, job, title, text, kind, scenes, tongue.known(d.get("lang")), KEEP + (0 if judge(who) else JUDGE_KEEP), making), daemon=True).start()
+        name, pdf, key = secrets.token_urlsafe(12), d.get("pdf") if isinstance(d.get("pdf"), dict) else {}, str(d.get("key"))
+        last, pages = pdf.get("last"), pdf.get("count")
+        if paper or not (type(last) is int and type(pages) is int and 0 < last <= pages < 10000):
+            last = pages = 0  # not a PDF, so there are no next pages
+        if rec:
+            rec = rec | dict(last=max(last, rec["last"], max(n for n, _ in director.read_pages(text)[1])))
+        elif KEY.fullmatch(key):
+            rec = dict(owner=seal(key), title=title, kind=kind, paper=paper, lang=tongue.known(d.get("lang")), last=last, count=pages)
+        job = self.jobs[name] = dict(state="making", step=STEPS["producer"], lanes=[], book="", why="", more=d["more"] if folder else "")
+        threading.Thread(target=self.work, args=(name, job, title, text, kind, scenes, tongue.known(d.get("lang")), KEEP + (0 if judge(who) else JUDGE_KEEP), making, paper, rec, folder), daemon=True).start()
         return dict(id=name)
 
-    def work(self, name, job, title, text, kind, scenes, lang, keep, making):
-        folder = MADE / name
+    def work(self, name, job, title, text, kind, scenes, lang, keep, making, paper=False, rec=None, old=None):
+        folder = old or MADE / name  # old: the lanes join a book that is already there
         try:
-            folder.mkdir(parents=True)
+            folder.mkdir(parents=True, exist_ok=bool(old))
             ai, now = self.book_ai(folder / "replies", keep), {}
+            before = director.so_far(json.loads((old / "story.json").read_text())) if old else ""
 
             def tell(i, step, plan):
                 now[i] = STEPS[step]
-                job.update(step=STEPS[step], lanes=[dict(pages=[l["run"][0][0], l["run"][-1][0]], tellers=l["tellers"], step=now.get(n, "")) for n, l in enumerate(plan)])
-            book = talk.ready(director.direct(ai, text, title, kind, scenes, auto=True, lang=lang, tell=tell))
+                job.update(step=STEPS[step], lanes=[dict(pages=[l["run"][0][0], l["run"][-1][0]], tellers=l["tellers"], style=l["style"], step=now.get(n, "")) for n, l in enumerate(plan)])
+            book = talk.ready(director.direct(ai, text, title, kind, scenes, auto=True, lang=lang, tell=tell, paper=paper, before=before))
+            if old:
+                new = {"story.json": book}
+                if lang != "hi":
+                    job.update(step=STEPS["translate"]); new[f"story_{lang}.json"] = tongue.translate(ai, book, lang)
+                self.join(old, new, rec)
+                shutil.rmtree(folder / "replies", ignore_errors=True)
+                return job.update(state="ready", book=f"made/{old.name}")
             if lang != "hi":  # the Hindi one stays too, with captions only, for a friend who opens the link in another language
+                book["made"] = lang  # so its page can offer the language it was made in
                 (folder / "story.json").write_text(json.dumps(book, ensure_ascii=False))
                 job.update(step=STEPS["translate"])
                 book = tongue.translate(ai, book, lang)
             (folder / ("story.json" if lang == "hi" else f"story_{lang}.json")).write_text(json.dumps(book, ensure_ascii=False))
+            if rec:
+                (folder / "owner.json").write_text(json.dumps(rec, ensure_ascii=False))
             shutil.rmtree(folder / "replies", ignore_errors=True)
             job.update(state="ready", book=f"made/{name}")
         except Exception as e:
             print("  book failed:", type(e).__name__, e)
             why = {director.Unfit: "इस हिस्से पर गपशप नहीं बना सकते। कोई कहानी या कुछ सिखाने वाला हिस्सा दो।", purse.Broke: "credits ख़त्म हो गए, किताब पूरी नहीं हुई।",
                    director.Problem: "इस हिस्से से अच्छी गपशप नहीं बनी। थोड़ा लंबा या दूसरा हिस्सा आज़माओ।"}.get(type(e), "कुछ गड़बड़ हो गई। फिर से कोशिश करो।")
-            shutil.rmtree(folder, ignore_errors=True)
+            shutil.rmtree(folder / "replies" if old else folder, ignore_errors=True)  # the lanes people already have are never touched
             job.update(state="failed", why=why)
         finally:
             making.release()
+
+    def join(self, folder, new, rec):
+        """New lanes go after the old ones, so every address, note and voice of the old lanes stays right."""
+        with self.voicing:  # the voices write into the same files
+            fresh = []
+            for name, book in new.items():
+                path = folder / name; whole = json.loads(path.read_text()); whole["scenes"] += book["scenes"]
+                fresh.append((path, path.with_suffix(".new"))); fresh[-1][1].write_text(json.dumps(whole, ensure_ascii=False))
+            for path, ready in fresh:
+                ready.replace(path)
+            (folder / "owner.json").write_text(json.dumps(rec, ensure_ascii=False))
 
 
 def handler(site):
@@ -215,6 +312,11 @@ def handler(site):
             if m := re.fullmatch(r"api/jobs/([A-Za-z0-9_-]{16})", path):
                 job = site.jobs.get(m[1])
                 return self.send(200 if job else 404, job or dict(why="यह किताब नहीं मिली।"))
+            if m := re.fullmatch(r"api/shelf/([0-9a-f]{24})", path):
+                try:
+                    return self.send(200, site.shelf(m[1], self.who()))
+                except No as e:
+                    return self.send(e.code, dict(why=e.why))
             file = (MADE / path[5:] if path.startswith("made/") else ROOT / path if path.startswith("books/") else HERE / path) if OPEN.fullmatch(path) else None
             if not file or not file.is_file():
                 return self.send(404, dict(why="यहाँ कुछ नहीं है।"))
@@ -238,7 +340,7 @@ def handler(site):
                     return self.send(200, site.hear(body, self.headers.get("Content-Type", ""), self.who(), tongue.known(parse_qs(urlsplit(self.path).query).get("lang", ["hi"])[0])))
                 if path == "/api/read":
                     return self.send(200, site.read(body, self.headers.get("Content-Type", ""), self.who(), tongue.known(parse_qs(urlsplit(self.path).query).get("lang", ["hi"])[0])))
-                job = {"/api/reply": site.reply, "/api/practice": site.practice, "/api/voices": site.voices, "/api/books": site.make}.get(path)
+                job = {"/api/reply": site.reply, "/api/practice": site.practice, "/api/voices": site.voices, "/api/books": site.make, "/api/mine": site.mine, "/api/delete": site.erase}.get(path)
                 if not job:
                     raise No(404, "यहाँ कुछ नहीं है।")
                 try:
@@ -284,5 +386,5 @@ if __name__ == "__main__":
         settle(ROOT)
     port, site = int(os.environ.get("PORT", 8130)), Site()
     s = site.status()
-    print(f"Kitaab Society: http://localhost:{port}   live talk {'on' if s['live'] else 'off'}, new books {'on' if s['books'] else 'off'}, {purse.spent(purse.today()):.2f} credits used today, at most {purse.DAY:g} a day", flush=True)
+    print(f"Kitaab Society: http://localhost:{port}   live talk {'on' if s['live'] else 'off'}, new books {'on' if s['books'] else 'off'}, {purse.spent(purse.today()):.2f} credits used today, {f'at most {purse.DAY:g} a day' if purse.DAY < float('inf') else 'no daily limit'}", flush=True)
     serve(site, port, os.environ.get("HOST", "127.0.0.1")).serve_forever()

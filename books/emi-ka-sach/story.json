@@ -185,21 +185,23 @@
    "lines": [
     {
      "who": "barber",
-     "text": "छोटू, सुना? रवि के घर में तूफ़ान आया है। उसकी बहन मीना ने उसकी आँखें खोल दीं।",
-     "en": "Chhotu, heard? Storm at Ravi's place. His sister Meena opened his eyes.",
+     "text": "की रे भोम्बोल, सुना? रवि के घर में तूफ़ान आया है। उसकी बहन मीना ने उसकी आँखें खोल दीं।",
+     "en": "Bhombol, heard? Storm at Ravi's place. His sister Meena opened his eyes.",
      "fact": 0,
      "lie": false,
      "shot": 0,
-     "clip": "s0_00.mp3"
+     "clip": "s0_00_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "tea_seller",
-     "text": "अब क्या हुआ? फिर कोई नया phone ले लिया क्या?",
+     "text": "ओ माँ! अब क्या हुआ? फिर कोई नया phone ले लिया क्या?",
      "en": "Now what? Did he buy another new phone?",
      "fact": 0,
      "lie": false,
      "shot": 0,
-     "clip": "s0_01.mp3"
+     "clip": "s0_01_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "barber",
@@ -208,34 +210,38 @@
      "fact": 0,
      "lie": false,
      "shot": 1,
-     "clip": "s0_02.mp3"
+     "clip": "s0_02_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "tea_seller",
-     "text": "चाय पियो, tension कम होगी। वैसे गणित क्या था?",
+     "text": "चाय पियो कनाई दा, tension कम होगी। वैसे गणित क्या था?",
      "en": "Have tea, tension will fade. By the way, what was the math?",
      "fact": 0,
      "lie": false,
      "shot": 1,
-     "clip": "s0_03.mp3"
+     "clip": "s0_03_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "barber",
-     "text": "अरे, उसने बताया कि No Cost EMI लेने पर कोई अतिरिक्त पैसा या ब्याज नहीं देना पड़ता।",
+     "text": "आरे बाबा, उसने बताया कि No Cost EMI लेने पर कोई अतिरिक्त पैसा या ब्याज नहीं देना पड़ता।",
      "en": "She said in No Cost EMI, you don't pay any extra money or interest.",
      "fact": 2,
      "lie": true,
      "shot": 1,
-     "clip": "s0_04.mp3"
+     "clip": "s0_04_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "tea_seller",
-     "text": "ये तो जादू है!",
+     "text": "दारुण! ये तो जादू है!",
      "en": "That's magic!",
      "fact": 0,
      "lie": false,
      "shot": 2,
-     "clip": "s0_05.mp3"
+     "clip": "s0_05_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "barber",
@@ -244,7 +250,8 @@
      "fact": 3,
      "lie": true,
      "shot": 2,
-     "clip": "s0_06.mp3"
+     "clip": "s0_06_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "tea_seller",
@@ -253,7 +260,8 @@
      "fact": 6,
      "lie": false,
      "shot": 3,
-     "clip": "s0_07.mp3"
+     "clip": "s0_07_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "barber",
@@ -262,7 +270,8 @@
      "fact": 0,
      "lie": false,
      "shot": 3,
-     "clip": "s0_08.mp3"
+     "clip": "s0_08_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "tea_seller",
@@ -271,7 +280,8 @@
      "fact": 5,
      "lie": false,
      "shot": 4,
-     "clip": "s0_09.mp3"
+     "clip": "s0_09_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "barber",
@@ -280,16 +290,18 @@
      "fact": 4,
      "lie": false,
      "shot": 5,
-     "clip": "s0_10.mp3"
+     "clip": "s0_10_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "tea_seller",
-     "text": "सीख गया लड़का। अब तो हिसाब माँगता है।",
+     "text": "भालो! सीख गया लड़का। अब तो हिसाब माँगता है।",
      "en": "The boy learned. Now he asks for calculations.",
      "fact": 0,
      "lie": false,
      "shot": 5,
-     "clip": "s0_11.mp3"
+     "clip": "s0_11_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "barber",
@@ -298,16 +310,18 @@
      "fact": 0,
      "lie": false,
      "shot": 6,
-     "clip": "s0_12.mp3"
+     "clip": "s0_12_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "tea_seller",
-     "text": "अरे! वो तो No Cost EMI था ना?",
+     "text": "आरे कनाई दा! वो तो No Cost EMI था ना?",
      "en": "Wait! That was a No Cost EMI, right?",
      "fact": 0,
      "lie": false,
      "shot": 6,
-     "clip": "s0_13.mp3"
+     "clip": "s0_13_kalighat.mp3",
+     "mono": true
     }
    ],
    "pauses": [
@@ -456,20 +470,21 @@
     "barber": {
      "text": "हम्म... रुको, ज़रा याद करने दो...",
      "en": "Hmm... wait, let me remember...",
-     "clip": "think_barber.mp3"
+     "clip": "think_barber_kalighat.mp3"
     },
     "tea_seller": {
      "text": "हम्म... रुको, ज़रा याद करने दो...",
      "en": "Hmm... wait, let me remember...",
-     "clip": "think_tea_seller.mp3"
+     "clip": "think_tea_seller_kalighat.mp3"
     }
    },
    "invite": {
     "who": "barber",
     "text": "अरे, ऐसे चुपचाप क्या सुनना? इधर आओ, बताओ! तुम्हारे घर में किसी ने EMI पर कुछ लिया है?",
     "en": "Why just listen quietly? Come here, tell us! Has anyone at your home bought something on EMI?",
-    "clip": "s0_invite.mp3"
-   }
+    "clip": "s0_invite_kalighat.mp3"
+   },
+   "folk": true
   }
  ],
  "title_en": "The truth about EMI",

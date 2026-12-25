@@ -196,11 +196,11 @@
    "lines": [
     {
      "who": "woman",
-     "text": "Dadi, war has broken out at Udaybhanu the lawyer's house. It's their daughter's wedding, and they're fighting over the budget!",
+     "text": "Maiya, war has broken out at Udaybhanu the lawyer's house. It's their daughter's wedding, and they're fighting over the budget!",
      "en": "Dadi, war has broken out at Udaybhanu the lawyer's house. It's their daughter's wedding, and they're fighting over the budget!",
      "fact": 4,
      "shot": 0,
-     "clip": null,
+     "clip": "en_s0_00_madhubani.mp3",
      "lie": false,
      "asks": []
     },
@@ -210,7 +210,7 @@
      "en": "War with whom? That's no war, it's noise. My ears are ringing.",
      "fact": 2,
      "shot": 1,
-     "clip": null,
+     "clip": "en_s0_01.mp3",
      "lie": false,
      "asks": []
     },
@@ -220,7 +220,7 @@
      "en": "That's the one! Kalyani bhabhi trashed his honour in front of everyone. Right in front of her own parents' family!",
      "fact": 7,
      "shot": 2,
-     "clip": null,
+     "clip": "en_s0_02.mp3",
      "lie": true,
      "asks": []
     },
@@ -230,7 +230,7 @@
      "en": "He's a lawyer. He must be used to losing.",
      "fact": 7,
      "shot": 2,
-     "clip": null,
+     "clip": "en_s0_03.mp3",
      "lie": false,
      "asks": []
     },
@@ -240,7 +240,7 @@
      "en": "But look at her logic. She says you can't please wedding guests, they'll always find some fault.",
      "fact": 5,
      "shot": 3,
-     "clip": null,
+     "clip": "en_s0_04.mp3",
      "lie": false,
      "asks": []
     },
@@ -250,11 +250,11 @@
      "en": "She's right. We ran short of paneer once, and got taunted for three and a half years.",
      "fact": 5,
      "shot": 3,
-     "clip": null,
+     "clip": "en_s0_05.mp3",
      "lie": false,
      "asks": [
       {
-       "say": "Dadi, how much did Kalyani bhabhi want to spend?",
+       "say": "Maiya, how much did Kalyani bhabhi want to spend?",
        "en": "Dadi, how much did Kalyani bhabhi want to spend?",
        "who": "old_woman",
        "think": {
@@ -274,7 +274,7 @@
      "en": "Forget that. The real news is how stingy they are: they bought adulterated ghee for the guests!",
      "fact": 3,
      "shot": 4,
-     "clip": null,
+     "clip": "en_s0_06.mp3",
      "lie": true,
      "asks": []
     },
@@ -284,7 +284,7 @@
      "en": "Ghee? Or oil?",
      "fact": 3,
      "shot": 4,
-     "clip": null,
+     "clip": "en_s0_07.mp3",
      "lie": false,
      "asks": []
     },
@@ -308,7 +308,7 @@
      "lie": false,
      "asks": [
       {
-       "say": "Aunty, it wasn't adulterated. They only argued about the ghee.",
+       "say": "Kaki, it wasn't adulterated. They only argued about the ghee.",
        "en": "Aunty, it wasn't adulterated. They only argued about the ghee.",
        "who": "woman",
        "think": {
@@ -322,7 +322,7 @@
        "catches": 3
       },
       {
-       "say": "Yes aunty, it must be adulterated!",
+       "say": "Yes kaki, it must be adulterated!",
        "en": "Yes aunty, it must be adulterated!",
        "who": "old_woman",
        "think": {
@@ -544,7 +544,7 @@
     "who": "old_woman",
     "text": "Why listen in hiding, child? Come here! Tell us, should anyone spend this much on a wedding?",
     "en": "Why listen in hiding, child? Come here! Tell us, should anyone spend this much on a wedding?",
-    "clip": null
+    "clip": "en_s0_invite.mp3"
    },
    "text": [
     [
@@ -571,7 +571,8 @@
      15,
      "मेरा घर ही न सँभलेगा? मैं अकेले ऐसे-ऐसे दस घर सँभाल सकता हूँ।\n\nकल्याणी--कौन! अगर आज के महीनवें दिन मिट्टी में न मिल जाय, तो कहना कोई कहती थी।  \n\nयह कहते-कहते कल्याणी का चेहरा तमतमा उठा। वह झमक कर उठी; और कमरे से द्वार की ओर चली। वकील साहब मुक़दमों में तो खूब मीन-मेख निकालते थे;लेकिन खियों के स्वभाव का उन्हें कुछ यों ही सा ज्ञान था। यही एक ऐसी विद्या है, जिसमें आदमी बूढ़ा होने पर भी कोरा रह जाता है। अगर अब भी वह नरम पड़ जाते; और कल्याणी का हाथ पकड़ कर विठा लेते, तो शायद वह रुक जाती, लेकिन आप से यह तो नहो सका; उलटे चलते-चलाते एक और चर्का दिया।\n\nबोले--मैके का घमण्ड होगा।\n\nकल्याणी ने द्वार पर रुक कर पति की ओर लाल-लाल नेत्रों से देखा; और बफर कर बोली--मैके वाले मेरी तक़दीर के साथी नहीं हैं; और न मैं इतनी नीच हूँ कि उनकी रोटियों पर जा पडूँ।\n\nउदयभानु--तब कहाँ जा रही हो?\n\nकल्याणी--तुम यह पूछने वाले कौन होते हो? ईश्वर की सृष्टि में असंख्य प्राणियों के लिए जगह है, क्या मेरे ही लिए जगह नहीं है?\n\nयह कह कर कल्याणी कमरे के बाहर निकल गई। आँगन में"
     ]
-   ]
+   ],
+   "folk": true
   }
  ],
  "lang": "en"

@@ -8,8 +8,8 @@ primary_region = "sin"   # Singapore
   TZ = "IST-5:30"        # the daily limit starts again at midnight in India
   KITAAB_DATA = "/data"
   KITAAB_IP_HEADER = "Fly-Client-IP"
-  KITAAB_DAILY = "60"    # credits a day, for everybody together
-  KITAAB_JUDGE_KEEP = "10"   # of those, only for people with the judge link
+  KITAAB_DAILY = "inf"   # credits a day, for everybody together. inf: no limit, only the balance at Sarvam
+  KITAAB_JUDGE_KEEP = "10"   # only counts when there is a daily limit: credits kept for people with the judge link
 
 [mounts]
   source = "kitaab_data"

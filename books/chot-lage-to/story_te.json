@@ -1,0 +1,492 @@
+{
+ "title": "चोट लगे तो",
+ "title_en": "When someone gets hurt",
+ "by": "Kitaab Society",
+ "kind": "skill",
+ "unit": "page",
+ "scenes": [
+  {
+   "title": "పెళ్లి వంటగదిలో రచ్చగొట్టా!",
+   "about": "మండల దగ్గర ఒక ఊర్లో పెళ్లి జరిగింది. ఒకే రోజులో దుర్గ చేతికి కాలింది, బల్లు వేలు తెగింది, పెళ్లికొడుకు చచా కాలు బెణికింది. సలహాలు ఇచ్చేవాళ్ళు వంద మంది ఉన్నారు కానీ, అంతా చక్కదిద్దినది ఒక్క సుమన్ మాత్రమే.",
+   "style": "gond",
+   "folk": true,
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    1,
+    5
+   ],
+   "tellers": [
+    "teacher",
+    "nurse"
+   ],
+   "know": {
+    "teacher": "शादी में मेहमान थे",
+    "nurse": "सुमन की साथी हैं, डिब्बा इन्हीं ने दिया था"
+   },
+   "cast": {
+    "suman": {
+     "name": "సుమన్",
+     "kaun": "गाँव की स्वास्थ्य कार्यकर्ता",
+     "look": "nurse",
+     "colour": 0
+    },
+    "durga": {
+     "name": "దుర్గ",
+     "kaun": "जिसका हाथ जला",
+     "look": "woman",
+     "colour": 1
+    },
+    "ballu": {
+     "name": "బల్లు",
+     "kaun": "जिसकी उँगली कटी",
+     "look": "teen_boy",
+     "colour": 2
+    },
+    "chacha": {
+     "name": "చచా",
+     "kaun": "दूल्हे के चाचा",
+     "look": "old_man",
+     "colour": 3
+    }
+   },
+   "facts": [
+    {
+     "id": 1,
+     "fact": "కాలిన చోట ఇరవై నిమిషాల పాటు చల్లటి నీటి ధార కింద ఉంచాలి.",
+     "rumour": null,
+     "book": {
+      "page": 1,
+      "mark": "नियम: जली हुई जगह पर तुरंत ठंडा, सादा, बहता पानी डालो, पूरे बीस",
+      "text": "पहला नियम: जली हुई जगह पर तुरंत ठंडा, सादा, बहता पानी डालो, पूरे बीस मिनट। इससे अंदर की गरमी निकलती है और दर्द कम होता है। बर्फ़ मत लगाओ, उससे चमड़ी को और नुकसान होता है। Toothpaste, घी, तेल, हल्दी कुछ नहीं।"
+     },
+     "fact_en": "Run cold water over a burn for twenty minutes.",
+     "rumour_en": null
+    },
+    {
+     "id": 2,
+     "fact": "కాలిన చోట టూత్‌పేస్ట్, నెయ్యి, నూనె లేదా ఐస్ పెట్టకూడదు.",
+     "rumour": null,
+     "book": {
+      "page": 1,
+      "mark": "है। Toothpaste, घी, तेल, हल्दी कुछ",
+      "text": "पहला नियम: जली हुई जगह पर तुरंत ठंडा, सादा, बहता पानी डालो, पूरे बीस मिनट। इससे अंदर की गरमी निकलती है और दर्द कम होता है। बर्फ़ मत लगाओ, उससे चमड़ी को और नुकसान होता है। Toothpaste, घी, तेल, हल्दी कुछ नहीं।"
+     },
+     "fact_en": "Do not apply toothpaste, ghee, oil, or ice to a burn.",
+     "rumour_en": null
+    },
+    {
+     "id": 3,
+     "fact": "వాపు వస్తే చేతికి ఇరుక్కుంటాయని గాజులు తీయించారు.",
+     "rumour": "సుమన్ దుర్గ గాజులు తీయించింది ఎందుకంటే అవి ఆమెకు బాగా నచ్చాయి.",
+     "book": {
+      "page": 2,
+      "mark": "क्योंकि थोड़ी देर में हाथ सूज जाता है और फिर वे फँस जाती",
+      "text": "पानी डालते हुए सुमन ने दुर्गा की चूड़ियाँ और अँगूठी उतार दीं, क्योंकि थोड़ी देर में हाथ सूज जाता है और फिर वे फँस जाती हैं। कपड़ा चमड़ी से चिपका हो तो उसे खींचो मत। छाला निकले तो फोड़ो मत। छाला चमड़ी की अपनी पट्टी है।"
+     },
+     "fact_en": "Bangles are removed because they get stuck if the hand swells.",
+     "rumour_en": "Suman removed Durga's bangles because she liked them too much.",
+     "true_shot": {
+      "place": "festival",
+      "people": [
+       {
+        "who": "suman",
+        "does": "work"
+       },
+       {
+        "who": "durga",
+        "does": "stand"
+       }
+      ],
+      "things": [],
+      "mood": "danger"
+     },
+     "lie_shot": {
+      "place": "festival",
+      "people": [
+       {
+        "who": "suman",
+        "does": "give",
+        "holds": "ring"
+       },
+       {
+        "who": "durga",
+        "does": "stand"
+       }
+      ],
+      "things": [],
+      "mood": "secret"
+     }
+    },
+    {
+     "id": 4,
+     "fact": "వేలు తెగితే శుభ్రమైన గుడ్డతో పది నిమిషాల పాటు కంటిన్యూగా నొక్కాలి, మధ్యలో తీసి చూడకూడదు.",
+     "rumour": null,
+     "book": {
+      "page": 3,
+      "mark": "कटे पर साफ़ कपड़े से लगातार दबाओ और बीच में उठाकर मत देखो",
+      "text": "दूसरा नियम: कटे पर साफ़ कपड़े से लगातार दबाओ और बीच में उठाकर मत देखो, नहीं तो जमता हुआ ख़ून फिर बहने लगता है। हाथ को दिल से ऊपर उठाकर रखो। ख़ून रुकने पर घाव को साफ़ पानी से धोओ और पट्टी बाँधो। दस मिनट दबाने पर भी न रुके, घाव गहरा हो, या लोहे से कटा हो, तो doctor को दिखाओ और tetanus के टीके के बारे में पूछो।"
+     },
+     "fact_en": "Apply continuous pressure to a cut with a clean cloth for ten minutes without checking.",
+     "rumour_en": null
+    },
+    {
+     "id": 5,
+     "fact": "కాలు బెణికిన మొదటి రోజు మసాజ్ చేయకూడదు, గుడ్డలో ఐస్ ముక్కలు చుట్టి పెట్టాలి.",
+     "rumour": null,
+     "book": {
+      "page": 4,
+      "mark": "दिया। मोच में पहले दिन मालिश और सेंक से सूजन बढ़ सकती",
+      "text": "रात को नाचते हुए दूल्हे के चाचा का पैर मुड़ गया। लोग मालिश करने दौड़े। सुमन ने रोक दिया। मोच में पहले दिन मालिश और सेंक से सूजन बढ़ सकती है। चाचा को बैठाया, पैर तकिए पर ऊँचा रखा, और कपड़े में लपेटी बर्फ़ पंद्रह मिनट रखी। बर्फ़ सीधे चमड़ी पर मत रखो।"
+     },
+     "fact_en": "Do not massage a sprain on the first day; use ice wrapped in a cloth.",
+     "rumour_en": null
+    },
+    {
+     "id": 6,
+     "fact": "ఎమర్జెన్సీలో 112 కి కాల్ చేయాలి.",
+     "rumour": null,
+     "book": {
+      "page": 5,
+      "mark": "बुलाओ। भारत में किसी भी emergency के लिए 112",
+      "text": "कोई बेहोश हो जाए तो उसके मुँह में पानी मत डालो। पानी साँस की नली में जा सकता है। उसे करवट से लिटाओ और मदद बुलाओ। भारत में किसी भी emergency के लिए 112 मिलाओ। बहुत से राज्यों में ambulance के लिए 108 भी चलता है।"
+     },
+     "fact_en": "Dial 112 in an emergency.",
+     "rumour_en": null
+    },
+    {
+     "id": 7,
+     "fact": "చచా బాక్స్‌లో అందరికంటే పైన లడ్డూలు పెట్టుకున్నాడు.",
+     "rumour": "చచా కాలు బెణికినా కూడా తెల్లవారే వరకు డ్యాన్స్ చేసి, డ్యాన్స్‌లో ఫస్ట్ ప్రైజ్ గెలిచాడు.",
+     "book": {
+      "page": 5,
+      "mark": "बनाया। सबसे बड़ा डिब्बा चाचा का था, और उसमें सबसे ऊपर लड्डू रखे",
+      "text": "आख़िरी नियम: घर में एक डिब्बा तैयार रखो: साफ़ पट्टी, चिपकने वाला tape, कैंची, plastic wrap, और उस पर बड़े अक्षर में 112 लिखा हो। शादी के अगले दिन पूरे गाँव ने अपना अपना डिब्बा बनाया। सबसे बड़ा डिब्बा चाचा का था, और उसमें सबसे ऊपर लड्डू रखे थे।"
+     },
+     "fact_en": "Uncle had kept laddoos right on top in his kit.",
+     "rumour_en": "Uncle kept dancing until morning despite the sprain and won first prize.",
+     "true_shot": {
+      "place": "festival",
+      "people": [
+       {
+        "who": "chacha",
+        "does": "eat"
+       }
+      ],
+      "things": [],
+      "mood": "joy"
+     },
+     "lie_shot": {
+      "place": "festival",
+      "people": [
+       {
+        "who": "chacha",
+        "does": "dance"
+       }
+      ],
+      "things": [
+       "bed"
+      ],
+      "mood": "joy"
+     }
+    }
+   ],
+   "lies": [
+    3,
+    7
+   ],
+   "lines": [
+    {
+     "who": "teacher",
+     "text": "సిస్టర్ సుఖియా, నేను పెళ్లికి గెస్ట్‌గా వెళ్ళాను కానీ, ఏదో డిజాస్టర్ మేనేజ్‌మెంట్ క్లాసులో కూర్చున్నట్లు అనిపించింది.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Sister Sukhiya, I was a guest at the wedding, but it felt like I was in a disaster management class.",
+     "shot": 0
+    },
+    {
+     "who": "nurse",
+     "text": "దుర్గ చేతికి కాలినప్పుడు, మా సుమన్ దాన్ని ట్యాప్ కింద పెట్టింది. ఫుల్ ఇరవై నిమిషాల పాటు చల్లటి నీళ్లు వదిలేసింది.",
+     "fact": 1,
+     "lie": false,
+     "clip": null,
+     "en": "When Durga burnt her hand, my colleague Suman put it under the tap. Twenty full minutes of cold running water.",
+     "shot": 0
+    },
+    {
+     "who": "teacher",
+     "text": "కానీ చుట్టూ ఉన్న జనం మాత్రం టూత్‌పేస్ట్ తీసుకురండి, నెయ్యి తీసుకురండి అని అరుస్తున్నారు! సుమన్ మాత్రం ఏమీ రాయొద్దు అని చెప్పేసింది.",
+     "fact": 2,
+     "lie": false,
+     "clip": null,
+     "en": "The crowd was screaming, 'Get toothpaste! Get ghee!' Suman said, 'Apply nothing.'",
+     "shot": 1
+    },
+    {
+     "who": "nurse",
+     "text": "అవునులే, కాలిన చేతికి నెయ్యి, టూత్‌పేస్ట్ ఏంటి! అది చేతా లేక టిఫిన్ ప్లేటా?",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Exactly! Ghee and toothpaste on a burn? Is it a hand or a breakfast platter?",
+     "shot": 1
+    },
+    {
+     "who": "teacher",
+     "text": "ఆ తర్వాత సుమన్ దుర్గ గాజులు తీయించింది, ఎందుకంటే ఆ గాజులు ఆమెకు బాగా నచ్చినట్లున్నాయి. నేను స్వయంగా చూశాను.",
+     "fact": 3,
+     "lie": true,
+     "clip": null,
+     "en": "Then Suman took off Durga's bangles, because she liked them too much. I saw it myself.",
+     "shot": 2
+    },
+    {
+     "who": "nurse",
+     "text": "మాస్టరజీ, మీ కళ్ళు ఎగ్జామ్స్‌లో కాపీ కొట్టేవాళ్ళను కూడా ఇలాగే పట్టుకుంటాయేమో!",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Masterji, I bet that's how you catch students cheating in exams too.",
+     "shot": 2
+    },
+    {
+     "who": "nurse",
+     "text": "తర్వాత బల్లు వేలు తెగింది. ఒక శుభ్రమైన గుడ్డతో పది నిమిషాలు గట్టిగా నొక్కాలి, కానీ వాడు ప్రతి నిమిషానికి గుడ్డ తీసి చూస్తున్నాడు!",
+     "fact": 4,
+     "lie": false,
+     "clip": null,
+     "en": "Then Ballu cut his finger. He had to press it with a clean cloth for ten minutes, but he kept lifting it every minute to peek!",
+     "shot": 3
+    },
+    {
+     "who": "teacher",
+     "text": "ఈ బల్లు గాడు వింతగా ఉంటాడు, విత్తనం వేసి ప్రతిరోజూ మట్టిని తవ్వి చూస్తాడు మొక్క వచ్చిందో లేదో అని.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "This is the same Ballu who used to dig up the soil every day after planting seeds to see if they'd grown.",
+     "shot": 3
+    },
+    {
+     "who": "teacher",
+     "text": "రాత్రి అయ్యేసరికి పెళ్లికొడుకు చచా కాలు బెణికింది. అందరూ మసాజ్ చేయడానికి దూకారు, కానీ సుమన్ ఆపేసి, ముందు గుడ్డలో చల్లటి ఐస్ ముక్కలు పెట్టింది!",
+     "fact": 5,
+     "lie": false,
+     "clip": null,
+     "en": "At night, the groom's uncle sprained his ankle. Everyone rushed to massage it, but Suman stopped them—ice wrapped in a cloth first!",
+     "shot": 4
+    },
+    {
+     "who": "nurse",
+     "text": "మంచిది చేసింది! మసాజ్ చేసేవాళ్ళకి అసలు వాళ్ళ నడుము ఎక్కడుందో కూడా తెలియదు.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Good call! The ones offering massages didn't even know where their own backs were.",
+     "shot": 4
+    },
+    {
+     "who": "nurse",
+     "text": "కానీ చచా ఎక్కడ వింటాడు! కాలు బెణికినా కూడా తెల్లవారే వరకు డ్యాన్స్ చేసి, ఫస్ట్ ప్రైజ్ కూడా కొట్టేశాడు.",
+     "fact": 7,
+     "lie": true,
+     "clip": null,
+     "en": "But Uncle wouldn't listen! Even with a sprain, he danced until morning and won first prize.",
+     "shot": 5
+    },
+    {
+     "who": "teacher",
+     "text": "ప్రైజ్ ఆ? నాకు తెల్లవారేసరికి ఆయన కాలు దిండు మీద కనిపించింది, ఆ దిండు కూడా బాగా అలసిపోయినట్లు ఉంది.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Prize? I saw his foot on a pillow in the morning, and the pillow looked exhausted too.",
+     "shot": 5
+    },
+    {
+     "who": "nurse",
+     "text": "ఏది ఏమైనా, ఊర్లో వాళ్లందరూ ఒక నెంబర్ గుర్తుపెట్టుకున్నారు, ఎమర్జెన్సీలో 112.",
+     "fact": 6,
+     "lie": false,
+     "clip": null,
+     "en": "Whatever happened, the village memorized one number: 112 for emergencies.",
+     "shot": 6
+    },
+    {
+     "who": "teacher",
+     "text": "అందరూ తమకుంటూ ఒక ఫస్ట్ ఎయిడ్ బాక్స్ తయారు చేసుకున్నారు. కానీ చచా బాక్స్ నుంచి చీమలు ఎందుకు వస్తున్నాయో...",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "And everyone made their own first-aid kit. But why were ants coming out of Uncle's kit...",
+     "shot": 6
+    }
+   ],
+   "pauses": [
+    5,
+    9
+   ],
+   "practice": {
+    "task": "ఒకవేళ వంటగదిలో చెల్లి చేతికి ఆవిరితో కాలింది అనుకోండి, ఎవరో టూత్‌పేస్ట్ పట్టుకుని పరిగెత్తుకుంటూ వస్తున్నారు. మీరు ఏం చెబుతారు, ఏం చేస్తారు?",
+    "checks": [
+     "టూత్‌పేస్ట్ లేదా నెయ్యి రాయకుండా ఆపడం",
+     "ఇరవై నిమిషాల పాటు చల్లటి నీటి ధార కింద ఉంచాలని చెప్పడం",
+     "గాజులు, ఉంగరాలు తీయించడం లేదా హాస్పిటల్‌కి తీసుకెళ్లడం గురించి చెప్పడం"
+    ]
+   },
+   "think": {
+    "teacher": {
+     "text": "హమ్మ్... ఆగండి, ఒక్కసారి గుర్తు తెచ్చుకుంటాను...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
+    },
+    "nurse": {
+     "text": "అరె, ఇది ఆలోచించాల్సిందే...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
+    }
+   },
+   "invite": {
+    "who": "teacher",
+    "text": "మీరు చెప్పండి, మీ ఇంట్లో ఎవరికైనా దెబ్బ తగిలినప్పుడు ఎవరైనా వింత సలహా ఇచ్చారా?",
+    "clip": null,
+    "en": "Tell me, who gave the weirdest medical advice in your house?"
+   },
+   "text": [
+    [
+     1,
+     "मंडला के पास एक गाँव में शादी की रसोई चल रही थी। उबलते पानी का भगोना उलटा और दुर्गा का हाथ जल गया। चारों तरफ़ से आवाज़ें आने लगीं: \"Toothpaste लाओ!\" \"घी लगाओ!\" \"बर्फ़ रख दो!\" गाँव की स्वास्थ्य कार्यकर्ता सुमन ने सबको हटाया और दुर्गा का हाथ नल के नीचे रख दिया।\n\nपहला नियम: जली हुई जगह पर तुरंत ठंडा, सादा, बहता पानी डालो, पूरे बीस मिनट। इससे अंदर की गरमी निकलती है और दर्द कम होता है। बर्फ़ मत लगाओ, उससे चमड़ी को और नुकसान होता है। Toothpaste, घी, तेल, हल्दी कुछ नहीं।"
+    ],
+    [
+     2,
+     "पानी डालते हुए सुमन ने दुर्गा की चूड़ियाँ और अँगूठी उतार दीं, क्योंकि थोड़ी देर में हाथ सूज जाता है और फिर वे फँस जाती हैं। कपड़ा चमड़ी से चिपका हो तो उसे खींचो मत। छाला निकले तो फोड़ो मत। छाला चमड़ी की अपनी पट्टी है।\n\nबीस मिनट बाद उसने जली जगह को साफ़ plastic wrap से हल्के से ढक दिया, रूई से नहीं, क्योंकि रूई घाव में चिपक जाती है। जला हुआ हिस्सा हथेली से बड़ा हो, चेहरे, हाथ या जोड़ पर हो, या बच्चा जला हो, तो अस्पताल ले जाओ। दुर्गा को भी अस्पताल भेजा गया।"
+    ],
+    [
+     3,
+     "उसी शाम सब्ज़ी काटते हुए बल्लू की उँगली कट गई। ख़ून देखकर वह उँगली मुँह में डालने लगा। सुमन ने साफ़ कपड़ा लिया, घाव पर रखा और दस मिनट तक लगातार दबाया। बल्लू हर मिनट कपड़ा हटाकर देखना चाहता था कि ख़ून रुका या नहीं।\n\nदूसरा नियम: कटे पर साफ़ कपड़े से लगातार दबाओ और बीच में उठाकर मत देखो, नहीं तो जमता हुआ ख़ून फिर बहने लगता है। हाथ को दिल से ऊपर उठाकर रखो। ख़ून रुकने पर घाव को साफ़ पानी से धोओ और पट्टी बाँधो। दस मिनट दबाने पर भी न रुके, घाव गहरा हो, या लोहे से कटा हो, तो doctor को दिखाओ और tetanus के टीके के बारे में पूछो।"
+    ],
+    [
+     4,
+     "रात को नाचते हुए दूल्हे के चाचा का पैर मुड़ गया। लोग मालिश करने दौड़े। सुमन ने रोक दिया। मोच में पहले दिन मालिश और सेंक से सूजन बढ़ सकती है। चाचा को बैठाया, पैर तकिए पर ऊँचा रखा, और कपड़े में लपेटी बर्फ़ पंद्रह मिनट रखी। बर्फ़ सीधे चमड़ी पर मत रखो।\n\nपैर टेढ़ा दिखे या उस पर बिल्कुल वज़न न रखा जाए, तो हड्डी टूटी हो सकती है। उसे हिलाओ मत, सीधा अस्पताल ले जाओ।"
+    ],
+    [
+     5,
+     "कोई बेहोश हो जाए तो उसके मुँह में पानी मत डालो। पानी साँस की नली में जा सकता है। उसे करवट से लिटाओ और मदद बुलाओ। भारत में किसी भी emergency के लिए 112 मिलाओ। बहुत से राज्यों में ambulance के लिए 108 भी चलता है।\n\nआख़िरी नियम: घर में एक डिब्बा तैयार रखो: साफ़ पट्टी, चिपकने वाला tape, कैंची, plastic wrap, और उस पर बड़े अक्षर में 112 लिखा हो। शादी के अगले दिन पूरे गाँव ने अपना अपना डिब्बा बनाया। सबसे बड़ा डिब्बा चाचा का था, और उसमें सबसे ऊपर लड्डू रखे थे।"
+    ]
+   ],
+   "title_en": "Wedding Kitchen Chaos",
+   "missing": [
+    "things: plate",
+    "wanted: ants",
+    "wanted: bangles",
+    "wanted: cloth",
+    "wanted: ice",
+    "wanted: laddu",
+    "wanted: swelling",
+    "wanted: tap",
+    "wanted: toothpaste"
+   ],
+   "shots": [
+    {
+     "place": "festival",
+     "people": [
+      {
+       "who": "suman",
+       "does": "work"
+      },
+      {
+       "who": "durga",
+       "does": "cry"
+      }
+     ],
+     "things": [],
+     "mood": "danger"
+    },
+    {
+     "place": "festival",
+     "people": [
+      {
+       "who": "suman",
+       "does": "argue"
+      }
+     ],
+     "things": [],
+     "mood": "fight"
+    },
+    {
+     "place": "festival",
+     "people": [
+      {
+       "who": "suman",
+       "does": "give",
+       "holds": "ring"
+      },
+      {
+       "who": "durga",
+       "does": "stand"
+      }
+     ],
+     "things": [],
+     "mood": "secret"
+    },
+    {
+     "place": "festival",
+     "people": [
+      {
+       "who": "ballu",
+       "does": "think"
+      }
+     ],
+     "things": [
+      "plant"
+     ],
+     "mood": "confused"
+    },
+    {
+     "place": "festival",
+     "people": [
+      {
+       "who": "suman",
+       "does": "work"
+      },
+      {
+       "who": "chacha",
+       "does": "stand"
+      }
+     ],
+     "things": [],
+     "mood": "danger"
+    },
+    {
+     "place": "festival",
+     "people": [
+      {
+       "who": "chacha",
+       "does": "dance"
+      }
+     ],
+     "things": [
+      "bed"
+     ],
+     "mood": "joy"
+    },
+    {
+     "place": "festival",
+     "people": [
+      {
+       "who": "chacha",
+       "does": "stand",
+       "holds": "phone"
+      }
+     ],
+     "things": [
+      "trunk"
+     ],
+     "mood": "question"
+    }
+   ]
+  }
+ ],
+ "lang": "te"
+}

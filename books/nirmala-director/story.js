@@ -211,6 +211,8 @@ window.STORY = {
     "old_woman"
    ],
    "know": {},
+   "style": "kalighat",
+   "folk": true,
    "invite": {
     "who": "woman",
     "text": "अरे, ऐसे चुपचाप क्या सुनना? इधर आओ, तुम बताओ! तुम्हारी क्या राय है?",
@@ -477,7 +479,6 @@ window.STORY = {
      "mood": "fight"
     }
    ],
-   "style": "kalighat",
    "mohalla": "",
    "mohalla_en": "",
    "pages": [

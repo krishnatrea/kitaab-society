@@ -185,7 +185,7 @@
    "lines": [
     {
      "who": "barber",
-     "text": "ਛੋਟੂ, ਸੁਣਿਆ? ਰਵੀ ਦੇ ਘਰ ਤੂਫ਼ਾਨ ਆਇਆ ਹੈ। ਉਸਦੀ ਭੈਣ ਮੀਨਾ ਨੇ ਉਸਦੀਆਂ ਅੱਖਾਂ ਖੋਲ੍ਹ ਦਿੱਤੀਆਂ।",
+     "text": "ਭੋਮਬੋਲ, ਸੁਣਿਆ? ਰਵੀ ਦੇ ਘਰ ਤੂਫ਼ਾਨ ਆਇਆ ਹੈ। ਉਸਦੀ ਭੈਣ ਮੀਨਾ ਨੇ ਉਸਦੀਆਂ ਅੱਖਾਂ ਖੋਲ੍ਹ ਦਿੱਤੀਆਂ।",
      "en": "Chhotu, heard? Storm at Ravi's place. His sister Meena opened his eyes.",
      "fact": 0,
      "lie": false,
@@ -469,7 +469,8 @@
     "text": "ਓ ਜੀ, ਇੰਝ ਚੁੱਪ-ਚਾਪ ਕੀ ਸੁਣਨਾ? ਇੱਧਰ ਆਓ, ਦੱਸੋ! ਤੁਹਾਡੇ ਘਰ ਕਿਸੇ ਨੇ EMI 'ਤੇ ਕੁਝ ਲਿਆ ਹੈ?",
     "en": "Why just listen quietly? Come here, tell us! Has anyone at your home bought something on EMI?",
     "clip": null
-   }
+   },
+   "folk": true
   }
  ],
  "title_en": "The truth about EMI",

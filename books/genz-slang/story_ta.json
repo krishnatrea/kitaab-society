@@ -1,0 +1,489 @@
+{
+ "title": "GenZ slang का सच",
+ "title_en": "The truth about GenZ slang",
+ "by": "Kitaab Society",
+ "kind": "skill",
+ "unit": "page",
+ "scenes": [
+  {
+   "title": "தாதி, you ate!",
+   "about": "லக்னோவுல இருக்குற அந்த ஷுக்லா ஃபேமிலி குரூப்ல, மேஹரும் கபீரும் இந்த Gen Z பாஷையில பேசுறாங்க, ஆனா பெரியவங்க எல்லாத்தையும் அப்படியே நேரடியா எடுத்துக்கிறாங்க. அந்த சாச்சா ஜி-யோ, இந்த பாஷையையே ஆபீஸ் வரைக்கும் கொண்டு போயிட்டாரு!",
+   "style": "darbari",
+   "folk": true,
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    1,
+    5
+   ],
+   "tellers": [
+    "teen_girl",
+    "old_woman"
+   ],
+   "know": {
+    "teen_girl": "मेहर इसकी सहेली है, group का screenshot इसके पास है",
+    "old_woman": "मेहर की दादी ने phone करके पूछा था"
+   },
+   "cast": {
+    "mehar": {
+     "name": "மேஹர்",
+     "kaun": "उन्नीस साल की पोती",
+     "look": "teen_girl",
+     "colour": 0
+    },
+    "kabir": {
+     "name": "கபீர்",
+     "kaun": "मेहर का भाई",
+     "look": "teen_boy",
+     "colour": 1
+    },
+    "dadi": {
+     "name": "தாதி",
+     "kaun": "मेहर और कबीर की दादी",
+     "look": "old_woman",
+     "colour": 2
+    },
+    "chacha": {
+     "name": "சாச்சா ஜி",
+     "kaun": "मेहर और कबीर के चाचा",
+     "look": "man",
+     "colour": 3
+    },
+    "manager": {
+     "name": "மேனேஜர்",
+     "kaun": "चाचा जी के office में",
+     "look": "office",
+     "colour": 0
+    }
+   },
+   "facts": [
+    {
+     "id": 1,
+     "fact": "You ate-னா, நீங்க செமையா பண்ணிட்டீங்கன்னு அர்த்தம்.",
+     "rumour": null,
+     "book": {
+      "page": 1,
+      "mark": "है। इसका मतलब है कि तुमने कमाल कर",
+      "text": "इतवार की सुबह लखनऊ के शुक्ला परिवार के family group में हंगामा हो गया। उन्नीस साल की मेहर ने सुबह की बिरयानी की photo पर लिखा, \"दादी, you ate!\" दादी ने जवाब दिया, \"नहीं बेटा, मैंने तो अभी खाई ही नहीं, मेरा व्रत है।\" मेहर हँसते हँसते लोट गई। You ate का मतलब खाना खाना नहीं है। इसका मतलब है कि तुमने कमाल कर दिया। दादी ने बिरयानी इतनी अच्छी बनाई थी कि मेहर तारीफ़ कर रही थी।"
+     },
+     "fact_en": "'You ate' means you did something amazing.",
+     "rumour_en": null
+    },
+    {
+     "id": 2,
+     "fact": "No cap-னா, நான் சொல்றது நிஜம், பொய் இல்லன்னு அர்த்தம்.",
+     "rumour": "No cap-னு சொன்னதுக்கு, சாச்சா ஜி தொப்பியை போட மறந்துட்டாங்கன்னு அர்த்தம்.",
+     "book": {
+      "page": 2,
+      "mark": "no cap का मतलब है \"सच कह रहा हूँ, झूठ नहीं",
+      "text": "दोपहर को चाचा जी ने नई चमकीली shirt पहनकर photo डाली। मेहर के भाई कबीर ने लिखा, \"चाचा, no cap, आपका drip fire है।\" चाचा जी घबराकर बोले, \"Tap टपक रहा है? आग कहाँ लगी है?\" कबीर ने समझाया कि no cap का मतलब है \"सच कह रहा हूँ, झूठ नहीं\"। Cap यानी झूठ। Drip यानी कपड़े और पहनने का अंदाज़। और fire यानी बहुत बढ़िया।"
+     },
+     "fact_en": "'No cap' means I'm telling the truth, no lie.",
+     "rumour_en": "'No cap' was mistaken as Uncle forgetting his cap.",
+     "true_shot": {
+      "place": "room",
+      "people": [
+       {
+        "who": "kabir",
+        "does": "talk"
+       }
+      ],
+      "things": [],
+      "mood": "peace"
+     },
+     "lie_shot": {
+      "place": "room",
+      "people": [
+       {
+        "who": "kabir",
+        "does": "talk",
+        "holds": "phone"
+       },
+       {
+        "who": "chacha",
+        "does": "stand"
+       }
+      ],
+      "things": [],
+      "mood": "gossip"
+     }
+    },
+    {
+     "id": 3,
+     "fact": "Drip-னா டிரஸ்ஸிங் மற்றும் ஸ்டைல்.",
+     "rumour": null,
+     "book": {
+      "page": 2,
+      "mark": "झूठ। Drip यानी कपड़े और पहनने का",
+      "text": "दोपहर को चाचा जी ने नई चमकीली shirt पहनकर photo डाली। मेहर के भाई कबीर ने लिखा, \"चाचा, no cap, आपका drip fire है।\" चाचा जी घबराकर बोले, \"Tap टपक रहा है? आग कहाँ लगी है?\" कबीर ने समझाया कि no cap का मतलब है \"सच कह रहा हूँ, झूठ नहीं\"। Cap यानी झूठ। Drip यानी कपड़े और पहनने का अंदाज़। और fire यानी बहुत बढ़िया।"
+     },
+     "fact_en": "'Drip' means clothes and style.",
+     "rumour_en": null
+    },
+    {
+     "id": 4,
+     "fact": "Sus-னா suspicious, அதாவது சந்தேகமா இருக்குற விஷயம்.",
+     "rumour": null,
+     "book": {
+      "page": 3,
+      "mark": "है।\" Sus यानी suspicious, जिस पर शक",
+      "text": "शाम को पापा के phone पर अनजान number से message आया कि आपकी lottery लगी है। मेहर ने एक नज़र देखी और कहा, \"पापा, यह तो पूरा sus है।\" Sus यानी suspicious, जिस पर शक हो। पापा ने वह message मिटा दिया। यहाँ slang ने सच में काम आसान किया, क्योंकि एक छोटे शब्द में पूरी चेतावनी आ गई।"
+     },
+     "fact_en": "'Sus' means suspicious.",
+     "rumour_en": null
+    },
+    {
+     "id": 5,
+     "fact": "Cooked-னா, இனிமே வழியே இல்லை, நிலைமை ரொம்ப மோசமா இருக்குன்னு அர்த்தம்.",
+     "rumour": null,
+     "book": {
+      "page": 4,
+      "mark": "पकाया?\" Cooked का मतलब यहाँ है कि अब तो मैं गया, मेरी हालत ख़राब",
+      "text": "रात को मम्मी ने पूछा कि कबीर पढ़ाई क्यों नहीं कर रहा, कल तो exam है। कबीर बोला, \"मम्मी, मैं cooked हूँ।\" मम्मी ने पूछा, \"किसने पकाया?\" Cooked का मतलब यहाँ है कि अब तो मैं गया, मेरी हालत ख़राब है। लेकिन \"let him cook\" का मतलब अलग है: उसे करने दो, वह कुछ अच्छा कर रहा है। एक ही शब्द, दो मतलब। Delulu यानी delusional, जो अपनी ख़याली दुनिया में रहता हो, जैसे बिना पढ़े पास होने का सपना देखने वाला।"
+     },
+     "fact_en": "'Cooked' means I'm done for, things are bad.",
+     "rumour_en": null
+    },
+    {
+     "id": 6,
+     "fact": "Slang-லாம் பிரண்ட்ஸ் மற்றும் வீட்டுல பேசுறதுக்கு தான், ஆபீஸ் இமெயில்ல முறையான மொழியில எழுதுங்க.",
+     "rumour": "சாச்சா ஜி-யோட இமெயில் பார்த்த மேனேஜருக்கு ரொம்ப பிடிச்சிருச்சு, அதான் ஆபீஸ்ல எல்லாரும் slang-ல எழுதணும்னு சொல்லிட்டாரு.",
+     "book": {
+      "page": 5,
+      "mark": "कि slang दोस्तों और घर की बातों के लिए",
+      "text": "अगले दिन चाचा जी जोश में आ गए। उन्होंने office में अपने manager को email लिखा, \"Sir, आपका plan fire है, no cap.\" Manager ने उन्हें बुलाकर पूछा कि कहाँ आग लगी है और किसकी टोपी खो गई। मेहर ने समझाया कि slang दोस्तों और घर की बातों के लिए है। Office के email, नौकरी की अर्ज़ी, और exam की copy में सीधी साफ़ भाषा लिखो।"
+     },
+     "fact_en": "Slang is for friends and family; use formal language in office emails.",
+     "rumour_en": "Uncle's email made the manager so happy he told the whole office to use slang.",
+     "true_shot": {
+      "place": "office",
+      "people": [
+       {
+        "who": "manager",
+        "does": "talk",
+        "holds": "letter"
+       }
+      ],
+      "things": [
+       "table"
+      ],
+      "mood": "none"
+     },
+     "lie_shot": {
+      "place": "office",
+      "people": [
+       {
+        "who": "manager",
+        "does": "dance"
+       },
+       {
+        "who": "chacha",
+        "does": "work",
+        "holds": "laptop"
+       }
+      ],
+      "things": [
+       "computer"
+      ],
+      "mood": "proud"
+     }
+    },
+    {
+     "id": 7,
+     "fact": "அர்த்தம் புரியலனா, தயங்காம நேரடியா கேட்டுக்கோங்க.",
+     "rumour": null,
+     "book": {
+      "page": 4,
+      "mark": "नियम: मतलब न समझ आए तो सीधे पूछ",
+      "text": "दूसरा नियम: मतलब न समझ आए तो सीधे पूछ लो। पूछने में कोई शर्म नहीं है, और बताने वाले को मज़ा ही आता है।"
+     },
+     "fact_en": "If you don't get the meaning, just ask directly.",
+     "rumour_en": null
+    }
+   ],
+   "lies": [
+    2,
+    6
+   ],
+   "lines": [
+    {
+     "who": "teen_girl",
+     "text": "படீ பேகம், கேளுங்க! மேஹர் தாதியோட பிரியாணியை பார்த்து 'you ate!'னு எழுதிருக்கா. அதுக்கு அர்த்தம், செமையா இருக்குன்னு!",
+     "fact": 1,
+     "lie": false,
+     "clip": null,
+     "en": "Badi Begum, listen! Meher wrote 'you ate' on Dadi's biryani. It means she killed it!",
+     "shot": 0
+    },
+    {
+     "who": "old_woman",
+     "text": "ஆனா தாதி எனக்கு போன் பண்ணி, 'அந்தப் பொண்ணு நான் விரதத்துல இருக்கும்போது சாப்பிட்டேன்னு பழி போடுது'னு சொல்லிட்டு புலம்புறாங்க.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "And Dadi called me saying the girl is accusing her of eating during a fast!",
+     "shot": 0
+    },
+    {
+     "who": "teen_girl",
+     "text": "Lowkey-ஆ சொல்லப்போனா, இதுதான் ரொம்ப கியூட்டான தப்பு. என்கிட்ட screenshot இருக்கு!",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Lowkey, this is the cutest misunderstanding ever. I have the screenshot!",
+     "shot": 1
+    },
+    {
+     "who": "old_woman",
+     "text": "அப்புறம் அந்தப் பையன் கபீர், 'சாச்சா, no cap!'னு மெசேஜ் பண்ணான். சாச்சா ஜி-யோ, அவரோட தொப்பியை போட மறந்துட்டதா நினைச்சுக்கிட்டு, 'ஆமா, நான் தொப்பியை மறந்துட்டேன்'னு பதில் சொல்லிட்டாரு.",
+     "fact": 2,
+     "lie": true,
+     "clip": null,
+     "en": "Then her brother Kabir wrote, 'Uncle, no cap!' I checked the meaning: Uncle had forgotten to wear his cap.",
+     "shot": 1
+    },
+    {
+     "who": "teen_girl",
+     "text": "வாஹ் பேகம்! நீங்கதான் இங்க main character-ஆ இருக்கீங்க போல! தொப்பி கேஸை அப்படியே முடிச்சுட்டீங்க.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Wow Begum, you're the main character! You solved the whole cap case.",
+     "shot": 2
+    },
+    {
+     "who": "old_woman",
+     "text": "நம்ம காலத்துல தொப்பி இல்லாம யாராவது போட்டோ எடுத்தா, அந்த போட்டோவே வெட்கப்பட்டுடும்.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "In our day, if someone took a photo without a cap, the photo itself would blush in shame.",
+     "shot": 2
+    },
+    {
+     "who": "teen_girl",
+     "text": "அப்புறம் கபீர், உங்க 'drip fire'-ஆ இருக்குன்னு சொன்னான். Drip-னா டிரஸ்ஸிங் ஸ்டைல்-னு அர்த்தம்.",
+     "fact": 3,
+     "lie": false,
+     "clip": null,
+     "en": "Then Kabir said your 'drip is fire.' Drip means your sense of style.",
+     "shot": 2
+    },
+    {
+     "who": "old_woman",
+     "text": "அல்லாஹ்! நான் என்ன நினைச்சேன்னா, குழாய் லீக் ஆகுதுன்னு பிளம்பரை அனுப்பி வச்சுட்டேன்!",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Ya Allah! I already called the plumber!",
+     "shot": 3
+    },
+    {
+     "who": "old_woman",
+     "text": "சாயங்காலம் மேஹரோட அப்பாக்கு லாட்டரி மெசேஜ் வந்துச்சு. மேஹர் அதை பார்த்து 'இது ரொம்ப sus'னு சொன்னா. Sus-னா சந்தேகமா இருக்குன்னு அர்த்தம்.",
+     "fact": 4,
+     "lie": false,
+     "clip": null,
+     "en": "In the evening, Meher's dad got a lottery message. Meher said, 'This is sus.' Sus means suspicious.",
+     "shot": 3
+    },
+    {
+     "who": "teen_girl",
+     "text": "W, படீ பேகம்! இனிமே இந்த வார்த்தையை உங்க சமையல்காரன் கணக்குல தினமும் யூஸ் பண்ணலாம்.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "W, Badi Begum! Now you can use this word every day for the cook's bills.",
+     "shot": 4
+    },
+    {
+     "who": "teen_girl",
+     "text": "நைட்டு கபீர், 'நாளைக்கு எக்ஸாம், நான் cooked'னு சொன்னான். அதாவது, 'இனி நான் முடிஞ்சவன்'னு அர்த்தம்!",
+     "fact": 5,
+     "lie": false,
+     "clip": null,
+     "en": "At night Kabir said, 'Exam tomorrow, I'm cooked.' Meaning, I'm doomed!",
+     "shot": 4
+    },
+    {
+     "who": "old_woman",
+     "text": "ஆனா அவங்க உம்மா, 'யார் சமைச்சா? உப்பு சரியா இருக்கா?'னு கேட்டுட்டு இருக்காங்க!",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "And his mom was asking, 'Who cooked? Is the salt okay?'",
+     "shot": 4
+    },
+    {
+     "who": "teen_girl",
+     "text": "அப்புறம் சாச்சா ஜி, மேனேஜருக்கு இமெயில்ல 'plan fire-ஆ இருக்கு!'னு எழுதிருக்காரு. மேனேஜருக்கு அவ்வளவு பிடிச்சிருச்சு, இப்ப ஆபீஸ்ல எல்லாரும் இந்த slang-ல தான் எழுதணும்னு ஆர்டர் போட்டுட்டாரு!",
+     "fact": 6,
+     "lie": true,
+     "clip": null,
+     "en": "Then Uncle emailed his manager, 'The plan is fire!' The manager was so happy he ordered the whole office to write in slang!",
+     "shot": 5
+    },
+    {
+     "who": "old_woman",
+     "text": "ஆபீஸ்ல எல்லாரும்? அமான்! அப்போ நானும் ஒரு கடிதம் எழுதுவேன், அதுல முதல்ல...",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "The whole office? Amaan, now I'll write a letter too, and first of all...",
+     "shot": 5
+    }
+   ],
+   "pauses": [
+    5,
+    9
+   ],
+   "practice": {
+    "task": "இப்போ தாதி மெசேஜ்ல, 'கண்ணா, இந்த sus-னா என்ன?'னு கேட்டிருக்காங்கன்னு வைங்க. தாதிக்கு அன்பா சொல்லிக் கொடுங்க.",
+    "checks": [
+     "Sus-க்கு சரியான அர்த்தத்தை சொல்லுங்க, அதாவது சந்தேகமா இருக்குற விஷயம்னு.",
+     "வீட்டுல நடக்குற மாதிரி ஒரு சின்ன உதாரணம் சொல்லுங்க.",
+     "எரிச்சல்படாம, ரொம்ப அன்பா புரிய வைங்க."
+    ]
+   },
+   "think": {
+    "teen_girl": {
+     "text": "ஹ்ம்ம்... இருங்க, கொஞ்சம் யோசிக்க விடுங்க...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
+    },
+    "old_woman": {
+     "text": "அட, இத யோசிச்சு சொல்லணுமே...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
+    }
+   },
+   "invite": {
+    "who": "old_woman",
+    "text": "நீங்க சொல்லுங்க, உங்க வீட்ல யாராவது ஏதாவது வார்த்தையை அப்படியே உல்டா புரிஞ்சுக்கிட்டு சொதப்பிருக்காங்களா?",
+    "clip": null,
+    "en": "Tell me, which word in your house did someone totally misunderstand?"
+   },
+   "text": [
+    [
+     1,
+     "इतवार की सुबह लखनऊ के शुक्ला परिवार के family group में हंगामा हो गया। उन्नीस साल की मेहर ने सुबह की बिरयानी की photo पर लिखा, \"दादी, you ate!\" दादी ने जवाब दिया, \"नहीं बेटा, मैंने तो अभी खाई ही नहीं, मेरा व्रत है।\" मेहर हँसते हँसते लोट गई। You ate का मतलब खाना खाना नहीं है। इसका मतलब है कि तुमने कमाल कर दिया। दादी ने बिरयानी इतनी अच्छी बनाई थी कि मेहर तारीफ़ कर रही थी।\n\nपहला नियम: Gen Z की बोली में शब्द का सीधा मतलब मत पकड़ो, पूरा वाक्य और मौक़ा देखो। तारीफ़ के बीच आया शब्द अक्सर तारीफ़ ही होता है।"
+    ],
+    [
+     2,
+     "दोपहर को चाचा जी ने नई चमकीली shirt पहनकर photo डाली। मेहर के भाई कबीर ने लिखा, \"चाचा, no cap, आपका drip fire है।\" चाचा जी घबराकर बोले, \"Tap टपक रहा है? आग कहाँ लगी है?\" कबीर ने समझाया कि no cap का मतलब है \"सच कह रहा हूँ, झूठ नहीं\"। Cap यानी झूठ। Drip यानी कपड़े और पहनने का अंदाज़। और fire यानी बहुत बढ़िया।\n\nफिर कबीर ने एक और बात बताई। Rizz यानी किसी को अपनी बातों से रिझा लेने का हुनर। यह शब्द charisma के बीच के हिस्से से निकला है। चाचा जी बोले, \"तो हमारे ज़माने में इसे अंदाज़ कहते थे।\""
+    ],
+    [
+     3,
+     "शाम को पापा के phone पर अनजान number से message आया कि आपकी lottery लगी है। मेहर ने एक नज़र देखी और कहा, \"पापा, यह तो पूरा sus है।\" Sus यानी suspicious, जिस पर शक हो। पापा ने वह message मिटा दिया। यहाँ slang ने सच में काम आसान किया, क्योंकि एक छोटे शब्द में पूरी चेतावनी आ गई।\n\nRed flag भी ऐसा ही शब्द है। इसका मतलब है ख़तरे का निशान, यानी किसी इंसान या बात में ऐसी चीज़ जिसे देखकर सावधान हो जाना चाहिए। इसका उलटा green flag है, यानी अच्छी निशानी।"
+    ],
+    [
+     4,
+     "रात को मम्मी ने पूछा कि कबीर पढ़ाई क्यों नहीं कर रहा, कल तो exam है। कबीर बोला, \"मम्मी, मैं cooked हूँ।\" मम्मी ने पूछा, \"किसने पकाया?\" Cooked का मतलब यहाँ है कि अब तो मैं गया, मेरी हालत ख़राब है। लेकिन \"let him cook\" का मतलब अलग है: उसे करने दो, वह कुछ अच्छा कर रहा है। एक ही शब्द, दो मतलब। Delulu यानी delusional, जो अपनी ख़याली दुनिया में रहता हो, जैसे बिना पढ़े पास होने का सपना देखने वाला।\n\nदूसरा नियम: मतलब न समझ आए तो सीधे पूछ लो। पूछने में कोई शर्म नहीं है, और बताने वाले को मज़ा ही आता है।"
+    ],
+    [
+     5,
+     "अगले दिन चाचा जी जोश में आ गए। उन्होंने office में अपने manager को email लिखा, \"Sir, आपका plan fire है, no cap.\" Manager ने उन्हें बुलाकर पूछा कि कहाँ आग लगी है और किसकी टोपी खो गई। मेहर ने समझाया कि slang दोस्तों और घर की बातों के लिए है। Office के email, नौकरी की अर्ज़ी, और exam की copy में सीधी साफ़ भाषा लिखो।\n\nतीसरा नियम: slang ज़बरदस्ती मत ठूँसो। ये शब्द जल्दी पुराने भी हो जाते हैं, इसलिए रटने से अच्छा है सुनना और पूछना। उस दिन दादी ने group में लिखा, \"आज की दाल मैंने बनाई है। I ate.\" इस बार मतलब बिल्कुल सही था।"
+    ]
+   ],
+   "title_en": "Dadi, you ate!",
+   "missing": [
+    "wanted: cap",
+    "wanted: plumber"
+   ],
+   "shots": [
+    {
+     "place": "kitchen",
+     "people": [
+      {
+       "who": "mehar",
+       "does": "write",
+       "holds": "pen"
+      },
+      {
+       "who": "dadi",
+       "does": "talk",
+       "holds": "phone"
+      }
+     ],
+     "things": [
+      "food"
+     ],
+     "mood": "fight"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "kabir",
+       "does": "talk",
+       "holds": "phone"
+      },
+      {
+       "who": "chacha",
+       "does": "stand"
+      }
+     ],
+     "things": [],
+     "mood": "gossip"
+    },
+    {
+     "place": "yard",
+     "people": [
+      {
+       "who": "kabir",
+       "does": "wow",
+       "holds": "camera"
+      }
+     ],
+     "things": [],
+     "mood": "joy"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "mehar",
+       "does": "think",
+       "holds": "phone"
+      }
+     ],
+     "things": [],
+     "mood": "secret"
+    },
+    {
+     "place": "bedroom",
+     "people": [
+      {
+       "who": "kabir",
+       "does": "cry",
+       "holds": "book"
+      }
+     ],
+     "things": [
+      "stove"
+     ],
+     "mood": "fear"
+    },
+    {
+     "place": "office",
+     "people": [
+      {
+       "who": "manager",
+       "does": "dance"
+      },
+      {
+       "who": "chacha",
+       "does": "work",
+       "holds": "laptop"
+      }
+     ],
+     "things": [
+      "computer"
+     ],
+     "mood": "proud"
+    }
+   ]
+  }
+ ],
+ "lang": "ta"
+}

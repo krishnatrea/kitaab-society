@@ -6,14 +6,19 @@
 <title>Kitaab Society</title>
 <meta name="description" content="Your book becomes a neighbourhood that gossips about it.">
 <meta name="theme-color" content="#4a0f12">
+<link rel="icon" href="library/icon/icon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="library/icon/icon.svg" sizes="any" type="image/svg+xml">
+<link rel="apple-touch-icon" href="library/icon/icon-180.png">
+<link rel="manifest" href="library/icon/site.json">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="app.css">
 </head>
 <body>
+<header id="bar"></header>
 <main id="home"></main>
 
 <main id="lane" hidden>
-  <header class="hud card"><div><h1 id="laneT"></h1><p id="laneS"></p></div><div class="r"><button class="soft" id="enBtn" aria-label="English captions">EN</button><button class="soft" id="pause" hidden data-t="Ruko">रुको</button><button class="soft" id="back" aria-label="Society wapas jao" data-t="Ghar">घर</button></div></header>
+  <header class="hud card"><div><h1 id="laneT"></h1><p id="laneS"></p></div><div class="r"><button class="soft" id="enBtn" aria-label="English captions">EN</button><button class="soft" id="pause" data-key="Space" hidden data-t="Ruko">रुको</button><button class="soft" id="back" data-key="Esc" aria-label="Society wapas jao" data-t="Ghar">घर</button></div></header>
   <div id="pic"></div>
   <div class="sit" id="a"></div><div class="sit" id="b"></div>
   <section class="card" id="sheet" aria-label="Gossip">
@@ -25,11 +30,13 @@
   </section>
 </main>
 
-<dialog id="book" class="card" aria-labelledby="bookT"><h2 id="bookT"></h2><p class="sub" id="bookS"></p><p id="bookF" hidden></p><div id="page" lang="hi"></div><div class="foot"><button id="bookX" data-t="Wapas chalo">वापस चलो</button><button class="soft" id="prevP" data-t="Pichla">पिछला</button><button class="soft" id="nextP" data-t="Aage padho">आगे पढ़ो</button></div></dialog>
+<dialog id="langs" class="card" aria-labelledby="langT"><h2 id="langT"></h2><div id="wall" class="wall"></div><div class="foot"><button class="soft" id="langX" data-t="Wapas chalo">वापस चलो</button></div></dialog>
+<dialog id="book" class="card" aria-labelledby="bookT"><h2 id="bookT"></h2><p class="sub" id="bookS"></p><p id="bookF" hidden></p><div id="shot"></div><div id="page" lang="hi"></div><div class="foot"><button id="bookX" data-t="Wapas chalo">वापस चलो</button><button class="soft" id="prevP" data-t="Pichla">पिछला</button><button class="soft" id="nextP" data-t="Aage padho">आगे पढ़ो</button></div></dialog>
 <dialog id="diary" class="card" aria-labelledby="diaryT"><h2 id="diaryT" data-t="Gupt paat: tumhari secret diary">गुप्त पन्ना: तुम्हारी डायरी</h2><p class="sub" id="score"></p><div id="notes"></div><div class="foot"><button id="out" data-t="Society wapas">सोसाइटी वापस</button><button class="green" id="share" data-t="Score bhejo">स्कोर भेजो</button><button class="soft" id="again" data-t="Phir se suno">फिर से सुनो</button><a class="btn soft" id="whole" target="_blank" rel="noopener" data-t="Poora chapter padho">पूरा अध्याय पढ़ो</a></div></dialog>
 
 <noscript>Kitaab Society ko chalne ke liye JavaScript chahiye.</noscript>
 <script src="library/catalog.js"></script>
+<script src="library/words.js"></script>
 <script src="library/art.js"></script>
 <script src="pdf.js"></script>
 <script src="app.js"></script>

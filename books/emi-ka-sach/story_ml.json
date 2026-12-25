@@ -185,7 +185,7 @@
    "lines": [
     {
      "who": "barber",
-     "text": "ഛോട്ടൂ, കേട്ടോ? രവിയുടെ വീട്ടിൽ കൊടുങ്കാറ്റാ. ചേച്ചി മീന അവന്റെ കണ്ണ് തുറപ്പിച്ചു.",
+     "text": "ഭോമ്ബോൽ, കേട്ടോ? രവിയുടെ വീട്ടിൽ കൊടുങ്കാറ്റാ. ചേച്ചി മീന അവന്റെ കണ്ണ് തുറപ്പിച്ചു.",
      "en": "Chhotu, heard? Storm at Ravi's place. His sister Meena opened his eyes.",
      "fact": 0,
      "lie": false,
@@ -469,7 +469,8 @@
     "text": "അല്ല, ഇങ്ങനെ മിണ്ടാതെ എന്താ കേൾക്കുന്നത്? ഇങ്ങോട്ട് വരൂ, പറയൂ! നിങ്ങളുടെ വീട്ടിൽ ആരെങ്കിലും EMI-ക്ക് എന്തെങ്കിലും വാങ്ങിയിട്ടുണ്ടോ?",
     "en": "Why just listen quietly? Come here, tell us! Has anyone at your home bought something on EMI?",
     "clip": null
-   }
+   },
+   "folk": true
   }
  ],
  "title_en": "The truth about EMI",

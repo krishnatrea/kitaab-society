@@ -185,7 +185,7 @@
    "lines": [
     {
      "who": "barber",
-     "text": "ఛోటూ, విన్నావా? రవి ఇంట్లో తుఫాను వచ్చింది. వాళ్ళ అక్క మీనా వాడి కళ్ళు తెరిపించింది.",
+     "text": "భోమ్బోల్, విన్నావా? రవి ఇంట్లో తుఫాను వచ్చింది. వాళ్ళ అక్క మీనా వాడి కళ్ళు తెరిపించింది.",
      "en": "Chhotu, heard? Storm at Ravi's place. His sister Meena opened his eyes.",
      "fact": 0,
      "lie": false,
@@ -469,7 +469,8 @@
     "text": "అరే, ఇలా చప్పుడు చేయకుండా వినడమేంటి? ఇటు రండి, చెప్పండి! మీ ఇంట్లో ఎవరైనా EMI మీద ఏమైనా కొన్నారా?",
     "en": "Why just listen quietly? Come here, tell us! Has anyone at your home bought something on EMI?",
     "clip": null
-   }
+   },
+   "folk": true
   }
  ],
  "title_en": "The truth about EMI",

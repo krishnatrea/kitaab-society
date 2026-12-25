@@ -1,0 +1,475 @@
+{
+ "title": "दवाई के label का सच",
+ "title_en": "The truth about medicine labels",
+ "by": "Kitaab Society",
+ "kind": "skill",
+ "unit": "page",
+ "scenes": [
+  {
+   "title": "ಹಳೆ ಮಾತ್ರೆ, ಹೊಸ ಜ್ವರ!",
+   "about": "ಸರಿತಾ ಅತ್ತೆಯವರಿಗೆ ಜ್ವರ ಬಂದಿದೆ, ಆದ್ರೆ ಮನೆಯಲ್ಲಿ ಹಳೆ ಮೆಡಿಸಿನ್ ಡಬ್ಬಿ ಫುಲ್ ಆಗಿದೆ. ಅತ್ತೆಯವರಿಗೆ ಆ ಹಳೆ ಮಾತ್ರೆಗಳ ಮೇಲೆ ನಂಬಿಕೆ ಜಾಸ್ತಿ. ಸರಿತಾ ಒಂದೊಂದೇ ಸ್ಟ್ರಿಪ್ ತಿರುಗಿಸಿ ಆ ಸಣ್ಣ ಅಕ್ಷರಗಳನ್ನೆಲ್ಲ ಓದುತ್ತಿದ್ದಾಳೆ.",
+   "style": "cheriyal",
+   "folk": true,
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    1,
+    5
+   ],
+   "tellers": [
+    "nurse",
+    "old_man"
+   ],
+   "know": {
+    "nurse": "उसी doctor के दवाख़ाने में काम करती हैं",
+    "old_man": "सरिता की सास के साथ रोज़ सुबह टहलते हैं"
+   },
+   "cast": {
+    "sarita": {
+     "name": "ಸರಿತಾ",
+     "kaun": "घर की बहू",
+     "look": "woman",
+     "colour": 0
+    },
+    "saas": {
+     "name": "ಅತ್ತೆ",
+     "kaun": "जिन्हें बुख़ार है",
+     "look": "old_woman",
+     "colour": 1
+    },
+    "doctor": {
+     "name": "ಡಾಕ್ಟರ್",
+     "kaun": "मोहल्ले के doctor",
+     "look": "doctor",
+     "colour": 2
+    }
+   },
+   "facts": [
+    {
+     "id": 1,
+     "fact": "ಮಾತ್ರೆಯ ಹೆಸರು, ಎಷ್ಟು mg ಇದೆ, ಮತ್ತೆ expiry ಡೇಟ್ ಓದಬೇಕು.",
+     "rumour": null,
+     "book": {
+      "page": 1,
+      "mark": "पढ़ो: दवा का नाम, कितने mg की है, और expiry की",
+      "text": "पहला नियम: दवा खाने से पहले तीन चीज़ें पढ़ो: दवा का नाम, कितने mg की है, और expiry की तारीख़। तारीख़ निकल गई हो तो मत खाओ। पत्ती को काटते समय ध्यान रखो कि नाम और तारीख़ वाला हिस्सा आख़िर तक बचा रहे।"
+     },
+     "fact_en": "You should check the medicine name, the mg, and the expiry date.",
+     "rumour_en": null
+    },
+    {
+     "id": 2,
+     "fact": "ನೆಗಡಿನ ಮಾತ್ರೆ ಮತ್ತೆ ಜ್ವರದ ಮಾತ್ರೆ, ಎರಡರಲ್ಲೂ paracetamol ಇತ್ತು.",
+     "rumour": null,
+     "book": {
+      "page": 2,
+      "mark": "थीं, उसमें भी वही दवा थी जो बुख़ार की नई गोली में है",
+      "text": "Doctor ने दो दवाएँ लिखीं। घर आकर सरिता ने देखा कि सर्दी की जो गोली सास पहले से खा रही थीं, उसमें भी वही दवा थी जो बुख़ार की नई गोली में है, paracetamol। Company के नाम अलग थे, पर अंदर की दवा एक थी। दोनों साथ खातीं तो दुगुनी ख़ुराक हो जाती।"
+     },
+     "fact_en": "The cold pill and the fever pill were both paracetamol.",
+     "rumour_en": null
+    },
+    {
+     "id": 3,
+     "fact": "ದೊಡ್ಡ ಅಕ್ಷರದಲ್ಲಿ ಕಂಪನಿ ಹೆಸರು ಇರುತ್ತೆ, ಸಣ್ಣದಾಗಿ ಅಸಲಿ ಮೆಡಿಸಿನ್ ಹೆಸರು ಇರುತ್ತೆ.",
+     "rumour": null,
+     "book": {
+      "page": 2,
+      "mark": "और छोटे अक्षर में असली दवा का",
+      "text": "दूसरा नियम: बड़े अक्षर में company का दिया नाम होता है, और छोटे अक्षर में असली दवा का नाम। छोटा वाला ज़रूर पढ़ो। Paracetamol ज़्यादा हो जाए तो liver को नुकसान पहुँचता है। Doctor को हमेशा बताओ कि पहले से कौन सी दवा चल रही है।"
+     },
+     "fact_en": "The company name is in big letters, the actual medicine is in small.",
+     "rumour_en": null
+    },
+    {
+     "id": 4,
+     "fact": "Antibiotic ಎಷ್ಟು ದಿನ ಬರೆದಿದ್ದಾರೋ ಅಷ್ಟು ದಿನ ತಿನ್ನಿ, ನೀವೇ ನಿಲ್ಲಿಸಬೇಡಿ.",
+     "rumour": null,
+     "book": {
+      "page": 3,
+      "mark": "कि जितने दिन लिखी है, उतने दिन खाओ, और बीच में खुद से बंद मत",
+      "text": "दूसरी दवा antibiotic थी, पाँच दिन की। तीसरे दिन बुख़ार उतर गया। सास बोलीं, \"अब तो मैं ठीक हूँ, बाकी गोलियाँ अगली बार के लिए रख दो।\" सरिता ने doctor को phone किया। Doctor ने कहा कि जितने दिन लिखी है, उतने दिन खाओ, और बीच में खुद से बंद मत करो।"
+     },
+     "fact_en": "Take antibiotics for the full prescribed duration; don't stop on your own.",
+     "rumour_en": null
+    },
+    {
+     "id": 5,
+     "fact": "SOS ಅಂದ್ರೆ ಬರೀ ಅವಶ್ಯಕತೆ ಇದ್ದಾಗ ಮಾತ್ರ ಅಂತ.",
+     "rumour": "ಪರ್ಚಿ ಮೇಲೆ SOS ನೋಡಿದ ತಕ್ಷಣ ಇಡೀ ಮನೆ ಅತ್ತೆಯವರನ್ನ ಎತ್ತಿಕೊಂಡು ಹಾಸ್ಪಿಟಲ್‌ಗೆ ಓಡಿದರು.",
+     "book": {
+      "page": 4,
+      "mark": "बार। SOS यानी सिर्फ़ ज़रूरत पड़ने",
+      "text": "पर्ची पर कुछ छोटे शब्द होते हैं। OD यानी दिन में एक बार। BD यानी दिन में दो बार। TDS यानी दिन में तीन बार। SOS यानी सिर्फ़ ज़रूरत पड़ने पर। AC यानी खाने से पहले, और PC यानी खाने के बाद। सास को लगा था कि SOS का मतलब तुरंत अस्पताल भागो है।"
+     },
+     "fact_en": "SOS means only if necessary.",
+     "rumour_en": "The moment they saw SOS on the slip, the whole house rushed the mother-in-law to the hospital in their arms.",
+     "true_shot": {
+      "place": "room",
+      "people": [
+       {
+        "who": "saas",
+        "does": "stand",
+        "holds": "letter"
+       }
+      ],
+      "things": [],
+      "mood": "peace"
+     },
+     "lie_shot": {
+      "place": "hospital",
+      "people": [
+       {
+        "who": "sarita",
+        "does": "run"
+       },
+       {
+        "who": "saas",
+        "does": "stand"
+       }
+      ],
+      "things": [],
+      "mood": "hurry"
+     }
+    },
+    {
+     "id": 6,
+     "fact": "ಮೆಡಿಸಿನ್ ಅನ್ನು ಶಾಖ, ತೇವಾಂಶ ಮತ್ತು ಬಿಸಿಲಿನಿಂದ ದೂರ ಇಡಬೇಕು.",
+     "rumour": null,
+     "book": {
+      "page": 5,
+      "mark": "दवा को रसोई की गरमी, bathroom की नमी और खिड़की की धूप से दूर",
+      "text": "दवा को रसोई की गरमी, bathroom की नमी और खिड़की की धूप से दूर, सूखी ठंडी जगह रखो। बच्चों की पहुँच से ऊपर रखो, और बच्चों को यह कहकर दवा मत खिलाओ कि यह toffee है। पीने की दवा चाय के चम्मच से नहीं, उसके साथ आए नाप से पिलाओ, क्योंकि हर चम्मच का नाप अलग होता है।"
+     },
+     "fact_en": "Medicine should be kept away from heat, moisture, and sunlight.",
+     "rumour_en": null
+    },
+    {
+     "id": 7,
+     "fact": "ಡಬ್ಬಿ ಖಾಲಿ ಮಾಡಿದಾಗ ಏಳು ಹಳೆ ಮಾತ್ರೆಗಳು ಮತ್ತೆ ಒಂದು ಕಳೆದುಹೋಗಿದ್ದ ಕಿವಿಯೋಲೆ ಸಿಕ್ಕಿತು.",
+     "rumour": "ಡಬ್ಬಿ ಖಾಲಿ ಮಾಡಿದಾಗ ಅತ್ತೆಯವರ ಮದುವೆಯ ಪೂರ್ತಿ ನೌಲಖಾ ಹಾರ ಸಿಕ್ಕಿತು.",
+     "book": {
+      "page": 5,
+      "mark": "किया। उसमें सात दवाइयाँ पुरानी निकलीं, और एक खोई हुई बाली भी",
+      "text": "आख़िरी नियम: दवा के बाद चेहरा सूज जाए, साँस लेने में दिक्कत हो या पूरे शरीर पर दाने निकलें, तो अगली ख़ुराक मत लो और तुरंत अस्पताल जाओ। सरिता ने उस दिन पूरा डिब्बा ख़ाली किया। उसमें सात दवाइयाँ पुरानी निकलीं, और एक खोई हुई बाली भी मिली।"
+     },
+     "fact_en": "Emptying the box revealed seven old medicines and one lost earring.",
+     "rumour_en": "Emptying the box revealed the mother-in-law's entire wedding necklace.",
+     "true_shot": {
+      "place": "room",
+      "people": [
+       {
+        "who": "sarita",
+        "does": "give",
+        "holds": "ring"
+       }
+      ],
+      "things": [
+       "medicine"
+      ],
+      "mood": "none"
+     },
+     "lie_shot": {
+      "place": "room",
+      "people": [
+       {
+        "who": "sarita",
+        "does": "wow",
+        "holds": "ring"
+       }
+      ],
+      "things": [],
+      "mood": "joy"
+     }
+    }
+   ],
+   "lies": [
+    5,
+    7
+   ],
+   "lines": [
+    {
+     "who": "old_man",
+     "text": "ಸಾರಮ್ಮಾ ಸಿಸ್ಟರ್, ಸರಿತಾ ಅತ್ತೆ ದಿನಾ ನನ್ನ ಜೊತೆ ವಾಕಿಂಗ್ ಬರ್ತಾರೆ. ಮೂರು ದಿನದಿಂದ ಜ್ವರ ಇದೆ, ಆದ್ರೆ ನಂಬಿಕೆ ಮಾತ್ರ ಕಳೆದ ವರ್ಷದ ಮಾತ್ರೆಗಳ ಮೇಲೆ!",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Sister Saramma, Sarita's mother-in-law walks with me daily. Three days of fever, and she trusts last year's strip of pills!",
+     "shot": 0
+    },
+    {
+     "who": "nurse",
+     "text": "ತಾತಾ, ಆ ಸ್ಟ್ರಿಪ್ ತಿರುಗಿಸಿ ಮೂರು ವಿಷಯ ಓದಬೇಕು - ಹೆಸರು, ಎಷ್ಟು mg ಇದೆ, ಮತ್ತೆ expiry ಡೇಟ್.",
+     "fact": 1,
+     "lie": false,
+     "clip": null,
+     "en": "Tata, flip the strip and check three things: the name, how many mg, and the expiry date.",
+     "shot": 0
+    },
+    {
+     "who": "old_man",
+     "text": "ನನ್ನ expiry ಕೂಡ ಎಲ್ಲೋ ಬರೆದಿರಬಹುದು, ಆದ್ರೆ ನನಗೆ ಕನ್ನಡಕ ಸಿಗುತ್ತಿಲ್ಲ ನೋಡಿ.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "My expiry date must be written somewhere too, but I can't find my glasses.",
+     "shot": 1
+    },
+    {
+     "who": "nurse",
+     "text": "ನಿಮ್ಮದನ್ನಂತೂ ಪ್ರತಿ ವರ್ಷ ಡಾಕ್ಟರ್ ಸಾಹೇಬರು ಜಾಸ್ತಿ ಮಾಡ್ತಾರೆ ಬಿಡಿ.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "The doctor extends yours every year anyway.",
+     "shot": 1
+    },
+    {
+     "who": "nurse",
+     "text": "ಇನ್ನೊಂದು ಕೇಳಿ, ನೆಗಡಿನ ಮಾತ್ರೆ ಮತ್ತೆ ಜ್ವರದ ಮಾತ್ರೆ, ಎರಡರಲ್ಲೂ paracetamol ಇತ್ತು! ಒಂದೇ ಸಲ ತಿಂದಿದ್ರೆ ಡಬಲ್ ಆಗಿ ಹೋಗ್ತಿತ್ತು.",
+     "fact": 2,
+     "lie": false,
+     "clip": null,
+     "en": "And listen, the cold pill and the fever pill both turned out to be paracetamol! If she took both, she'd have a double dose.",
+     "shot": 2
+    },
+    {
+     "who": "old_man",
+     "text": "ಅಯ್ಯೋ! ಹೆಸರು ಬೇರೆ, ಒಳಗಡೆ ಮಾಲು ಒಂದೇ. ಇದು ನಮ್ಮಿಬ್ಬರು ಅಳಿಯರ ತರಹ ಆಗಿದೆಯಲ್ಲ!",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Ayyo! Different names, same stuff inside. Just like my two sons-in-law.",
+     "shot": 2
+    },
+    {
+     "who": "old_man",
+     "text": "ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್ ಮೇಲೆ SOS ಅಂತ ಬರೆದಿದ್ರು. ಅದನ್ನ ನೋಡಿದ ತಕ್ಷಣ ಇಡೀ ಮನೆ ಅತ್ತೆಯವರನ್ನ ಎತ್ತಿಕೊಂಡು ಹಾಸ್ಪಿಟಲ್‌ಗೆ ಓಡಿದರು!",
+     "fact": 5,
+     "lie": true,
+     "clip": null,
+     "en": "The prescription said SOS. The moment they saw it, the whole house carried the mother-in-law in their arms and rushed to the hospital!",
+     "shot": 3
+    },
+    {
+     "who": "nurse",
+     "text": "ಹಾಸ್ಪಿಟಲ್‌ನಲ್ಲಿ ನಾನು ಕೇಳಿರಬಹುದು, ಪೇಷೆಂಟ್ ಯಾರು ಅಂತ? ಎಲ್ಲರೂ ಉಸಿರು ಬಿಡದೆ ನಿಂತಿರೋದು ಕಣ್ಣಿಗೆ ಕಟ್ಟಿಕೊಳ್ಳುತ್ತೆ.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "And at the hospital, I must have asked, 'Who is the patient?' while they were all panting.",
+     "shot": 3
+    },
+    {
+     "who": "nurse",
+     "text": "ಮೂರನೇ ದಿನ ಜ್ವರ ಇಳಿದ ಮೇಲೆ, ಉಳಿದ antibiotic ಇಟ್ಕೊಳ್ಳಿ ಅಂದ್ರು. ಆದ್ರೆ ಎಷ್ಟು ದಿನ ಬರೆದಿದ್ದಾರೋ ಅಷ್ಟು ದಿನ ತಿನ್ನಬೇಕು.",
+     "fact": 4,
+     "lie": false,
+     "clip": null,
+     "en": "On the third day the fever went, and she said, 'Put the rest of the antibiotics away.' But you take them for as many days as the doctor wrote.",
+     "shot": 4
+    },
+    {
+     "who": "old_man",
+     "text": "ಹೌದು, ನಮ್ಮ ಕಾಲದಲ್ಲಿ ಉಳಿದ ಹಲ್ವಾ ಇಟ್ಕೊಳ್ಳುತ್ತಿದ್ದೆವು, ಮೆಡಿಸಿನ್ ಅಲ್ಲ.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "Hau, in our day, we saved leftover halwa, not medicine.",
+     "shot": 4
+    },
+    {
+     "who": "old_man",
+     "text": "ಸರಿತಾ ಹೇಳ್ತಿದ್ಲು, ಮೆಡಿಸಿನ್ ಅನ್ನು ಕಿಚನ್ ಶಾಖ, ಬಾತ್‌ರೂಮ್ ತೇವಾಂಶ ಮತ್ತೆ ಬಿಸಿಲಿನಿಂದ ದೂರ ಇಡಬೇಕು ಅಂತ.",
+     "fact": 6,
+     "lie": false,
+     "clip": null,
+     "en": "And Sarita was saying the medicine must be kept away from kitchen heat, bathroom moisture, and sunlight.",
+     "shot": 5
+    },
+    {
+     "who": "nurse",
+     "text": "ಅಂದ್ರೆ ಮೆಡಿಸಿನ್‌ಗೆ ನಿಮ್ಮಂತೂ ಒಳ್ಳೆ ರೂಮ್ ಸಿಗುತ್ತೆ ಅಂತಮಾಟ್. ಬಾಗುಂದಿ ತಾತಾ!",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "So the medicine gets a better room than you. Bagundi, Tata!",
+     "shot": 5
+    },
+    {
+     "who": "nurse",
+     "text": "ಕೊನೆಗೆ ಸರಿತಾ ಆ ಡಬ್ಬಿ ಖಾಲಿ ಮಾಡಿದಾಗ, ಕೆಳಗಡೆ ಅತ್ತೆಯವರ ಮದುವೆಯ ನೌಲಖಾ ಹಾರ ಸಿಕ್ಕಿತು!",
+     "fact": 7,
+     "lie": true,
+     "clip": null,
+     "en": "Finally, Sarita emptied the box, and out came her mother-in-law's grand wedding necklace!",
+     "shot": 6
+    },
+    {
+     "who": "old_man",
+     "text": "ಹಾರಾ? ಮೆಡಿಸಿನ್ ಡಬ್ಬಿಯಲ್ಲಿ? ಅದಕ್ಕೆ ನಾನು ಹೇಳ್ತಿದ್ದೆ, ವಾಕಿಂಗ್ ಮಾಡುವಾಗ ಪದೇ ಪದೇ ನನ್ನ... ಅಂತ ಕೇಳ್ತಿದ್ರು.",
+     "fact": 0,
+     "lie": false,
+     "clip": null,
+     "en": "A necklace? In a medicine box? No wonder she kept asking me while walking every day if her...",
+     "shot": 6
+    }
+   ],
+   "pauses": [
+    5,
+    9
+   ],
+   "practice": {
+    "task": "ಒಮ್ಮೆ ಅಂದುಕೊಳ್ಳಿ, ಅಜ್ಜಿ ಕಳೆದ ವರ್ಷದ ಮಾತ್ರೆ ತಿನ್ನೋಕೆ ಹೋಗ್ತಾರೆ. ಅವ್ರನ್ನ ಪ್ರೀತಿಯಿಂದ ತಡೆದು, ಮೊದಲು ಏನನ್ನ ನೋಡಬೇಕು ಅಂತ ಹೇಳಿ.",
+    "checks": [
+     "Expiry ಡೇಟ್ ನೋಡೋಕೆ ಹೇಳಿ",
+     "ಮಾತ್ರೆಯ ಹೆಸರು ಅಥವಾ mg ಓದೋ ಬಗ್ಗೆ ಹೇಳಿ",
+     "ಡಾಕ್ಟರ್ ಅಥವಾ ಫಾರ್ಮಸಿಸ್ಟ್ ಹತ್ತಿರ ಕೇಳೋಕೆ ಹೇಳಿ"
+    ]
+   },
+   "think": {
+    "nurse": {
+     "text": "ಹೂಂ... ಇರಿ, ಸ್ವಲ್ಪ ನೆನಪು ಮಾಡ್ಕೊತೀನಿ...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
+    },
+    "old_man": {
+     "text": "ಅಯ್ಯೋ, ಇದನ್ನ ಯೋಚನೆ ಮಾಡಬೇಕಲ್ಲ...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
+    }
+   },
+   "invite": {
+    "who": "old_man",
+    "text": "ನೀವು ಹೇಳಿ, ನಿಮ್ಮ ಮನೆಯ ಮೆಡಿಸಿನ್ ಡಬ್ಬಿಯಲ್ಲಿ ಮಾತ್ರೆ ಬಿಟ್ಟು ಇನ್ನು ಏನೇನು ಸಿಗುತ್ತೆ?",
+    "clip": null,
+    "en": "You tell me, what else comes out of your house's medicine box besides medicine?"
+   },
+   "text": [
+    [
+     1,
+     "हैदराबाद में सरिता की सास को तीन दिन से बुख़ार था। घर में डिब्बा भर पुरानी दवाइयाँ रखी थीं। सास ने एक पत्ती निकाली और कहा, \"यही वाली पिछले साल दी थी, आधे घंटे में ठीक हो गई थी।\" सरिता ने पत्ती पलटी। उस पर छपी expiry की तारीख़ चार महीने पहले निकल चुकी थी।\n\nपहला नियम: दवा खाने से पहले तीन चीज़ें पढ़ो: दवा का नाम, कितने mg की है, और expiry की तारीख़। तारीख़ निकल गई हो तो मत खाओ। पत्ती को काटते समय ध्यान रखो कि नाम और तारीख़ वाला हिस्सा आख़िर तक बचा रहे।"
+    ],
+    [
+     2,
+     "Doctor ने दो दवाएँ लिखीं। घर आकर सरिता ने देखा कि सर्दी की जो गोली सास पहले से खा रही थीं, उसमें भी वही दवा थी जो बुख़ार की नई गोली में है, paracetamol। Company के नाम अलग थे, पर अंदर की दवा एक थी। दोनों साथ खातीं तो दुगुनी ख़ुराक हो जाती।\n\nदूसरा नियम: बड़े अक्षर में company का दिया नाम होता है, और छोटे अक्षर में असली दवा का नाम। छोटा वाला ज़रूर पढ़ो। Paracetamol ज़्यादा हो जाए तो liver को नुकसान पहुँचता है। Doctor को हमेशा बताओ कि पहले से कौन सी दवा चल रही है।"
+    ],
+    [
+     3,
+     "दूसरी दवा antibiotic थी, पाँच दिन की। तीसरे दिन बुख़ार उतर गया। सास बोलीं, \"अब तो मैं ठीक हूँ, बाकी गोलियाँ अगली बार के लिए रख दो।\" सरिता ने doctor को phone किया। Doctor ने कहा कि जितने दिन लिखी है, उतने दिन खाओ, और बीच में खुद से बंद मत करो।\n\nतीसरा नियम: antibiotic सर्दी ज़ुकाम के virus पर काम नहीं करती, इसलिए अपने मन से कभी मत खाओ। एक की पर्ची की दवा दूसरे को मत दो, चाहे बीमारी एक जैसी लगे।"
+    ],
+    [
+     4,
+     "पर्ची पर कुछ छोटे शब्द होते हैं। OD यानी दिन में एक बार। BD यानी दिन में दो बार। TDS यानी दिन में तीन बार। SOS यानी सिर्फ़ ज़रूरत पड़ने पर। AC यानी खाने से पहले, और PC यानी खाने के बाद। सास को लगा था कि SOS का मतलब तुरंत अस्पताल भागो है।\n\nलिखावट समझ न आए तो अंदाज़ा मत लगाओ, doctor या दवा की दुकान पर बैठे pharmacist से पूछो और पत्ती पर pen से लिखवा लो कि कब खानी है।"
+    ],
+    [
+     5,
+     "दवा को रसोई की गरमी, bathroom की नमी और खिड़की की धूप से दूर, सूखी ठंडी जगह रखो। बच्चों की पहुँच से ऊपर रखो, और बच्चों को यह कहकर दवा मत खिलाओ कि यह toffee है। पीने की दवा चाय के चम्मच से नहीं, उसके साथ आए नाप से पिलाओ, क्योंकि हर चम्मच का नाप अलग होता है।\n\nआख़िरी नियम: दवा के बाद चेहरा सूज जाए, साँस लेने में दिक्कत हो या पूरे शरीर पर दाने निकलें, तो अगली ख़ुराक मत लो और तुरंत अस्पताल जाओ। सरिता ने उस दिन पूरा डिब्बा ख़ाली किया। उसमें सात दवाइयाँ पुरानी निकलीं, और एक खोई हुई बाली भी मिली।"
+    ]
+   ],
+   "title_en": "Old Strip, New Fever",
+   "missing": [
+    "holds: medicine",
+    "things: letter"
+   ],
+   "shots": [
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "saas",
+       "does": "read",
+       "holds": "letter"
+      }
+     ],
+     "things": [
+      "medicine"
+     ],
+     "mood": "question"
+    },
+    {
+     "place": "hospital",
+     "people": [
+      {
+       "who": "doctor",
+       "does": "talk"
+      },
+      {
+       "who": "saas",
+       "does": "stand"
+      }
+     ],
+     "things": [],
+     "mood": "none"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "saas",
+       "does": "eat"
+      }
+     ],
+     "things": [
+      "medicine"
+     ],
+     "mood": "confused"
+    },
+    {
+     "place": "hospital",
+     "people": [
+      {
+       "who": "sarita",
+       "does": "run"
+      },
+      {
+       "who": "saas",
+       "does": "stand"
+      }
+     ],
+     "things": [],
+     "mood": "hurry"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "saas",
+       "does": "think"
+      }
+     ],
+     "things": [
+      "food"
+     ],
+     "mood": "none"
+    },
+    {
+     "place": "kitchen",
+     "people": [
+      {
+       "who": "sarita",
+       "does": "work"
+      }
+     ],
+     "things": [
+      "stove"
+     ],
+     "mood": "none"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "sarita",
+       "does": "wow",
+       "holds": "ring"
+      }
+     ],
+     "things": [],
+     "mood": "joy"
+    }
+   ]
+  }
+ ],
+ "lang": "kn"
+}

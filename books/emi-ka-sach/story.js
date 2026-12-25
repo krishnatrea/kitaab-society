@@ -186,19 +186,23 @@ window.STORY = {
    "lines": [
     {
      "who": "barber",
-     "text": "छोटू, सुना? रवि के घर में तूफ़ान आया है। उसकी बहन मीना ने उसकी आँखें खोल दीं।",
-     "en": "Chhotu, heard? Storm at Ravi's place. His sister Meena opened his eyes.",
+     "text": "की रे भोम्बोल, सुना? रवि के घर में तूफ़ान आया है। उसकी बहन मीना ने उसकी आँखें खोल दीं।",
+     "en": "Bhombol, heard? Storm at Ravi's place. His sister Meena opened his eyes.",
      "fact": 0,
      "lie": false,
-     "shot": 0
+     "shot": 0,
+     "clip": "s0_00_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "tea_seller",
-     "text": "अब क्या हुआ? फिर कोई नया phone ले लिया क्या?",
+     "text": "ओ माँ! अब क्या हुआ? फिर कोई नया phone ले लिया क्या?",
      "en": "Now what? Did he buy another new phone?",
      "fact": 0,
      "lie": false,
-     "shot": 0
+     "shot": 0,
+     "clip": "s0_01_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "barber",
@@ -206,31 +210,39 @@ window.STORY = {
      "en": "Exactly! Trapped in installments. Meena explained the whole math to him.",
      "fact": 0,
      "lie": false,
-     "shot": 1
+     "shot": 1,
+     "clip": "s0_02_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "tea_seller",
-     "text": "चाय पियो, tension कम होगी। वैसे गणित क्या था?",
+     "text": "चाय पियो कनाई दा, tension कम होगी। वैसे गणित क्या था?",
      "en": "Have tea, tension will fade. By the way, what was the math?",
      "fact": 0,
      "lie": false,
-     "shot": 1
+     "shot": 1,
+     "clip": "s0_03_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "barber",
-     "text": "अरे, उसने बताया कि No Cost EMI लेने पर कोई अतिरिक्त पैसा या ब्याज नहीं देना पड़ता।",
+     "text": "आरे बाबा, उसने बताया कि No Cost EMI लेने पर कोई अतिरिक्त पैसा या ब्याज नहीं देना पड़ता।",
      "en": "She said in No Cost EMI, you don't pay any extra money or interest.",
      "fact": 2,
      "lie": true,
-     "shot": 1
+     "shot": 1,
+     "clip": "s0_04_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "tea_seller",
-     "text": "ये तो जादू है!",
+     "text": "दारुण! ये तो जादू है!",
      "en": "That's magic!",
      "fact": 0,
      "lie": false,
-     "shot": 2
+     "shot": 2,
+     "clip": "s0_05_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "barber",
@@ -238,7 +250,9 @@ window.STORY = {
      "en": "Not magic, brains! Like 10% flat interest means the actual annual cost is just 10%.",
      "fact": 3,
      "lie": true,
-     "shot": 2
+     "shot": 2,
+     "clip": "s0_06_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "tea_seller",
@@ -246,7 +260,9 @@ window.STORY = {
      "en": "Ravi didn't even know paying only minimum due on credit cards leads to heavy interest on the rest.",
      "fact": 6,
      "lie": false,
-     "shot": 3
+     "shot": 3,
+     "clip": "s0_07_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "barber",
@@ -254,7 +270,9 @@ window.STORY = {
      "en": "Poor guy! His budget was cut like my scissors.",
      "fact": 0,
      "lie": false,
-     "shot": 3
+     "shot": 3,
+     "clip": "s0_08_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "tea_seller",
@@ -262,7 +280,9 @@ window.STORY = {
      "en": "Now he's alert. Says missing an installment leads to late fees and a drop in credit score.",
      "fact": 5,
      "lie": false,
-     "shot": 4
+     "shot": 4,
+     "clip": "s0_09_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "barber",
@@ -270,15 +290,19 @@ window.STORY = {
      "en": "Right. And if you must take a loan, ask for the APR. It adds interest and required fees to show the real yearly cost.",
      "fact": 4,
      "lie": false,
-     "shot": 5
+     "shot": 5,
+     "clip": "s0_10_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "tea_seller",
-     "text": "सीख गया लड़का। अब तो हिसाब माँगता है।",
+     "text": "भालो! सीख गया लड़का। अब तो हिसाब माँगता है।",
      "en": "The boy learned. Now he asks for calculations.",
      "fact": 0,
      "lie": false,
-     "shot": 5
+     "shot": 5,
+     "clip": "s0_11_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "barber",
@@ -286,15 +310,19 @@ window.STORY = {
      "en": "By the way, those 500 you borrowed from me last month, the interest...",
      "fact": 0,
      "lie": false,
-     "shot": 6
+     "shot": 6,
+     "clip": "s0_12_kalighat.mp3",
+     "mono": true
     },
     {
      "who": "tea_seller",
-     "text": "अरे! वो तो No Cost EMI था ना?",
+     "text": "आरे कनाई दा! वो तो No Cost EMI था ना?",
      "en": "Wait! That was a No Cost EMI, right?",
      "fact": 0,
      "lie": false,
-     "shot": 6
+     "shot": 6,
+     "clip": "s0_13_kalighat.mp3",
+     "mono": true
     }
    ],
    "pauses": [
@@ -439,12 +467,27 @@ window.STORY = {
      "मीना ने रवि को तीन सवाल सिखाए, जो हर EMI से पहले दुकानदार या bank से पूछने हैं। पहला: सब किस्तें और fees जोड़कर मैं कुल कितना दूँगा? दूसरा: आज नकद दूँ तो कीमत कितनी है? तीसरा: किस्त छूट गई या पैसा पहले चुकाना हो, तो कितना charge लगेगा?\n\nEMI बुरी चीज़ नहीं है। काम की चीज़ हो, ब्याज समझ में आता हो और किस्त जेब में आराम से आती हो, तो EMI मदद करती है। रवि ने तीनों सवाल पूछे, हिसाब लगाया, और फिर phone उसी दिन नहीं खरीदा। उसने तीन महीने पैसे जोड़े और नकद 18,500 में वही phone ले लिया। बचे हुए पैसों से उसने मीना को समोसे खिलाए, नकद में।"
     ]
    ],
+   "think": {
+    "barber": {
+     "text": "हम्म... रुको, ज़रा याद करने दो...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": "think_barber_kalighat.mp3"
+    },
+    "tea_seller": {
+     "text": "हम्म... रुको, ज़रा याद करने दो...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": "think_tea_seller_kalighat.mp3"
+    }
+   },
    "invite": {
     "who": "barber",
     "text": "अरे, ऐसे चुपचाप क्या सुनना? इधर आओ, बताओ! तुम्हारे घर में किसी ने EMI पर कुछ लिया है?",
-    "en": "Why just listen quietly? Come here, tell us! Has anyone at your home bought something on EMI?"
-   }
+    "en": "Why just listen quietly? Come here, tell us! Has anyone at your home bought something on EMI?",
+    "clip": "s0_invite_kalighat.mp3"
+   },
+   "folk": true
   }
  ],
- "title_en": "The truth about EMI"
+ "title_en": "The truth about EMI",
+ "by": "Kitaab Society"
 };

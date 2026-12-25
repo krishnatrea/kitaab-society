@@ -185,12 +185,12 @@
    "lines": [
     {
      "who": "barber",
-     "text": "Chhotu, did you hear? There's a storm at Ravi's place. His sister Meena has opened his eyes.",
+     "text": "Bhombol, did you hear? There's a storm at Ravi's place. His sister Meena has opened his eyes.",
      "en": "Chhotu, heard? Storm at Ravi's place. His sister Meena opened his eyes.",
      "fact": 0,
      "lie": false,
      "shot": 0,
-     "clip": null
+     "clip": "en_s0_00_kalighat.mp3"
     },
     {
      "who": "tea_seller",
@@ -199,7 +199,7 @@
      "fact": 0,
      "lie": false,
      "shot": 0,
-     "clip": null
+     "clip": "en_s0_01.mp3"
     },
     {
      "who": "barber",
@@ -208,7 +208,7 @@
      "fact": 0,
      "lie": false,
      "shot": 1,
-     "clip": null
+     "clip": "en_s0_02.mp3"
     },
     {
      "who": "tea_seller",
@@ -217,7 +217,7 @@
      "fact": 0,
      "lie": false,
      "shot": 1,
-     "clip": null
+     "clip": "en_s0_03.mp3"
     },
     {
      "who": "barber",
@@ -226,7 +226,7 @@
      "fact": 2,
      "lie": true,
      "shot": 1,
-     "clip": null
+     "clip": "en_s0_04.mp3"
     },
     {
      "who": "tea_seller",
@@ -235,7 +235,7 @@
      "fact": 0,
      "lie": false,
      "shot": 2,
-     "clip": null
+     "clip": "en_s0_05.mp3"
     },
     {
      "who": "barber",
@@ -244,7 +244,7 @@
      "fact": 3,
      "lie": true,
      "shot": 2,
-     "clip": null
+     "clip": "en_s0_06.mp3"
     },
     {
      "who": "tea_seller",
@@ -253,7 +253,7 @@
      "fact": 6,
      "lie": false,
      "shot": 3,
-     "clip": null
+     "clip": "en_s0_07.mp3"
     },
     {
      "who": "barber",
@@ -468,8 +468,9 @@
     "who": "barber",
     "text": "Why just listen quietly? Come here, tell us! Has anyone at your home bought something on EMI?",
     "en": "Why just listen quietly? Come here, tell us! Has anyone at your home bought something on EMI?",
-    "clip": null
-   }
+    "clip": "en_s0_invite.mp3"
+   },
+   "folk": true
   }
  ],
  "title_en": "The truth about EMI",
