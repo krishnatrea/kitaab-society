@@ -124,7 +124,14 @@
   "Producer": "నిర్మాత",
   "Director": "దర్శకుడు",
   "Fact checker": "నిజ నిర్ధారకుడు",
-  "Gawah": "సాక్షి"
+  "Gawah": "సాక్షి",
+  "Silsila: {n} din": "వరుస: {n} రోజులు",
+  "Jhooth pakde: {n}": "పట్టుకున్న అబద్ధాలు: {n}",
+  "Galiyan poori: {n}": "పూర్తైన వీధులు: {n}",
+  "Aaj ki gali baaki hai. Silsila mat todo!": "ఈరోజు వీధి మిగిలి ఉంది. వరుస తెంచకండి!",
+  "Score bhejo": "స్కోర్ పంపు",
+  "Score copy ho gaya": "స్కోర్ కాపీ అయింది",
+  "Kitaab Society mein maine {k} / {n} jhooth pakde. Tum kitne pakdoge?": "Kitaab Society లో నేను {k} / {n} అబద్ధాలు పట్టుకున్నాను. నువ్వు ఎన్ని పట్టుకుంటావు?"
  },
  "names": {
   "woman": "శర్మ ఆంటీ",

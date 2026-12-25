@@ -124,7 +124,14 @@
   "Producer": "નિર્માતા",
   "Director": "દિગ્દર્શક",
   "Fact checker": "સત્ય ચકાસનાર",
-  "Gawah": "સાક્ષી"
+  "Gawah": "સાક્ષી",
+  "Silsila: {n} din": "સળંગ: {n} દિવસ",
+  "Jhooth pakde: {n}": "પકડેલાં જૂઠાણાં: {n}",
+  "Galiyan poori: {n}": "પૂરી ગલીઓ: {n}",
+  "Aaj ki gali baaki hai. Silsila mat todo!": "આજની ગલી બાકી છે. સળંગ વાંચન તોડશો નહીં!",
+  "Score bhejo": "સ્કોર મોકલો",
+  "Score copy ho gaya": "સ્કોર કૉપિ થયો",
+  "Kitaab Society mein maine {k} / {n} jhooth pakde. Tum kitne pakdoge?": "Kitaab Society માં મેં {k} / {n} જૂઠાણાં પકડ્યાં. તમે કેટલાં પકડશો?"
  },
  "names": {
   "woman": "શર્મા આંટી",

@@ -63,6 +63,9 @@ class Pretend:
     def hear(self, sound, kind, lang="hi"):
         time.sleep(self.slow); return "आंटी, मिलावट नहीं थी, घी पर तो बस बहस हुई थी"
 
+    def read(self, image, lang="hi", keep=0.0):
+        time.sleep(self.slow); self.kept = keep; return "निर्मला ने खिड़की से झाँका।"
+
 
 ai = Pretend()
 site = server.Site(ai, lambda folder, keep: ai)
@@ -124,6 +127,10 @@ assert call("POST", "/api/reply", ask, Origin="https://evil.example")[0] == 403 
 # 4. The mic.
 assert "बहस" in call("POST", "/api/hear", b"x" * 900, Content_Type="audio/webm;codecs=opus")[1]["text"]
 assert call("POST", "/api/hear", b"x" * 900, Content_Type="text/plain")[0] == 400 and call("POST", "/api/hear", b"x" * 400_001, Content_Type="audio/webm")[0] == 413
+# A photographed PDF page goes to Document AI, which must leave enough credits for the book it belongs to.
+assert call("POST", "/api/read?lang=hi", b"x" * 600_000, Content_Type="image/jpeg")[1]["text"] == "निर्मला ने खिड़की से झाँका।" and ai.kept >= server.KEEP + server.BOOK
+assert call("POST", "/api/read", b"x" * 900, Content_Type="image/jpeg")[0] == 400 and call("POST", "/api/read", b"x" * 9000, Content_Type="image/png")[0] == 400 and call("POST", "/api/read", b"x" * 900_001, Content_Type="image/jpeg")[0] == 413
+assert talk.plain("# अध्याय 1\n\n![photo](a.png)\nवह **चुप** रही।\n| क | ख |") == "अध्याय 1\n\nवह चुप रही।\nक ख"
 # 5. A new book, with voices, that only its link opens. Then a skill book with practice.
 new = dict(title="Meri kitaab", kind="story", text=t.TEXT, allowed=True)
 code, j = call("POST", "/api/books", new); assert code == 200, j

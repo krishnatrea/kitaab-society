@@ -1,5 +1,6 @@
 // Reads a PDF on the phone itself. The file never leaves it; only the text of the pages you pick is sent.
-// Many Hindi PDFs lose letters when their text is copied, and old books are photos of pages. Those pages are read by eye (OCR), also on the phone.
+// Many Hindi PDFs lose letters when their text is copied, and old books are photos of pages. Those pages are read by eye (OCR):
+// by Sarvam's Document AI when the server has credits, which sends a picture of each chosen page, otherwise on the phone.
 // The two readers come from jsDelivr, at fixed versions, and only when somebody opens a PDF.
 const PDF = (() => {
   const MOST = 30;  // pages one book can bring
@@ -74,18 +75,25 @@ const PDF = (() => {
     c.width = Math.round(view.width); c.height = Math.round(view.height);
     await p.render({canvas: c, viewport: view}).promise; p.cleanup(); return c;
   }
-  // Reads pages a to b by eye. Returns them in the same form as read(), empty outside a to b.
-  async function look(a, b, lang, tell = () => {}, go = () => true) {
+  const rows = text => { let y = 0; return text.split('\n').flatMap(l => { y -= l.trim() ? 10 : 8; return l.trim() ? [{y, h: 10, text: l.replace(/\s+/g, ' ').trim()}] : []; }); };
+  async function eyes(lang) {
     if (!window.Tesseract) await new Promise((ok, no) => { const s = document.createElement('script'); s.src = EYES; s.onload = ok; s.onerror = () => no(new Bad('net')); document.head.append(s); });
-    const eye = await Tesseract.createWorker([EYE[lang], lang === 'en' ? 'hin' : 'eng'], 1), raw = []; let sure = false;
+    return Tesseract.createWorker([EYE[lang], lang === 'en' ? 'hin' : 'eng'], 1);
+  }
+  // Reads pages a to b by eye. Returns them in the same form as read(), empty outside a to b.
+  // ask(canvas) is Sarvam's Document AI on the server. If it fails once, the phone's own OCR reads the rest.
+  async function look(a, b, lang, tell = () => {}, go = () => true, ask = null) {
+    const raw = []; let eye = null, sure = false;
     try {
       for (let i = a; i <= b && go(); i++) {
         tell(i - a, b - a + 1);
-        const page = await draw(i, 1500); let {data} = await eye.recognize(page), y = 0; const all = (data.text.match(/[\p{L}\p{M}]/gu) || []).length, latin = (data.text.match(/[a-z]/gi) || []).length;
+        if (ask) { try { raw.push(rows(await ask(await draw(i, 1240)))); continue; } catch { ask = null; } }
+        eye ??= await eyes(lang);
+        const page = await draw(i, 1500); let {data} = await eye.recognize(page); const all = (data.text.match(/[\p{L}\p{M}]/gu) || []).length, latin = (data.text.match(/[a-z]/gi) || []).length;
         if (!sure && all > 200) { sure = true; await eye.reinitialize(latin > all / 2 ? 'eng' : lang === 'en' ? 'hin' : EYE[lang]); ({data} = await eye.recognize(page)); }  // one language reads cleaner than two
-        raw.push(data.text.split('\n').flatMap(l => { y -= l.trim() ? 10 : 8; return l.trim() ? [{y, h: 10, text: l.replace(/\s+/g, ' ').trim()}] : []; }));
+        raw.push(rows(data.text));
       }
-    } finally { eye.terminate(); }
+    } finally { eye?.terminate(); }
     return [...Array(a - 1).fill(''), ...clean(raw)];
   }
   const pick = (pages, a, b) => pages.slice(a - 1, b).map((p, i) => p && `[page ${a + i}]\n${p}`).filter(Boolean).join('\n\n');

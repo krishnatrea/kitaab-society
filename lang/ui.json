@@ -123,5 +123,12 @@
  "Producer": "Producer",
  "Director": "Director",
  "Fact checker": "Fact checker",
- "Gawah": "Witness"
+ "Gawah": "Witness",
+ "Silsila: {n} din": "Streak: {n} days",
+ "Jhooth pakde: {n}": "Lies caught: {n}",
+ "Galiyan poori: {n}": "Lanes finished: {n}",
+ "Aaj ki gali baaki hai. Silsila mat todo!": "Today's lane is waiting. Don't break the streak!",
+ "Score bhejo": "Share score",
+ "Score copy ho gaya": "Score copied",
+ "Kitaab Society mein maine {k} / {n} jhooth pakde. Tum kitne pakdoge?": "I caught {k} / {n} lies in Kitaab Society. How many can you catch?"
 }

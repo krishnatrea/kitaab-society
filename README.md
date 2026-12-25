@@ -30,6 +30,7 @@ The first scene covers pages 10–15 of *Nirmala*. We corrected two facts and ch
 - **Token Factory:** Gemma 4 writes the gossip and the live replies.
 - **Bulbul v4 Flash:** gives each aunty a voice.
 - **Saaras v4:** turns what you say into text for the mic, and was used to check that the recorded speech is clear.
+- **Document AI (Parse):** reads scanned PDF pages, in all 11 languages, when you bring your own book.
 
 ## Try it
 
@@ -99,7 +100,7 @@ uv run --env-file .env add_book.py emi-ka-sach --by "Kitaab Society"
 
 ## From a PDF to a neighbourhood
 
-Choose a PDF and pick up to 30 pages. The phone reads the file itself, and only the text of those pages is sent. Many Hindi PDFs lose letters when their text is copied, and old books are scans, so the phone reads such pages as pictures instead (OCR, free, a few minutes on a phone). Then a crew takes over:
+Choose a PDF and pick up to 30 pages. The phone reads the file itself, and only the text of those pages is sent. Many Hindi PDFs lose letters when their text is copied, and old books are scans, so such pages are read as pictures instead (OCR). When live talk is on, a picture of each chosen page goes to Sarvam's Document AI (0.5 credits a page; it always leaves enough credits for the book itself). Otherwise, or if Document AI fails, the phone reads them with Tesseract (free, a few minutes). Then a crew takes over:
 
 | Who | What they do |
 | --- | --- |

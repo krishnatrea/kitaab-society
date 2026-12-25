@@ -129,6 +129,13 @@ class Site:
         self.live(who); self.limit(who, "hear", 40, 3600)
         return dict(text=self.ai.hear(sound, kind, lang)[:900])
 
+    def read(self, image, kind, who, lang="hi"):
+        """One photographed page of a PDF, read by Sarvam's Document AI. Too few credits: the page reads it with its own OCR instead."""
+        if kind.split(";")[0].strip() != "image/jpeg" or len(image) < 2000:
+            raise No(400, "यह पन्ना पढ़ा नहीं गया।")
+        self.live(who); self.limit(who, "read", 60, 3600)
+        return dict(text=self.ai.read(image, lang, KEEP + BOOK + (0 if judge(who) else JUDGE_KEEP))[:20000])
+
     def make(self, d, who):
         title, text, kind = " ".join(str(d.get("title", "")).split())[:80], str(d.get("text", "")).strip(), d.get("kind")
         count = len(text.split())
@@ -217,7 +224,7 @@ def handler(site):
         def do_POST(self):
             try:
                 path, size = urlsplit(self.path).path, int(self.headers.get("Content-Length") or 0)
-                if size > (900_000 if path == "/api/books" else 400_000):
+                if size > (900_000 if path in ("/api/books", "/api/read") else 400_000):
                     for _ in range(min(size, 4_000_000) // 65536 + 1):  # take it in first, or the browser never sees the answer
                         if not self.rfile.read(min(65536, size)):
                             break
@@ -229,6 +236,8 @@ def handler(site):
                     raise No(403, "यह माँग किसी और जगह से आई है।")
                 if path == "/api/hear":
                     return self.send(200, site.hear(body, self.headers.get("Content-Type", ""), self.who(), tongue.known(parse_qs(urlsplit(self.path).query).get("lang", ["hi"])[0])))
+                if path == "/api/read":
+                    return self.send(200, site.read(body, self.headers.get("Content-Type", ""), self.who(), tongue.known(parse_qs(urlsplit(self.path).query).get("lang", ["hi"])[0])))
                 job = {"/api/reply": site.reply, "/api/practice": site.practice, "/api/voices": site.voices, "/api/books": site.make}.get(path)
                 if not job:
                     raise No(404, "यहाँ कुछ नहीं है।")
