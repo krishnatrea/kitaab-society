@@ -124,7 +124,14 @@
   "Producer": "প্রযোজক",
   "Director": "পরিচালক",
   "Fact checker": "সত্য যাচাইকারী",
-  "Gawah": "সাক্ষী"
+  "Gawah": "সাক্ষী",
+  "Silsila: {n} din": "ধারা: {n} দিন",
+  "Jhooth pakde: {n}": "মিথ্যে ধরা: {n}",
+  "Galiyan poori: {n}": "গলি শেষ: {n}",
+  "Aaj ki gali baaki hai. Silsila mat todo!": "আজকের গলি বাকি। ধারা ভেঙো না!",
+  "Score bhejo": "স্কোর পাঠাও",
+  "Score copy ho gaya": "স্কোর কপি হয়েছে",
+  "Kitaab Society mein maine {k} / {n} jhooth pakde. Tum kitne pakdoge?": "Kitaab Society-তে আমি {k} / {n} মিথ্যে ধরেছি। তুমি কটা ধরবে?"
  },
  "names": {
   "woman": "শর্মা আন্টি",

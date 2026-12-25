@@ -6,9 +6,19 @@ const el = (tag, cls = '', text = '') => { const e = document.createElement(tag)
 const button = (label, fn, cls = '', en) => { const b = el('button', cls, label); b.type = 'button'; if (en) b.append(el('span', 't', en)); b.onclick = () => fn(b); return b; };
 
 // ---------- what this phone remembers ----------
-let mem = {made: [], notes: {}, en: true, job: null, lang: null};
+let mem = {made: [], notes: {}, en: true, job: null, lang: null, days: []};
 try { mem = {...mem, ...JSON.parse(localStorage.getItem('kitaab') || '{}')}; } catch {}
 const keep = () => { try { localStorage.setItem('kitaab', JSON.stringify(mem)); } catch {} };
+// ---------- the reading habit: a lane finished on a day keeps the streak alive ----------
+const dayOf = (back = 0) => { const d = new Date(); d.setDate(d.getDate() - back); return d.toLocaleDateString('en-CA'); };
+const readToday = () => { if (!mem.days.includes(dayOf())) { mem.days.push(dayOf()); keep(); } };
+const streak = () => { let n = 0, back = mem.days.includes(dayOf()) ? 0 : 1; while (mem.days.includes(dayOf(back + n))) n++; return n; };
+function habit() {
+  const done = Object.values(mem.notes).filter(n => n?.done); if (!done.length) return null;
+  const c = el('div', 'card about habit'), r = el('div', 'stats'), s = streak();
+  r.append(el('b', '', '🔥 ' + t('Silsila: {n} din', {n: s})), el('b', '', '🕵️ ' + t('Jhooth pakde: {n}', {n: done.reduce((a, n) => a + (n.found || 0), 0)})), el('b', '', '📖 ' + t('Galiyan poori: {n}', {n: done.length})));
+  c.append(r); if (!mem.days.includes(dayOf())) c.append(el('p', '', t('Aaj ki gali baaki hai. Silsila mat todo!'))); return c;
+}
 // ---------- languages. Each sentence in the code is a key; lang/xx.json holds what people read ----------
 const LANGS = CATALOG.languages; let pack = {};
 const t = (s, v = {}) => (pack.ui?.[s] ?? s).replace(/\{(\w+)\}/g, (_, k) => v[k] ?? '');
@@ -67,7 +77,7 @@ async function shelf(on) {
 async function home(path) {
   const me = ++view; let b;
   try { b = await load(path); } catch (e) { b = null; }
-  const parts = [topCard(), await shelf(path)]; if (me !== view) return;
+  const parts = [topCard(), await shelf(path), habit()].filter(Boolean); if (me !== view) return;
   if (!b) parts.push(Object.assign(el('div', 'card about'), {textContent: t('यह किताब नहीं मिली। शायद link अधूरा है।')}));
   else {
     if (path.startsWith('made/') && !mem.made.some(m => m.book === path)) { mem.made.push({book: path, title: b.title, kind: b.kind}); keep(); }
@@ -370,9 +380,11 @@ function openPage(k, hit) {
 }
 const openFact = f => { openPage(Math.max(0, scene.text.findIndex(([n]) => n === f.book.page)), f.book.mark); if (story.lang) { $('bookF').textContent = f.fact; $('bookF').hidden = false; } }; // the page stays in the book's language, so say in yours what it proves
 function diary(trust) {
-  st.done = true; save(); const lies = scene.facts.filter(f => scene.lies.includes(f.id)), liars = new Set(lies.map(f => scene.lines.find(l => l.fact === f.id)?.who));
+  st.done = true; save(); readToday(); const lies = scene.facts.filter(f => scene.lies.includes(f.id)), liars = new Set(lies.map(f => scene.lines.find(l => l.fact === f.id)?.who));
   const count = () => [t('Jhooth the {n}, tumne pakde {k}.', {n: lies.length, k: st.found}), trust && t(liars.has(trust) ? '{who} par bharosa? Jhooth unhi ki baaton mein tha!' : '{who} par bharosa sahi tha.', {who: name(trust)}), st.pages.length ? t('Tumne asli kitaab ke panne khole: {n}.', {n: st.pages.length}) : t('Ab asli panna kholkar dekho.')].filter(Boolean).join(' ');
   $('score').textContent = count();
+  $('share').textContent = t('Score bhejo');
+  $('share').onclick = async () => { const d = {title: 'Kitaab Society', text: t('Kitaab Society mein maine {k} / {n} jhooth pakde. Tum kitne pakdoge?', {k: st.found, n: lies.length}) + (streak() > 1 ? ' 🔥 ' + t('Silsila: {n} din', {n: streak()}) : ''), url: location.href}; try { if (navigator.share) await navigator.share(d); else { await navigator.clipboard.writeText(`${d.text} ${d.url}`); $('share').textContent = t('Score copy ho gaya'); } } catch {} };
   $('notes').replaceChildren(...[...scene.facts].sort((a, b) => scene.lies.includes(b.id) - scene.lies.includes(a.id) || a.book.page - b.book.page).map(f => {
     const lie = scene.lies.includes(f.id), n = el('div', 'note' + (lie ? ' lie' : '')), d = el('div'), sus = st.marks.includes(f.id), hi = (c, x) => { const p = el('p', c, x); p.lang = $('say').lang; return p; };
     if (lie) d.append(hi('heard', f.rumour), el('div', 't', f.rumour_en || ''));

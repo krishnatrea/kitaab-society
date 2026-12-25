@@ -124,7 +124,14 @@
   "Producer": "ನಿರ್ಮಾಪಕ",
   "Director": "ನಿರ್ದೇಶಕ",
   "Fact checker": "ಸತ್ಯ ಪರೀಕ್ಷಕ",
-  "Gawah": "ಸಾಕ್ಷಿ"
+  "Gawah": "ಸಾಕ್ಷಿ",
+  "Silsila: {n} din": "ಸರಣಿ: {n} ದಿನ",
+  "Jhooth pakde: {n}": "ಹಿಡಿದ ಸುಳ್ಳುಗಳು: {n}",
+  "Galiyan poori: {n}": "ಮುಗಿದ ಓಣಿಗಳು: {n}",
+  "Aaj ki gali baaki hai. Silsila mat todo!": "ಇಂದಿನ ಓಣಿ ಬಾಕಿ ಇದೆ. ಸರಣಿ ಮುರಿಯಬೇಡಿ!",
+  "Score bhejo": "ಸ್ಕೋರ್ ಕಳುಹಿಸು",
+  "Score copy ho gaya": "ಸ್ಕೋರ್ ನಕಲಾಯಿತು",
+  "Kitaab Society mein maine {k} / {n} jhooth pakde. Tum kitne pakdoge?": "Kitaab Society ಯಲ್ಲಿ ನಾನು {k} / {n} ಸುಳ್ಳುಗಳನ್ನು ಹಿಡಿದೆ. ನೀನು ಎಷ್ಟು ಹಿಡಿಯುವೆ?"
  },
  "names": {
   "woman": "ಶರ್ಮಾ ಆಂಟಿ",

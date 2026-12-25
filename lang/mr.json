@@ -124,7 +124,14 @@
   "Producer": "निर्माता",
   "Director": "दिग्दर्शक",
   "Fact checker": "सत्य तपासनीस",
-  "Gawah": "साक्षीदार"
+  "Gawah": "साक्षीदार",
+  "Silsila: {n} din": "सलग: {n} दिवस",
+  "Jhooth pakde: {n}": "पकडलेली खोटी: {n}",
+  "Galiyan poori: {n}": "पूर्ण गल्ल्या: {n}",
+  "Aaj ki gali baaki hai. Silsila mat todo!": "आजची गल्ली बाकी आहे. सलग वाचन मोडू नका!",
+  "Score bhejo": "स्कोर पाठवा",
+  "Score copy ho gaya": "स्कोर कॉपी झाला",
+  "Kitaab Society mein maine {k} / {n} jhooth pakde. Tum kitne pakdoge?": "Kitaab Society मध्ये मी {k} / {n} खोटी पकडली. तुम्ही किती पकडाल?"
  },
  "names": {
   "woman": "शर्मा आंटी",

@@ -124,7 +124,14 @@
   "Producer": "தயாரிப்பாளர்",
   "Director": "இயக்குநர்",
   "Fact checker": "உண்மை சரிபார்ப்பவர்",
-  "Gawah": "சாட்சி"
+  "Gawah": "சாட்சி",
+  "Silsila: {n} din": "தொடர்: {n} நாள்",
+  "Jhooth pakde: {n}": "பிடித்த பொய்கள்: {n}",
+  "Galiyan poori: {n}": "முடித்த தெருக்கள்: {n}",
+  "Aaj ki gali baaki hai. Silsila mat todo!": "இன்றைய தெரு காத்திருக்கிறது. தொடரை உடைக்காதே!",
+  "Score bhejo": "மதிப்பெண் அனுப்பு",
+  "Score copy ho gaya": "மதிப்பெண் நகலெடுக்கப்பட்டது",
+  "Kitaab Society mein maine {k} / {n} jhooth pakde. Tum kitne pakdoge?": "Kitaab Society-யில் நான் {k} / {n} பொய்களைப் பிடித்தேன். நீ எத்தனை பிடிப்பாய்?"
  },
  "names": {
   "woman": "ஷர்மா ஆன்ட்டி",
