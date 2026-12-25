@@ -94,6 +94,7 @@ mark{background:#ffd95e;color:inherit;padding:1px 2px;border-radius:3px}
 .stamp{justify-self:start;align-self:start;font-weight:800;font-size:15px;padding:1px 10px;border-radius:7px;border:3px solid;transform:rotate(-6deg);color:var(--green)}
 .lie .stamp{color:var(--red)}
 .note p{font-weight:700;font-size:17px;line-height:1.35}
+.note.plain{display:block}.note.plain p{max-width:68ch}.note.plain p:not(:first-child){margin-top:6px;font-weight:500;font-size:16px;line-height:1.5}
 .note .heard{text-decoration:line-through;text-decoration-color:var(--red);font-weight:500}
 .note .heard+.t{margin-bottom:8px}
 .note .you{font-weight:700;font-size:14.5px;color:var(--green)}
