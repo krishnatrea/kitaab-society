@@ -27,9 +27,10 @@ function languages() {
   return s;
 }
 let live = false, server = {live: false, books: 0, words: 16000, least: 250};
-async function checkServer() { try { const r = await fetch('api/status'); if (r.ok) server = await r.json(); } catch {} live = server.live; }
+const pass = () => mem.judge ? {'X-Kitaab-Judge': mem.judge} : {};  // a judge's link lets this phone use the credits kept for judges
+async function checkServer() { try { const r = await fetch('api/status', {headers: pass()}); if (r.ok) server = await r.json(); } catch {} live = server.live; }
 async function post(url, body, type = 'application/json') {
-  let r; try { r = await fetch(url, {method: 'POST', headers: {'Content-Type': type}, body: type === 'application/json' ? JSON.stringify(body) : body, signal: AbortSignal.timeout(60000)}); } catch { throw Error(t('मोहल्ले से संपर्क टूट गया। फिर से कोशिश करो।')); }
+  let r; try { r = await fetch(url, {method: 'POST', headers: {'Content-Type': type, ...pass()}, body: type === 'application/json' ? JSON.stringify(body) : body, signal: AbortSignal.timeout(60000)}); } catch { throw Error(t('मोहल्ले से संपर्क टूट गया। फिर से कोशिश करो।')); }
   const d = await r.json().catch(() => ({}));
   if (!r.ok) { if (r.status === 503) live = false; throw Error(t(d.why || 'कुछ गड़बड़ हो गई।')); }
   return d;
@@ -395,4 +396,5 @@ function route() {
   const m = location.hash.match(/^#\/(books\/[a-z0-9-]+|made\/[\w-]{16})(?:\/(\d))?$/);
   if (location.hash === '#/nayi') newBook(); else if (m && m[2]) lane(m[1], +m[2]); else home(m ? m[1] : 'books/nirmala');
 }
+const invited = location.hash.match(/^#\/judge\/([\w-]{8,64})$/); if (invited) { mem.judge = invited[1]; keep(); history.replaceState(null, '', '#/'); }
 addEventListener('hashchange', route); checkServer(); speakIn(mem.lang || (navigator.languages || []).map(l => l.slice(0, 2)).map(l => l === 'or' ? 'od' : l).find(l => l !== 'en' && LANGS[l]) || 'hi').then(route);

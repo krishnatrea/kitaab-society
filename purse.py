@@ -7,7 +7,7 @@ import json, os, threading, time
 from contextlib import contextmanager
 from pathlib import Path
 
-LEDGER = Path(__file__).parent / "gossip_test/spend.json"  # shared with gossip_test.py, so the cap covers everything
+LEDGER = Path(os.environ["KITAAB_DATA"]) / "spend.json" if os.environ.get("KITAAB_DATA") else Path(__file__).parent / "gossip_test/spend.json"  # shared with gossip_test.py, so the cap covers everything
 CAP = float(os.environ.get("KITAAB_CAP", "inf"))  # credits in total, if you want such a limit. Listed prices leave out GST
 DAY = float(os.environ.get("KITAAB_DAILY", 30.0))  # credits in one day
 _lock, _held = threading.RLock(), [0.0]

@@ -1,0 +1,40 @@
+# Hosting on Fly.io. HOSTING.md has the steps. Secrets are never written here.
+app = "kitaab-society"   # must be unique on Fly.io: change it if the name is taken
+primary_region = "sin"   # Singapore
+
+[env]
+  HOST = "0.0.0.0"
+  PORT = "8080"
+  TZ = "IST-5:30"        # the daily limit starts again at midnight in India
+  KITAAB_DATA = "/data"
+  KITAAB_IP_HEADER = "Fly-Client-IP"
+  KITAAB_DAILY = "30"    # credits a day, for everybody together
+  KITAAB_JUDGE_KEEP = "10"   # of those, only for people with the judge link
+
+[mounts]
+  source = "kitaab_data"
+  destination = "/data"
+  initial_size = "1GB"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "off"   # always awake, so nobody waits at the gate
+  auto_start_machines = false
+  min_machines_running = 1
+
+  [http_service.concurrency]
+    type = "requests"
+    soft_limit = 60
+    hard_limit = 100
+
+  [[http_service.checks]]
+    grace_period = "15s"
+    interval = "30s"
+    timeout = "5s"
+    method = "GET"
+    path = "/api/status"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "256mb"

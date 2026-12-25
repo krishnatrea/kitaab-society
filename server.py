@@ -5,8 +5,10 @@
 Without a key, or when the credits run low, recorded books still play. Only live talk and new books switch off.
 Settings: PORT, HOST, KITAAB_DAILY (credits a day), KITAAB_KEEP (how many of those new books must leave for live talk),
 KITAAB_BOOK (the most one new book may cost), KITAAB_CAP (credits in total, no limit unless you set one).
+Online (see HOSTING.md): KITAAB_DATA (a folder that survives restarts), KITAAB_IP_HEADER (where the host writes the visitor's address),
+KITAAB_JUDGE (a secret code; whoever opens /#/judge/CODE may use the credits kept for judges), KITAAB_JUDGE_KEEP (how many a day).
 """
-import json, os, re, secrets, shutil, threading, time
+import hashlib, hmac, ipaddress, json, os, re, secrets, shutil, signal, sys, threading, time
 from collections import defaultdict, deque
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -15,10 +17,12 @@ from urllib.parse import parse_qs, urlsplit
 import director, purse, talk, tongue
 
 HERE = Path(__file__).parent
-ROOT = HERE  # where books/ is
-MADE = HERE / "made"  # books people bring. Only someone who has the link can open one
+ROOT = Path(os.environ.get("KITAAB_DATA") or HERE)  # where books/ is
+MADE = ROOT / "made"  # books people bring. Only someone who has the link can open one
 KEEP = float(os.environ.get("KITAAB_KEEP", 5.0))
 BOOK = float(os.environ.get("KITAAB_BOOK", 8.0))
+JUDGE = os.environ.get("KITAAB_JUDGE", "").strip()
+JUDGE_KEEP = float(os.environ.get("KITAAB_JUDGE_KEEP", 10.0)) if JUDGE else 0.0
 PER_SCENE = 1.2  # a new lane, without voices. Those are made when somebody listens
 MIN_WORDS, MAX_WORDS, MAX_SCENES = 250, 16000, 4  # 30 full pages
 OPEN = re.compile(r"(index\.html|(app|pdf)\.js|app\.css|library\.html|stage\.html|art-map\.html|library/[a-z]+\.js|books/shelf\.json|lang/[a-z]{2}\.json|books/[a-z0-9-]+/[a-z0-9_]+\.(json|js|mp3)|made/[A-Za-z0-9_-]{16}/(story(_[a-z]{2})?\.json|[a-z0-9_]+\.mp3))")
@@ -33,16 +37,22 @@ class No(Exception):
         super().__init__(why); self.code, self.why = code, why
 
 
+def judge(who):
+    return who.startswith("judge ")
+
+
 class Site:
     def __init__(self, ai=None, book_ai=None):
         key = bool(os.environ.get("SARVAM_API_KEY"))
         self.ai = ai or (talk.Sarvam() if key else None)
-        self.book_ai = book_ai or (lambda folder: talk.Sarvam(folder, keep=KEEP, budget=BOOK))
-        self.jobs, self.making, self.voicing, self.lock = {}, threading.Lock(), threading.Lock(), threading.Lock()
+        self.book_ai = book_ai or (lambda folder, keep: talk.Sarvam(folder, keep=keep, budget=BOOK))
+        self.jobs, self.voicing, self.lock = {}, threading.Lock(), threading.Lock()
+        self.making = {False: threading.Lock(), True: threading.Lock()}  # one new book at a time, and one more for a judge
         self.seen = defaultdict(deque)
 
     def limit(self, who, what, most, secs):
-        """At most `most` calls in `secs` seconds from one address."""
+        """At most `most` calls in `secs` seconds from one address. A judge gets five times as many."""
+        most *= 5 if judge(who) else 1
         with self.lock:
             now, q = time.time(), self.seen[who, what]
             while q and q[0] < now - secs:
@@ -54,9 +64,10 @@ class Site:
                 for k in [k for k, v in self.seen.items() if not v or v[-1] < now - 86400]:
                     del self.seen[k]
 
-    def status(self):
-        live = bool(self.ai) and purse.left() > 0.3
-        return dict(live=live, books=int(min(MAX_SCENES, max(0, (purse.left() - KEEP) // PER_SCENE))) if self.ai else 0, words=MAX_WORDS, least=MIN_WORDS)
+    def status(self, who=""):
+        left = purse.left() - (0 if judge(who) else JUDGE_KEEP)
+        live = bool(self.ai) and left > 0.3
+        return dict(live=live, books=int(min(MAX_SCENES, max(0, (left - KEEP) // PER_SCENE))) if self.ai else 0, words=MAX_WORDS, least=MIN_WORDS)
 
     def find(self, name, lang="hi"):
         if not re.fullmatch(r"books/[a-z0-9-]+|made/[A-Za-z0-9_-]{16}", str(name)):
@@ -76,8 +87,8 @@ class Site:
             raise No(400, "यह गली नहीं मिली।")
         return scenes[i]
 
-    def live(self):
-        if not self.status()["live"]:
+    def live(self, who):
+        if not self.status(who)["live"]:
             raise No(503, "आज के credits ख़त्म। रिकॉर्ड की हुई गपशप सुन सकते हो।")
 
     # ---- what the page can ask for
@@ -87,7 +98,7 @@ class Site:
             raise No(400, "कुछ सुनाई नहीं दिया।")
         told = {i for i in d.get("told", []) if type(i) is int} & {f["id"] for f in scene["facts"]}
         said = [dict(who=t["who"], text=str(t["text"])[:400]) for t in d.get("talk", [])[-20:] if isinstance(t, dict) and t.get("who") in ["user", *scene["tellers"]] and "text" in t]
-        self.live(); self.limit(who, "talk", 30, 3600)
+        self.live(who); self.limit(who, "talk", 30, 3600)
         return talk.reply(self.ai, scene, said, told, text, tongue.known(d.get("lang")))
 
     def voices(self, d, who):
@@ -99,7 +110,7 @@ class Site:
         with self.voicing:
             book = json.loads(path.read_text()); s = book["scenes"][i]; lang = tongue.known(book.get("lang"))
             if jobs := talk.few(s, i, start, lang):
-                self.live(); self.limit(who, "voices", 80, 3600)
+                self.live(who); self.limit(who, "voices", 80, 3600)
                 talk.record(self.ai, book, path.parent, lang=lang, jobs=jobs)
                 new = path.with_suffix(".new"); new.write_text(json.dumps(book, ensure_ascii=False, indent=1)); new.replace(path)
         return dict(lines={n: l.get("clip") for n, l in enumerate(s["lines"])}, invite=(s.get("invite") or {}).get("clip"))
@@ -108,14 +119,14 @@ class Site:
         scene, text = self.scene(d), " ".join(str(d.get("text", "")).split())[:900]
         if not scene.get("practice") or not text:
             raise No(400, "कुछ सुनाई नहीं दिया।")
-        self.live(); self.limit(who, "talk", 30, 3600)
+        self.live(who); self.limit(who, "talk", 30, 3600)
         return talk.practice(self.ai, scene, text, tongue.known(d.get("lang")))
 
     def hear(self, sound, kind, who, lang="hi"):
         kind = SOUNDS.get(kind.split(";")[0].strip())
         if not kind or len(sound) < 500:
             raise No(400, "कुछ सुनाई नहीं दिया।")
-        self.live(); self.limit(who, "hear", 40, 3600)
+        self.live(who); self.limit(who, "hear", 40, 3600)
         return dict(text=self.ai.hear(sound, kind, lang)[:900])
 
     def make(self, d, who):
@@ -125,25 +136,26 @@ class Site:
             raise No(400, "किताब का नाम, हिस्सा और इजाज़त, तीनों चाहिए।")
         if not MIN_WORDS <= count <= MAX_WORDS:
             raise No(400, f"इसमें {count} शब्द हैं। {MIN_WORDS} से {MAX_WORDS} शब्द चाहिए।")
-        scenes = self.status()["books"]  # the producer may use fewer
+        scenes = self.status(who)["books"]  # the producer may use fewer
         if not scenes:
             raise No(503, "अभी नई किताब के लिए credits कम हैं।")
-        if not self.making.acquire(blocking=False):
+        making = self.making[judge(who)]
+        if not making.acquire(blocking=False):
             raise No(429, "एक किताब अभी बन रही है। थोड़ी देर में आना।")
         try:
             self.limit(who, "make", 3, 86400)
         except No:
-            self.making.release(); raise
+            making.release(); raise
         name = secrets.token_urlsafe(12)
         job = self.jobs[name] = dict(state="making", step=STEPS["producer"], lanes=[], book="", why="")
-        threading.Thread(target=self.work, args=(name, job, title, text, kind, scenes, tongue.known(d.get("lang"))), daemon=True).start()
+        threading.Thread(target=self.work, args=(name, job, title, text, kind, scenes, tongue.known(d.get("lang")), KEEP + (0 if judge(who) else JUDGE_KEEP), making), daemon=True).start()
         return dict(id=name)
 
-    def work(self, name, job, title, text, kind, scenes, lang):
+    def work(self, name, job, title, text, kind, scenes, lang, keep, making):
         folder = MADE / name
         try:
             folder.mkdir(parents=True)
-            ai, now = self.book_ai(folder / "replies"), {}
+            ai, now = self.book_ai(folder / "replies", keep), {}
 
             def tell(i, step, plan):
                 now[i] = STEPS[step]
@@ -163,12 +175,12 @@ class Site:
             shutil.rmtree(folder, ignore_errors=True)
             job.update(state="failed", why=why)
         finally:
-            self.making.release()
+            making.release()
 
 
 def handler(site):
     class Page(BaseHTTPRequestHandler):
-        protocol_version, server_version, sys_version = "HTTP/1.1", "Kitaab", ""
+        protocol_version, server_version, sys_version, timeout = "HTTP/1.1", "Kitaab", "", 75  # a silent connection is dropped
 
         def send(self, code, body, kind=".json", cache="no-store"):
             body = body if isinstance(body, bytes) else json.dumps(body, ensure_ascii=False).encode()
@@ -180,13 +192,19 @@ def handler(site):
                 self.wfile.write(body)
 
         def who(self):
-            ahead = self.headers.get("X-Forwarded-For") if os.environ.get("TRUST_PROXY") else None
-            return ahead.split(",")[-1].strip() if ahead else self.client_address[0]
+            """The visitor's address, for the limits. It stays in memory and is never written down."""
+            who = self.headers.get(os.environ.get("KITAAB_IP_HEADER") or "-") or self.client_address[0]
+            try:
+                ip = ipaddress.ip_address(who.strip())
+                who = str(ipaddress.ip_network((ip, 64), strict=False)) if ip.version == 6 else str(ip)  # one home owns a whole /64
+            except ValueError:
+                who = self.client_address[0]
+            return "judge " + who if JUDGE and hmac.compare_digest(self.headers.get("X-Kitaab-Judge", "").encode(), JUDGE.encode()) else who
 
         def do_GET(self):
             path = urlsplit(self.path).path.lstrip("/") or "index.html"
             if path == "api/status":
-                return self.send(200, site.status())
+                return self.send(200, site.status(self.who()))
             if m := re.fullmatch(r"api/jobs/([A-Za-z0-9_-]{16})", path):
                 job = site.jobs.get(m[1])
                 return self.send(200 if job else 404, job or dict(why="यह किताब नहीं मिली।"))
@@ -238,7 +256,23 @@ def serve(site, port, host="127.0.0.1"):
     return ThreadingHTTPServer((host, port), handler(site))
 
 
+def settle(data):
+    """Online: the voices of the books on the shelf go to the disk that survives restarts. New versions of those books replace the old ones."""
+    shipped, books = HERE / "books", data / "books"
+    mark = hashlib.sha256(b"".join(str(p.relative_to(shipped)).encode() + p.read_bytes() for p in sorted(shipped.rglob("*")) if p.is_file())).hexdigest()
+    seal = data / "books.version"
+    if not books.is_dir() or not seal.is_file() or seal.read_text() != mark:
+        shutil.rmtree(books, ignore_errors=True); shutil.copytree(shipped, books); seal.write_text(mark)
+    if os.getuid() == 0:  # a fresh disk belongs to root. Take what is needed, then stop being root
+        for p in [data, *data.rglob("*")]:
+            os.chown(p, 1000, 1000)
+        os.setgroups([]); os.setgid(1000); os.setuid(1000)
+
+
 if __name__ == "__main__":
+    signal.signal(signal.SIGTERM, lambda *_: sys.exit(0))  # the host asks us to stop
+    if ROOT != HERE:
+        settle(ROOT)
     port, site = int(os.environ.get("PORT", 8130)), Site()
     s = site.status()
     print(f"Kitaab Society: http://localhost:{port}   live talk {'on' if s['live'] else 'off'}, new books {'on' if s['books'] else 'off'}, {purse.spent(purse.today()):.2f} credits used today, at most {purse.DAY:g} a day", flush=True)

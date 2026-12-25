@@ -58,6 +58,8 @@ uv run --env-file .env server.py
 
 The mic works on `localhost` or over HTTPS.
 
+**Online:** [HOSTING.md](HOSTING.md) has the steps for Fly.io, the judge link and how to switch everything off.
+
 **The art library:** open `library.html` to see every drawing and persona, or `stage.html` to watch the first scene staged with it. Neither needs a key.
 
 **The director:** `--plan` shows the likely cost and calls nothing. Remove it to make the scenes, which needs a key and spends credits.

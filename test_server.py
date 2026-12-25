@@ -65,7 +65,7 @@ class Pretend:
 
 
 ai = Pretend()
-site = server.Site(ai, lambda folder: ai)
+site = server.Site(ai, lambda folder, keep: ai)
 
 
 def start(port):
@@ -179,6 +179,24 @@ codes = [call("POST", "/api/reply", ask)[0] for _ in range(32)]; assert codes[-1
 site.seen.clear(); ai.broke = True; assert call("POST", "/api/reply", ask)[0] == 503; ai.broke = False
 purse.LEDGER.write_text(json.dumps([dict(what="x", credits=49.8, day=purse.today())])); assert call("GET", "/api/status")[1] | dict(words=0, least=0) == dict(live=False, books=0, words=0, least=0)
 assert call("POST", "/api/reply", ask)[0] == 503 and call("GET", "/books/nirmala/story.json")[0] == 200
+# 7b. Judges keep credits of their own, and more patience. The address comes from the host's header only when we ask for that.
+server.JUDGE, server.JUDGE_KEEP = "secret-code", 10.0; site.seen.clear(); J = dict(X_Kitaab_Judge="secret-code")
+purse.LEDGER.write_text(json.dumps([dict(what="x", credits=42, day=purse.today())]))
+assert [call("GET", "/api/status", **h)[1]["live"] for h in ({}, dict(X_Kitaab_Judge="wrong"), dict(X_Kitaab_Judge="é"), J)] == [False, False, False, True]
+assert call("POST", "/api/reply", ask)[0] == 503 and call("POST", "/api/reply", ask, **J)[0] == 200 and call("POST", "/api/books", new)[0] == 503 and call("GET", "/api/status", **J)[1]["books"] == 2
+purse.LEDGER.write_text("[]"); assert {call("POST", "/api/reply", ask, **J)[0] for _ in range(40)} == {200}
+site.seen.clear(); site.making[False].acquire(); assert call("POST", "/api/books", new)[0] == 429; x = call("POST", "/api/books", new, **J); assert x[0] == 200 and finish(x[1]["id"])["state"] == "ready"; site.making[False].release()
+server.JUDGE, server.JUDGE_KEEP = "", 0.0; assert call("GET", "/api/status", X_Kitaab_Judge="")[0] == 200
+seen = lambda: {w for w, _ in site.seen}
+site.seen.clear(); call("POST", "/api/reply", ask, Fly_Client_IP="9.9.9.9"); assert seen() == {"127.0.0.1"}, "nobody may choose an address"
+os.environ["KITAAB_IP_HEADER"] = "Fly-Client-IP"; site.seen.clear()
+for ip in ("9.9.9.9", "2001:db8:1:2::1", "2001:db8:1:2:ffff::9", "nonsense"):
+    call("POST", "/api/reply", ask, Fly_Client_IP=ip)
+assert seen() == {"9.9.9.9", "2001:db8:1:2::/64", "127.0.0.1"}, seen(); del os.environ["KITAAB_IP_HEADER"]; site.seen.clear()
+# 7c. The disk that survives restarts: voices made there stay, until the shelf itself changes.
+disk = TMP / "disk"; disk.mkdir(); (disk / "made").mkdir(); (disk / "made/x").write_text("mine"); server.settle(disk); (disk / "books/nirmala/ta_new.mp3").write_text("voice")
+server.settle(disk); assert (disk / "books/nirmala/ta_new.mp3").exists() and (disk / "books/nirmala/story.json").exists()
+(disk / "books.version").write_text("old"); server.settle(disk); assert not (disk / "books/nirmala/ta_new.mp3").exists() and (disk / "made/x").read_text() == "mine"
 # 8. The purse never lets calls running side by side pass the limit of the day, and does not charge for an error answer.
 purse.LEDGER.write_text(json.dumps([dict(what="old", credits=500, day="2026-01-01"), dict(what="older", credits=500, day=None)])); assert purse.left() == 50, "earlier days do not count, and there is no total limit"
 helper = director.Sarvam(TMP, budget=1.0)
