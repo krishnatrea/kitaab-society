@@ -103,7 +103,7 @@ Choose a PDF and pick up to 30 pages. The phone reads the file itself, and only 
 
 | Who | What they do |
 | --- | --- |
-| Producer | Splits the pages into mohallas and up to 4 lanes, gives each mohalla its own art style, and picks two neighbours who will clash. One of them talks in slang |
+| Producer | Splits the pages into mohallas and up to 4 lanes, gives each mohalla its own art style, and picks two neighbours who will clash. One of them talks in slang. Also works out the full names of people the book cuts short (भाल०) or a scan misread (मुवन) |
 | Director | Reads each lane's pages, writes the gossip and stages the pictures |
 | Fact checker | Proves every fact on its page. Later checks the finished gossip: the lies must sound true, and events nobody planted are taken out |
 | Witness | Asks of each neighbour: would you say it like that, and how do you know? Rewrites up to 4 weak lines, never the ones with news |
