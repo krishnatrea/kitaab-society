@@ -74,8 +74,14 @@ def bare(text):
     return "".join(out).split()
 
 
+SMALL = set("hai hain ka ki ke ko mein aur toh nahi nahin kya wo woh ye yeh bhi gaya gayi kar karke mujhe tumko unhone uske apna apni ek kuch kaise".split())  # little Hindi words that no English sentence needs
+
+
 def respelt(hindi, texts, lang):
     """Is this only the Hindi, written in other letters? Real translations share under a third of their words with it, Punjabi up to half. Respelt Hindi shares more."""
+    if lang == "en":
+        words = [w for t in texts for w in re.findall("[a-z]+", t.lower())]
+        return sum(w in SMALL for w in words) > 0.04 * max(25, len(words))
     pairs = [(set(bare(h)), bare(t)) for h, t in zip(hindi, texts)]
     return sum(w in h for h, ws in pairs for w in ws) > (0.55 if lang == "pa" else 0.42) * max(12, sum(len(ws) for _, ws in pairs))
 
@@ -162,7 +168,7 @@ def translate(ai, book, lang):
             return list(got.values())
         ask = (f"You write funny neighbourhood gossip in {language}, the way people really talk at home, never bookish. You turn Hindi gossip into {language}.",
             f"""Put each numbered sentence into spoken {language}, in {language} script, people's names too. Everyday English words may stay in English, as people say them.
-Every value must be real {language}: never copy the Hindi sentence, and never write Hindi words in {language} letters. Answer all {len(src)} numbers, written 1, 2, 3.
+Every value must be real {language}: never copy the Hindi sentence, and never write Hindi words in {language} letters.{" \"Bablu phone lene gaya tha\" is Hindi, not English: write \"Bablu went to buy a phone\"." if lang == "en" else ""} Answer all {len(src)} numbers, written 1, 2, 3.
 Keep every fact, number and name exactly the same. A joke should be funny in {language}, so change the wording if needed, but never what happened.
 The two gossiping neighbours are: {', '.join(f"{name(k, art=folk(s))} = {name(k, lang, folk(s))}" for k in s['tellers'])}. Use these names.{f" They come from {CATALOG['styles'][s['style']]}: keep a light touch of that place in how they talk." if folk(s) else ""}
 Keep every family word the same person: दादी is a grandmother and never a grandfather, चाचा is an uncle, भतीजा a nephew. Slang keeps its meaning, never word for word.

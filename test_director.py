@@ -103,7 +103,23 @@ try:
     run(fake(), kind="skill"); raise AssertionError("skill without practice was accepted")
 except d.Problem as e:
     assert "practice" in str(e)
-assert run(fake(read=READ | dict(practice=dict(task="अपना महीने का budget बोलो", checks=["कमाई", "खर्च", "बचत"]))), kind="skill")["scenes"][0]["practice"]["checks"][2] == "बचत"
+SKILL = READ | dict(practice=dict(task="अपना महीने का budget बोलो", checks=["कमाई", "खर्च", "बचत"]))
+judged = lambda ok, n=7, **bad: dict(results=[dict(id=i, fact_ok=True, rumour_false=i in (3, 7), harm=False, rule=False) | ({} if i in ok else bad) for i in range(1, n + 1)])
+assert run(fake(read=SKILL, verify=judged((3, 7))), kind="skill")["scenes"][0]["practice"]["checks"][2] == "बचत"
+# 7b. A skill book never tells a harmful lie or a wrong rule, not even when nothing else is left. It asks for harmless ones, or tells fewer lies.
+tale = dict(facts=[{k: f[k] for k in ("fact", "quote", "rumour")} for f in READ["facts"][:2]])
+fresh = lambda **bad: dict(results=[dict(id=i, fact_ok=True, rumour_false=True, harm=False, rule=False) | bad for i in (8, 9)])
+line = lambda ids: edit(WRITE, lambda w: [l.update(baat_id=ids[i] if i < len(ids) else 0) for i, l in enumerate(w["lines"])])
+truths = lambda ids: edit(STAGE, lambda x: x.update(truths=[dict(x["truths"][0], id=i) for i in ids] or []))
+heard = lambda ids: dict(results=[dict(id=i, told_as_true=True, given_away=False) for i in ids])
+for bad in (dict(harm=True), dict(rule=True), dict(harm=None), dict(harm="no")):
+    s = run(fake(read=SKILL, verify=[judged((), **bad), fresh()], tales=tale, write=line([1, 8, 9, 2, 3, 4]), listen=heard([8, 9]), stage=truths([8, 9])), kind="skill")["scenes"][0]
+    assert s["lies"] == [8, 9] and {l["fact"] for l in s["lines"] if l["lie"]} == {8, 9}, bad
+    s = run(fake(read=SKILL, verify=[judged((3,), **bad), fresh(**bad)], tales=tale, write=line([3, 1, 2, 4, 5]), listen=heard([3]), stage=truths([3])), kind="skill")["scenes"][0]
+    assert s["lies"] == [3], "one harmless lie is better than a second one that hurts"
+    ai = fake(read=SKILL, verify=judged((), **bad), tales="no", write=line([1, 2, 4, 5, 6]), listen=heard([]), stage=truths([])); s = run(ai, kind="skill")["scenes"][0]
+    assert s["lies"] == [] and not any(l["lie"] for l in s["lines"]) and "ज़रूर हों" not in next(u for step, u in ai.calls if step == "write"), bad
+assert "Not enough" in refused(fake(verify=judged((3, 7), n=7) | dict(results=[dict(id=i, fact_ok=True, rumour_false=False) for i in range(1, 8)]))), "a story without lies is still refused"
 
 # 8. Any two of the 34 people can gossip, and the writer is told who they are.
 ai = fake(write=edit(WRITE, lambda w: [l.update(who={"woman": "barber", "old_woman": "cook"}[l["who"]]) for l in w["lines"]]))

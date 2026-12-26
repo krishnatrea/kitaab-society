@@ -37,7 +37,7 @@ class Pretend:
             read = read | dict(facts=[f | dict(quote=" ".join(w[i * 20 + 3:i * 20 + 11])) for i, f in enumerate(read["facts"])])
         if "UNFIT" in user:
             read = read | dict(fit=False, why_not="test")
-        return json.dumps(dict(producer=self.plan(user) if step == "producer" else 0, witness=dict(people=[dict(who=k, ok=True, why="") for k in re.findall(r'"(\w+)": \{"umar"', user)], fixes=[]), read=read, verify=t.VERIFY, write=self.gossip(system) if step == "write" else 0, listen=t.LISTEN, stage=t.STAGE, reply=self.chat(user) if step == "reply" else 0,
+        return json.dumps(dict(producer=self.plan(user) if step == "producer" else 0, witness=dict(people=[dict(who=k, ok=True, why="") for k in re.findall(r'"(\w+)": \{"umar"', user)], fixes=[]), read=read, verify=dict(results=[v | dict(harm=False, rule=False) for v in t.VERIFY["results"]]), write=self.gossip(system) if step == "write" else 0, listen=t.LISTEN, stage=t.STAGE, reply=self.chat(user) if step == "reply" else 0,
             translate={str(i): LINE[asked(user)] for i in range(1, 200)}, judge=dict(caught=[3, 2, 99] if "बहस" in user.split("user ने कहा:")[-1] else []), practice=dict(done=[True, False, True], text=LINE[asked(user)] or "कमाई और बचत साफ़ बताई, शाबाश! अगली बार तीनों खर्च भी गिनाना।", en="Income and savings were clear, well done! Next time list the three expenses too."))[step], ensure_ascii=False)
 
     def plan(self, user):
@@ -200,6 +200,7 @@ site.seen.clear()
 fake, small = Pretend(), json.loads((director.HERE / "books/genz-slang/story.json").read_text()); fake.mute, fake.prompts = True, []
 assert len(tongue.translate(fake, small, "ta")["scenes"]) == 1 and [s for s, _ in fake.prompts] == ["translate", "translate", "translate_backup"], "the backup model does a lane that Sarvam's own model could not"
 hindi = [w[k] for w, k in tongue.strings(small)]
+assert tongue.respelt([], ["O Bhombol, suna? Wo Babloo naya phone lene gaya tha, par Chaman ne use bacha liya. Ghar mein jagah hai kya?"] * 3, "en") and not tongue.respelt([], ["Arre baba, did you hear? Khanna ji went to buy a phone, and Sharma ji saved him from a scam."] * 3, "en"), "Hindi in English letters is no translation"
 assert tongue.respelt(hindi, ["".join(chr(ord(c) + 0x200) if 0x900 <= ord(c) <= 0x94D else c for c in x) for x in hindi], "od") and tongue.respelt(hindi, hindi, "mr"), "Hindi in Odia letters is no translation"
 class Named(Pretend):
     def __call__(self, step, system, user, *_):

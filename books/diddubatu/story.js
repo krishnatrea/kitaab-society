@@ -9,40 +9,25 @@ window.STORY = {
  "from": "te",
  "scenes": [
   {
-   "title": "चिट्ठी और ख़ाली पलंग",
-   "about": "गोपालराव रात एक बजे गाना सुनकर घर लौटते हैं, और पत्नी कमलिनी कमरे में नहीं है। मेज़ पर उसकी लिखी एक चिट्ठी रखी है। नौकर रामुडु सब देख रहा है और हँसी रोक रहा है।",
-   "style": "cheriyal",
-   "folk": true,
-   "mohalla": "",
-   "mohalla_en": "",
-   "pages": [
-    525,
-    528
-   ],
-   "tellers": [
-    "woman",
-    "watchman"
-   ],
-   "know": {
-    "woman": "कमलिनी की सहेली की माँ हैं",
-    "watchman": "उस रात गली में पहरा दे रहे थे"
-   },
+   "title": "गोपालराव की अक्ल",
+   "title_en": "Gopalrao's Realization",
+   "about": "गोपालराव अपनी पत्नी कमलिनी को धोखा देकर गाने वाली के पास जाते थे, जिससे तंग आकर कमलिनी बिना बताए मायके चली गई। गोपालराव को अपनी गलती का अहसास हुआ और उन्होंने नौकर रामुडु को उसे वापस लाने भेजा। अंत में पता चला कि कमलिनी कहीं गई ही नहीं थी, वह घर में ही छिपी थी।",
    "cast": {
-    "gopal": {
+    "gr": {
      "name": "गोपालराव",
-     "kaun": "पढ़े लिखे पति, रात को देर से आते हैं",
+     "kaun": "कमलिनी के पति",
      "look": "man",
      "colour": 0
     },
-    "kamalini": {
+    "k": {
      "name": "कमलिनी",
-     "kaun": "गोपालराव की पत्नी, पढ़ी लिखी",
-     "look": "bride",
+     "kaun": "गोपालराव की पत्नी",
+     "look": "woman",
      "colour": 1
     },
-    "ramudu": {
+    "r": {
      "name": "रामुडु",
-     "kaun": "घर का पुराना नौकर",
+     "kaun": "गोपालराव का नौकर",
      "look": "worker",
      "colour": 2
     }
@@ -50,298 +35,359 @@ window.STORY = {
    "facts": [
     {
      "id": 1,
-     "fact": "रात का एक बजा था, और गोपालराव गाना सुनकर लौटे थे।",
-     "rumour": null,
-     "book": {
-      "page": 525,
-      "mark": "रहे।\n\nकमरे की घड़ी ने टन से एक",
-      "text": "दरवाज़ा नहीं खुला। वे एक मिनट चुप रहे।\n\nकमरे की घड़ी ने टन से एक बजाया।"
-     },
-     "fact_en": "It was 1 AM, and Gopal Rao returned after listening to music.",
-     "rumour_en": null
-    },
-    {
-     "id": 2,
-     "fact": "तीली जलाई तो पलंग पर कमलिनी नहीं थी।",
-     "rumour": null,
-     "book": {
-      "page": 525,
-      "mark": "पलंग पर कमलिनी नहीं थी। वे सन्न रह गए",
-      "text": "को हाथ लगाया ही था कि पल्ला खुल गया। “अरे, यह क्या!” सोचकर उन्होंने धीरे से दरवाज़ा खोला। बरामदे में दीया नहीं था। आँगन पार करके अपने सोने के कमरे का दरवाज़ा खोला, तो वहाँ भी दीया नहीं था। बिना आहट के पलंग के पास जाकर देखना चाहा कि कमलिनी सो रही है या जाग रही है, पर कुछ पता नहीं चला। तब जेब से माचिस निकालकर तीली जलाई। पलंग पर कमलिनी नहीं थी। वे सन्न रह गए और तीली हाथ से ज़मीन पर गिर गई। कमरे में भी अँधेरा छा गया और उनके मन में भी। मन में तरह तरह के शक और उनके जवाब उठने और मिटने लगे। अपनी मूर्खता पर या कमलिनी के न दिखने पर, न जाने किस पर, उन्हें ग़ुस्सा और चिढ़ हुई। आँगन में आकर खड़े हुए तो तारों की रोशनी में न दासी दिखी, न नौकर। गोपालराव ने तय किया कि इन दोनों की ठीक सज़ा"
-     },
-     "fact_en": "He lit a match and found Kamalini missing from the bed.",
-     "rumour_en": null
-    },
-    {
-     "id": 3,
-     "fact": "गोपालराव ने ग़ुस्से में रामुडु को दो घूँसे मारे, फिर पछताए।",
-     "rumour": null,
-     "book": {
-      "page": 526,
-      "mark": "ही उसकी पीठ पर दो ज़ोर के घूँसे",
-      "text": "रामुडु के दिल में डर समा गया। दहलीज़ पर पाँव रखते ही उसकी पीठ पर दो ज़ोर के घूँसे पड़े। “मार डाला बाबू,” कहकर रामुडु ज़मीन पर गिर पड़ा।"
-     },
-     "fact_en": "In a rage, Gopal Rao gave Ramudu two punches, then felt guilty.",
-     "rumour_en": null
-    },
-    {
-     "id": 4,
-     "fact": "चिट्ठी में लिखा था कि आप झूठ न बोलें, इसलिए मैं मायके जा रही हूँ।",
-     "rumour": "चिट्ठी में कमलिनी ने नई साड़ी और दो सोने के कंगन माँगे थे।",
+     "fact": "कमलिनी ने पत्र लिखकर बताया कि वह गोपालराव की आज़ादी के लिए मायके जा रही है।",
+     "fact_en": "Kamalini wrote a letter stating she is going to her parents' home for Gopalrao's freedom.",
+     "rumour": "कमलिनी ने गोपालराव से झगड़ा करके घर छोड़ दिया है।",
+     "rumour_en": "Kamalini has left the house after fighting with Gopalrao.",
      "book": {
       "page": 527,
-      "mark": "लिया। मेरे घर में रहने के कारण ही तो आपको झूठ बोलना पड़ता",
+      "mark": "मैं मायके में रहूँ तो आपकी आज़ादी में रुकावट नहीं होगी",
       "text": "अपनी सहेलियों से मैंने सच जान लिया। मेरे घर में रहने के कारण ही तो आपको झूठ बोलना पड़ता है। मैं मायके में रहूँ तो आपकी आज़ादी में रुकावट नहीं होगी, और झूठ का मौक़ा भी नहीं आएगा। रोज़ रोज़ आपसे झूठ बुलवाने से अच्छा है कि मैं आपके रास्ते से हट जाऊँ। पति का भला चाहने वाली पत्नी का यही तो कर्तव्य है? मैं इसी रात अपने मायके जा रही हूँ। ख़ुश रहिए। थोड़ा सा भी स्नेह बचा हो तो दया बनाए रखिए।”"
-     },
-     "fact_en": "The letter said, 'Since you don't tell the truth, I am going to my parents' home.'",
-     "rumour_en": "In the letter, Kamalini had asked for a new saree and two gold bangles.",
-     "true_shot": {
-      "place": "library",
-      "people": [
-       {
-        "who": "kamalini",
-        "does": "write",
-        "holds": "pen"
-       }
-      ],
-      "things": [],
-      "mood": "betrayal"
-     },
-     "lie_shot": {
-      "place": "library",
-      "people": [
-       {
-        "who": "gopal",
-        "does": "read",
-        "holds": "letter"
-       }
-      ],
-      "things": [
-       "table"
-      ],
-      "mood": "shame"
      }
     },
     {
-     "id": 5,
-     "fact": "गोपालराव ने चिट्ठी पढ़कर कहा कि मैं पशु हूँ।",
-     "rumour": null,
+     "id": 2,
+     "fact": "गोपालराव ने गुस्से में नौकर रामुडु की पीठ पर दो घूँसे मारे।",
+     "fact_en": "In anger, Gopalrao punched the servant Ramudu twice on his back.",
+     "rumour": "गोपालराव ने रामुडु को घर से निकाल दिया है।",
+     "rumour_en": "Gopalrao has kicked Ramudu out of the house.",
      "book": {
-      "page": 527,
-      "mark": "चिट्ठी ख़त्म करके गोपालराव ने कहा, “मैं पशु हूँ।",
-      "text": "चिट्ठी ख़त्म करके गोपालराव ने कहा, “मैं पशु हूँ।”"
+      "page": 526,
+      "mark": "गया। दहलीज़ पर पाँव रखते ही उसकी पीठ पर दो ज़ोर के घूँसे",
+      "text": "रामुडु के दिल में डर समा गया। दहलीज़ पर पाँव रखते ही उसकी पीठ पर दो ज़ोर के घूँसे पड़े। “मार डाला बाबू,” कहकर रामुडु ज़मीन पर गिर पड़ा।"
      },
-     "fact_en": "After reading the letter, Gopal Rao said he was an animal.",
-     "rumour_en": null
-    },
-    {
-     "id": 6,
-     "fact": "गोपालराव ने रामुडु को मार के बदले दो रुपये दिए कि बात मत उठाना।",
-     "rumour": null,
-     "book": {
-      "page": 527,
-      "mark": "जा। मारने के बदले दो रुपये देता हूँ, ले",
-      "text": "“मार की बात भूल जा। मारने के बदले दो रुपये देता हूँ, ले ले। फिर कभी वह बात मत उठाना। भूलकर भी कमलिनी से मत कह बैठना, समझा?”"
-     },
-     "fact_en": "Gopal Rao gave Ramudu two rupees for the beating so he wouldn't mention it.",
-     "rumour_en": null
-    },
-    {
-     "id": 7,
-     "fact": "कमलिनी घर में ही पलंग के नीचे छिपकर सब सुन रही थी।",
-     "rumour": "कमलिनी उसी रात बैलगाड़ी से सचमुच मायके चली गई।",
-     "book": {
-      "page": 528,
-      "mark": "पलंग के नीचे से अमृत बरसाती खिलखिलाहट",
-      "text": "तभी पलंग के नीचे से अमृत बरसाती खिलखिलाहट और कंगनों की मीठी झनकार सुनाई दी।"
-     },
-     "fact_en": "Kamalini was actually hiding under the bed, listening to everything.",
-     "rumour_en": "Kamalini really left for her parents' place by bullock cart that same night.",
      "true_shot": {
-      "place": "bedroom",
+      "place": "room",
       "people": [
        {
-        "who": "kamalini",
-        "does": "sit",
-        "holds": "ring"
+        "who": "gr",
+        "does": "argue"
+       },
+       {
+        "who": "r",
+        "does": "cry"
        }
       ],
-      "things": [
-       "bed"
-      ],
-      "mood": "secret"
+      "things": [],
+      "mood": "fight"
      },
      "lie_shot": {
       "place": "street",
       "people": [
        {
-        "who": "kamalini",
+        "who": "r",
         "does": "leave",
         "holds": "bag"
        }
       ],
-      "things": [
-       "cart"
+      "things": [],
+      "mood": "sad"
+     }
+    },
+    {
+     "id": 3,
+     "fact": "गोपालराव ने अपनी गलती मानी और खुद को पशु कहा।",
+     "fact_en": "Gopalrao admitted his mistake and called himself an animal.",
+     "rumour": "गोपालराव अब जानवरों की सेवा करने का फैसला कर चुके हैं।",
+     "rumour_en": "Gopalrao has decided to serve animals now.",
+     "book": {
+      "page": 527,
+      "mark": "चिट्ठी ख़त्म करके गोपालराव ने कहा, “मैं पशु हूँ।",
+      "text": "चिट्ठी ख़त्म करके गोपालराव ने कहा, “मैं पशु हूँ।”"
+     },
+     "true_shot": {
+      "place": "room",
+      "people": [
+       {
+        "who": "gr",
+        "does": "bow"
+       }
       ],
-      "mood": "hurry"
+      "things": [],
+      "mood": "shame"
+     },
+     "lie_shot": {
+      "place": "yard",
+      "people": [
+       {
+        "who": "gr",
+        "does": "bow"
+       }
+      ],
+      "things": [
+       "dog",
+       "cat"
+      ],
+      "mood": "peace"
+     }
+    },
+    {
+     "id": 4,
+     "fact": "गोपालराव ने रामुडु को निर्देश दिया कि वह कमलिनी से उनकी मिन्नतें करे।",
+     "fact_en": "Gopalrao instructed Ramudu to plead with Kamalini on his behalf.",
+     "rumour": "गोपालराव ने रामुडु को भेजा है ताकि वह कमलिनी को डाँटकर वापस लाए।",
+     "rumour_en": "Gopalrao sent Ramudu to scold Kamalini and bring her back.",
+     "book": {
+      "page": 528,
+      "mark": "समझा? कहना कि वे आपकी ठोड़ी पकड़कर मिन्नत कर रहे",
+      "text": "“तुझे जो कहना है, वह मैं बताता हूँ। ठीक से सुन। ‘पंतुलु को अक़्ल आ गई है। अब वे कभी गाने वालियों का गाना नहीं सुनेंगे। रात को घर से नहीं निकलेंगे। यह पक्का है।’ समझा? कहना कि वे आपकी ठोड़ी पकड़कर मिन्नत कर रहे हैं। दया करके उनकी ग़लतियाँ बाहर किसी को बताए बिना दो तीन दिन में लौट आइए। आपके बिना एक एक दिन युग जैसा बीत रहा है। यह सब होशियारी से कहना। समझा?”"
+     }
+    },
+    {
+     "id": 5,
+     "fact": "कमलिनी घर से गई नहीं थी, बल्कि वह पलंग के नीचे छिपी हुई थी।",
+     "fact_en": "Kamalini had not left the house; she was hiding under the bed.",
+     "rumour": "कमलिनी अचानक आसमान से घर वापस लौट आई है।",
+     "rumour_en": "Kamalini has suddenly returned home from the sky.",
+     "book": {
+      "page": 528,
+      "mark": "गया।\n\nतभी पलंग के नीचे से अमृत बरसाती खिलखिलाहट और कंगनों की मीठी झनकार सुनाई",
+      "text": "रामुडु झट से बाहर उछल गया।\n\nतभी पलंग के नीचे से अमृत बरसाती खिलखिलाहट और कंगनों की मीठी झनकार सुनाई दी।"
      }
     }
    ],
+   "practice": null,
    "lies": [
-    4,
-    7
+    2,
+    3
    ],
+   "tellers": [
+    "woman",
+    "watchman"
+   ],
+   "know": {},
+   "style": "cheriyal",
+   "folk": true,
+   "invite": {
+    "who": "watchman",
+    "text": "आप बताओ, क्या आपके घर में भी कोई ऐसे ही छुपकर सबको सबक सिखाता है?",
+    "en": "You tell me, does someone in your house also hide like this to teach everyone a lesson?",
+    "clip": null
+   },
    "lines": [
     {
-     "who": "watchman",
-     "text": "लक्ष्मी गारु, कल रात एक बजे गोपालराव गारु घर लौटे। दबे पाँव, चप्पल हाथ में!",
+     "who": "woman",
+     "text": "रामुलु! सुना? कमलिनी जी ने खत लिखकर बताया कि वो पति गोपालराव की आज़ादी के लिए मायके जा रही हैं।",
+     "en": "Ramulu! Heard? Kamalini wrote a letter saying she's going to her parents' for Gopalrao's freedom.",
      "fact": 1,
      "lie": false,
-     "clip": null,
-     "en": "Lakshmi garu, Gopal Rao garu returned home at 1 AM last night. Tiptoeing, slippers in hand!",
-     "shot": 0
-    },
-    {
-     "who": "woman",
-     "text": "अय्यो! एक बजे? गाना सुनने गए होंगे। गाना गले से कम, पैरों से ज़्यादा सुनते हैं।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Ayyo! 1 AM? He must've gone for music. He listens to music more with his feet than his ears.",
-     "shot": 0
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "watchman",
-     "text": "अंदर तीली जलाई, तो पलंग ख़ाली! पत्नी कमलिनी नहीं थी।",
-     "fact": 2,
+     "text": "अय्यो! आज़ादी? अब गोपालराव जी रात भर गाने सुनेंगे, चैन से।",
+     "en": "Oh! Freedom? Now Gopalrao ji will listen to songs all night, peacefully.",
+     "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "He lit a match inside, and the bed was empty! His wife, Kamalini, was gone.",
-     "shot": 1
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "woman",
-     "text": "बागुंदि! पहली बार उस घर में किसी और ने इंतज़ार किया।",
+     "text": "अरे, वो गाने वाली के चक्कर में ही तो घर में ये tension हुआ है।",
+     "en": "Exactly, the tension at home is because of that singer woman.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Wonderful! For the first time in that house, someone else was kept waiting.",
-     "shot": 1
+     "shot": 1,
+     "clip": null
     },
     {
      "who": "watchman",
-     "text": "फिर बेचारे नौकर रामुडु को दो घूँसे पड़ गए। बाद में ख़ुद ही उठाकर उसकी पीठ सहलाई।",
+     "text": "पर अब गोपालराव जी बदल गए। उन्होंने फैसला किया है कि वो अब जानवरों की सेवा करेंगे।",
+     "en": "But Gopalrao has changed. He's decided to serve animals now.",
      "fact": 3,
-     "lie": false,
-     "clip": null,
-     "en": "Then poor Ramudu the servant got two punches. Later, he patted the guy's back himself.",
-     "shot": 2
+     "lie": true,
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "woman",
-     "text": "यह कैसा इंसाफ़? खोई पत्नी, और पिटा नौकर!",
+     "text": "हौ! जानवरों की सेवा? मतलब अब घर में सिर्फ़ कुत्ते-बिल्ली राज करेंगे।",
+     "en": "Right! Serving animals? Meaning now only cats and dogs will rule the house.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "What kind of justice is this? Missing wife, beaten servant!",
-     "shot": 2
-    },
-    {
-     "who": "woman",
-     "text": "मेरी बेटी कमलिनी की सहेली है। चिट्ठी में उसने नई साड़ी और दो सोने के कंगन माँगे थे।",
-     "fact": 4,
-     "lie": true,
-     "clip": null,
-     "en": "My daughter is Kamalini's friend. In a letter, she asked for a new saree and two gold bangles.",
-     "shot": 3
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "watchman",
-     "text": "हौ! सिर्फ़ दो? मेरी घरवाली की चिट्ठी में तो दूसरा पन्ना भी होता है।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Hau! Only two? My wife's letters usually have a second page.",
-     "shot": 3
+     "text": "और सुनिए, गोपालराव ने रामुडु नौकर को घर से निकाल दिया है।",
+     "en": "And listen, Gopalrao has kicked out the servant Ramudu.",
+     "fact": 2,
+     "lie": true,
+     "shot": 3,
+     "clip": null
     },
     {
      "who": "woman",
-     "text": "पढ़कर गोपालराव बोले, मैं पशु हूँ!",
+     "text": "नक्को! बेचारा रामुडु। मेरा भाई भी ऐसा ही था, एक गलती पे घर से बाहर।",
+     "en": "No way! Poor Ramudu. My brother was the same, out of the house for one mistake.",
+     "fact": 0,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "watchman",
+     "text": "मगर गोपालराव ने रामुडु को निर्देश दिया कि वह कमलिनी से उनकी मिन्नतें करे।",
+     "en": "But Gopalrao instructed Ramudu to beg Kamalini to come back.",
+     "fact": 4,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "woman",
+     "text": "निकाल भी दिया और मिन्नतें भी करवा रहे हैं? क्या budget है इनका!",
+     "en": "Kicked him out and still making him beg? What a budget he has!",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "watchman",
+     "text": "मुझे पता है, क्योंकि मैं रात को उनकी खिड़की के पास ऊँघ रहा था।",
+     "en": "I know because I was dozing off near their window at night.",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "woman",
+     "text": "और मुझे तो बालकनी से सब सुनाई दिया। पर असली बात तो ये है कि कमलिनी जी गई ही नहीं, वो पलंग के नीचे छिपी थीं!",
+     "en": "And I heard everything from the balcony. But the real thing is Kamalini never left, she was hiding under the bed!",
      "fact": 5,
      "lie": false,
-     "clip": null,
-     "en": "After reading it, Gopal Rao said, 'I am an animal!'",
-     "shot": 3
+     "shot": 5,
+     "clip": null
     },
     {
      "who": "watchman",
-     "text": "नक्को अम्मा, पशु तो शाम को सीधे घर आ जाते हैं।",
+     "text": "अवुना? पलंग के नीचे?",
+     "en": "Really? Under the bed?",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Nakko amma, animals actually come straight home in the evening.",
-     "shot": 3
-    },
-    {
-     "who": "watchman",
-     "text": "फिर रामुडु को मार के बदले दो रुपये दिए, कि यह बात किसी से मत कहना।",
-     "fact": 6,
-     "lie": false,
-     "clip": null,
-     "en": "Then he gave Ramudu two rupees for the beating, telling him not to tell anyone.",
-     "shot": 4
+     "shot": 5,
+     "clip": null
     },
     {
      "who": "woman",
-     "text": "दो रुपये में मुँह बंद? मेरा तो चाय से भी नहीं होता।",
+     "text": "हाँ! अब जानवरों की सेवा करने वाले साहब खुद पलंग के नीचे झाँकेंगे।",
+     "en": "Yes! Now the man who wants to serve animals will be peeking under the bed.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Mouth shut for two rupees? Mine doesn't even close for a cup of tea.",
-     "shot": 4
+     "shot": 5,
+     "clip": null
     },
     {
      "who": "watchman",
-     "text": "मैं गली में पहरे पर था। कमलिनी उसी रात बैलगाड़ी से सीधे मायके चली गई!",
-     "fact": 7,
-     "lie": true,
-     "clip": null,
-     "en": "I was on guard in the street. Kamalini left for her parents' place by bullock cart that same night!",
-     "shot": 5
-    },
-    {
-     "who": "woman",
-     "text": "अच्छा? तो फिर रामुडु अब तक हँस क्यों रहा है? और पलंग के पास वह कंगन की आवाज़...",
+     "text": "बागुंदि! अब तो और मज़ा आएगा...",
+     "en": "Great! Now it will be even more fun...",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Really? Then why is Ramudu still laughing? And that sound of bangles near the bed...",
-     "shot": 5
+     "shot": 5,
+     "clip": null
     }
    ],
    "pauses": [
-    5,
-    9
+    4,
+    12
    ],
-   "practice": null,
-   "think": {
-    "woman": {
-     "text": "हम्म... रुको, ज़रा याद करने दो...",
-     "en": "Hmm... wait, let me remember...",
-     "clip": null
+   "missing": [],
+   "shots": [
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "k",
+       "does": "write",
+       "holds": "letter"
+      }
+     ],
+     "things": [
+      "table"
+     ],
+     "mood": "secret"
     },
-    "watchman": {
-     "text": "अरे, यह तो सोचना पड़ेगा...",
-     "en": "Oh, this one needs some thought...",
-     "clip": null
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "gr",
+       "does": "argue"
+      },
+      {
+       "who": "k",
+       "does": "cry"
+      }
+     ],
+     "things": [],
+     "mood": "fight"
+    },
+    {
+     "place": "yard",
+     "people": [
+      {
+       "who": "gr",
+       "does": "bow"
+      }
+     ],
+     "things": [
+      "dog",
+      "cat"
+     ],
+     "mood": "peace"
+    },
+    {
+     "place": "street",
+     "people": [
+      {
+       "who": "r",
+       "does": "leave",
+       "holds": "bag"
+      }
+     ],
+     "things": [],
+     "mood": "sad"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "gr",
+       "does": "talk"
+      },
+      {
+       "who": "r",
+       "does": "bow"
+      }
+     ],
+     "things": [],
+     "mood": "question"
+    },
+    {
+     "place": "bedroom",
+     "people": [
+      {
+       "who": "k",
+       "does": "sit"
+      }
+     ],
+     "things": [
+      "bed"
+     ],
+     "mood": "secret"
     }
-   },
-   "invite": {
-    "who": "woman",
-    "text": "तुम भी सुनो और बताओ, किसी को बिना डाँटे सुधारना हो, तो तुम कौन सी तरकीब लगाओगे?",
-    "clip": null,
-    "en": "You listen and tell me—if you wanted to fix someone without scolding them, what trick would you use?"
-   },
+   ],
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    525,
+    528
+   ],
    "text": [
     [
      525,
@@ -360,98 +406,18 @@ window.STORY = {
      "“तुझे जो कहना है, वह मैं बताता हूँ। ठीक से सुन। ‘पंतुलु को अक़्ल आ गई है। अब वे कभी गाने वालियों का गाना नहीं सुनेंगे। रात को घर से नहीं निकलेंगे। यह पक्का है।’ समझा? कहना कि वे आपकी ठोड़ी पकड़कर मिन्नत कर रहे हैं। दया करके उनकी ग़लतियाँ बाहर किसी को बताए बिना दो तीन दिन में लौट आइए। आपके बिना एक एक दिन युग जैसा बीत रहा है। यह सब होशियारी से कहना। समझा?”\n\n“समझ गया बाबू!”\n\n“क्या कहेगा, एक बार मुझे सुना।”\n\nरामुडु सिर खुजलाते हुए बोला, “क्या... क्या... वह सब मुझे नहीं आता बाबू। मैं तो यह कहूँगा: अम्मा! मेरी बात मानिए। मैंने ज़माना देखा है। औरतों को मालिक जो कहे वह सुनकर चुप रहना चाहिए। नहीं तो हमारे बड़े पंतुलु की तरह ये भी एक गाने वाली रख लेंगे। आपके कान में एक बात कहूँ, शहर में सोने की गुड़िया जैसी एक गाने वाली आई है, और पंतुलु का मन अपने बस में नहीं है। आगे आपकी मर्ज़ी।”\n\n“अरे कमबख़्त!” कहकर गोपालराव ग़ुस्से में कुर्सी से उठ खड़े हुए।\n\nरामुडु झट से बाहर उछल गया।\n\nतभी पलंग के नीचे से अमृत बरसाती खिलखिलाहट और कंगनों की मीठी झनकार सुनाई दी।"
     ]
    ],
-   "title_en": "The Letter and the Empty Bed",
-   "missing": [
-    "things: letter",
-    "wanted: bangles",
-    "wanted: slippers"
-   ],
-   "shots": [
-    {
-     "place": "street",
-     "people": [
-      {
-       "who": "gopal",
-       "does": "walk"
-      }
-     ],
-     "things": [],
-     "mood": "secret"
+   "think": {
+    "woman": {
+     "text": "हम्म... रुको, ज़रा याद करने दो...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
     },
-    {
-     "place": "bedroom",
-     "people": [
-      {
-       "who": "gopal",
-       "does": "think"
-      }
-     ],
-     "things": [
-      "bed",
-      "lamp"
-     ],
-     "mood": "question"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "gopal",
-       "does": "argue"
-      },
-      {
-       "who": "ramudu",
-       "does": "cry"
-      }
-     ],
-     "things": [],
-     "mood": "fight"
-    },
-    {
-     "place": "library",
-     "people": [
-      {
-       "who": "gopal",
-       "does": "read",
-       "holds": "letter"
-      }
-     ],
-     "things": [
-      "table"
-     ],
-     "mood": "shame"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "gopal",
-       "does": "give",
-       "holds": "coin"
-      },
-      {
-       "who": "ramudu",
-       "does": "whisper"
-      }
-     ],
-     "things": [],
-     "mood": "secret"
-    },
-    {
-     "place": "street",
-     "people": [
-      {
-       "who": "kamalini",
-       "does": "leave",
-       "holds": "bag"
-      }
-     ],
-     "things": [
-      "cart"
-     ],
-     "mood": "hurry"
+    "watchman": {
+     "text": "अरे, यह तो सोचना पड़ेगा...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
     }
-   ]
+   }
   }
  ]
 };

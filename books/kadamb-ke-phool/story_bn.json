@@ -7,349 +7,453 @@
  "link": "https://hi.wikisource.org/wiki/बिखरे_मोती/कदम्ब_के_फूल",
  "scenes": [
   {
-   "title": "দোনা-র ভেতর কী ছিল?",
-   "about": "মোহন একটা দোনায় কিছু একটা এনে বৌজি ভামাকে দেয়। শাশুড়ি দোনাটা দেখলেন, কিন্তু ভেতরে কী আছে সেটা দেখলেন না। ব্যাস, এইটুকু কথাতে পুরো বাড়িতে তুফান শুরু হয়ে গেল!",
-   "style": "gond",
-   "folk": true,
-   "mohalla": "",
-   "mohalla_en": "",
-   "pages": [
-    85,
-    93
-   ],
-   "tellers": [
-    "maid",
-    "cook"
-   ],
-   "know": {
-    "maid": "पड़ोस के आँगन में बर्तन माँजते हुए सब सुना",
-    "cook": "माँजी के रोने पर इकट्ठी हुई औरतों में खड़ी थी"
-   },
+   "title": "মিষ্টির একটা বড় ঝামেলা হয়েছে!",
+   "title_en": "The Sweet Chaos",
+   "about": "মোহন ভামাকে জন্য দু’টো ডনে কিছু এনেছিল, যেটা তার শাশুড়ি মিষ্টি ভেবে ঝগড়া শুরু করে দিল। শাশুড়ি বউকে অপচয় আর বদতমিজির দায়ে দোষ দিয়ে গঙ্গাপ্রসাদকে আলাদা কুঁড়েঘর চাইল। শেষে দেখা গেল ওটা মিষ্টি নয়, শুধু ধাপ ফুলের পাপড়ি ছিল।",
    "cast": {
     "bhama": {
      "name": "ভামা",
      "kaun": "गंगाप्रसाद की पत्नी",
-     "look": "bride",
+     "look": "woman",
      "colour": 0
     },
     "saas": {
-     "name": "মা-জি",
-     "kaun": "भामा की सास, गंगाप्रसाद की माँ",
+     "name": "ভা্মার শাশুড়ি",
+     "kaun": "गंगाप्रसाद की माँ",
      "look": "old_woman",
      "colour": 1
     },
-    "gangaprasad": {
-     "name": "গঙ্গাপ্রসাদ",
-     "kaun": "भामा का पति, नौकरी ढूँढ रहा है",
-     "look": "man",
-     "colour": 2
-    },
     "mohan": {
      "name": "মোহন",
-     "kaun": "पड़ोस का लड़का, भामा को भौजी कहता है",
+     "kaun": "भामा का देवर या रिश्तेदार",
+     "look": "teen_boy",
+     "colour": 2
+    },
+    "gangaprasad": {
+     "name": "গঙ্গাপ্রসাদ",
+     "kaun": "भामा का पति",
      "look": "man",
      "colour": 3
+    },
+    "padosan": {
+     "name": "পাড়ার বুড়ি",
+     "kaun": "मोहल्ले की महिला",
+     "look": "old_woman",
+     "colour": 0
     }
    },
    "facts": [
     {
      "id": 1,
-     "fact": "শাশুড়ি মোহনকে দোনায় কিছু আনতে দেখলেন, কিন্তু কী এনেছে সেটা জানতে পারলেন না।",
-     "rumour": null,
+     "fact": "মোহন ভামাকে জন্য দু’টো ডনে কিছু এনেছিল যেটা শাশুড়ি মিষ্টি ভেবেছিল।",
+     "fact_en": "Mohan brought something in a leaf-bowl for Bhama, which her mother-in-law mistook for sweets.",
+     "rumour": "ভামা মোহনকে টাকা দিয়ে অনেক দামি মিষ্টি ডেকেছে।",
+     "rumour_en": "Bhama paid Mohan to bring a lot of expensive sweets.",
      "book": {
       "page": 86,
-      "mark": "मोहन कुछ दोने में लाया है; किन्तु क्या लाया है यह न जान सकी",
-      "text": "\"अच्छा अभी जाने दो, समय आने पर माँग लूंगा”कहते हुए मोहन ने अपने घर की राह ली । दूर से आती हुई भामा की सास ने मोहन को कुछ दोने में लिए हुए घर के भीतर जाते हुए देखा था। किन्तु वह ज्योंही नज़दीक पहुँची मोहन दूसरे रास्ते से अपने घर की तरफ़ जा चुका था। वे मोहन से कुछ पूछ न सकी; पर उन्होंने यह अपनी आँखों से देखा था कि मोहन कुछ दोने में लाया है; किन्तु क्या लाया है यह न जान सकी ।"
-     },
-     "fact_en": "The mother-in-law saw Mohan bringing something in a bowl, but couldn't figure out what it was.",
-     "rumour_en": null
+      "mark": "मोहन दोने में ।क्या लाया था\" ?\n\nभामा मन ही मन मुस्कुराई बोली-मिठाई",
+      "text": "घर आते ही उन्होंने बहू से पूछा-\"मोहन दोने में ।क्या लाया था\" ?\n\nभामा मन ही मन मुस्कुराई बोली-मिठाई ।बुढ़ियां क्रोध से तिलमिला उठी; बोली-“इतना खाती"
+     }
     },
     {
      "id": 2,
-     "fact": "ভামা মুচকি হেসে বলে দিল যে দোনায় মিষ্টি আছে।",
-     "rumour": null,
+     "fact": "শাশুড়ি অভিযোগ করেছে যে ভামা তাকে টাকা দেয় না আর নিজে মিষ্টি খায়।",
+     "fact_en": "The mother-in-law accused Bhama of not giving her money while eating sweets herself.",
+     "rumour": "ভামা তার শাশুড়িকে ঘরে না খাইয়ে রেখেছে।",
+     "rumour_en": "Bhama has kept her mother-in-law starving in the house.",
      "book": {
-      "page": 86,
-      "mark": "भामा मन ही मन मुस्कुराई बोली-मिठाई",
-      "text": "भामा मन ही मन मुस्कुराई बोली-मिठाई ।बुढ़ियां क्रोध से तिलमिला उठी; बोली-“इतना खाती"
+      "page": 87,
+      "mark": "हूँ ? तेरे लिए तो मिठाई के लिए पैसे हैं। मैं चार पैसे दान-दक्षिणा के लिए मांगू तो सदा मुँह से नहीं निकलती",
+      "text": "-“क्यों क्या मैं घर में कोई चीज ही नहीं हूँ ? तेरे लिए तो मिठाई के लिए पैसे हैं। मैं चार पैसे दान-दक्षिणा के लिए मांगू तो सदा मुँह से नहीं निकलती हैं। तेरा आदमी है; तो मेरा भी तो बेटा है। क्या उसकी कमाई में मेरा कोई हक़ ही नहीं । मुझे तो दो बार सूखी रोटी छोड़ कर कुछ भी न नसीब हो और तू मिठाई मंगा-मंगा के खाए । कर ले जितना तेरा जी चाहे। भगवान तो ऊपर से देख रहा है । वह तो सज़ा देगा ही।\" ।"
      },
-     "fact_en": "Bhama just smiled and said there were sweets in the bowl.",
-     "rumour_en": null
-    },
-    {
-     "id": 3,
-     "fact": "গঙ্গাপ্রসাদ সাড়ে সতেরো টাকা মাসের মাস্টারি-র জন্য সারাদিন দৌড়াতেন।",
-     "rumour": null,
-     "book": {
-      "page": 91,
-      "mark": "साढ़े सत्रह रुपए माहवार की जगह के लिए बिचारे दिनभर दौड़-धूप करते",
-      "text": "गंगाप्रसाद गाँव की प्रायमरी पाठशाला के दूसरे मास्टर की जगह के लिए उम्मीदवार थे। साढ़े सत्रह रुपए माहवार की जगह के लिए बिचारे दिनभर दौड़-धूप करते, इससे मिल, उससे मिल, न जाने किसकी-किसकी खुशामद करनी पड़ती थी; फिर भी नौकरी पाने की उन्हें बहुत कम उम्मीद थी। इधर वे कई मास से बेकार बैठे थे। भामा के पास कुछ जेवर थे जो हर माह गिरवी रखे जाते थे और किसी प्रकार काट-कसर करके घर का खर्च चलता था । भामा पैसों को दांत तले दबाकर खर्च करती । सास और पति को खिलाकर स्वयं आधे पेट ही"
-     },
-     "fact_en": "Gangaprasad spent all day hunting for a master's job paying 17.5 rupees a month.",
-     "rumour_en": null
-    },
-    {
-     "id": 4,
-     "fact": "ভামা শাশুড়ি আর স্বামীকে খাইয়ে নিজে আধপেটে থাকত।",
-     "rumour": "ভামা রান্নাঘরে তালা লাগাত আর শাশুড়িকে আধপেটে রাখত।",
-     "book": {
-      "page": 91,
-      "mark": "सास और पति को खिलाकर स्वयं आधे पेट ही खाकर",
-      "text": "जगह के लिए बिचारे दिनभर दौड़-धूप करते, इससे मिल, उससे मिल, न जाने किसकी-किसकी खुशामद करनी पड़ती थी; फिर भी नौकरी पाने की उन्हें बहुत कम उम्मीद थी। इधर वे कई मास से बेकार बैठे थे। भामा के पास कुछ जेवर थे जो हर माह गिरवी रखे जाते थे और किसी प्रकार काट-कसर करके घर का खर्च चलता था । भामा पैसों को दांत तले दबाकर खर्च करती । सास और पति को खिलाकर स्वयं आधे पेट ही खाकर पानी से ही पेट भरकर उठ जाती। कभी दाल का पानी ही पी लिया करती । कभी शाक उबालकर ही पेट भर लिया करती । रुपये पैसों की तंगी के कारण घर में प्रायः रोज ही इस प्रकार कलह मची रहती ।"
-     },
-     "fact_en": "Bhama would feed her mother-in-law and husband and stay half-hungry herself.",
-     "rumour_en": "Bhama used to lock the kitchen and keep her mother-in-law on half-meals.",
      "true_shot": {
+      "place": "room",
+      "people": [
+       {
+        "who": "saas",
+        "does": "argue"
+       },
+       {
+        "who": "bhama",
+        "does": "eat",
+        "holds": "plate"
+       }
+      ],
+      "things": [],
+      "mood": "money"
+     },
+     "lie_shot": {
       "place": "kitchen",
       "people": [
        {
-        "who": "bhama",
-        "does": "give",
-        "holds": "plate"
+        "who": "saas",
+        "does": "sit"
        },
        {
-        "who": "saas",
-        "does": "eat"
+        "who": "bhama",
+        "does": "stand"
        }
       ],
       "things": [
        "food"
       ],
-      "mood": "love"
-     },
-     "lie_shot": {
-      "place": "kitchen",
-      "people": [
-       {
-        "who": "bhama",
-        "does": "work",
-        "holds": "key"
-       },
-       {
-        "who": "saas",
-        "does": "sit"
-       }
-      ],
-      "things": [],
-      "mood": "sad"
+      "mood": "hungry"
      }
     },
     {
-     "id": 5,
-     "fact": "মা-জি ছেলেকে কেঁদে বললেন যে আমার জন্য আলাদা একটা ঝুপড়ি বানিয়ে দে।",
-     "rumour": null,
+     "id": 3,
+     "fact": "ঝগড়ার সময় ভামা বলেছে যে সে কারও মার চুপ করে সহ্য করবে না।",
+     "fact_en": "During the argument, Bhama said she would not silently endure anyone's beating.",
+     "rumour": "ভামা তার শাশুড়িকে মারার হুমকি দিয়েছে আর তার গায়ে হাত তুলেছে।",
+     "rumour_en": "Bhama threatened to beat her mother-in-law and raised her hand.",
      "book": {
-      "page": 92,
-      "mark": "मेरे लिए अलग झोपड़ा बनवा दे",
-      "text": "अब माँँ जी से न रहा गया; फूट-फूट के रोने लगीं; बोलीं-“कुछ नहीं मैं आदमी-औरत में लड़ाई नहीं लगवाना चाहती; बस इतना ही कहती हूँ कि अब मैं इस घर में न रह सकुँगी; मेरे लिए अलग झोपड़ा बनवा दे; वहीं पड़ी। रहूँगी । जी में आवे तो खरच भी देना नहीं तो मांग के खा लूगी ।”"
+      "page": 88,
+      "mark": "मुझे वह बहु न समझ लेना जो सास की मार चुपचाप सह लेती हैं",
+      "text": "-\"मारो, देखूँ कैसे मारती हो ? मुझे वह बहु न समझ लेना जो सास की मार चुपचाप सह लेती हैं ।”"
      },
-     "fact_en": "Maaji cried to her son, asking him to build her a separate hut.",
-     "rumour_en": null
-    },
-    {
-     "id": 6,
-     "fact": "গঙ্গাপ্রসাদ রাগে লাঠি তুলে ভেতরে গেলেন।",
-     "rumour": null,
-     "book": {
-      "page": 93,
-      "mark": "हाथ की लकड़ी उठाकर बड़े गुस्से से भीतर गये",
-      "text": "गंगाप्रसाद अब न सह सके,बोले- “वह मुझे मारेगी माँ! मैं ही न उसके हाथ-पैर तोड़ कर डाल दूंगा। कहते हुए वे हाथ की लकड़ी उठाकर बड़े गुस्से से भीतर गये । भामा को डाँटकर पूछा-क्या मँगाया था तुमने मोहन से?"
-     },
-     "fact_en": "Gangaprasad stormed inside, grabbing a stick in anger.",
-     "rumour_en": null
-    },
-    {
-     "id": 7,
-     "fact": "দোনায় মিষ্টি নয়, কদম ফুলের হলুদ গোল গোল ফুল ছিল।",
-     "rumour": "দোনায় সত্যি বেসনের লাড্ডু ছিল, যেটা ভামা সবার থেকে লুকিয়ে আনিয়েছিল।",
-     "book": {
-      "page": 93,
-      "mark": "पीले-पीले गोल-गोल बेसन के लड्डुओं की तरह कदम्ब के फूलों को देखकर",
-      "text": "गंगाप्रसाद के इस प्रश्न के उत्तर में \"कदम के फूल थे, भैया !” कहते हुए मोहन ने घर में प्रवेश किया तब भामा ने दोना उठाकर गंगप्रसाद के सामने रख दिया था। दोने में आठ दस पीले-पीले गोल-गोल बेसन के लड्डुओं की तरह कदम्ब के फूलों को देखकर गंगाप्रसाद को हँसी आ गई।"
-     },
-     "fact_en": "It wasn't sweets in the bowl, but yellow round Kadamba flowers.",
-     "rumour_en": "There actually were Besan Laddus in the bowl, which Bhama had secretly ordered.",
      "true_shot": {
       "place": "room",
       "people": [
        {
-        "who": "mohan",
-        "does": "give",
-        "holds": "plate"
+        "who": "bhama",
+        "does": "argue"
+       },
+       {
+        "who": "saas",
+        "does": "argue"
        }
       ],
       "things": [],
-      "mood": "love"
+      "mood": "fight"
      },
      "lie_shot": {
       "place": "room",
       "people": [
        {
         "who": "bhama",
-        "does": "whisper",
-        "holds": "plate"
+        "does": "argue"
+       },
+       {
+        "who": "saas",
+        "does": "stand"
        }
       ],
-      "things": [],
-      "mood": "secret"
+      "things": [
+       "window"
+      ],
+      "mood": "fight"
+     }
+    },
+    {
+     "id": 4,
+     "fact": "শাশুড়ি কেঁদে কেঁদে গঙ্গাপ্রসাদকে আলাদা কুঁড়েঘর বানানোর দাবি করেছে।",
+     "fact_en": "Crying, the mother-in-law asked Gangaprasad to build a separate hut for her.",
+     "rumour": "শাশুড়ি বাড়ি ছেড়ে যাচ্ছেন কারণ বউ তাকে বাড়ি থেকে বের করে দিয়েছে।",
+     "rumour_en": "The mother-in-law is leaving the house because the daughter-in-law kicked her out.",
+     "book": {
+      "page": 92,
+      "mark": "मेरे लिए अलग झोपड़ा बनवा दे; वहीं पड़ी। रहूँगी",
+      "text": "अब माँँ जी से न रहा गया; फूट-फूट के रोने लगीं; बोलीं-“कुछ नहीं मैं आदमी-औरत में लड़ाई नहीं लगवाना चाहती; बस इतना ही कहती हूँ कि अब मैं इस घर में न रह सकुँगी; मेरे लिए अलग झोपड़ा बनवा दे; वहीं पड़ी। रहूँगी । जी में आवे तो खरच भी देना नहीं तो मांग के खा लूगी ।”"
+     }
+    },
+    {
+     "id": 5,
+     "fact": "পাড়ার মহিলা বলেছে যে বউকে মায়ের পা টিপে দিতে আর সেবা করতে হবে।",
+     "fact_en": "A neighbor said that a daughter-in-law should be there to press the mother's feet and serve her.",
+     "rumour": "পাড়ার সব মহিলারা ভামাকে বাড়ি ছেড়ে যাওয়ার পরামর্শ দিচ্ছে।",
+     "rumour_en": "All the women in the neighborhood are advising Bhama to leave the house.",
+     "book": {
+      "page": 90,
+      "mark": "। बहू को, बेटा मां के लिए लौंडी बनाकर लाता है; वह तुम्हारे पैर दबाने और तुम्हारी सेवा करने के लिए",
+      "text": "पड़ोस की एक दूसरी बुढ़िया बोली-“राम राम !यही पढ़ी-लिखी होशयार हैं। पढ़ी-लिखी हैं तो क्या हुआ अक़ल तो कौड़ी के बराबर नहीं है। तुमने भी नौ महीने पेट में रखा बहिन ! तुम्हारा तो सोलह आने हक़ है । बहू को, बेटा मां के लिए लौंडी बनाकर लाता है; वह तुम्हारे पैर दबाने और तुम्हारी सेवा करने के लिए हैं। हमारा नन्दन तो जब तक बहू मेरे पैर नहीं दबा लेती, उसे अपनी कोठरी के अन्दर ही नहीं आने देता।\""
+     }
+    },
+    {
+     "id": 6,
+     "fact": "গঙ্গাপ্রসাদ চাকরির জন্য সংগ্রাম করছিলেন আর গয়না বন্ধক রেখে সংসারের খরচ চালাচ্ছিলেন।",
+     "fact_en": "Gangaprasad was struggling for a job and the household expenses were met by mortgaging jewelry.",
+     "rumour": "গঙ্গাপ্রসাদের কাছে একদম টাকা নেই আর তিনি পুরোপুরি গয়নার ওপর নির্ভরশীল।",
+     "rumour_en": "Gangaprasad has no money at all and is entirely dependent on jewelry.",
+     "book": {
+      "page": 91,
+      "mark": "भामा के पास कुछ जेवर थे जो हर माह गिरवी रखे जाते थे",
+      "text": "गंगाप्रसाद गाँव की प्रायमरी पाठशाला के दूसरे मास्टर की जगह के लिए उम्मीदवार थे। साढ़े सत्रह रुपए माहवार की जगह के लिए बिचारे दिनभर दौड़-धूप करते, इससे मिल, उससे मिल, न जाने किसकी-किसकी खुशामद करनी पड़ती थी; फिर भी नौकरी पाने की उन्हें बहुत कम उम्मीद थी। इधर वे कई मास से बेकार बैठे थे। भामा के पास कुछ जेवर थे जो हर माह गिरवी रखे जाते थे और किसी प्रकार काट-कसर करके घर का खर्च चलता था । भामा पैसों को दांत तले दबाकर खर्च करती । सास और पति को खिलाकर स्वयं आधे पेट ही खाकर पानी से ही पेट भरकर उठ जाती। कभी दाल का पानी ही पी लिया करती । कभी शाक उबालकर ही पेट भर लिया करती । रुपये पैसों की तंगी के कारण घर में प्रायः रोज ही इस प्रकार कलह मची रहती ।"
      }
     }
    ],
+   "practice": null,
    "lies": [
-    4,
-    7
+    2,
+    3
    ],
+   "tellers": [
+    "maid",
+    "cook"
+   ],
+   "know": {},
+   "style": "gond",
+   "folk": true,
+   "invite": {
+    "who": "cook",
+    "text": "তুমি বলো, তোমাদের বাড়িতেও কেউ ফুলের জন্য এমন বাজেট নষ্ট করেছে?",
+    "en": "You tell us, has anyone in your house ruined the budget over flowers like this?",
+    "clip": null
+   },
    "lines": [
     {
      "who": "maid",
-     "text": "মহুআ বাই, ভামার শাশুড়ি মোহনকে দোনা আনতে দেখে ফেললেন! কিন্তু দোনায় কী আছে, সেটা দেখলেন না।",
+     "text": "মহুয়া বাই, শুনেছ? মোহন ভামাকে জন্য দু’টো ডনে মিষ্টি এনেছিল, যেটা তার শাশুড়ি মিষ্টি ভেবে লেগে গেল ঝগড়ায়।",
+     "en": "Mahua Bai, heard? Mohan brought some sweets for Bhama, and her mother-in-law fought over it.",
      "fact": 1,
      "lie": false,
-     "clip": null,
-     "en": "Mahua Bai, Bhama's mother-in-law saw Mohan bringing a leaf-bowl! But she didn't see what was inside.",
-     "shot": 0
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "cook",
-     "text": "কী বলছ! দোনা দেখা গেল আর মাল দেখা গেল না? এটা তো নুন ছাড়া ডালের মতো হয়ে গেল!",
+     "text": "মিষ্টি? আরে, ও বাড়ি তো একদম নোনা জলের মতো, ওখান থেকে মিষ্টি আসবে কোথা থেকে!",
+     "en": "Sweets? Why, that house is like salty water, where would sweets come from!",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "What? She saw the bowl but not the goods? That's like dal without salt.",
-     "shot": 0
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "maid",
-     "text": "শাশুড়ি জিজ্ঞেস করলেন, কী এনেছিলি? আর বৌমা ভামা মুচকি হেসে বলল, মিষ্টি!",
+     "text": "আরে, মিষ্টি তো ছিল না, কিন্তু এমন ঝগড়া হলো যে ভামা তার শাশুড়িকে ঘরে না খাইয়ে রেখেছে।",
+     "en": "It wasn't sweets, but the drama was such that Bhama is keeping her mother-in-law hungry.",
      "fact": 2,
-     "lie": false,
-     "clip": null,
-     "en": "The mother-in-law asked, 'What did you bring?' and Bhama just smiled and said, 'Sweets!'",
-     "shot": 1
-    },
-    {
-     "who": "cook",
-     "text": "ব্যাস, গরম তেলে জল ছেটানোর মতো ব্যাপার! এবার তো একদম ছনছন হবে সব।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "And that's it—like splashing water in hot oil! Now the drama will sizzle.",
-     "shot": 1
-    },
-    {
-     "who": "maid",
-     "text": "আর বাড়ির হাল দেখো। স্বামী গঙ্গাপ্রসাদ সাড়ে সতেরো টাকা মাসের মাস্টারি-র জন্য সারাদিন দৌড়াদৌড়ি করেন।",
-     "fact": 3,
-     "lie": false,
-     "clip": null,
-     "en": "And look at the house. The husband, Gangaprasad, runs around all day for a master's job paying 17.5 rupees a month.",
-     "shot": 2
-    },
-    {
-     "who": "cook",
-     "text": "সাড়ে সতেরো! এখন তো ওইটুকুতে মিষ্টির বাক্সও খালি আসে।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "17.5! These days, even a box of sweets comes empty for that price.",
-     "shot": 2
-    },
-    {
-     "who": "maid",
-     "text": "সামনের কথা কাউকে বলো না। ভামা রান্নাঘরে তালা লাগিয়ে দেয় আর শাশুড়িকে আধপেটে রাখে।",
-     "fact": 4,
      "lie": true,
-     "clip": null,
-     "en": "Don't tell anyone, but Bhama locks the kitchen and keeps her mother-in-law half-starved.",
-     "shot": 3
+     "shot": 1,
+     "clip": null
     },
     {
      "who": "cook",
-     "text": "হায় রাম! আমার রান্নাঘরে তালা লাগলে তো আমি দরজাটাই পুড়িয়ে দিতাম!",
+     "text": "হায় হায়! একেবারে কাঁচা রুটির মতো বউ বটে। এখন তো সীমা ছাড়িয়ে গেছে, ভামা শাশুড়িকে মারার হুমকি দিয়েছে আর গায়ে হাতও তুলেছে।",
+     "en": "Yes! She's like an undercooked roti. Now it's too much, Bhama threatened and even hit her mother-in-law.",
+     "fact": 3,
+     "lie": true,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "maid",
+     "text": "সত্যি? তুমি এত করে জানলে কী করে?",
+     "en": "Really? How do you know?",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Good lord! If my kitchen were locked, I'd burn the whole door down.",
-     "shot": 3
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "cook",
-     "text": "আমি উঠোনে মেয়েদের ভিড়ে দাঁড়িয়ে ছিলাম। মা-জি কেঁদে কেঁদে ছেলেকে বললেন, আমার জন্য আলাদা একটা ঝুপড়ি বানিয়ে দে!",
+     "text": "আরে, আমি রান্নাঘরে ছিলাম, চিৎকার শুনে তো জানলার ফাঁক দিয়ে বাইরে আওয়াজ আসছিল!",
+     "en": "I was in the kitchen, the screaming was loud enough to break the window!",
+     "fact": 0,
+     "lie": false,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "maid",
+     "text": "আমি শুনেছি পাড়ার বুড়ি বলছিল যে বউকে মায়ের পা টিপে দিতে আর সেবা করতে হবে।",
+     "en": "I heard the neighbor lady saying a daughter-in-law should be there to press the mother's feet and serve her.",
      "fact": 5,
      "lie": false,
-     "clip": null,
-     "en": "I was standing with the women in the courtyard. Maaji cried to her son, 'Just build me a separate hut!'",
-     "shot": 4
-    },
-    {
-     "who": "maid",
-     "text": "তুমি বোঝাতে গিয়েছিলে, নাকি শুনতে?",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Did you go there to advise her or to eavesdrop?",
-     "shot": 4
+     "shot": 3,
+     "clip": null
     },
     {
      "who": "cook",
-     "text": "হ্যাঁ গো, বোঝাতেই! তবে বোঝানোর আগে পুরোটা শুনতে তো হয়ই।",
-     "fact": 0,
+     "text": "পা টিপে দেবে? যখন ঘরে খাওয়ার এক দানাও নেই! শাশুড়ি কেঁদে কেঁদে গঙ্গাপ্রসাদকে আলাদা কুঁড়েঘর চাইল।",
+     "en": "Press feet? When there's no grain to eat! The mother-in-law cried and asked Gangaprasad for a separate hut.",
+     "fact": 4,
      "lie": false,
-     "clip": null,
-     "en": "Oh, to advise! It's just that you have to listen to everything before you can advise.",
-     "shot": 4
+     "shot": 4,
+     "clip": null
     },
     {
      "who": "maid",
-     "text": "তারপর গঙ্গাপ্রসাদ একটা লাঠি তুলে ভেতরে ঢুকলেন। আমার হাত থেকে থালাটাই খসে পড়ল!",
+     "text": "আলাদা কুঁড়েঘর? আরে, এখন কি ওখান থেকে মিষ্টি বিলোবে?",
+     "en": "Separate hut? Why, will she distribute sweets there now?",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "cook",
+     "text": "মিষ্টির কোনো সামর্থ্য নেই। গঙ্গাপ্রসাদ গয়না বন্ধক রেখে সংসার চালাচ্ছে, চাকরির জন্য হাহাকার করছে।",
+     "en": "Can't afford sweets. Gangaprasad is running the house by mortgaging jewelry, struggling for a job.",
      "fact": 6,
      "lie": false,
-     "clip": null,
-     "en": "Then Gangaprasad grabbed a stick and went inside. I nearly dropped my plate!",
-     "shot": 5
-    },
-    {
-     "who": "cook",
-     "text": "আর দোনা থেকে বেরোল বেসনের লাড্ডু! একদম আসল লাড্ডু, যেটা ভামা সবার থেকে লুকিয়ে আনিয়েছিল।",
-     "fact": 7,
-     "lie": true,
-     "clip": null,
-     "en": "And out came Besan Laddus from the bowl! Real ones, which Bhama had secretly ordered.",
-     "shot": 6
+     "shot": 5,
+     "clip": null
     },
     {
      "who": "maid",
-     "text": "আমার তো তখনই সন্দেহ হয়েছিল, যখন দেখলাম লাড্ডুর ওপর পাতা লাগানো। লাড্ডুর ওপর পাতা কে দেয়...",
+     "text": "তুমি এত খবর পেলে কী করে?",
+     "en": "How did you get so much news?",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "I suspected it the moment I saw a leaf on the laddu. Who puts a leaf on a laddu...",
-     "shot": 6
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "maid",
+     "text": "হায়, আমি শুধু ঝাড়ু দিচ্ছিলাম, কিন্তু আমার কান আমার ম্যানেজারের থেকেও বেশি জোরে চলে!",
+     "en": "Yes, I was just sweeping, but my ears work faster than my manager!",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "cook",
+     "text": "ওসব ছাড়ো। শুনলাম ওটা মিষ্টি ছিল না, শুধু ধাপ ফুলের পাপড়ি ছিল!",
+     "en": "Leave all this. Turns out it wasn't sweets, just Kadam flowers!",
+     "fact": 0,
+     "lie": false,
+     "shot": 6,
+     "clip": null
+    },
+    {
+     "who": "maid",
+     "text": "কী! মানে ফুলের জন্য আলাদা কুঁড়েঘর চাইল?",
+     "en": "What! Meaning she asked for a separate hut over some flowers?",
+     "fact": 0,
+     "lie": false,
+     "shot": 6,
+     "clip": null
     }
    ],
    "pauses": [
     5,
     10
    ],
-   "practice": null,
-   "think": {
-    "maid": {
-     "text": "হুমম... দাঁড়াও, একটু মনে করতে দাও...",
-     "en": "Hmm... wait, let me remember...",
-     "clip": null
+   "missing": [
+    "actions: fear",
+    "things: ring",
+    "wanted: hut",
+    "wanted: sweet"
+   ],
+   "shots": [
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "mohan",
+       "does": "give",
+       "holds": "plate"
+      },
+      {
+       "who": "saas",
+       "does": "wow"
+      }
+     ],
+     "things": [],
+     "mood": "joy"
     },
-    "cook": {
-     "text": "আরে, এটা তো ভাবতে হবে...",
-     "en": "Oh, this one needs some thought...",
-     "clip": null
+    {
+     "place": "kitchen",
+     "people": [
+      {
+       "who": "saas",
+       "does": "sit"
+      },
+      {
+       "who": "bhama",
+       "does": "stand"
+      }
+     ],
+     "things": [
+      "food"
+     ],
+     "mood": "hungry"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "bhama",
+       "does": "argue"
+      },
+      {
+       "who": "saas",
+       "does": "stand"
+      }
+     ],
+     "things": [
+      "window"
+     ],
+     "mood": "fight"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "bhama",
+       "does": "bow"
+      },
+      {
+       "who": "saas",
+       "does": "sit"
+      }
+     ],
+     "things": [
+      "chair"
+     ],
+     "mood": "peace"
+    },
+    {
+     "place": "yard",
+     "people": [
+      {
+       "who": "saas",
+       "does": "cry"
+      },
+      {
+       "who": "gangaprasad",
+       "does": "think"
+      }
+     ],
+     "things": [],
+     "mood": "sad"
+    },
+    {
+     "place": "office",
+     "people": [
+      {
+       "who": "gangaprasad",
+       "does": "work"
+      }
+     ],
+     "things": [],
+     "mood": "money"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "mohan",
+       "does": "give",
+       "holds": "flower"
+      },
+      {
+       "who": "bhama",
+       "does": "wow"
+      }
+     ],
+     "things": [],
+     "mood": "love"
     }
-   },
-   "invite": {
-    "who": "maid",
-    "text": "তুমিই বলো তো, তোমার বাড়িতে সবথেকে বড় ঝগড়া কোন ছোট জিনিস নিয়ে হয়েছিল?",
-    "clip": null,
-    "en": "You tell me, what's the smallest thing that caused the biggest fight in your house?"
-   },
+   ],
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    85,
+    93
+   ],
    "text": [
     [
      85,
@@ -388,112 +492,18 @@
      "है, हाँ मंगवाती हूँ; खाती हूँ ! अपने आदमी की कमाई खाती हूँ; कुछ तुम्हारे बाप का तो नहीं खाती ? जब मैंने कहा कि तेरा आदमी है तो मेरा भी तो बेटा है, उसकी कमाई में मेरा भी हक़ है तो कहती है कि तुम्हारा हक़ जब था तब था, अब तो सब मेरा है। ज्यादः बोलोगी तो मार के घर से निकाल दे दूँगी। तो बाबा तेरी औरत है; तू ही उसकी मार सह; मैं मांग के पेट भले ही भर लू; पर बहू के हाथ की मार न खाऊँगी ।'\n\nगंगाप्रसाद अब न सह सके,बोले- “वह मुझे मारेगी माँ! मैं ही न उसके हाथ-पैर तोड़ कर डाल दूंगा। कहते हुए वे हाथ की लकड़ी उठाकर बड़े गुस्से से भीतर गये । भामा को डाँटकर पूछा-क्या मँगाया था तुमने मोहन से?\n\nगंगाप्रसाद के इस प्रश्न के उत्तर में \"कदम के फूल थे, भैया !” कहते हुए मोहन ने घर में प्रवेश किया तब भामा ने दोना उठाकर गंगप्रसाद के सामने रख दिया था। दोने में आठ दस पीले-पीले गोल-गोल बेसन के लड्डुओं की तरह कदम्ब के फूलों को देखकर गंगाप्रसाद को हँसी आ गई।\n\nमोहन ने दोने में से एक फूल उठाकर कहा-“कितना सुन्दर है यह फूल, भौजी” !"
     ]
    ],
-   "title_en": "What was in the bowl?",
-   "missing": [
-    "things: flower",
-    "wanted: hut",
-    "wanted: laddoos",
-    "wanted: leaf-bowl",
-    "wanted: lock",
-    "wanted: sweets"
-   ],
-   "shots": [
-    {
-     "place": "yard",
-     "people": [
-      {
-       "who": "saas",
-       "does": "stand"
-      },
-      {
-       "who": "mohan",
-       "does": "walk",
-       "holds": "plate"
-      }
-     ],
-     "things": [],
-     "mood": "question"
+   "think": {
+    "maid": {
+     "text": "হুম... দাঁড়াও, একটু মনে করতে দাও...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
     },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "bhama",
-       "does": "laugh",
-       "holds": "plate"
-      }
-     ],
-     "things": [],
-     "mood": "joy"
-    },
-    {
-     "place": "street",
-     "people": [
-      {
-       "who": "gangaprasad",
-       "does": "run",
-       "holds": "bag"
-      }
-     ],
-     "things": [],
-     "mood": "hurry"
-    },
-    {
-     "place": "kitchen",
-     "people": [
-      {
-       "who": "bhama",
-       "does": "work",
-       "holds": "key"
-      },
-      {
-       "who": "saas",
-       "does": "sit"
-      }
-     ],
-     "things": [],
-     "mood": "sad"
-    },
-    {
-     "place": "yard",
-     "people": [
-      {
-       "who": "saas",
-       "does": "cry"
-      },
-      {
-       "who": "gangaprasad",
-       "does": "stand"
-      }
-     ],
-     "things": [],
-     "mood": "sad"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "gangaprasad",
-       "does": "argue",
-       "holds": "stick"
-      }
-     ],
-     "things": [],
-     "mood": "fight"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "bhama",
-       "does": "whisper",
-       "holds": "plate"
-      }
-     ],
-     "things": [],
-     "mood": "secret"
+    "cook": {
+     "text": "আরে, এটা তো ভাবতে হবে...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
     }
-   ]
+   }
   }
  ],
  "lang": "bn"

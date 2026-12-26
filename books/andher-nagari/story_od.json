@@ -7,362 +7,401 @@
  "link": "https://hi.wikisource.org/wiki/भारतेंदु-नाटकावली/८–अंधेर_नगरी_(चौथा_अंक)",
  "scenes": [
   {
-   "title": "ଛେଳିର ଇନ୍ସାଫ୍",
-   "about": "ଅନ୍ଧେର ନଗରୀର ଦରବାରକୁ ଜଣେ ଲୋକ ନ୍ୟାୟ ମାଗିବାକୁ ଆସିଛି। ତା' ଛେଳିଟା କାନ୍ଥ ତଳେ ଚାପି ହୋଇଗଲାଣି। ରାଜା ଜଣକ ଦୋଷୀକୁ ଖୋଜିବାକୁ ବାହାରିଲେ, ହେଲେ ପ୍ରତି ଲୋକ ପରସ୍ପର ଉପରେ ଦୋଷ ଠି petaଇଲେ।",
-   "style": "darbari",
-   "folk": true,
-   "mohalla": "",
-   "mohalla_en": "",
-   "pages": [
-    655,
-    659
-   ],
-   "tellers": [
-    "minister",
-    "maid"
-   ],
-   "know": {
-    "minister": "दरबार में सबसे आगे खड़े थे",
-    "maid": "परदे के पीछे से पंखा झलते हुए सब सुना"
-   },
+   "title": "ଆରେ କି ଅଜବ ନ୍ୟାୟ ଏଇଟା!",
+   "title_en": "The Bizarre Justice",
+   "about": "ଗୋଟେ ଛେଳି ମରିବା କଥାରେ ରାଜା ନ୍ୟାୟ କରିବାକୁ ଚେଷ୍ଟା କରୁଛନ୍ତି। ସେ ଜଣକ ପରେ ଜଣେ ବହୁତ ଲୋକଙ୍କୁ ଦୋଷୀ ସାବ୍ୟସ୍ତ କରି ଆଗକୁ ବଢ଼ୁଛନ୍ତି। ଶେଷରେ, ବିନା କୌଣସି ଠୋସ୍ କାରଣରେ କୋତୱାଲଙ୍କୁ ଫାଶୀ ଦଣ୍ଡ ଶୁଣାଇଦେଲେ।",
    "cast": {
     "raja": {
      "name": "ରାଜା",
-     "kaun": "अंधेर नगरी का चौपट राजा",
+     "kaun": "राज्य का शासक",
      "look": "king",
      "colour": 0
     },
     "mantri": {
      "name": "ମନ୍ତ୍ରୀ",
-     "kaun": "राजा के मंत्री",
+     "kaun": "राजा का सलाहकार",
      "look": "minister",
      "colour": 1
     },
     "faryadi": {
-     "name": "ଫର୍ଯ୍ୟାଦୀ",
-     "kaun": "जिसकी बकरी दबी",
+     "name": "ଫର୍ଯାଦୀ",
+     "kaun": "बकरी का मालिक",
      "look": "farmer",
      "colour": 2
     },
     "kallu": {
-     "name": "କଲ୍ଲୁ ବନିଆ",
-     "kaun": "जिसकी दीवार गिरी",
+     "name": "କଲ୍ଲୁ ବଣିଆ",
+     "kaun": "वह व्यक्ति जिसकी दीवार गिरी",
      "look": "merchant",
      "colour": 3
     },
-    "bhishti": {
-     "name": "ଭିଷ୍ଟି",
-     "kaun": "मशक से पानी ढोने वाला",
-     "look": "worker",
-     "colour": 0
-    },
     "kotwal": {
      "name": "କୋତୱାଲ",
-     "kaun": "नगर का कोतवाल",
-     "look": "soldier",
+     "kaun": "शहर की व्यवस्था संभालने वाला अधिकारी",
+     "look": "police",
+     "colour": 0
+    },
+    "sevak": {
+     "name": "ସେବକ",
+     "kaun": "राजा का नौकर",
+     "look": "worker",
      "colour": 1
     }
    },
    "facts": [
     {
      "id": 1,
-     "fact": "କଲ୍ଲୁ ବନିଆର କାନ୍ଥ ପଡ଼ିଲା ଆଉ ଫର୍ଯ୍ୟାଦୀର ଛେଳି ତଳେ ଚାପି ହୋଇଗଲା।",
-     "rumour": null,
+     "fact": "ରାଜା ପାନ ଖାଇବା କଥା ଶୁଣି ସୁପନଖା ନାଁ ଭାବି ଡରିଗଲେ।",
+     "fact_en": "The king mistook the offer of paan for the name Supnakha and got scared.",
+     "rumour": "ରାଜା ସୁପନଖାଙ୍କ ଡରରେ ବେହୋସ ହୋଇଯାଇଥିଲେ।",
+     "rumour_en": "The king fainted out of fear of Supnakha.",
      "book": {
-      "page": 656,
-      "mark": "महाराज! कल्लू बनियाँ की दीवार गिर पड़ी सो मेरी बकरी उसके नीचे दब",
-      "text": "फ०––महाराज! कल्लू बनियाँ की दीवार गिर पड़ी सो मेरी बकरी उसके नीचे दब गई। दोहाई है महाराज, न्याव हो।"
+      "page": 655,
+      "mark": "पान खाइए, महाराज।\n\nराजा––(पीनक से चौंक के घबड़ाकर उठता है) क्या कहा?\n\nसुपनखा आई ए महाराज।",
+      "text": "एक सेवक––(चिल्लाकर) पान खाइए, महाराज।\n\nराजा––(पीनक से चौंक के घबड़ाकर उठता है) क्या कहा?\n\nसुपनखा आई ए महाराज। (भागता है)।"
      },
-     "fact_en": "Kallu Baniya's wall fell and the complainant's goat got crushed under it.",
-     "rumour_en": null
-    },
-    {
-     "id": 2,
-     "fact": "ରାଜା ନୌକରକୁ ହୁକୁମ ଦେଲେ କି କାନ୍ଥକୁ ଧରି ଆଣ।",
-     "rumour": null,
-     "book": {
-      "page": 656,
-      "mark": "से) कल्लू बनिये की दीवार को अभी पकड़",
-      "text": "राजा––(नौकर से) कल्लू बनिये की दीवार को अभी पकड़ लाओ।"
-     },
-     "fact_en": "The King ordered the servant to go arrest the wall.",
-     "rumour_en": null
-    },
-    {
-     "id": 3,
-     "fact": "ମନ୍ତ୍ରୀ ଜଣକ ଜଣାଇଲେ କି କାନ୍ଥର ଭାଇ ପୁଅ ହୁଏନି।",
-     "rumour": "ମନ୍ତ୍ରୀ କାନ୍ଥର ଭାଇକୁ, ମାନେ ପାଖୱାଲି କାନ୍ଥକୁ ଧରି ଆଣିଲେ।",
-     "book": {
-      "page": 656,
-      "mark": "महाराज! दीवार ईट-चूने की होती है, उसको भाई बेटा नहीं",
-      "text": "मंत्री––महाराज! दीवार ईट-चूने की होती है, उसको भाई बेटा नहीं होता।"
-     },
-     "fact_en": "The Minister pointed out that a wall's brother isn't its son.",
-     "rumour_en": "The Minister brought the wall's brother—the wall right next to it.",
-     "true_shot": {
-      "place": "court",
-      "people": [
-       {
-        "who": "mantri",
-        "does": "talk"
-       }
-      ],
-      "things": [
-       "books"
-      ],
-      "mood": "idea"
-     },
-     "lie_shot": {
-      "place": "court",
-      "people": [
-       {
-        "who": "mantri",
-        "does": "give"
-       }
-      ],
-      "things": [
-       "bricks"
-      ],
-      "mood": "confused"
-     }
-    },
-    {
-     "id": 4,
-     "fact": "କାରିଗର ଚୁନାୱାଲା ଉପରେ ଦୋଷ ଠିପେଇଲା କି ସେ ଚୁନାଟାକୁ ଢିଲା କରିବାନ୍ଧିଛି।",
-     "rumour": null,
-     "book": {
-      "page": 657,
-      "mark": "नहीं, चूनेवाले ने ऐसा बोदा चूना बनाया कि दीवार गिर",
-      "text": "कारीगर––महाराज, मेरा कुछ कसूर नहीं, चूनेवाले ने ऐसा बोदा चूना बनाया कि दीवार गिर पड़ी।"
-     },
-     "fact_en": "The mason blamed the lime-mixer for making the mortar too weak.",
-     "rumour_en": null
-    },
-    {
-     "id": 5,
-     "fact": "ଚୁନାୱାଲା କହିଲା କି ଭିଷ୍ଟି ଚୁନାରେ ପାଣି ବେଶୀ ଢାଳିଦେଲା।",
-     "rumour": null,
-     "book": {
-      "page": 657,
-      "mark": "भिश्ती ने चूने में पानी ढेर दे दिया",
-      "text": "चूनेवाला––महाराज! मेरा कुछ दोष नहीं; भिश्ती ने चूने में पानी ढेर दे दिया, इसी से चूना कमजोर हो गया होगा।"
-     },
-     "fact_en": "The lime-mixer said the Bhishti put too much water in the mix.",
-     "rumour_en": null
-    },
-    {
-     "id": 6,
-     "fact": "ଗଡ଼େରିଆ କହିଲା କି କୋତୱାଲଙ୍କ ସାୱାରୀ ଦେଖିବାରେ ଛୋଟ ବଡ଼ ଭେଡ଼ା ଉପରେ ଧ୍ୟାନ ରହିଲାନି।",
-     "rumour": null,
-     "book": {
-      "page": 658,
-      "mark": "कोतवाल साहब की सवारी ॐ आई, सो उसके देखने में मैंने छोटी बड़ी भेड़ का खयाल नहीं किया",
-      "text": "गो गॅडेरिया––महाराज! उधर से कोतवाल साहब की सवारी ॐ आई, सो उसके देखने में मैंने छोटी बड़ी भेड़ का खयाल नहीं किया, मेरा कुछ कसूर नहीं।"
-     },
-     "fact_en": "The shepherd said he was distracted by the Kotwal's procession and ignored the sheep.",
-     "rumour_en": null
-    },
-    {
-     "id": 7,
-     "fact": "ରାଜା କୋତୱାଲକୁ ଫାଶୀର ହୁକୁମ ଦେଇଦେଲେ ଆଉ ଦରବାର ଖାଲି କରିଦେଲେ।",
-     "rumour": "ରାଜା ଶେଷରେ ଛେଳିକୁ ହିଁ ଦୋଷୀ ଘୋଷିଲେ ଆଉ ସମସ୍ତଙ୍କୁ ମିଠା ଖୁଆଇ ବିଦାୟ କଲେ।",
-     "book": {
-      "page": 659,
-      "mark": "जाओ, कोतवाल को अभी फॉसी दो। दरबार",
-      "text": "राजा––कुछ नहीं, महाराज महाराज ले जाओ, कोतवाल को अभी फॉसी दो। दरबार बरखास्त।"
-     },
-     "fact_en": "The King ordered the Kotwal to be hanged and adjourned the court.",
-     "rumour_en": "In the end, the King blamed the goat, gave everyone sweets, and sent them away.",
      "true_shot": {
       "place": "court",
       "people": [
        {
         "who": "raja",
-        "does": "argue"
-       },
-       {
-        "who": "kotwal",
-        "does": "cry"
+        "does": "think"
        }
       ],
       "things": [],
-      "mood": "danger"
+      "mood": "confused"
      },
      "lie_shot": {
       "place": "court",
       "people": [
        {
         "who": "raja",
-        "does": "laugh",
-        "holds": "plate"
-       },
-       {
-        "who": "kotwal",
-        "does": "eat"
+        "does": "sleep"
        }
       ],
       "things": [
        "throne"
       ],
-      "mood": "joy"
+      "mood": "fear"
+     }
+    },
+    {
+     "id": 2,
+     "fact": "ଜଣେ ଫର୍ଯାଦୀଙ୍କ ଛେଳି କଲ୍ଲୁ ବଣିଆର କାନ୍ଥ ପଡ଼ିଯାଇ ମରିଗଲା।",
+     "fact_en": "A complainant's goat died when Kallu Baniya's wall collapsed.",
+     "rumour": "କଲ୍ଲୁ ବଣିଆ ଜାଣିଶୁଣି ଛେଳିଟିକୁ କାନ୍ଥ ତଳେ ଚାପିଦେଲା।",
+     "rumour_en": "Kallu Baniya intentionally crushed the goat under the wall.",
+     "book": {
+      "page": 656,
+      "mark": "कल्लू बनियाँ की दीवार गिर पड़ी सो मेरी बकरी उसके नीचे दब गई।",
+      "text": "फ०––महाराज! कल्लू बनियाँ की दीवार गिर पड़ी सो मेरी बकरी उसके नीचे दब गई। दोहाई है महाराज, न्याव हो।"
+     }
+    },
+    {
+     "id": 3,
+     "fact": "ରାଜା କାନ୍ଥକୁ ବି ଦରବାରକୁ ଧରି ଆଣିବାକୁ ଆଦେଶ ଦେଲେ।",
+     "fact_en": "The king ordered the wall itself to be brought to the court.",
+     "rumour": "ରାଜା କାନ୍ଥକୁ ଫାଶୀ ଦେବାର ଆଦେଶ ଦେଲେ।",
+     "rumour_en": "The king ordered the wall to be hanged.",
+     "book": {
+      "page": 656,
+      "mark": "राजा––(नौकर से) कल्लू बनिये की दीवार को अभी पकड़ लाओ।",
+      "text": "राजा––(नौकर से) कल्लू बनिये की दीवार को अभी पकड़ लाओ।"
+     },
+     "true_shot": {
+      "place": "court",
+      "people": [
+       {
+        "who": "raja",
+        "does": "talk",
+        "holds": "scroll"
+       }
+      ],
+      "things": [
+       "throne"
+      ],
+      "mood": "proud"
+     },
+     "lie_shot": {
+      "place": "court",
+      "people": [
+       {
+        "who": "raja",
+        "does": "argue"
+       }
+      ],
+      "things": [
+       "throne"
+      ],
+      "mood": "fight"
+     }
+    },
+    {
+     "id": 4,
+     "fact": "ଗଡେରିଆ କହିଲା ଯେ କୋତୱାଲଙ୍କ ଘୋଡ଼ା ଚଢ଼ା ଯୋଗୁଁ ସେ ବଡ଼ ମେଣ୍ଢା ବିକିଦେଲା।",
+     "fact_en": "The shepherd claimed that because of the Kotwal's procession, he sold a large sheep.",
+     "rumour": "କୋତୱାଲ ଗଡେରିଆକୁ ଜୋରଜବରଦସ୍ତ ମେଣ୍ଢା ବିକିବାକୁ ବାଧ୍ୟ କଲେ।",
+     "rumour_en": "The Kotwal forced the shepherd to sell the sheep.",
+     "book": {
+      "page": 658,
+      "mark": "कोतवाल साहब की सवारी ॐ आई, सो उसके देखने में मैंने छोटी बड़ी भेड़ का खयाल नहीं किया",
+      "text": "गो गॅडेरिया––महाराज! उधर से कोतवाल साहब की सवारी ॐ आई, सो उसके देखने में मैंने छोटी बड़ी भेड़ का खयाल नहीं किया, मेरा कुछ कसूर नहीं।"
+     }
+    },
+    {
+     "id": 5,
+     "fact": "ରାଜା ଶେଷରେ କୋତୱାଲଙ୍କୁ ଫାଶୀ ଦଣ୍ଡ ଶୁଣାଇଦେଲେ।",
+     "fact_en": "In the end, the king sentenced the Kotwal to be hanged.",
+     "rumour": "କୋତୱାଲ ଛେଳି ଚୋରି କରିଥିଲେ ବୋଲି ତାଙ୍କୁ ଫାଶୀ ମିଳିଲା।",
+     "rumour_en": "The Kotwal was hanged because he stole the goat.",
+     "book": {
+      "page": 659,
+      "mark": "कुछ नहीं, महाराज महाराज ले जाओ, कोतवाल को अभी फॉसी दो।",
+      "text": "राजा––कुछ नहीं, महाराज महाराज ले जाओ, कोतवाल को अभी फॉसी दो। दरबार बरखास्त।"
      }
     }
    ],
+   "practice": null,
    "lies": [
-    3,
-    7
+    1,
+    3
    ],
+   "tellers": [
+    "minister",
+    "maid"
+   ],
+   "know": {},
+   "style": "darbari",
+   "folk": true,
+   "invite": {
+    "who": "maid",
+    "text": "ଆପଣ କୁହନ୍ତୁ, ଯଦି ଆପଣଙ୍କ ପଡ଼ୋଶୀଙ୍କ କାନ୍ଥ ପଡ଼ିଯାଏ, ତେବେ ଆପଣ କାନ୍ଥକୁ ଦଣ୍ଡ ଦେବେ ନା ମାଲିକକୁ?",
+    "en": "You tell us, if your neighbor's wall falls, would you punish the wall or the owner?",
+    "clip": null
+   },
    "lines": [
     {
      "who": "minister",
-     "text": "ହୁଜୁର, କ’ଣ ହେଲା ଦେଖନ୍ତୁ! କଲ୍ଲୁ ବନିଆର କାନ୍ଥ ପଡ଼ିଗଲା ଆଉ ଜଣେ ଗରିବର ଛେଳି ତଳେ ଚାପି ହୋଇଗଲା।",
-     "fact": 1,
-     "lie": false,
-     "clip": null,
-     "en": "My lady, disaster! Kallu Baniya's wall collapsed and a poor man's goat got crushed under it.",
-     "shot": 0
-    },
-    {
-     "who": "maid",
-     "text": "ବେଚାରା ଛେଳିଟା! ଆଉ ଦରବାରକୁ ଆସିଲା କିଏ? ଛେଳି ନା କାନ୍ଥ?",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Poor goat! But who showed up at court? The goat or the wall?",
-     "shot": 0
-    },
-    {
-     "who": "minister",
-     "text": "ତା' ମାଲିକ ଆସିଲା। ଆଉ ରାଜା ସାହେବ କହିଲେ, ସେଇ କାନ୍ଥକୁ ଏବେ ଧରି ଆଣ!",
+     "text": "ଆମାଁ ଚମେଲୀ, ଶୁଣିଲୁ କି ତୁମେ? ଜଣେ ଫର୍ଯାଦୀଙ୍କ ଛେଳି କଲ୍ଲୁ ବଣିଆର କାନ୍ଥ ପଡ଼ିଯାଇ ମରିଗଲା।",
+     "en": "Chameli, heard? A complainant's goat died because Kallu Banian's wall collapsed.",
      "fact": 2,
      "lie": false,
-     "clip": null,
-     "en": "The owner came. And the King commanded, 'Bring that wall here immediately!'",
-     "shot": 1
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "maid",
-     "text": "ତୌବା! କାନ୍ଥଟା ପାଦରେ ଚାଲି ଆସିବ ନା ପାଲକିରେ?",
+     "text": "ୱାଲ୍ଲାହ! କାନ୍ଥ ପଡ଼ିଗଲା? ଆମ ଘରର ସିଲନ ଥିବା କାନ୍ଥ ତ ଗତ ଦଶ ବର୍ଷ ହେଲା ଝୁଲୁଛି।",
+     "en": "Wow! The wall collapsed? The damp wall in my house has been hanging for ten years.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Good grief! Does a wall walk here or arrive in a palanquin?",
-     "shot": 1
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "minister",
-     "text": "କାନ୍ଥ ତ ଆସିଲାନି, ସେଥିପାଇଁ ମନ୍ତ୍ରୀ ଜୀ ତା' ଭାଇକୁ ନେଇ ଆସିଲେ। ମାନେ ପାଖୱାଲି କାନ୍ଥକୁ!",
+     "text": "ବାସ୍ ଏଇଟା ହିଁ କଥା, ଏବେ ରାଜା ସାହେବ ଏହାର ଇନସାଫ୍ କରୁଛନ୍ତି।",
+     "en": "That's the issue, now the King is delivering justice on this.",
+     "fact": 0,
+     "lie": false,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "maid",
+     "text": "ଇନସାଫ୍? ହୁଜୁର, ରାଜା ତ କାନ୍ଥକୁ ହିଁ ଫାଶୀ ଦେବାର ଆଦେଶ ଦେଇଦେଲେ!",
+     "en": "Justice? Sir, the King ordered to hang the wall itself!",
      "fact": 3,
      "lie": true,
-     "clip": null,
-     "en": "The wall didn't show, so the Minister brought its brother—meaning, the wall next to it!",
-     "shot": 2
+     "shot": 1,
+     "clip": null
     },
     {
      "who": "maid",
-     "text": "ୱାଲ୍ଲାଃ! ତା’ବେଳେ ତ ଛାତଟା ତାଙ୍କ ଖାଲା ହେଲା, ଆଉ ଦରୱାଜାଟା ଜ୍ୱାଇଁ!",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Good lord! At this rate, the roof is their aunt and the door is the son-in-law.",
-     "shot": 2
-    },
-    {
-     "who": "maid",
-     "text": "ମୁଁ ପରଦା ପଛରେ ପଙ୍ଖା ଝଲୁଥିଲି। କାରିଗର କହିଲା, ମୋର କିଛି ଦୋଷ ନାହିଁ, ଚୁନାୱାଲା ଚୁନାଟାକୁ ଢିଲା କରିଦେଲା।",
+     "text": "ସତ କହୁଛି! ଗଡେରିଆ କହିଲା ଯେ କୋତୱାଲଙ୍କ ଘୋଡ଼ା ଚଢ଼ା ଯୋଗୁଁ ସେ ବଡ଼ ମେଣ୍ଢା ବିକିଦେଲା।",
+     "en": "Truthfully! The shepherd said he sold his big sheep because of the Kotwal's procession.",
      "fact": 4,
      "lie": false,
-     "clip": null,
-     "en": "I was fanning from behind the curtain. The mason said, 'Not my fault, the lime-mixer made the mortar too weak.'",
-     "shot": 3
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "minister",
-     "text": "ଚୁନାୱାଲା କହିଲା, ମୋର ବି ନୁହେଁ, ଭିଷ୍ଟି ପାଣି ବେଶୀ ଢାଳିଦେଲା।",
+     "text": "ଆରେ, ତୁମକୁ ଏସବୁ କେମିତି ଜଣାପଡ଼ିଲା?",
+     "en": "Hey, how did you find out all this?",
+     "fact": 0,
+     "lie": false,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "maid",
+     "text": "ମୁଁ ରୋଷେଇ ଘରେ ଥିଲି, କିନ୍ତୁ କାନ ଝରକା ପାଖରେ ଥିଲା। ମୁଁ କିଛି କହିନି, ବାସ୍ ଶୁଣିଲି!",
+     "en": "I was in the kitchen, but my ears were on the windows. I said nothing, just listened!",
+     "fact": 0,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "minister",
+     "text": "ଚଲୋ, ମୁଁ ତ mahal ର budget manager ସାଙ୍ଗରେ ବସିଥିଲି, ସବୁ କାନରେ କୁହାଗଲା।",
+     "en": "Well, I was sitting with the palace budget manager, it was all whispered in my ear.",
+     "fact": 0,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "maid",
+     "text": "ବଡ଼ ପହଞ୍ଚ ଅଛି ଆପଣଙ୍କର। ତାପରେ କ'ଣ ହେଲା?",
+     "en": "You have great reach. Then what happened?",
+     "fact": 0,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "minister",
+     "text": "ହେଲା ଏମିତି କି ରାଜା ସୁପନଖାଙ୍କ ଡରରେ ବେହୋସ ହୋଇଯାଇଥିଲେ।",
+     "en": "What happened was that the King fainted out of fear of Supnakha.",
+     "fact": 1,
+     "lie": true,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "maid",
+     "text": "ବେହୋସ? ମୋ ମାଲିକ ମାସ ଶେଷରେ ନିଜ wallet ଦେଖିବା ବେଳକୁ ଯେମିତି ହୁଅନ୍ତି।",
+     "en": "Fainted? Like my employer does seeing his wallet at the end of the month.",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "minister",
+     "text": "ଖୈର୍, ହୋଶ ଆସିଲା ପରେ ରାଜା ଶେଷରେ କୋତୱାଲଙ୍କୁ ଫାଶୀ ଦଣ୍ଡ ଶୁଣାଇଦେଲେ।",
+     "en": "Anyway, once awake, the King finally sentenced the Kotwal to hang.",
      "fact": 5,
      "lie": false,
-     "clip": null,
-     "en": "The lime-mixer said, 'Not mine either, the Bhishti added too much water.'",
-     "shot": 3
+     "shot": 5,
+     "clip": null
     },
     {
      "who": "maid",
-     "text": "ଆମ ରସୁଇଘରରେ ବି ଏମିତି ହିଁ ହୁଏ। ଡାଲି ପତଳା ହେଲେ ଦୋଷ କୂଅର!",
+     "text": "ତୌବା! ଏବେ କାନ୍ଥକୁ କିଏ ବଞ୍ଚାଇବ, ଯିଏ ଫାଶୀରୁ ବର୍ତ୍ତିଗଲା?",
+     "en": "Good heavens! Now who will save the wall that escaped the hanging?",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Same thing happens in our kitchen. If the dal is too thin, it's the well's fault.",
-     "shot": 3
-    },
-    {
-     "who": "minister",
-     "text": "ତା’ପରେ ମଶକୱାଲା, ତା’ପରେ ଗଡ଼େରିଆ। ଗଡ଼େରିଆ କହିଲା, କୋତୱାଲଙ୍କ ସାୱାରୀ ଦେଖିବାରେ  ଭେଡ଼ା ଉପରେ ଧ୍ୟାନ ରହିଲାନି!",
-     "fact": 6,
-     "lie": false,
-     "clip": null,
-     "en": "Then it was the water-carrier, then the shepherd. The shepherd said, 'I was so busy watching the Kotwal's parade that I lost track of the sheep!'",
-     "shot": 4
-    },
-    {
-     "who": "maid",
-     "text": "ଲୋ ଦେଖନ୍ତୁ! ଛେଳିରୁ ଆରମ୍ଭ ହୋଇ ଘେଲି ପାଖକୁ ପହଞ୍ଚିଗଲେ। ଏବେ ଉଟ ଔଟେବେଳେ ଆସିବ?",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Look at that! Started with a goat, ended up with sheep. When does the camel make an appearance?",
-     "shot": 4
-    },
-    {
-     "who": "minister",
-     "text": "ମୁଁ ସବୁଠୁ ଆଗରେ ଠିଆ ହୋଇଥିଲି। ଡର ଥିଲା କାଳେ ପାଳି ପାଳି ମୋ ପାଗୁଡ଼ିର ନମ୍ବର ଆସିଯିବ!",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "I was standing right at the front. I was terrified my turban would be next on the list.",
-     "shot": 4
-    },
-    {
-     "who": "maid",
-     "text": "ହେଲେ ଶେଷରେ ଭଲ ହେଲା! ରାଜା ସାହେବ ଛେଳିକୁ ହିଁ ଦୋଷୀ ଘୋଷିଲେ, ଆଉ ସମସ୍ତଙ୍କୁ ମିଠା ଖୁଆଇ ବିଦାୟ କଲେ।",
-     "fact": 7,
-     "lie": true,
-     "clip": null,
-     "en": "But a happy ending! The King found the goat guilty, fed everyone sweets, and sent them home.",
-     "shot": 5
-    },
-    {
-     "who": "minister",
-     "text": "ମିଠା? ଅମାଁ, ସେଥିପାଇଁ କୋତୱାଲ ସାହେବଙ୍କ ମୁହଁଟା କିଛି ଅଜବ ଦିଶୁଥିଲା...",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Sweets? Oh, that explains why the Kotwal's face looked so weird...",
-     "shot": 5
+     "shot": 5,
+     "clip": null
     }
    ],
    "pauses": [
-    5,
+    3,
     10
    ],
-   "practice": null,
-   "think": {
-    "minister": {
-     "text": "ହୁମ୍... ରୁହନ୍ତୁ, ଟିକେ ମନେ ପକାଇବାକୁ ଦିଅନ୍ତୁ...",
-     "en": "Hmm... wait, let me remember...",
-     "clip": null
+   "missing": [
+    "things: plate",
+    "things: rope",
+    "wanted: goat",
+    "wanted: paan",
+    "wanted: sheep",
+    "wanted: supnakha",
+    "wanted: wall"
+   ],
+   "shots": [
+    {
+     "place": "village",
+     "people": [
+      {
+       "who": "faryadi",
+       "does": "cry"
+      }
+     ],
+     "things": [
+      "bricks"
+     ],
+     "mood": "sad"
     },
-    "maid": {
-     "text": "ଆରେ, ଏଇଟା ତ ଭାବିବାକୁ ପଡ଼ିବ...",
-     "en": "Oh, this one needs some thought...",
-     "clip": null
+    {
+     "place": "court",
+     "people": [
+      {
+       "who": "raja",
+       "does": "argue"
+      }
+     ],
+     "things": [
+      "throne"
+     ],
+     "mood": "fight"
+    },
+    {
+     "place": "market",
+     "people": [
+      {
+       "who": "kotwal",
+       "does": "walk"
+      },
+      {
+       "who": "faryadi",
+       "does": "give",
+       "holds": "money"
+      }
+     ],
+     "things": [],
+     "mood": "money"
+    },
+    {
+     "place": "kitchen",
+     "people": [
+      {
+       "who": "sevak",
+       "does": "whisper"
+      }
+     ],
+     "things": [
+      "window"
+     ],
+     "mood": "secret"
+    },
+    {
+     "place": "court",
+     "people": [
+      {
+       "who": "raja",
+       "does": "sleep"
+      }
+     ],
+     "things": [
+      "throne"
+     ],
+     "mood": "fear"
+    },
+    {
+     "place": "court",
+     "people": [
+      {
+       "who": "raja",
+       "does": "argue"
+      },
+      {
+       "who": "kotwal",
+       "does": "bow"
+      }
+     ],
+     "things": [],
+     "mood": "danger"
     }
-   },
-   "invite": {
-    "who": "maid",
-    "text": "ଆପଣ କୁହନ୍ତୁ, କ’ଣ କେବେ ଭୁଲ୍ ଅନ୍ୟର ଥିଲା, ହେଲେ ଘୁରି ଘୁରି ଦୋଷ ଆପଣଙ୍କ ଉପରେ ଆସିଲା?",
-    "clip": null,
-    "en": "Tell me, has it ever happened that someone else messed up, but the blame circled back to you?"
-   },
+   ],
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    655,
+    659
+   ],
    "text": [
     [
      655,
@@ -385,107 +424,18 @@
      "राजा––अच्छा, इसको निकालो, कोतवाल को अभी सरब-मुहर पकड़ लायो। (गँड़ेरिया निकाला जाता है, कोत-वाल पकड़ा आता है) क्यो बे कोतवाल! तैने सवारी ऐसी धूम से क्यों निकाली कि गॅड़ेरिए ने घबड़ाकर बड़ी भेड़ बेची, जिससे बकरी गिरकर कल्लू बनियाँ दब गया?\n\nतवाल––महाराज महाराज! मैंने तो कोई कसूर नहीं किया, मैं तो शहर के इंतजाम के वास्ते जाता था।\n\n(आप ही आप) यह तो बड़ा गजब हुआ, ऐसा न हो कि यह बेवकूफ इस बात पर सारे नगर को फूँक दे या फॉसी दे। (कोतवाल से) यह नहीं, तुमने ऐसे धूम से सवारी क्यो निकाला?\n\nराजा––हाँ हाँ, यह नहीं, तुमने ऐसे धूम से सवारी क्यों निकाला कि उसकी बकरी दबी?\n\nकोतवाल––महाराज महाराज––\n\nराजा––कुछ नहीं, महाराज महाराज ले जाओ, कोतवाल को अभी फॉसी दो। दरबार बरखास्त।\n\n(लोग एक तरफ से कोतवाल को पकडकर ले जाते हैं, दूसरी ओर से मंत्री को पकडकर राजा जाते हैं)\n\n(जवनिका गिरती है)\n\n←\n\nचौथा अंक\n\nभारतेंदु-नाटकावली  (1935)\n\nद्वारा भारतेन्दु हरिश्चंद्र छठा अंक → 153497भारतेंदु-नाटकावली1935भारतेन्दु हरिश्चंद्र"
     ]
    ],
-   "title_en": "Justice for the Goat",
-   "missing": [
-    "holds: pot",
-    "things: rope",
-    "wanted: goat",
-    "wanted: sheep"
-   ],
-   "shots": [
-    {
-     "place": "street",
-     "people": [
-      {
-       "who": "faryadi",
-       "does": "cry"
-      }
-     ],
-     "things": [
-      "bricks"
-     ],
-     "mood": "sad"
+   "think": {
+    "minister": {
+     "text": "ହଁମ୍... ରୁହ, ଟିକେ ମନେ ପକାଇବାକୁ ଦିଅ...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
     },
-    {
-     "place": "court",
-     "people": [
-      {
-       "who": "raja",
-       "does": "argue"
-      },
-      {
-       "who": "bhishti",
-       "does": "bow"
-      }
-     ],
-     "things": [
-      "throne"
-     ],
-     "mood": "fight"
-    },
-    {
-     "place": "court",
-     "people": [
-      {
-       "who": "mantri",
-       "does": "give"
-      }
-     ],
-     "things": [
-      "bricks"
-     ],
-     "mood": "confused"
-    },
-    {
-     "place": "workshop",
-     "people": [
-      {
-       "who": "bhishti",
-       "does": "work"
-      }
-     ],
-     "things": [
-      "bricks"
-     ],
-     "mood": "fight"
-    },
-    {
-     "place": "street",
-     "people": [
-      {
-       "who": "kotwal",
-       "does": "walk",
-       "holds": "sword"
-      },
-      {
-       "who": "faryadi",
-       "does": "wow"
-      }
-     ],
-     "things": [
-      "horse"
-     ],
-     "mood": "gossip"
-    },
-    {
-     "place": "court",
-     "people": [
-      {
-       "who": "raja",
-       "does": "laugh",
-       "holds": "plate"
-      },
-      {
-       "who": "kotwal",
-       "does": "eat"
-      }
-     ],
-     "things": [
-      "throne"
-     ],
-     "mood": "joy"
+    "maid": {
+     "text": "ଆରେ, ଏଇଟା ତ ଭାବିବାକୁ ପଡ଼ିବ...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
     }
-   ]
+   }
   }
  ],
  "lang": "od"

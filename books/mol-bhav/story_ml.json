@@ -6,422 +6,331 @@
  "unit": "page",
  "scenes": [
   {
-   "title": "അവസാന വില എത്രയാ?",
-   "about": "ഗഡിയാഹാട്ട് മാർക്കറ്റിൽ റിണിക്ക് ഒരു ബാഗ് ഇഷ്ടപ്പെട്ടു, അത് കണ്ടപ്പോൾ അവൾക്ക് ഉണ്ടായ സന്തോഷം കടക്കാരൻ അങ്ങ് പിടിച്ചു. അവൻ 900 രൂപ വില പറഞ്ഞു. അപ്പോഴാണ് നമ്മുടെ ബുവാ രംഗത്തിറങ്ങിയത്.",
-   "style": "kalighat",
-   "folk": true,
-   "mohalla": "",
-   "mohalla_en": "",
-   "pages": [
-    1,
-    5
-   ],
-   "tellers": [
-    "merchant",
-    "woman"
-   ],
-   "know": {
-    "merchant": "झोले वाली दुकान के बगल में इनकी दुकान है",
-    "woman": "रिनी की बुआ के साथ बाज़ार गई थीं"
-   },
+   "title": "സുമിത്തിന്റെ ഷോപ്പിംഗ്",
+   "title_en": "Sumit's Shopping",
+   "about": "സുമിത്ത് കൊൽക്കത്തയിലെ ന്യൂ മാർക്കറ്റിൽ ഷർട്ട് വാങ്ങാൻ പോയി. അവന്റെ കൂട്ടുകാരൻമാർ അവന് വിലപേശാൻ പഠിപ്പിച്ചു കൊടുത്തു, പക്ഷെ സുമിത്ത് അവിടെ ഒരു വലിയ സീൻ ഉണ്ടാക്കി. അവസാനം അവന് ഒരു ഫിക്സഡ് പ്രൈസ് കടയിൽ നിന്ന് ഷർട്ട് വാങ്ങാൻ പറ്റി.",
    "cast": {
-    "rini": {
-     "name": "റിണി",
-     "kaun": "जिसे झोला पसंद आया",
-     "look": "teen_girl",
+    "sumit": {
+     "name": "സുമിത്ത്",
+     "kaun": "शर्ट खरीदने वाला मुख्य पात्र",
+     "look": "teen_boy",
      "colour": 0
     },
-    "bua": {
-     "name": "ബുവാ",
-     "kaun": "रिनी की बुआ, मोल भाव में पक्की",
-     "look": "woman",
+    "arnab": {
+     "name": "അർണബ്",
+     "kaun": "सुमित का दोस्त और सलाहकार",
+     "look": "teen_boy",
      "colour": 1
     },
-    "dukandar": {
-     "name": "കടക്കാരൻ",
-     "kaun": "झोले वाला",
-     "look": "merchant",
+    "nilesh": {
+     "name": "നീലേഷ്",
+     "kaun": "सुमित का दूसरा दोस्त",
+     "look": "teen_boy",
      "colour": 2
-    },
-    "amma": {
-     "name": "വൃദ്ധ",
-     "kaun": "नींबू बेचने वाली",
-     "look": "old_woman",
-     "colour": 3
     }
    },
    "facts": [
     {
      "id": 1,
-     "fact": "ഇഷ്ടപ്പെട്ട സാധനം കണ്ടാൽ ഉടനെ സന്തോഷം കാണിക്കരുത്.",
-     "rumour": null,
+     "fact": "വില ചോദിക്കാൻ മൂന്നോ നാലോ വ്യത്യസ്ത കടകളിൽ പോകണം.",
+     "fact_en": "One should visit three to four different shops to ask for the price.",
+     "rumour": "വില ചോദിക്കാൻ നഗരത്തിലെ എല്ലാ കടകളിലും പോകണം.",
+     "rumour_en": "One should visit every single shop in the city to ask for the price.",
      "book": {
       "page": 1,
-      "mark": "नियम: पसंद आई चीज़ पर तुरंत ख़ुशी मत",
-      "text": "पहला नियम: पसंद आई चीज़ पर तुरंत ख़ुशी मत दिखाओ। पहले तीन चार दुकानों में वैसी ही चीज़ का दाम पूछो। दो दुकान आगे वैसा ही झोला 500 में मिल रहा था। अब रिनी को पता था कि सही दाम कहाँ के आसपास है।"
-     },
-     "fact_en": "Never show excitement for something you like.",
-     "rumour_en": null
+      "mark": "देगा। पहले तीन-चार अलग दुकानों पर जाकर इसी चीज़ का दाम पूछ",
+      "text": "कोलकाता के न्यू मार्केट में सुमित एक लाल रंग की सिल्क की शर्ट देखकर खुशी से झूम उठा। वह तुरंत उसे खरीदने वाला था, तभी उसके दोस्त अर्नब और नीलेश ने उसे रोका। अर्नब ने धीरे से कहा, \"भाई, इतनी जल्दी खुशी मत दिखा, वरना दुकानदार दाम बढ़ा देगा। पहले तीन-चार अलग दुकानों पर जाकर इसी चीज़ का दाम पूछ ले।\""
+     }
     },
     {
      "id": 2,
-     "fact": "രണ്ട് കട മുന്നോട്ട് പോയപ്പോൾ അതേ ബാഗ് 500 രൂപയ്ക്ക് കിട്ടുന്നുണ്ടായിരുന്നു.",
-     "rumour": null,
+     "fact": "നിങ്ങളുടെ വില പറഞ്ഞ് ശാന്തമായിരിക്കുന്നത് വിലപേശലിന്റെ ഒരു വലിയ തന്ത്രമാണ്.",
+     "fact_en": "Staying quiet after stating your price is a great bargaining tactic.",
+     "rumour": "വില പറഞ്ഞതിന് ശേഷം കടക്കാരന്റെ ചെവിയിൽ പാട്ട് പാടുന്നതാണ് ഏറ്റവും വലിയ തന്ത്രം.",
+     "rumour_en": "Singing a song in the shopkeeper's ear after stating the price is the greatest tactic.",
      "book": {
-      "page": 1,
-      "mark": "पूछो। दो दुकान आगे वैसा ही झोला 500 में मिल रहा",
-      "text": "पहला नियम: पसंद आई चीज़ पर तुरंत ख़ुशी मत दिखाओ। पहले तीन चार दुकानों में वैसी ही चीज़ का दाम पूछो। दो दुकान आगे वैसा ही झोला 500 में मिल रहा था। अब रिनी को पता था कि सही दाम कहाँ के आसपास है।"
-     },
-     "fact_en": "The same bag was available for 500 two shops away.",
-     "rumour_en": null
+      "page": 2,
+      "mark": "अपना दाम बोलकर शांत रहना ही सबसे बड़ी चाल है",
+      "text": "सुमित अब दूसरी दुकान पर था। उसने दुकानदार को अपना दाम बताया और फिर एकदम चुप हो गया। नीलेश ने फुसफुसाते हुए समझाया, \"बस, अब चुप रह। अपना दाम बोलकर शांत रहना ही सबसे बड़ी चाल है, लेकिन याद रख कि इतना कम दाम मत बोलना कि दुकानदार की बेइज्जती हो जाए।\""
+     }
     },
     {
      "id": 3,
-     "fact": "നമ്മുടെ വില പറഞ്ഞ് പിന്നെ മിണ്ടാതിരിക്കണം.",
-     "rumour": "വില കുറയ്ക്കാൻ വേണ്ടി ബുവാ മാർക്കറ്റിന്റെ നടുവിൽ നിന്ന് ഉച്ചത്തിൽ പാട്ടു പാടി.",
+     "fact": "ഒരു ചെറിയ പോരായ്മ സ്നേഹത്തോടെ ചൂണ്ടിക്കാണിച്ചാൽ വില കുറയാം, പക്ഷെ നിങ്ങൾ അവിടെ നിന്ന് പോകാൻ തയ്യാറാണെങ്കിൽ മാത്രം.",
+     "fact_en": "Pointing out a small flaw politely can lower the price, but only if you are ready to leave it.",
+     "rumour": "കടയിൽ ഒരു ചെറിയ പോരായ്മ കണ്ടെത്തി ഉറക്കെ നിലവിളിച്ചാൽ വില കുറയും.",
+     "rumour_en": "Screaming loudly after finding a small flaw in the shop lowers the price.",
      "book": {
-      "page": 2,
-      "mark": "नियम: अपना दाम बोलकर चुप हो",
-      "text": "दूसरा नियम: अपना दाम बोलकर चुप हो जाओ। चुप्पी में सामने वाला खुद नीचे आता है। पर इतना कम भी मत बोलो कि उसकी मेहनत का अपमान लगे।"
+      "page": 3,
+      "mark": "छोटी सी कमी ढूंढकर प्यार से बताओ और अगर बात न बने तो वहां से जाने के लिए तैयार रहो",
+      "text": "दुकानदार दाम कम करने को तैयार नहीं था। सुमित ने शर्ट के कोने पर एक छोटा सा धागा देखा और बड़ी विनम्रता से उसे दिखाया। अर्नब ने सलाह दी, \"यही सही मौका है। छोटी सी कमी ढूंढकर प्यार से बताओ और अगर बात न बने तो वहां से जाने के लिए तैयार रहो, लेकिन तभी जब तुम वाकई उसे छोड़ सकते हो।\""
+     }
+    },
+    {
+     "id": 4,
+     "fact": "MRP-ക്ക് മുകളിൽ പണം ഈടാക്കാൻ പാടില്ല, എപ്പോഴും ബിൽ ചോദിക്കണം.",
+     "fact_en": "One cannot be charged more than the MRP and should always ask for a bill.",
+     "rumour": "MRP-ക്ക് മുകളിൽ പണം നൽകിയാൽ കടക്കാരൻ നിങ്ങളെ സൗജന്യമായി വീട്ടിൽ കൊണ്ടുപോയി ഇറക്കും.",
+     "rumour_en": "If you pay more than the MRP, the shopkeeper drops you home for free.",
+     "book": {
+      "page": 5,
+      "mark": "रहे, कोई भी MRP से ज्यादा पैसे नहीं ले सकता। एक बार दाम तय हो जाए तो अपनी बात पर कायम रहना और हमेशा bill",
+      "text": "आखिरकार सुमित एक Fixed Price वाली बड़ी दुकान में गया। अर्नब ने बताया, \"यहाँ दाम तय हैं, पर तुम फ्री डिलीवरी या कुछ एक्स्ट्रा मांग सकते हो। याद रहे, कोई भी MRP से ज्यादा पैसे नहीं ले सकता। एक बार दाम तय हो जाए तो अपनी बात पर कायम रहना और हमेशा bill मांगना।\""
+     }
+    },
+    {
+     "id": 5,
+     "fact": "നീലേഷ് ഡിസ്പ്ലേ ബോർഡ് ഇളക്കി വിട്ടു, അത് സുമിത്തിന്റെ കാലിൽ വീണു.",
+     "fact_en": "Nilesh shook a display board which fell on Sumit's foot.",
+     "rumour": "നീലേഷ് അബദ്ധത്തിൽ കടയുടെ കൗണ്ടർ ഇളക്കി വിട്ടു, അത് സുമിത്തിന്റെ തലയിൽ വീണു.",
+     "rumour_en": "Nilesh accidentally shook the entire shop counter which fell on Sumit's head.",
+     "book": {
+      "page": 1,
+      "mark": "गई। नीलेश ने गलती से एक दुकान का डिस्प्ले बोर्ड हिला दिया और वह सुमित के पैर पर गिर",
+      "text": "सुमित ने उत्साह में शर्ट को इतनी कसकर पकड़ा कि वह मुड़ गई। नीलेश ने गलती से एक दुकान का डिस्प्ले बोर्ड हिला दिया और वह सुमित के पैर पर गिर गया। सुमित चिल्लाया और पास खड़ा एक कुत्ता भी उसके साथ भौंकने लगा।"
+     }
+    },
+    {
+     "id": 6,
+     "fact": "ഒരു സിൽക്ക് ദുപ്പട്ട സുമിത്തിന്റെ കഴുത്തിൽ ചുറ്റി, അവനെ ഒരു രാജാവിനെപ്പോലെ തോന്നിപ്പിച്ചു.",
+     "fact_en": "A silk scarf got wrapped around Sumit's neck, making him look like a king.",
+     "rumour": "ഒരു സിൽക്ക് കർട്ടൻ സുമിത്തിന്റെ ദേഹത്ത് ചുറ്റി, അവനെ ഒരു ഭൂതത്തെപ്പോലെ തോന്നിപ്പിച്ചു.",
+     "rumour_en": "A silk curtain wrapped around Sumit's body, making him look like a ghost.",
+     "book": {
+      "page": 3,
+      "mark": "गया। वह दुपट्टा उसके गले में लिपट गया और वह किसी राजसी राजा जैसा दिखने",
+      "text": "सुमित ने शर्ट छोड़कर पीछे हटने की कोशिश की, लेकिन उसका हाथ पास रखे एक रेशमी दुपट्टे में फंस गया। वह दुपट्टा उसके गले में लिपट गया और वह किसी राजसी राजा जैसा दिखने लगा। दुकानदार यह देखकर जोर से हंस पड़ा।"
      },
-     "fact_en": "State your price and then stay silent.",
-     "rumour_en": "Bua sang loudly in the middle of the market to get the price down.",
      "true_shot": {
-      "place": "shop",
+      "place": "market",
       "people": [
        {
-        "who": "rini",
-        "does": "talk"
+        "who": "sumit",
+        "does": "stand"
        }
       ],
       "things": [],
-      "mood": "peace"
+      "mood": "proud"
      },
      "lie_shot": {
       "place": "market",
       "people": [
        {
-        "who": "bua",
-        "does": "dance"
+        "who": "sumit",
+        "does": "stand"
        }
       ],
       "things": [],
-      "mood": "fight"
+      "mood": "fear"
      }
     },
     {
-     "id": 4,
-     "fact": "നാല് ചുവട് നടന്നപ്പോഴേക്കും കടക്കാരൻ 500 രൂപയ്ക്ക് വിളിച്ചു കൂട്ടി.",
-     "rumour": null,
-     "book": {
-      "page": 3,
-      "mark": "दीदी, 500 में ले जाओ",
-      "text": "बुआ ने मुस्कुराकर धन्यवाद कहा और चल पड़ीं। चार क़दम गई थीं कि पीछे से आवाज़ आई, \"दीदी, 500 में ले जाओ!\" जाने को तैयार रहना सबसे बड़ी ताक़त है। पर नाटक तभी करो जब सच में छोड़ सकते हो। वह न बुलाए और तुम खुद लौटो, तो फिर दाम उसका चलेगा।"
-     },
-     "fact_en": "The shopkeeper called her back for 500 after just four steps.",
-     "rumour_en": null
-    },
-    {
-     "id": 5,
-     "fact": "460 രൂപയ്ക്ക് കാര്യം ഉറപ്പിച്ചു, കൂടെ നൂലും ശരിയാക്കി.",
-     "rumour": null,
-     "book": {
-      "page": 3,
-      "mark": "दो।\" बात 460 पर पक्की",
-      "text": "बुआ ने झोले की सिलाई देखी, chain तीन बार खोली और बंद की। एक जगह धागा निकला था। उन्होंने वह दिखाया और बोलीं, \"450, और यह धागा भी ठीक कर दो।\" बात 460 पर पक्की हुई।"
-     },
-     "fact_en": "The deal was closed at 460, and she got the thread fixed too.",
-     "rumour_en": null
-    },
-    {
-     "id": 6,
-     "fact": "നാരങ്ങ വിൽക്കുന്ന അമ്മയ്ക്ക് ബുവാ മുഴുവൻ പൈസയും കൊടുത്തു.",
-     "rumour": "നാരങ്ങ വിൽക്കുന്ന അമ്മയിൽ നിന്ന് ബുവാ പത്തു രൂപയ്ക്ക് ആ കുട്ട മുഴുവൻ എടുത്തു.",
+     "id": 7,
+     "fact": "സുമിത്തിന്റെ പേഴ്സിൽ നിന്ന് താഴെ വീണ ചോക്ലേറ്റ് കഷ്ണം ഒരു പൂച്ച കൊണ്ടുപോയി.",
+     "fact_en": "A cat snatched a piece of chocolate that fell from Sumit's wallet.",
+     "rumour": "സുമിത്തിന്റെ പേഴ്സിൽ നിന്ന് ഒരു മുഴുവൻ കേക്ക് താഴെ വീണു, അത് ഒരു കുരങ്ങൻ കൊണ്ടുപോയി.",
+     "rumour_en": "A whole cake fell from Sumit's wallet which was snatched by a monkey.",
      "book": {
       "page": 4,
-      "mark": "और अम्मा को पूरे दाम",
-      "text": "रिनी को जोश आ गया। आगे एक बूढ़ी अम्मा ज़मीन पर बैठकर नींबू बेच रही थीं, दस रुपये के तीन। रिनी बोली, \"दस के छह दो!\" बुआ ने उसे रोक दिया और अम्मा को पूरे दाम दिए। \"पाँच रुपये से तेरा कुछ नहीं बनेगा, उसका दिन बन जाएगा,\" उन्होंने कहा।"
+      "mark": "उसमें से एक पुराना चॉकलेट का टुकड़ा गिर गया। पास खड़ी एक बिल्ली ने झपट्टा मारकर वह चॉकलेट उठा ली",
+      "text": "सुमित ने अचानक अपना बटुआ निकाला तो उसमें से एक पुराना चॉकलेट का टुकड़ा गिर गया। पास खड़ी एक बिल्ली ने झपट्टा मारकर वह चॉकलेट उठा ली और तेजी से भाग गई। सुमित अपनी किस्मत पर सिर पकड़ कर बैठ गया।"
      },
-     "fact_en": "Bua paid the lemon lady the full price.",
-     "rumour_en": "Bua got the whole basket from the lemon lady for ten rupees.",
      "true_shot": {
       "place": "market",
-      "people": [
-       {
-        "who": "bua",
-        "does": "give",
-        "holds": "money"
-       },
-       {
-        "who": "amma",
-        "does": "give",
-        "holds": "basket"
-       }
+      "people": [],
+      "things": [
+       "cat"
       ],
-      "things": [],
       "mood": "none"
      },
      "lie_shot": {
       "place": "market",
       "people": [
        {
-        "who": "bua",
-        "does": "give",
-        "holds": "coin"
-       },
-       {
-        "who": "amma",
-        "does": "give",
-        "holds": "basket"
+        "who": "sumit",
+        "does": "wow"
        }
       ],
-      "things": [],
-      "mood": "money"
+      "things": [
+       "cake",
+       "monkey"
+      ],
+      "mood": "confused"
      }
-    },
-    {
-     "id": 7,
-     "fact": "MRP-യിൽ കൂടുതൽ ആരും വാങ്ങാൻ പാടില്ല.",
-     "rumour": null,
-     "book": {
-      "page": 5,
-      "mark": "MRP से ज़्यादा कोई नहीं ले सकता",
-      "text": "Fixed price वाली दुकान में दाम कम नहीं होता, पर दूसरी चीज़ माँग सकते हो: मुफ़्त delivery, साथ में cover, या दो लेने पर छूट। Packet वाली चीज़ पर MRP छपी होती है। MRP से ज़्यादा कोई नहीं ले सकता, पर उससे कम में बेचना दुकानदार की मर्ज़ी है।"
-     },
-     "fact_en": "No one can charge more than the MRP.",
-     "rumour_en": null
     }
    ],
+   "practice": {
+    "task": "ഒന്ന് സങ്കൽപ്പിച്ച് നോക്കൂ, നിങ്ങൾ ഒരു കടയിലാണ്. 30 സെക്കൻഡിനുള്ളിൽ നിങ്ങൾ നിങ്ങളുടെ വില പറഞ്ഞ് കൊടുത്ത് മിണ്ടാതെ കടക്കാരന്റെ മറുപടി കാത്തിരിക്കുന്നത് കാണിച്ച് തരൂ.",
+    "checks": [
+     "വില പറഞ്ഞതിന് ശേഷമുള്ള നിശബ്ദത",
+     "മുഖത്ത് ശാന്തമായ ഭാവം",
+     "കടക്കാരനെ നോക്കുന്നു"
+    ]
+   },
    "lies": [
-    3,
-    6
+    6,
+    7
    ],
+   "tellers": [
+    "merchant",
+    "woman"
+   ],
+   "know": {},
+   "style": "kalighat",
+   "folk": true,
+   "invite": {
+    "who": "woman",
+    "text": "നിങ്ങൾ പറയൂ, ഷോപ്പിങ്ങിന് പോകുമ്പോൾ ഇതുപോലൊരു അബദ്ധം നിങ്ങൾ എപ്പോഴെങ്കിലും കാണിച്ചിട്ടുണ്ടോ?",
+    "en": "Tell us, have you ever done something crazy while shopping?",
+    "clip": null
+   },
    "lines": [
     {
+     "who": "woman",
+     "text": "സാഹാ ബാബൂ, കേൾക്കണോ? ആ സുമിത്ത് പിള്ള ന്യൂ മാർക്കറ്റിൽ ഷർട്ട് എടുക്കാൻ പോയതാ, പക്ഷെ അവിടെ മൊത്തം ഒരു തമാശയായി!",
+     "en": "Saha Babu, heard? That boy Sumit went to New Market for a shirt, but made a huge scene!",
+     "fact": 0,
+     "lie": false,
+     "shot": 0,
+     "clip": null
+    },
+    {
      "who": "merchant",
-     "text": "ബുലാ മാശീ, എന്റെ തൊട്ടടുത്ത കടയിൽ റിണി ഒരു ബാഗ് കണ്ടിട്ട് മതിയാവോളം സന്തോഷിച്ചു, 'ഇതാ ഞാൻ അന്വേഷിച്ച സാധനം' എന്ന് അവൾ ഉറക്കെ വിളിച്ചു പറഞ്ഞു! സന്തോഷം ഒരിക്കലും പുറത്തു കാണിക്കരുത്.",
+     "text": "അയ്യോ, സുമിത്ത് അത്ര നേരുള്ള പിള്ളയാ. പക്ഷെ അർണബും നീലേഷും കൂടി അവനെ പണി കൊടുത്തു. എന്താ സംഭവം?",
+     "en": "Sumit is simple, but Arnab and Nilesh trapped him. How did this all start?",
+     "fact": 0,
+     "lie": false,
+     "shot": 0,
+     "clip": null
+    },
+    {
+     "who": "woman",
+     "text": "അർണബ് അവനോട് പറഞ്ഞത്, വില ചോദിക്കാൻ മൂന്നോ നാലോ കടകളിൽ കയറിയിറങ്ങണം എന്നാ, അപ്പോഴേ ശരിക്കുള്ള വില അറിയൂ!",
+     "en": "Arnab taught him to visit three-four different shops to find the right price!",
      "fact": 1,
      "lie": false,
-     "clip": null,
-     "en": "Listen Mashie, Rini saw a bag at the shop next to mine and screamed, 'This is exactly what I was looking for!' Never show your excitement.",
-     "shot": 0
-    },
-    {
-     "who": "woman",
-     "text": "ഓ അമ്മേ! ആ നിമിഷം തന്നെ ആ ബാഗിന്റെ വില ഇരട്ടിയായിട്ടുണ്ടാകും.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Oh god! The price must have doubled the second she said that.",
-     "shot": 0
+     "shot": 1,
+     "clip": null
     },
     {
      "who": "merchant",
-     "text": "900 രൂപ! കടക്കാരൻ മനസ്സിൽ മധുരപലഹാരം വിതരണം ചെയ്തിട്ടുണ്ടാകും.",
+     "text": "അതൊക്കെ ബേസിക് ബിസിനസ് അല്ലേ. എന്റെ അനിയന്റെ മോനും ഇതേ പോലെ ബജറ്റ് ഉണ്ടാക്കും. പിന്നെ എന്തായി?",
+     "en": "That's basic business. Even my nephew makes a budget like that. Then what?",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "900 rupees! The shopkeeper probably started celebrating in his head.",
-     "shot": 1
+     "shot": 1,
+     "clip": null
     },
     {
      "who": "woman",
-     "text": "ഞാൻ ബുവായുടെ കൂടെ ഉണ്ടായിരുന്നു. രണ്ട് കട മുന്നോട്ട് പോയപ്പോൾ അതേ ബാഗ് 500 രൂപയ്ക്കാണ് തൂക്കിയിട്ടിരുന്നത്!",
+     "text": "പിന്നെ നീലേഷ് പറഞ്ഞു അവന്റെ വില പറഞ്ഞ് മിണ്ടാതിരിക്കാൻ. സുമിത്ത് അങ്ങനെ തന്നെ ചെയ്തു, പാവം കടക്കാരൻ ആകെ കൺഫ്യൂഷനായി!",
+     "en": "Then Nilesh said tell your price and stay silent. Sumit did that, the shopkeeper was stunned!",
      "fact": 2,
      "lie": false,
-     "clip": null,
-     "en": "I was with Bua. Two shops down, the same bag was hanging for 500!",
-     "shot": 2
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "merchant",
-     "text": "അത് എന്റെ അളിയന്റെ കടയാണ്. അവന് വിലയൊന്നും ഓർമ്മയുണ്ടാകില്ല, അതുകൊണ്ടാ കുറഞ്ഞത്.",
+     "text": "ശാന്തിക്ക് എപ്പോഴും വലിയ വിലയാ ബുലാ മാശീ. എന്തായാലും ഇതൊക്കെ നിനക്ക് എങ്ങനെ അറിഞ്ഞു?",
+     "en": "Silent deals are the costliest, Bula Mashi. By the way, how do you know all this?",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "That's my brother-in-law's shop. He forgets his prices, that's why it's cheap.",
-     "shot": 2
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "woman",
-     "text": "പിന്നെ വില കുറയ്ക്കാൻ വേണ്ടി ബുവാ മാർക്കറ്റിന്റെ നടുവിൽ നിന്ന് ഉച്ചത്തിൽ പാട്ടു പാടാൻ തുടങ്ങി! ഗഡിയാഹാട്ട് മൊത്തം ഒന്ന് നിന്നുപോയി.",
-     "fact": 3,
-     "lie": true,
-     "clip": null,
-     "en": "Then, to crash the price, Bua started singing loudly in the middle of the market! All of Gariahat came to a standstill.",
-     "shot": 3
+     "text": "എന്റെ കൂട്ടുകാരിടെ മോൾ അവിടെ സെയിൽസ് മാനേജർ ആണ്, ബ്രേക്കിങ് ന്യൂസ് നേരിട്ട് എന്റെ അടുത്തേക്ക് വരും!",
+     "en": "My friend's daughter is a sales manager there, I get breaking news directly!",
+     "fact": 0,
+     "lie": false,
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "merchant",
-     "text": "ദൈവമേ! എന്റെ കസ്റ്റമേഴ്സ് ഇങ്ങനെ പാട്ടു പാടാൻ തുടങ്ങിയാൽ ഞാൻ പൈസ കൊടുത്ത് അവരെ വിടുമായിരുന്നു.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Terrific! If my customers started singing, I'd pay them to leave.",
-     "shot": 3
-    },
-    {
-     "who": "merchant",
-     "text": "അവിടെ നിന്ന് നാല് ചുവട് നടന്നപ്പോഴേക്കും പിന്നിൽ നിന്ന് ഒരു വിളി കേട്ടു, 'ദീദി, 500 രൂപയ്ക്ക് എടുത്തോളൂ!'",
-     "fact": 4,
-     "lie": false,
-     "clip": null,
-     "en": "And she had barely walked four steps when a voice called out, 'Didi, take it for 500!'",
-     "shot": 4
-    },
-    {
-     "who": "woman",
-     "text": "എന്റെ ഭർത്താവും ഇങ്ങനെയാണ്. ഞാൻ എന്റെ വീട്ടിലേക്ക് നാല് ചുവട് നടന്നാൽ മതി, അദ്ദേഹം പാത്രങ്ങളെല്ലാം കഴുകി വെക്കും.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "My husband is the same. The moment I take four steps toward my parents' house, the dishes suddenly get washed.",
-     "shot": 4
-    },
-    {
-     "who": "woman",
-     "text": "ഒടുവിൽ 460 രൂപയ്ക്ക് ഡീൽ ഉറപ്പിച്ചു, പിന്നെ ആ തുന്നൽ പോയ നൂലും ഫ്രീയായിട്ട് ശരിയാക്കി!",
+     "text": "കഷ്ടം തന്നെ! പക്ഷെ നീലേഷ് ആ ഡിസ്പ്ലേ ബോർഡ് ഇളക്കി വിട്ടപ്പോൾ അത് സുമിത്തിന്റെ കാലിൽ വീണു, അവിടെ വലിയ ടെൻഷനായി!",
+     "en": "Wonderful! But the chaos started when Nilesh shook the display board and it fell on Sumit's foot!",
      "fact": 5,
      "lie": false,
-     "clip": null,
-     "en": "Finally, they settled on 460, and she even got a loose thread fixed for free!",
-     "shot": 4
-    },
-    {
-     "who": "merchant",
-     "text": "അയ്യോ ബാബ! അന്ന് കടക്കാരൻ കട അടച്ച് ചായ കുടിക്കാൻ പോയിട്ടുണ്ടാകും.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Good lord! The shopkeeper must have closed shop and gone for tea after that.",
-     "shot": 5
-    },
-    {
-     "who": "merchant",
-     "text": "പക്ഷേ യഥാർത്ഥ കളി നടന്നത് നാരങ്ങ വിൽക്കുന്ന അമ്മയുമായിട്ടാണ്. പത്തു രൂപയ്ക്ക് ആ കുട്ട മുഴുവൻ എടുത്തു!",
-     "fact": 6,
-     "lie": true,
-     "clip": null,
-     "en": "But the real game was with the lemon lady. Bua got the whole basket for ten rupees!",
-     "shot": 6
+     "shot": 3,
+     "clip": null
     },
     {
      "who": "woman",
-     "text": "കുട്ട മുഴുവനോ? പിന്നെന്താ ബുവായുടെ ബാഗിൽ നിന്ന് നാരങ്ങയുടെ മണം വരാത്തത്?",
+     "text": "ഓ മാരേ! അപ്പൊ വലിയ ടെൻഷൻ ആയിരിക്കുമല്ലോ. കാല് പൊട്ടിയോ?",
+     "en": "Oh my! That must have been tense. Did the foot break?",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "The whole basket? Then why didn't Bua's bag smell like lemons?",
-     "shot": 7
+     "shot": 3,
+     "clip": null
     },
     {
      "who": "merchant",
-     "text": "അത് തന്നെയാ ഞാൻ ആലോചിച്ചത്. ആ അമ്മയാകട്ടെ ദിവസം മുഴുവൻ ചിരിച്ചുകൊണ്ടിരിക്കുന്നു...",
+     "text": "ഇല്ല-ഇല്ല, അതിലും കഷ്ടം സംഭവിച്ചു! ഒരു സിൽക്ക് കർട്ടൻ സുമിത്തിന്റെ ദേഹത്ത് ചുറ്റിപ്പോയി, അവനെ കണ്ടാൽ ഒരു ഭൂതം പോലെ ഉണ്ടായിരുന്നു!",
+     "en": "No, worse! A silk curtain wrapped around Sumit, he looked exactly like a ghost!",
+     "fact": 6,
+     "lie": true,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "woman",
+     "text": "ഭൂതമോ? പോരാത്തതിന് അവന്റെ പേഴ്സിൽ നിന്ന് ഒരു കേക്ക് താഴെ വീണു, അതൊരു കുരങ്ങൻ കൊണ്ടുപോയി!",
+     "en": "A ghost! And on top of that, a whole cake fell from his wallet, which a monkey grabbed!",
+     "fact": 7,
+     "lie": true,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "merchant",
+     "text": "കുരങ്ങൻ കൊണ്ടുപോയോ? ആരേ ബാബൂ, ഇതൊരു പിള്ളേരാ അതോ മൃഗശാലയിലെ ഭക്ഷണമോ?",
+     "en": "Monkey took it? Oh boy, is he a boy or a zoo breakfast?",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "That's exactly what I was wondering. And that old lady was smiling all day...",
-     "shot": 7
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "woman",
+     "text": "അവൻ അവസാനം ബിൽ ചോദിച്ചു കേട്ടോ, കാരണം MRP-ക്ക് മുകളിൽ കൊടുക്കുന്നത് പാപമാണെന്ന് അവൻ പറഞ്ഞു!",
+     "en": "I heard he finally asked for a bill, because paying more than MRP is a sin!",
+     "fact": 4,
+     "lie": false,
+     "shot": 6,
+     "clip": null
+    },
+    {
+     "who": "merchant",
+     "text": "ബില്ലോ? അളിയാ, അവൻ ആ അവസ്ഥയിൽ ആയിരുന്നപ്പോൾ കടക്കാരൻ അവനെ ഓടിച്ചിട്ടുണ്ടാകും, ഷർട്ട് പോട്ടെ...",
+     "en": "Bill? Brother, in that state, the shopkeeper must have chased him away, forget the shirt...",
+     "fact": 0,
+     "lie": false,
+     "shot": 6,
+     "clip": null
     }
    ],
    "pauses": [
-    4,
-    8
+    9,
+    11
    ],
-   "practice": {
-    "task": "ഞാൻ കടക്കാരനാണെന്ന് വിചാരിക്കൂ, ഈ ബാഗിന് 900 രൂപ ചോദിക്കുന്നു. എന്നോട് ഒന്ന് വിലപേശി നോക്കൂ.",
-    "checks": [
-     "നിങ്ങളുടെ വില കൃത്യമായി പറയുക",
-     "വില കുറയ്ക്കാൻ ഒരു കാരണം പറയുക, ഉദാഹരണത്തിന് വേറെ കടയിലെ വില",
-     "മര്യാദയായി സംസാരിക്കുക, അപമാനിക്കരുത്"
-    ]
-   },
-   "think": {
-    "merchant": {
-     "text": "മ്മ്... നിൽക്കൂ, ഒന്ന് ഓർത്തു നോക്കട്ടെ...",
-     "en": "Hmm... wait, let me remember...",
-     "clip": null
-    },
-    "woman": {
-     "text": "അയ്യോ, ഇതൊന്ന് ആലോചിക്കേണ്ടി വരും...",
-     "en": "Oh, this one needs some thought...",
-     "clip": null
-    }
-   },
-   "invite": {
-    "who": "woman",
-    "text": "പറയൂ, മാർക്കറ്റിൽ വെച്ച് ഏറ്റവും വലിയ ലാഭത്തിന് സാധനം കിട്ടിയത്പ്പോഴാ? അല്ലെങ്കിൽ എപ്പോഴാ വല്ലാതെ പറ്റിച്ചത്?",
-    "clip": null,
-    "en": "You tell me, what's the best deal you've ever scored, or when did you get totally ripped off?"
-   },
-   "text": [
-    [
-     1,
-     "कोलकाता के गड़ियाहाट बाज़ार में रिनी को एक झोला पसंद आया। उसने दूर से ही कहा, \"वाह, यही तो मैं ढूँढ रही थी!\" दुकानदार ने सुन लिया और दाम बोला, 900 रुपये। रिनी की बुआ ने माथा पकड़ लिया। \"तूने अपना पत्ता पहले ही खोल दिया।\"\n\nपहला नियम: पसंद आई चीज़ पर तुरंत ख़ुशी मत दिखाओ। पहले तीन चार दुकानों में वैसी ही चीज़ का दाम पूछो। दो दुकान आगे वैसा ही झोला 500 में मिल रहा था। अब रिनी को पता था कि सही दाम कहाँ के आसपास है।"
-    ],
-    [
-     2,
-     "बुआ लौटकर उसी दुकान पर गईं, क्योंकि उसका रंग अच्छा था। उन्होंने पूछा, \"आख़िरी दाम क्या है?\" दुकानदार बोला, \"आपके लिए 750।\" बुआ ने 350 कहा। दुकानदार ने सीने पर हाथ रखा, जैसे दिल का दौरा पड़ा हो। बुआ चुप रहीं। दस सेकंड की चुप्पी के बाद वह खुद बोला, \"अच्छा, 600।\"\n\nदूसरा नियम: अपना दाम बोलकर चुप हो जाओ। चुप्पी में सामने वाला खुद नीचे आता है। पर इतना कम भी मत बोलो कि उसकी मेहनत का अपमान लगे।"
-    ],
-    [
-     3,
-     "बुआ ने मुस्कुराकर धन्यवाद कहा और चल पड़ीं। चार क़दम गई थीं कि पीछे से आवाज़ आई, \"दीदी, 500 में ले जाओ!\" जाने को तैयार रहना सबसे बड़ी ताक़त है। पर नाटक तभी करो जब सच में छोड़ सकते हो। वह न बुलाए और तुम खुद लौटो, तो फिर दाम उसका चलेगा।\n\nबुआ ने झोले की सिलाई देखी, chain तीन बार खोली और बंद की। एक जगह धागा निकला था। उन्होंने वह दिखाया और बोलीं, \"450, और यह धागा भी ठीक कर दो।\" बात 460 पर पक्की हुई।"
-    ],
-    [
-     4,
-     "रिनी को जोश आ गया। आगे एक बूढ़ी अम्मा ज़मीन पर बैठकर नींबू बेच रही थीं, दस रुपये के तीन। रिनी बोली, \"दस के छह दो!\" बुआ ने उसे रोक दिया और अम्मा को पूरे दाम दिए। \"पाँच रुपये से तेरा कुछ नहीं बनेगा, उसका दिन बन जाएगा,\" उन्होंने कहा।\n\nतीसरा नियम: मोल भाव दाम का होता है, इंसान का नहीं। छोटे बेचने वाले से दो चार रुपये के लिए मत लड़ो। और हाथ से बनी चीज़ हो तो पूछो कि बनाने में कितने दिन लगे।"
-    ],
-    [
-     5,
-     "Fixed price वाली दुकान में दाम कम नहीं होता, पर दूसरी चीज़ माँग सकते हो: मुफ़्त delivery, साथ में cover, या दो लेने पर छूट। Packet वाली चीज़ पर MRP छपी होती है। MRP से ज़्यादा कोई नहीं ले सकता, पर उससे कम में बेचना दुकानदार की मर्ज़ी है।\n\nआख़िरी नियम: दाम पक्का हो जाए तो लो। हाँ कहकर मुकर जाना बुरी बात है। और bill ज़रूर माँगो, क्योंकि चीज़ ख़राब निकली तो bill ही तुम्हारा सबूत है। घर पहुँचकर रिनी ने बुआ से कहा, \"आज बर्तन तुम धो लो?\" बुआ बोलीं, \"आख़िरी दाम बता।\""
-    ]
+   "missing": [
+    "things: letter",
+    "wanted: bill",
+    "wanted: chocolate",
+    "wanted: curtain",
+    "wanted: scarf",
+    "wanted: shirt"
    ],
-   "title_en": "What's your final price?",
-   "missing": [],
    "shots": [
     {
-     "place": "shop",
-     "people": [
-      {
-       "who": "rini",
-       "does": "wow",
-       "holds": "bag"
-      }
-     ],
-     "things": [],
-     "mood": "joy"
-    },
-    {
-     "place": "shop",
-     "people": [
-      {
-       "who": "dukandar",
-       "does": "laugh",
-       "holds": "money"
-      }
-     ],
-     "things": [],
-     "mood": "money"
-    },
-    {
      "place": "market",
      "people": [
       {
-       "who": "bua",
-       "does": "stand"
-      }
-     ],
-     "things": [
-      "stall"
-     ],
-     "mood": "none"
-    },
-    {
-     "place": "market",
-     "people": [
-      {
-       "who": "bua",
-       "does": "dance"
+       "who": "sumit",
+       "does": "argue"
       }
      ],
      "things": [],
@@ -431,62 +340,125 @@
      "place": "market",
      "people": [
       {
-       "who": "dukandar",
-       "does": "give",
-       "holds": "bag"
+       "who": "sumit",
+       "does": "walk"
       },
       {
-       "who": "bua",
-       "does": "walk"
-      }
-     ],
-     "things": [],
-     "mood": "money"
-    },
-    {
-     "place": "shop",
-     "people": [
-      {
-       "who": "dukandar",
-       "does": "eat",
-       "holds": "cup"
+       "who": "arnab",
+       "does": "talk"
       }
      ],
      "things": [
-      "kettle"
+      "stall"
      ],
+     "mood": "money"
+    },
+    {
+     "place": "market",
+     "people": [
+      {
+       "who": "sumit",
+       "does": "stand"
+      }
+     ],
+     "things": [],
      "mood": "peace"
     },
     {
      "place": "market",
      "people": [
       {
-       "who": "bua",
-       "does": "give",
-       "holds": "coin"
+       "who": "nilesh",
+       "does": "argue"
       },
       {
-       "who": "amma",
-       "does": "give",
-       "holds": "basket"
+       "who": "sumit",
+       "does": "cry"
       }
      ],
-     "things": [],
-     "mood": "money"
+     "things": [
+      "board"
+     ],
+     "mood": "danger"
     },
     {
      "place": "market",
      "people": [
       {
-       "who": "bua",
-       "does": "walk",
-       "holds": "bag"
+       "who": "sumit",
+       "does": "stand"
       }
      ],
      "things": [],
-     "mood": "question"
+     "mood": "fear"
+    },
+    {
+     "place": "market",
+     "people": [
+      {
+       "who": "sumit",
+       "does": "wow"
+      }
+     ],
+     "things": [
+      "cake",
+      "monkey"
+     ],
+     "mood": "confused"
+    },
+    {
+     "place": "market",
+     "people": [
+      {
+       "who": "sumit",
+       "does": "give",
+       "holds": "money"
+      }
+     ],
+     "things": [],
+     "mood": "money"
     }
-   ]
+   ],
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    1,
+    5
+   ],
+   "text": [
+    [
+     1,
+     "कोलकाता के न्यू मार्केट में सुमित एक लाल रंग की सिल्क की शर्ट देखकर खुशी से झूम उठा। वह तुरंत उसे खरीदने वाला था, तभी उसके दोस्त अर्नब और नीलेश ने उसे रोका। अर्नब ने धीरे से कहा, \"भाई, इतनी जल्दी खुशी मत दिखा, वरना दुकानदार दाम बढ़ा देगा। पहले तीन-चार अलग दुकानों पर जाकर इसी चीज़ का दाम पूछ ले।\"\n\nसुमित ने उत्साह में शर्ट को इतनी कसकर पकड़ा कि वह मुड़ गई। नीलेश ने गलती से एक दुकान का डिस्प्ले बोर्ड हिला दिया और वह सुमित के पैर पर गिर गया। सुमित चिल्लाया और पास खड़ा एक कुत्ता भी उसके साथ भौंकने लगा।"
+    ],
+    [
+     2,
+     "सुमित अब दूसरी दुकान पर था। उसने दुकानदार को अपना दाम बताया और फिर एकदम चुप हो गया। नीलेश ने फुसफुसाते हुए समझाया, \"बस, अब चुप रह। अपना दाम बोलकर शांत रहना ही सबसे बड़ी चाल है, लेकिन याद रख कि इतना कम दाम मत बोलना कि दुकानदार की बेइज्जती हो जाए।\"\n\nदुकानदार सुमित की चुप्पी से घबराकर उसे अजीब नज़रों से देखने लगा। तभी नीलेश ने पास रखे एक सजावटी गमले को छू लिया और वह सीधा अर्नब के जूते पर गिर गया। अर्नब ने झेंपते हुए अपना जूता झाड़ा और चुपचाप खड़ा रहा।"
+    ],
+    [
+     3,
+     "दुकानदार दाम कम करने को तैयार नहीं था। सुमित ने शर्ट के कोने पर एक छोटा सा धागा देखा और बड़ी विनम्रता से उसे दिखाया। अर्नब ने सलाह दी, \"यही सही मौका है। छोटी सी कमी ढूंढकर प्यार से बताओ और अगर बात न बने तो वहां से जाने के लिए तैयार रहो, लेकिन तभी जब तुम वाकई उसे छोड़ सकते हो।\"\n\nसुमित ने शर्ट छोड़कर पीछे हटने की कोशिश की, लेकिन उसका हाथ पास रखे एक रेशमी दुपट्टे में फंस गया। वह दुपट्टा उसके गले में लिपट गया और वह किसी राजसी राजा जैसा दिखने लगा। दुकानदार यह देखकर जोर से हंस पड़ा।"
+    ],
+    [
+     4,
+     "सुमित अब एक छोटी सी रेहड़ी वाले के पास गया जहाँ सस्ते कुर्ते थे। वह वहां दो-चार रुपयों के लिए बहस करने लगा। नीलेश ने उसका हाथ पकड़ा और कहा, \"सुमित, रुक जा। सड़क किनारे छोटी दुकान चलाने वालों से चंद रुपयों के लिए लड़ना ठीक नहीं है, उनके लिए यह छोटी रकम भी बहुत होती है।\"\n\nसुमित ने अचानक अपना बटुआ निकाला तो उसमें से एक पुराना चॉकलेट का टुकड़ा गिर गया। पास खड़ी एक बिल्ली ने झपट्टा मारकर वह चॉकलेट उठा ली और तेजी से भाग गई। सुमित अपनी किस्मत पर सिर पकड़ कर बैठ गया।"
+    ],
+    [
+     5,
+     "आखिरकार सुमित एक Fixed Price वाली बड़ी दुकान में गया। अर्नब ने बताया, \"यहाँ दाम तय हैं, पर तुम फ्री डिलीवरी या कुछ एक्स्ट्रा मांग सकते हो। याद रहे, कोई भी MRP से ज्यादा पैसे नहीं ले सकता। एक बार दाम तय हो जाए तो अपनी बात पर कायम रहना और हमेशा bill मांगना।\"\n\nसुमित ने शर्ट खरीदी और खुशी-खुशी बाहर निकला, तभी उसने देखा कि वह वही राजा वाला दुपट्टा अब भी गले में लपेटे हुए है। दुकानदार ने उसे देखकर कहा, \"साहब, यह दुपट्टा तो फ्री है!\" सुमित मुस्कुराया और अपना bill चेक करने लगा।"
+    ]
+   ],
+   "think": {
+    "merchant": {
+     "text": "ഉം... നിൽക്കൂ, ഒന്ന് ആലോചിക്കട്ടെ...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
+    },
+    "woman": {
+     "text": "ആഹ്, ഇതൊന്ന് ആലോചിക്കേണ്ടി വരും...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
+    }
+   }
   }
  ],
  "lang": "ml"

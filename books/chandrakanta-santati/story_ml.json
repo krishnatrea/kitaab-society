@@ -7,335 +7,371 @@
  "link": "https://hi.wikisource.org/wiki/चन्द्रकान्ता_सन्तति_5/20.4",
  "scenes": [
   {
-   "title": "ആ പഴയ കിണറിന്റെ വഴി",
-   "about": "ഇന്ദ്രജിത് സിംഗും ആനന്ദ് സിംഗും രണ്ട് രാജകുമാരന്മാരാ. അവർ ഒരു തിലിസ്മ്, അതായത് ഒരു മാന്ത്രിക പൂട്ട് പൊളിക്കാൻ ഇറങ്ങിയതാ. വഴി ഒരു പഴയ കിണറിന്റെ അടിയിലൂടെയാ, ആ കിണർ നിറയെ വെള്ളവും!",
-   "style": "madhubani",
-   "folk": true,
-   "mohalla": "",
-   "mohalla_en": "",
-   "pages": [
-    197,
-    199
-   ],
-   "tellers": [
-    "watchman",
-    "teen_boy"
-   ],
-   "know": {
-    "watchman": "बावली के पास रात का पहरा इन्हीं का था",
-    "teen_boy": "राजकुमारों के पीछे पीछे चुपके से गया था"
-   },
+   "title": "ജോഗീ ചൌകീദാർ, ആ ബാവലിയുടെ രഹസ്യം കേട്ടോ? അവിടെ എന്തൊക്കെയോ നടക്കുന്നുണ്ട് കേട്ടോ.",
+   "title_en": "The Mystery of the Stepwell",
+   "about": "ആ കുഞ്ഞർ ഇന്ദ്രജിത്ത്സിംഗും ആനന്ദ്സിംഗും ആ ബാവലിയിലൂടെ ഒരു രഹസ്യ തുരങ്കം വഴി ആ തിലിസ്മി ബാഗിലെ ഒരു വീട്ടിൽ എത്തി. അവിടെ നിന്ന് അവർ ഒരു കാട്ടു ബാഗിലേക്ക് പോയി, അവിടെ വെച്ച് അഞ്ച് തടവുകാരെ കണ്ടു. ഇന്ദ്രജിത്ത്സിംഗ് അവർക്ക് സ്വാതന്ത്ര്യം കിട്ടുമെന്ന് വാക്ക് കൊടുത്തു.",
    "cast": {
-    "indrajeet": {
-     "name": "ഇന്ദ്രജിത് സിംഗ്",
-     "kaun": "बड़े राजकुमार",
-     "look": "soldier",
+    "is": {
+     "name": "ആ കുഞ്ഞർ ഇന്ദ്രജിത്ത്സിംഗ്.",
+     "kaun": "आनन्दसिंह के भाई और तिलिस्म तोड़ने वाले",
+     "look": "teen_boy",
      "colour": 0
     },
-    "anand": {
-     "name": "ആനന്ദ് സിംഗ്",
-     "kaun": "छोटे राजकुमार, इन्द्रजीत के भाई",
-     "look": "man",
+    "as": {
+     "name": "ആനന്ദ്സിംഗ്.",
+     "kaun": "इन्द्रजीतसिंह के भाई",
+     "look": "teen_boy",
      "colour": 1
     },
-    "lohe": {
-     "name": "ഇരുമ്പ് മനുഷ്യൻ",
-     "kaun": "चबूतरे पर बैठा पुतला",
+    "gs": {
+     "name": "രാജാ ഗോപാൾസിംഗ്.",
+     "kaun": "दोनों कुमारों के साथ आए राजा",
      "look": "king",
      "colour": 2
     },
-    "qaidi": {
-     "name": "തടവുകാരൻ",
-     "kaun": "तिलिस्म में बंद एक आदमी",
-     "look": "thief",
+    "man": {
+     "name": "ആ അജ്ഞാതൻ.",
+     "kaun": "तिलिस्म में कैद पाँच आदमियों में से एक",
+     "look": "man",
      "colour": 3
     }
    },
    "facts": [
     {
      "id": 1,
-     "fact": "ആനന്ദ് സിംഗ് വെള്ളത്തിൽ മുങ്ങി ആ ഇരുമ്പ് ചങ്ങല ഊരി എടുത്തു.",
-     "rumour": null,
+     "fact": "ആനന്ദ്സിംഗ് ആ ബാവലിയിലെ വെള്ളത്തിനടിയിൽ നിന്ന് ഒരു കട്ടിയുള്ള ഇരുമ്പ് കണ്ണി ഊരിയെടുത്തു.",
+     "fact_en": "Anandsingh pulled out a thick iron link from inside the stepwell water.",
+     "rumour": "ആനന്ദ്സിംഗ് ആ ബാവലിക്കടിയിൽ നിന്ന് എന്തോ നിധി എടുത്തുവെന്ന് കേൾക്കുന്നു.",
+     "rumour_en": "Anandsingh has recovered some treasure from inside the stepwell.",
      "book": {
       "page": 197,
       "mark": "जल में जाकर उसी को आनन्दसिंह ने उखाड़ लिया",
       "text": "उस समय सवेरा हो चुका था, अतएव दोनों भाई जरूरी काम और प्रातःकृत्य से छुट्टी पाकर बावली के अन्दर उतरे। निचली सीढ़ी पर पहुँचकर आनन्दसिंह ने अपने कुल कपड़े उतार दिए और केवल लंगोट पहने हुए जल के अन्दर बीचोंबीच में जा गोता लगाया। वहाँ जल के अन्दर एक छोटा-सा चबूतरा था और उस चबूतरे के बीचोंबीच में लोहे की मोटी कड़ी लगी हुई थी। जल में जाकर उसी को आनन्दसिंह ने उखाड़ लिया और इसके बाद जल के बाहर चले आए। बदन पोंछकर कपड़े पहन लिए, लंगोट सूखने के लिए फैला दिया और दोनों भाई सीढ़ी पर बैठकर जल के सूखने का इन्तजार करने लगे।"
-     },
-     "fact_en": "Anand Singh dove into the water and ripped out the iron link.",
-     "rumour_en": null
+     }
     },
     {
      "id": 2,
-     "fact": "ചങ്ങല ഊരിയ ഉടനെ വെള്ളം ഇറങ്ങാൻ തുടങ്ങി, രണ്ട് മണിക്കൂറിനുള്ളിൽ കിണർ കാലിയായി.",
-     "rumour": null,
+     "fact": "ആ കണ്ണി ഊരിയ രണ്ടു മണിക്കൂറിനുള്ളിൽ ബാവലിയിലെ വെള്ളം മുഴുവൻ തീർന്നു.",
+     "fact_en": "Within two hours of removing the link, all the water in the stepwell vanished.",
+     "rumour": "ഭൂമി പിളർന്നതുകൊണ്ടാണ് ബാവലിയിലെ വെള്ളം പെട്ടെന്ന് വറ്റിയത്.",
+     "rumour_en": "The stepwell water dried up suddenly because the ground cracked.",
      "book": {
       "page": 197,
       "mark": "दो घण्टे के अन्दर ही बावली खाली हो गई",
       "text": "जिस समय आनन्दसिंह ने जल में जाकर वह लोहे की कड़ी निकाल ली, उसी समय से बावली का जल तेजी के साथ घटने लगा, यहाँ तक कि दो घण्टे के अन्दर ही बावली खाली हो गई और सिवा कीचड़ के उसमें कुछ न रहा, और वह कीचड़ भी मालूम होत!"
-     },
-     "fact_en": "As soon as the link was removed, the water receded and the stepwell emptied in two hours.",
-     "rumour_en": null
+     }
     },
     {
      "id": 3,
-     "fact": "തുരങ്കത്തിലെ പഴയ കാറ്റ് മാറിപ്പോകാൻ വേണ്ടി രണ്ട് സഹോദരന്മാരും കുറച്ചുനേരം അവിടെ നിന്നു.",
-     "rumour": "ആനന്ദ് സിംഗിന്റെ ലംഗോട്ട് ഉണങ്ങാത്തത് കൊണ്ട് രണ്ട് സഹോദരന്മാരും കുറച്ചുനേരം അവിടെ നിന്നു.",
+     "fact": "ആ രണ്ട് കുമാരന്മാരും ആ തിലിസ്മി കഠാര ഉപയോഗിച്ച് മതിലിൽ ഒളിപ്പിച്ച ഒരു വഴി കണ്ടുപിടിച്ചു.",
+     "fact_en": "Both princes found a hidden passage in the wall with the help of a magical dagger.",
+     "rumour": "ആ തിലിസ്മി കഠാര മതിലിൽ തനിയെ ഒരു വലിയ വാതിൽ തുറന്നു കൊടുത്തു.",
+     "rumour_en": "The magical dagger automatically opened a huge door in the wall.",
      "book": {
       "page": 198,
-      "mark": "उसके अन्दर से पुरानी हवा निकलकर ताजी हवा भर जाये",
-      "text": "इसी सुरंग के अन्दर कुँअर इन्द्रजीतसिंह और आनन्दसिंह को जाना था, मगर पहर भर तक उन्होंने इस खयाल से उसके अन्दर जाना मौकूफ रखा था कि उसके अन्दर से पुरानी हवा निकलकर ताजी हवा भर जाये, क्योंकि यह बात उन्हें पहले ही से मालूम थी कि दरवाजा खुलने के बाद थोड़ी ही देर में उसके अन्दर की हवा साफ हो जायेगी।"
+      "mark": "से पूरब की तरफ वाले निशान को दोनों कुमारों ने तिलिस्मी खंजर से साफ",
+      "text": "बावली के नीचे वाली चारों तरफ की अन्तिम सीढ़ी लगभग तीन हाथ के ऊँची थी और उसकी दीवार में चारों तरफ चार दरवाजों के निशान बने हुए थे जिसमें से पूरब की तरफ वाले निशान को दोनों कुमारों ने तिलिस्मी खंजर से साफ किया। जब उसके आगे वाले पत्थरों को उखाड़कर अलग किया तो अन्दर जाने के लिए रास्ता दिखाई दिया जिसके विषय में कह सकते हैं कि वह एक सुरंग का मुहाना था और इस ढंग से बन्द किया गया था जैसा कि ऊपर बयान कर चुके हैं।"
      },
-     "fact_en": "Both brothers waited for a while so the stale air could leave the tunnel.",
-     "rumour_en": "Both brothers waited for a while because Anand Singh's loincloth wasn't drying.",
      "true_shot": {
       "place": "cave",
       "people": [
        {
-        "who": "anand",
-        "does": "sit"
+        "who": "is",
+        "does": "think",
+        "holds": "knife"
+       },
+       {
+        "who": "as",
+        "does": "think"
        }
       ],
       "things": [],
-      "mood": "tired"
+      "mood": "idea"
      },
      "lie_shot": {
-      "place": "river",
+      "place": "cave",
       "people": [
        {
-        "who": "anand",
-        "does": "sit"
+        "who": "is",
+        "does": "stand",
+        "holds": "knife"
        }
       ],
       "things": [],
-      "mood": "shame"
+      "mood": "secret"
      }
     },
     {
      "id": 4,
-     "fact": "തുരങ്കത്തിൽ അവർ മാന്ത്രിക കത്തിയുടെ വെളിച്ചത്തിൽ അരമണിക്കൂറോളം നടന്നു.",
-     "rumour": null,
+     "fact": "തുരങ്കത്തിന്റെ മറ്റേ അറ്റത്ത് നടുവിലായി ഒരു വട്ടത്തിലുള്ള വീടുണ്ടായിരുന്നു, അവിടെ ഒരു ഇരുമ്പ് മനുഷ്യൻ ഇരിപ്പുണ്ടായിരുന്നു.",
+     "fact_en": "At the other end of the tunnel was a circular house with an iron man sitting in the middle.",
+     "rumour": "ഒരു ഇരുമ്പ് രാക്ഷസൻ ആ വീട് കാവൽ നിൽക്കുന്നുണ്ട്.",
+     "rumour_en": "An iron monster is guarding that house.",
      "book": {
       "page": 198,
-      "mark": "और तिलिस्मी खंजर की रोशनी करते हुए आधे घण्टे तक बराबर चले",
-      "text": "पहर भर दिन बाकी था जब दोनों कुमार उस सुरंग के अन्दर घुसे और तिलिस्मी खंजर की रोशनी करते हुए आधे घण्टे तक बराबर चले गये। सुरंग में कई जगह ऐसे सूराख बने हुए थे जिनमें से रोशनी तो नहीं मगर हवा तेजी के साथ आ रही थी और यही सबब था कि उसके अन्दर की हवा थोड़ी देर में साफ हो गई।"
+      "mark": "में एक संगमरमर का चबूतरा था और उस पर स्याह रंग का एक मोटा आदमी बैठा हुआ था जो जाँच करने पर मालूम हुआ कि लोहे का",
+      "text": "तरफ वाला मकान गोलाकार स्याह पत्थर का बना हुआ था तथा उसके चारों तरफ चर्खियाँ और तरह-तरह के कल-पुर्जे लगे हुए थे। उस सुरंग का दूसरा मुहाना उसी मकान के अन्दर था और इसीलिए सुरंग के बाहर होकर इन्द्रजीतसिंह और आनन्दसिंह ने अपने को उसी मकान में पाया। इस मकान के चारों तरफ एक गोलाकार दालान के अतिरिक्त कोई कोठरी या कमरा न था। बीच में एक संगमरमर का चबूतरा था और उस पर स्याह रंग का एक मोटा आदमी बैठा हुआ था जो जाँच करने पर मालूम हुआ कि लोहे का है। उसी आदमी के सामने की तरफ दालान में सुरंग का वह मुहाना था जिसमें से दोनों कुमार निकले थे। उसी सुरंग की बगल में एक और सुरंग थी और उसके अन्दर उतरने के लिए सीढ़ियाँ बनी हुई थीं। चारों तरफ देख-भाल करने के बाद दोनों कुमार उसी सुरंग में उतर गये और आठ-दस सीढ़ी नीचे उतर जाने के बाद देखा कि सुरंग खुलासा है तथा बहुत दूर तक चली"
      },
-     "fact_en": "They walked through the tunnel for half an hour by the light of the magic dagger.",
-     "rumour_en": null
-    },
-    {
-     "id": 5,
-     "fact": "തറയിൽ ഇരുന്ന ആളെ പരിശോധിച്ചപ്പോൾ അയാൾ ഇരുമ്പ് കൊണ്ട് ഉണ്ടാക്കിയതാണെന്ന് മനസ്സിലായി.",
-     "rumour": "തറയിൽ ഇരുന്ന ആൾ എഴുന്നേറ്റ് അവർക്ക് സലാം ചെയ്ത് വഴി കാണിച്ചു കൊടുത്തു.",
-     "book": {
-      "page": 198,
-      "mark": "था जो जाँच करने पर मालूम हुआ कि लोहे का",
-      "text": "चर्खियाँ और तरह-तरह के कल-पुर्जे लगे हुए थे। उस सुरंग का दूसरा मुहाना उसी मकान के अन्दर था और इसीलिए सुरंग के बाहर होकर इन्द्रजीतसिंह और आनन्दसिंह ने अपने को उसी मकान में पाया। इस मकान के चारों तरफ एक गोलाकार दालान के अतिरिक्त कोई कोठरी या कमरा न था। बीच में एक संगमरमर का चबूतरा था और उस पर स्याह रंग का एक मोटा आदमी बैठा हुआ था जो जाँच करने पर मालूम हुआ कि लोहे का है। उसी आदमी के सामने की तरफ दालान में सुरंग का वह मुहाना था जिसमें से दोनों कुमार निकले थे। उसी सुरंग की बगल में एक और सुरंग थी और उसके अन्दर उतरने के लिए सीढ़ियाँ बनी हुई थीं। चारों तरफ देख-भाल करने के बाद दोनों कुमार उसी सुरंग में उतर गये और आठ-दस सीढ़ी नीचे उतर जाने के बाद देखा कि सुरंग खुलासा है तथा बहुत दूर तक चली"
-     },
-     "fact_en": "Upon inspection, the man sitting on the platform turned out to be made of iron.",
-     "rumour_en": "The man on the platform stood up, saluted them, and showed them the way.",
      "true_shot": {
-      "place": "cave",
+      "place": "room",
       "people": [
        {
-        "who": "lohe",
+        "who": "man",
         "does": "sit"
        }
       ],
       "things": [],
-      "mood": "none"
+      "mood": "peace"
      },
      "lie_shot": {
-      "place": "cave",
+      "place": "room",
       "people": [
        {
-        "who": "lohe",
-        "does": "bow"
+        "who": "man",
+        "does": "stand"
        }
       ],
       "things": [],
-      "mood": "peace"
+      "mood": "danger"
      }
     },
     {
-     "id": 6,
-     "fact": "തോട്ടത്തിൽ വെച്ച് കാട്ടുമനുഷ്യരെ പോലെ ഇരിക്കുന്ന അഞ്ച് പേരെ അവർ കണ്ടു.",
-     "rumour": null,
+     "id": 5,
+     "fact": "ഇന്ദ്രജിത്ത്സിംഗ് ആ തടവുകാരോട് പറഞ്ഞു, അവരുടെ തടവുകാലം കഴിഞ്ഞു, ഉടനെ സ്വതന്ത്രരാകും എന്ന്.",
+     "fact_en": "Indrajitsingh told the imprisoned men that their term of captivity was over and they would soon be free.",
+     "rumour": "ഇന്ദ്രജിത്ത്സിംഗ് ആ ആളുകളെ തന്റെ അടിമകളാക്കി മാറ്റി.",
+     "rumour_en": "Indrajitsingh has made those men his slaves.",
      "book": {
       "page": 199,
-      "mark": "वे आदमी गिनती में पाँच थे",
-      "text": "वे आदमी गिनती में पाँच थे और उन लोगों ने भी दोनों कुमारों को देखकर उतना ही ताज्जुब किया जितना कुमारों ने उनको देखकर। वे लोग इकट्ठे होकर कुमार के पास चले आये और उनमें से एक ने आगे बढ़कर कुमार से पूछा, \"क्या आप दोनों के साथ भी वही सलूक किया गया जो हम लोगों के साथ किया गया था? मगर ताज्जुब है कि आपके कपड़े और हरबे छीने नहीं गए और आप लोगों के चेहरे"
-     },
-     "fact_en": "In the garden, they met five men who looked like savages.",
-     "rumour_en": null
-    },
-    {
-     "id": 7,
-     "fact": "നിങ്ങൾ തടവുകാരാണെങ്കിൽ നിങ്ങളുടെ തടവ് കാലം അവസാനിച്ചു എന്ന് ഇന്ദ്രജിത് സിംഗ് പറഞ്ഞു.",
-     "rumour": null,
-     "book": {
-      "page": 199,
-      "mark": "अगर तुम लोग कैदी हो तो समझ रखो इस कैद की अवधि पूरी हो गई",
+      "mark": "तो समझ रखो इस कैद की अवधि पूरी हो गई और बहुत जल्द अपने को स्वतन्त्र विचरते हुए",
       "text": "इन्द्रजीतसिंह––हम दोनों तिलिस्म को तोड़ते और कई कैदियों को छुड़ाते हुए अपनी खुशी से यहाँ तक आये हैं और अगर तुम लोग कैदी हो तो समझ रखो इस कैद की अवधि पूरी हो गई और बहुत जल्द अपने को स्वतन्त्र विचरते हुए देखोगे।"
-     },
-     "fact_en": "Indrajit Singh told them that if they were prisoners, their imprisonment was now over.",
-     "rumour_en": null
+     }
     }
    ],
+   "practice": null,
    "lies": [
     3,
-    5
+    4
    ],
+   "tellers": [
+    "watchman",
+    "teen_boy"
+   ],
+   "know": {},
+   "style": "madhubani",
+   "folk": true,
+   "invite": {
+    "who": "teen_boy",
+    "text": "നിങ്ങൾ പറ, ഇതുപോലൊരു രഹസ്യ തുരങ്കം കിട്ടിയാൽ ആദ്യം ആരെയാ അകത്ത് അടയ്ക്കുക?",
+    "en": "You tell us, if you found such a secret tunnel, who would you lock inside first?",
+    "clip": null
+   },
    "lines": [
     {
-     "who": "teen_boy",
-     "text": "ബ്രോ, കേൾക്ക്! ചെറിയ രാജകുമാരൻ ആനന്ദ് സിംഗ് ആ കിണറ്റിൽ ഒന്ന് ഡൈവ് ചെയ്ത് താഴെ നിന്ന് ആ ഇരുമ്പ് ചങ്ങല ഊരി എടുത്തു!",
+     "who": "watchman",
+     "text": "എടാ പാഹുൻ, നീ ഇതറിഞ്ഞോ? ആ കുഞ്ഞർ ഇന്ദ്രജിത്ത്സിംഗും അയാളുടെ അനിയൻ ആനന്ദ്സിംഗും ആ ബാവലിയിൽ കയറി ഒരു ഇരുമ്പ് കണ്ണി അവിടുന്ന് ഊരി മാറ്റിയത്രേ.",
+     "en": "Hey Pahun, heard? Kunwar Indrajit Singh and his brother Anand Singh pulled out an iron link from the stepwell.",
      "fact": 1,
      "lie": false,
-     "clip": null,
-     "en": "Bro, listen! Prince Anand Singh dove into the stepwell and ripped out an iron link.",
-     "shot": 0
-    },
-    {
-     "who": "watchman",
-     "text": "ഹോ, പതുക്കെ പറയൂ ബാബു. ഞാൻ ആ കിണറ്റിന്റെ അവിടെ രാത്രി കാവൽ നിന്നതാ.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Shh, keep it down. I used to be the night guard at that very stepwell.",
-     "shot": 0
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "teen_boy",
-     "text": "കാവലോ? നിങ്ങൾ അവിടെ കിടന്നുറങ്ങുകയായിരുന്നു, അത് എല്ലാവർക്കും അറിയാം!",
+     "text": "എടാ ബ്രോ, ചെറിയൊരു തുള ഇട്ടപ്പോൾ ടാങ്ക് മുഴുവൻ കാലിയായ പോലെയാണല്ലോ സംഭവം!",
+     "en": "Bro, it's like making a small hole and emptying the whole tank!",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Guard? You just slept there, everyone knows that.",
-     "shot": 0
+     "shot": 0,
+     "clip": null
     },
     {
-     "who": "watchman",
-     "text": "കണ്ണടച്ചിരുന്നു, പക്ഷേ ചെവി തുറന്നിരുന്നു. ചങ്ങല ഊരി കഴിഞ്ഞിട്ട് രണ്ട് മണിക്കൂറിനുള്ളിൽ ആ കിണർ മൊത്തം കാലിയായി! കുറച്ച് ചെളി മാത്രമേ ബാക്കിയുണ്ടായിരുന്നുള്ളൂ.",
+     "who": "teen_boy",
+     "text": "നല്ല കാര്യം എന്താണെന്നുവെച്ചാൽ, ആ കണ്ണി ഊരിയ ഉടനെ രണ്ടു മണിക്കൂറിനുള്ളിൽ ബാവലിയിലെ വെള്ളം മുഴുവൻ തീർന്നു.",
+     "en": "It's great that all the water in the stepwell vanished within two hours of removing the link.",
      "fact": 2,
      "lie": false,
-     "clip": null,
-     "en": "My eyes were closed, not my ears. The link came out, and in two hours the whole well was empty! Just mud left.",
-     "shot": 0
-    },
-    {
-     "who": "teen_boy",
-     "text": "എക്സാം ദിവസം ഹോസ്റ്റലിലെ ടാങ്ക് കാലിയാകുന്ന വേഗതയിലാണല്ലോ ഇത്!",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Even the hostel tank empties that fast on exam day.",
-     "shot": 0
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "watchman",
-     "text": "പിന്നെ രണ്ട് സഹോദരന്മാരും അവിടെ കുറച്ചുനേരം ഇരുന്നു. എന്താണെന്നോ? ആനന്ദ് സിംഗിന്റെ ലംഗോട്ട് ഉണങ്ങാത്തത് കൊണ്ടാ!",
+     "text": "ഹൗ, വെള്ളം പോയെങ്കിൽ പോയി, പക്ഷെ ആ കഠാര മതിലിൽ തനിയെ ഒരു വലിയ വാതിൽ തുറന്നു കൊടുത്തു.",
+     "en": "Yeah, water is gone, but the dagger automatically opened a huge door in the wall.",
      "fact": 3,
      "lie": true,
-     "clip": null,
-     "en": "Then both brothers sat there for three hours. You know why? Anand Singh's loincloth wouldn't dry!",
-     "shot": 1
+     "shot": 1,
+     "clip": null
     },
     {
      "who": "teen_boy",
-     "text": "ഒരു ലംഗോട്ടിന് വേണ്ടി ആ വലിയ മാന്ത്രിക ലോകം മൊത്തം നിന്നുപോയി! ഇത്രയും വലിയൊരു 'aura minus' ഞാൻ ജീവിതത്തിൽ കണ്ടിട്ടില്ല.",
+     "text": "അതായത് ആ കഠാര തന്നെയാണോ താക്കോൽ? ഞങ്ങളുടെ വീട്ടിൽ അമ്മയാണല്ലോ താക്കോൽ ഒളിപ്പിച്ചു വെക്കുന്നത്.",
+     "en": "So the dagger is the key? My mom hides our house keys.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "The whole magical realm is stalled over a loincloth! I've never seen such minus aura.",
-     "shot": 1
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "watchman",
+     "text": "വാർത്ത ഏകദമ് പക്കീ ആണ്. എന്റെ ഒരു പ്രത്യേക ആൾ അവിടെ ഡ്യൂട്ടിയിലുണ്ട്.",
+     "en": "The news is authentic. I have a special man stationed there.",
+     "fact": 0,
+     "lie": false,
+     "shot": 1,
+     "clip": null
     },
     {
      "who": "teen_boy",
-     "text": "ഞാൻ രഹസ്യമായി അവരുടെ പിന്നാലെ പോയി. ഒരു മാന്ത്രിക കത്തിയുടെ വെളിച്ചത്തിൽ അരമണിക്കൂറോളം അവർ ആ തുരങ്കത്തിലൂടെ നടന്നു.",
+     "text": "എന്റെ സോഴ്സ് ഇന്റർനെറ്റ് ആണ് ബ്രോ, അവിടെ എഴുതിയിട്ടുണ്ട് ഒരു ഇരുമ്പ് രാക്ഷസൻ ആ വീട് കാവൽ നിൽക്കുന്നുണ്ടെന്ന്.",
+     "en": "My source is the internet bro, it says an iron monster is guarding the house.",
      "fact": 4,
-     "lie": false,
-     "clip": null,
-     "en": "I sneaked along behind them. They walked through the tunnel for half an hour by the light of a magic dagger.",
-     "shot": 2
-    },
-    {
-     "who": "watchman",
-     "text": "കത്തിയിൽ നിന്ന് വെളിച്ചമോ? എന്നിട്ട് ഗവൺമെന്റ് ഞങ്ങൾക്ക് ഇതുവരെ ഒരു ടോർച്ച് പോലും തന്നില്ലല്ലോ.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Light from a dagger? And the government still hasn't given us torches.",
-     "shot": 2
-    },
-    {
-     "who": "teen_boy",
-     "text": "മുന്നിലുള്ള ഒരു തറയിൽ ഒരാൾ ഇരിക്കുന്നുണ്ടായിരുന്നു. അയാൾ എഴുന്നേറ്റ് അവർക്ക് സലാം ചെയ്ത് വഴി കാണിച്ചു കൊടുത്തു!",
-     "fact": 5,
      "lie": true,
-     "clip": null,
-     "en": "Then a man was sitting on a platform. He stood up, saluted them both, and showed them the way!",
-     "shot": 3
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "watchman",
-     "text": "എന്ത് നല്ല മനുഷ്യനാണല്ലേ! നമ്മുടെ നാട്ടിൽ വഴി ചോദിച്ചാൽ ആദ്യം കുടുംബപ്പേരും വീട്ടുപേരും ഒക്കെ ചോദിച്ചു സമയം കളയും.",
+     "text": "ഇരുമ്പ് രാക്ഷസനോ? നമ്മുടെ നാട്ടിലെ ഗാർഡ് പോലും അങ്ങനെയല്ലേ ഇരിക്കുന്നത്.",
+     "en": "Iron monster? The guard in our colony is just like that.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "What a nice guy. Around here, if you ask for directions, they first ask for your entire family tree.",
-     "shot": 3
-    },
-    {
-     "who": "watchman",
-     "text": "പിന്നെ ഒരു തോട്ടത്തിൽ വെച്ച് അഞ്ച് പേരെ കണ്ടു. ഉണങ്ങി കരിഞ്ഞ, പേടിപ്പെടുത്തുന്ന, ശരിക്കും കാട്ടുമനുഷ്യരെ പോലെ!",
-     "fact": 6,
-     "lie": false,
-     "clip": null,
-     "en": "Then they met five men in a garden. Thin, scary, wild looking.",
-     "shot": 4
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "teen_boy",
-     "text": "വലിയ രാജകുമാരൻ ഇന്ദ്രജിത് സിംഗ് പറഞ്ഞു, 'നിങ്ങൾ തടവുകാരാണെങ്കിൽ ഓർത്തു വെച്ചോ, നിങ്ങളുടെ തടവ് കാലം തീർന്നു!' ഫുൾ ഹീറോ എൻട്രി!",
-     "fact": 7,
+     "text": "എടാ, എന്റെ പൊട്ട് പോയി! ഞാൻ രാക്ഷസൻ എന്ന് വിളിച്ചു പോയല്ലോ!",
+     "en": "Oh, I just embarrassed myself! I called you a monster!",
+     "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Prince Indrajit Singh said, 'If you are prisoners, consider your sentence served!' Full hero entry!",
-     "shot": 4
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "watchman",
-     "text": "പക്ഷേ ആ അഞ്ചുപേരെ ആരാണ് അവിടെ പൂട്ടിയിട്ടത്? കേൾക്ക്, ഞാൻ ആ കിണറ്റിന്റെ അടുത്ത് ഒരു രാത്രി...",
+     "text": "അതൊക്കെ വിട്. ഇന്ദ്രജിത്ത്സിംഗ് ആ തടവുകാരോട് പറഞ്ഞു, അവരുടെ സമയം കഴിഞ്ഞു, ഉടനെ സ്വതന്ത്രരാകും എന്ന്.",
+     "en": "Leave that. Indrajit Singh told the imprisoned men their term is up and they'll be free soon.",
+     "fact": 5,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "teen_boy",
+     "text": "ഇത്രയും വാക്ക്? ഞങ്ങളുടെ അച്ഛൻ പറയാറില്ലേ, ഇത്തവണ റിസൾട്ട് നന്നായാൽ ഫോൺ വാങ്ങിച്ചു തരുമെന്ന്.",
+     "en": "That much trust? Like how dad says he'll buy a phone if results are good.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "But who locked those five up? Listen, one night at the stepwell...",
-     "shot": 4
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "watchman",
+     "text": "നിങ്ങൾ കുട്ടികൾക്ക് ഇതൊക്കെ എന്ത് അറിയാം, രാജകുടുംബക്കാരുടെ വാക്ക് പക്കയാണ്.",
+     "en": "What do you kids know, royal promises are firm.",
+     "fact": 0,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "teen_boy",
+     "text": "പക്ഷെ ആ ഇരുമ്പ് കാരന്റെ കാര്യം എന്തായി? അവനിപ്പോൾ ജോലിയിലില്ലല്ലോ!",
+     "en": "But what happened to that iron guy? He's done for!",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "watchman",
+     "text": "അത് രാക്ഷസനല്ല, സത്യത്തിൽ അത് വെറും...",
+     "en": "He wasn't a monster, actually he was just...",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
     }
    ],
    "pauses": [
-    4,
-    8
+    5,
+    10
    ],
-   "practice": null,
-   "think": {
-    "watchman": {
-     "text": "മ്മ്... നിൽക്ക്, ഒന്ന് ഓർത്തു നോക്കട്ടെ...",
-     "en": "Hmm... wait, let me remember...",
-     "clip": null
+   "missing": [
+    "wanted: door",
+    "wanted: robot",
+    "wanted: well"
+   ],
+   "shots": [
+    {
+     "place": "river",
+     "people": [
+      {
+       "who": "as",
+       "does": "work",
+       "holds": "key"
+      }
+     ],
+     "things": [],
+     "mood": "idea"
     },
-    "teen_boy": {
-     "text": "അയ്യോ, ഇതൊന്ന് ആലോചിച്ചു നോക്കണമല്ലോ...",
-     "en": "Oh, this one needs some thought...",
-     "clip": null
+    {
+     "place": "cave",
+     "people": [
+      {
+       "who": "is",
+       "does": "stand",
+       "holds": "knife"
+      }
+     ],
+     "things": [],
+     "mood": "secret"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "man",
+       "does": "stand"
+      }
+     ],
+     "things": [],
+     "mood": "danger"
+    },
+    {
+     "place": "jail",
+     "people": [
+      {
+       "who": "is",
+       "does": "talk"
+      },
+      {
+       "who": "man",
+       "does": "bow"
+      }
+     ],
+     "things": [],
+     "mood": "joy"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "man",
+       "does": "cry"
+      }
+     ],
+     "things": [],
+     "mood": "sad"
     }
-   },
-   "invite": {
-    "who": "teen_boy",
-    "text": "നിങ്ങൾ പറയൂ, ഭൂമിക്കടിയിൽ ഒരു ഇരുട്ടൻ തുരങ്കം കണ്ടാൽ നിങ്ങൾ അകത്തേക്ക് പോകുമോ, അതോ ആദ്യം ഏതെങ്കിലും ഫ്രണ്ടിനെ വിടുമോ?",
-    "clip": null,
-    "en": "Tell me, if you find a dark underground tunnel, do you go in or send a friend first?"
-   },
+   ],
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    197,
+    199
+   ],
    "text": [
     [
      197,
@@ -350,79 +386,18 @@
      "उधर घूमते देख दोनों कुमारों को बड़ा ही ताज्जुब हुआ और वे गौर से उन आदमियों की तरफ देखने लगे जो बिल्कुल जंगली और भयानक मालूम पड़ते थे।\n\nवे आदमी गिनती में पाँच थे और उन लोगों ने भी दोनों कुमारों को देखकर उतना ही ताज्जुब किया जितना कुमारों ने उनको देखकर। वे लोग इकट्ठे होकर कुमार के पास चले आये और उनमें से एक ने आगे बढ़कर कुमार से पूछा, \"क्या आप दोनों के साथ भी वही सलूक किया गया जो हम लोगों के साथ किया गया था? मगर ताज्जुब है कि आपके कपड़े और हरबे छीने नहीं गए और आप लोगों के चेहरे पर भी किसी तरह का रंज नहीं मालूम पड़ता!\"\n\nइन्द्रजीतसिंह––तुम लोगों के साथ क्या सलूक किया गया? तुम लोग कौन हो?\n\nआदमी––हम लोग कौन हैं, इसका जवाब देना सहज नहीं है और न आप थोड़ी देर में इसका जवाब सुन ही सकते हैं, मगर आप अपने बारे में सहज में बता सकते हैं कि किस कसूर पर यहाँ पहुँचाए गये?\n\nइन्द्रजीतसिंह––हम दोनों तिलिस्म को तोड़ते और कई कैदियों को छुड़ाते हुए अपनी खुशी से यहाँ तक आये हैं और अगर तुम लोग कैदी हो तो समझ रखो इस कैद की अवधि पूरी हो गई और बहुत जल्द अपने को स्वतन्त्र विचरते हुए देखोगे।\n\nआदमी हमें कैसे विश्वास हो कि जो कुछ आप कह रहे हैं वह सच है?\n\nइन्द्रजीतसिंह––अभी नहीं तो थोड़ी देर में स्वयं विश्वास हो जायेगा।\n\nइतना कहकर कुमार आगे की तरफ बढ़े और वे लोग उन्हें घेरे हुए साथ-साथ जाने लगे। इन्द्रजीतसिंह और आनन्दसिंह को विश्वास हो गया कि सरयू की तरह ये लोग भी इस तिलिस्म में कैद किये गये हैं और दारोगा या मायारानी ने इनके साथ यह सलूक किया है, और वास्तव में बात भी ऐसी ही थी।"
     ]
    ],
-   "title_en": "The Stepwell Path",
-   "missing": [
-    "wanted: air",
-    "wanted: clothes",
-    "wanted: metal",
-    "wanted: platform",
-    "wanted: tunnel",
-    "wanted: water",
-    "wanted: well"
-   ],
-   "shots": [
-    {
-     "place": "river",
-     "people": [
-      {
-       "who": "anand",
-       "does": "work",
-       "holds": "key"
-      }
-     ],
-     "things": [],
-     "mood": "idea"
+   "think": {
+    "watchman": {
+     "text": "ഹ്മ്മ്... നിൽക്ക്, ഒന്ന് ആലോചിക്കാൻ സമയം തരൂ...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
     },
-    {
-     "place": "river",
-     "people": [
-      {
-       "who": "anand",
-       "does": "sit"
-      }
-     ],
-     "things": [],
-     "mood": "shame"
-    },
-    {
-     "place": "cave",
-     "people": [
-      {
-       "who": "qaidi",
-       "does": "walk",
-       "holds": "knife"
-      }
-     ],
-     "things": [],
-     "mood": "secret"
-    },
-    {
-     "place": "cave",
-     "people": [
-      {
-       "who": "lohe",
-       "does": "bow"
-      }
-     ],
-     "things": [],
-     "mood": "peace"
-    },
-    {
-     "place": "yard",
-     "people": [
-      {
-       "who": "indrajeet",
-       "does": "talk"
-      },
-      {
-       "who": "qaidi",
-       "does": "stand"
-      }
-     ],
-     "things": [],
-     "mood": "proud"
+    "teen_boy": {
+     "text": "എടാ, ഇതൊന്ന് ആലോചിക്കണമല്ലോ...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
     }
-   ]
+   }
   }
  ],
  "lang": "ml"

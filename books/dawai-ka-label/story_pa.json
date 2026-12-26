@@ -6,378 +6,399 @@
  "unit": "page",
  "scenes": [
   {
-   "title": "ਪੁਰਾਣੀ ਪਰਚੀ, ਨਵਾਂ ਬੁਖ਼ਾਰ",
-   "about": "ਸਰਿਤਾ ਦੀ ਸੱਸ ਨੂੰ ਬੁਖ਼ਾਰ ਹੈ, ਤੇ ਘਰ ਵਿੱਚ ਪੁਰਾਣੀਆਂ ਦਵਾਈਆਂ ਦਾ ਡੱਬਾ ਭਰਿਆ ਪਿਆ। ਸੱਸ ਨੂੰ ਪੁਰਾਣੀਆਂ ਪਰਚੀਆਂ 'ਤੇ ਪੂਰਾ ਭਰੋਸਾ ਹੈ। ਸਰਿਤਾ ਹਰ ਪਰਚੀ ਪਲਟ-ਪਲਟ ਕੇ ਉਹ ਨਿੱਕੇ-ਨਿੱਕੇ ਅੱਖਰ ਪੜ੍ਹ ਰਹੀ ਹੈ।",
-   "style": "cheriyal",
-   "folk": true,
-   "mohalla": "",
-   "mohalla_en": "",
-   "pages": [
-    1,
-    5
-   ],
-   "tellers": [
-    "nurse",
-    "old_man"
-   ],
-   "know": {
-    "nurse": "उसी doctor के दवाख़ाने में काम करती हैं",
-    "old_man": "सरिता की सास के साथ रोज़ सुबह टहलते हैं"
-   },
+   "title": "ਸਿਸਟਰ ਸਾਰੰਮਾ, ਅੱਜ ਦਵਾਈ ਤੇ ਭੁਲੱਕੜ ਵੈਂਕਟ ਦੀ ਗੱਲ ਸੁਣ",
+   "title_en": "Medicines and Forgetful Venkat",
+   "about": "ਵੈਂਕਟ ਆਪਣੀ ਖਾਂਸੀ ਦੀ ਦਵਾਈ ਲੈਣੀ ਚਾਹੁੰਦਾ ਹੈ, ਪਰ ਉਹ ਬਹੁਤ ਭੁਲੱਕੜ ਐ। ਉਹਦੀ ਘਰਵਾਲੀ ਲਕਸ਼ਮੀ ਉਹਨੂੰ ਦਵਾਈਆਂ ਦੇ ਸਹੀ ਨਿਯਮ ਸਮਝਾਉਂਦੀ ਐ। ਅਖੀਰ ਵੈਂਕਟ ਦੀ ਖਾਂਸੀ ਤਾਂ ਠੀਕ ਹੋ ਜਾਂਦੀ ਐ, ਪਰ ਉਹਦੀਆਂ ਅਜੀਬ ਹਰਕਤਾਂ ਜਾਰੀ ਰਹਿੰਦੀਆਂ ਨੇ।",
    "cast": {
-    "sarita": {
-     "name": "ਸਰਿਤਾ",
-     "kaun": "घर की बहू",
-     "look": "woman",
+    "venkat": {
+     "name": "ਵੈਂਕਟ",
+     "kaun": "लक्ष्मी का पति",
+     "look": "man",
      "colour": 0
     },
-    "saas": {
-     "name": "ਸੱਸ",
-     "kaun": "जिन्हें बुख़ार है",
-     "look": "old_woman",
+    "lakshmi": {
+     "name": "ਲਕਸ਼ਮੀ",
+     "kaun": "वेंकट की पत्नी",
+     "look": "woman",
      "colour": 1
     },
-    "doctor": {
-     "name": "Doctor",
-     "kaun": "मोहल्ले के doctor",
-     "look": "doctor",
+    "raghavan": {
+     "name": "ਰਾਘਵਨ",
+     "kaun": "वेंकट का पड़ोसी",
+     "look": "man",
      "colour": 2
     }
    },
    "facts": [
     {
      "id": 1,
-     "fact": "ਦਵਾਈ ਦਾ ਨਾਮ, ਕਿੰਨੇ mg, ਤੇ expiry ਦੀ ਤਾਰੀਖ਼ ਪੜ੍ਹਨੀ ਚਾਹੀਦੀ ਹੈ।",
-     "rumour": null,
+     "fact": "ਦਵਾਈ ਲੈਣ ਤੋਂ ਪਹਿਲਾਂ ਉਹਦਾ ਨਾਮ, ਤਾਕਤ ਤੇ ਐਕਸਪਾਇਰੀ ਡੇਟ ਦੇਖਣੀ ਚਾਹੀਦੀ ਐ।",
+     "fact_en": "Check the name, strength in mg, and expiry date before taking any medicine.",
+     "rumour": "ਦਵਾਈ ਲੈਣ ਤੋਂ ਪਹਿਲਾਂ ਉਹਦਾ ਨਾਮ ਤੇ ਰੰਗ ਦੇਖ ਕੇ ਉਹਨੂੰ ਪੇਂਟ ਕਰ ਲੈਣਾ ਚਾਹੀਦਾ ਐ।",
+     "rumour_en": "One should check the name and color of the medicine and paint it before taking it.",
      "book": {
       "page": 1,
-      "mark": "पढ़ो: दवा का नाम, कितने mg की है, और expiry की",
-      "text": "पहला नियम: दवा खाने से पहले तीन चीज़ें पढ़ो: दवा का नाम, कितने mg की है, और expiry की तारीख़। तारीख़ निकल गई हो तो मत खाओ। पत्ती को काटते समय ध्यान रखो कि नाम और तारीख़ वाला हिस्सा आख़िर तक बचा रहे।"
-     },
-     "fact_en": "You should check the medicine name, the mg, and the expiry date.",
-     "rumour_en": null
+      "mark": "भी दवाई लेने से पहले उसका नाम, mg में उसकी ताकत और expiry date ज़रूर",
+      "text": "हैदराबाद के एक घर में वेंकट अपनी खाँसी से परेशान था। उसने अलमारी से एक पुरानी शीशी उठाई, तो उसकी पत्नी लक्ष्मी ने हाथ पकड़ लिया। लक्ष्मी बोली, \"रुकिए! कोई भी दवाई लेने से पहले उसका नाम, mg में उसकी ताकत और expiry date ज़रूर पढ़ें। तारीख निकल गई हो तो उसे कभी न लें।\""
+     }
     },
     {
      "id": 2,
-     "fact": "ਜ਼ੁਕਾਮ ਦੀ ਗੋਲੀ ਤੇ ਬੁਖ਼ਾਰ ਦੀ ਗੋਲੀ, ਦੋਵਾਂ ਵਿੱਚ paracetamol ਸੀ।",
-     "rumour": null,
+     "fact": "ਵੱਡੇ ਅੱਖਰਾਂ ਵਿੱਚ ਬ੍ਰਾਂਡ ਦਾ ਨਾਮ ਹੁੰਦਾ ਐ ਤੇ ਅਸਲੀ ਦਵਾਈ ਛੋਟੇ ਅੱਖਰਾਂ ਵਿੱਚ ਲਿਖੀ ਹੁੰਦੀ ਐ।",
+     "fact_en": "Large letters indicate the brand name, while the actual medicine is written in small letters.",
+     "rumour": "ਵੱਡੇ ਅੱਖਰਾਂ ਵਿੱਚ ਦਵਾਈ ਦਾ ਪਤਾ ਹੁੰਦਾ ਐ ਤੇ ਛੋਟੇ ਅੱਖਰਾਂ ਵਿੱਚ ਦਵਾਈ ਦੀ ਕੀਮਤ ਲਿਖੀ ਹੁੰਦੀ ਐ।",
+     "rumour_en": "Large letters show the medicine's address and small letters show its price.",
      "book": {
       "page": 2,
-      "mark": "थीं, उसमें भी वही दवा थी जो बुख़ार की नई गोली में है",
-      "text": "Doctor ने दो दवाएँ लिखीं। घर आकर सरिता ने देखा कि सर्दी की जो गोली सास पहले से खा रही थीं, उसमें भी वही दवा थी जो बुख़ार की नई गोली में है, paracetamol। Company के नाम अलग थे, पर अंदर की दवा एक थी। दोनों साथ खातीं तो दुगुनी ख़ुराक हो जाती।"
-     },
-     "fact_en": "The cold pill and the fever pill were both paracetamol.",
-     "rumour_en": null
+      "mark": "देखिए, बड़े अक्षर सिर्फ brand का नाम होते हैं, असली दवाई छोटे अक्षरों में लिखी होती",
+      "text": "वेंकट ने दूसरी शीशी उठाई, जिस पर बड़े अक्षरों में एक नाम था। लक्ष्मी ने समझाया, \"देखिए, बड़े अक्षर सिर्फ brand का नाम होते हैं, असली दवाई छोटे अक्षरों में लिखी होती है। हो सकता है दो अलग brands में एक ही paracetamol हो, और ज़्यादा paracetamol लीवर को नुकसान पहुँचाता है। डॉक्टर को हमेशा बताएँ कि आप पहले से क्या ले रहे हैं।\""
+     }
     },
     {
      "id": 3,
-     "fact": "ਵੱਡੇ ਅੱਖਰਾਂ 'ਚ company ਦਾ ਨਾਮ ਹੁੰਦਾ ਹੈ, ਨਿੱਕੇ 'ਚ ਅਸਲੀ ਦਵਾਈ ਦਾ।",
-     "rumour": null,
+     "fact": "ਐਂਟੀਬਾਇਓਟਿਕ ਡਾਕਟਰ ਦੁਆਰਾ ਦੱਸੇ ਗਏ ਦਿਨਾਂ ਤੱਕ ਹੀ ਲੈਣੀ ਚਾਹੀਦੀ ਐ।",
+     "fact_en": "Antibiotics should be taken for as many days as prescribed by the doctor.",
+     "rumour": "ਐਂਟੀਬਾਇਓਟਿਕ ਉਦੋਂ ਤੱਕ ਲੈਣੀ ਚਾਹੀਦੀ ਐ ਜਦੋਂ ਤੱਕ ਕਿ ਗੁਆਂਢੀ ਰਾਘਵਨ ਮਨ੍ਹਾ ਨਾ ਕਰ ਦੇਵੇ।",
+     "rumour_en": "Antibiotics should be taken until neighbor Raghavan tells you to stop.",
      "book": {
-      "page": 2,
-      "mark": "और छोटे अक्षर में असली दवा का",
-      "text": "दूसरा नियम: बड़े अक्षर में company का दिया नाम होता है, और छोटे अक्षर में असली दवा का नाम। छोटा वाला ज़रूर पढ़ो। Paracetamol ज़्यादा हो जाए तो liver को नुकसान पहुँचता है। Doctor को हमेशा बताओ कि पहले से कौन सी दवा चल रही है।"
-     },
-     "fact_en": "The company name is in big letters, the actual medicine is in small.",
-     "rumour_en": null
+      "page": 3,
+      "mark": "एंटीबायोटिक उतनी ही दिन लें जितने दिन डॉक्टर ने लिखे हों",
+      "text": "तभी पड़ोसी राघवन आए और अपनी पुरानी एंटीबायोटिक वेंकट को देने लगे। लक्ष्मी ने तुरंत मना किया। उसने कहा, \"एंटीबायोटिक उतनी ही दिन लें जितने दिन डॉक्टर ने लिखे हों, खुद से बंद न करें। जुकाम के लिए इसे कभी खुद से न लें और किसी की पर्ची किसी दूसरे के साथ शेयर न करें।\""
+     }
     },
     {
      "id": 4,
-     "fact": "Antibiotic ਜਿੰਨੇ ਦਿਨ ਲਿਖੀ ਹੈ ਉਨੇ ਦਿਨ ਖਾਓ, ਆਪਣੇ ਆਪ ਬੰਦ ਨਾ ਕਰੋ।",
-     "rumour": null,
+     "fact": "ਦਵਾਈਆਂ ਨੂੰ ਠੰਡੀ, ਸੁੱਕੀ ਜਗ੍ਹਾ ਤੇ ਬੱਚਿਆਂ ਦੀ ਪਹੁੰਚ ਤੋਂ ਦੂਰ ਰੱਖਣਾ ਚਾਹੀਦਾ ਐ।",
+     "fact_en": "Keep medicines in a cool, dry place and out of reach of children.",
+     "rumour": "ਦਵਾਈਆਂ ਨੂੰ ਫਰਿੱਜ ਦੇ ਅੰਦਰ ਆਈਸਕ੍ਰੀਮ ਦੇ ਨਾਲ ਰੱਖਣਾ ਚਾਹੀਦਾ ਐ।",
+     "rumour_en": "Medicines should be kept inside the fridge along with ice cream.",
      "book": {
-      "page": 3,
-      "mark": "कि जितने दिन लिखी है, उतने दिन खाओ, और बीच में खुद से बंद मत",
-      "text": "दूसरी दवा antibiotic थी, पाँच दिन की। तीसरे दिन बुख़ार उतर गया। सास बोलीं, \"अब तो मैं ठीक हूँ, बाकी गोलियाँ अगली बार के लिए रख दो।\" सरिता ने doctor को phone किया। Doctor ने कहा कि जितने दिन लिखी है, उतने दिन खाओ, और बीच में खुद से बंद मत करो।"
-     },
-     "fact_en": "Take antibiotics for the full prescribed duration; don't stop on your own.",
-     "rumour_en": null
+      "page": 5,
+      "mark": "बोली, \"दवाइयों को ठंडी, सूखी जगह और बच्चों की पहुँच से दूर",
+      "text": "अंत में लक्ष्मी ने सारी दवाइयाँ सही जगह रखीं। वह बोली, \"दवाइयों को ठंडी, सूखी जगह और बच्चों की पहुँच से दूर रखें। सिरप को चाय के चम्मच से नहीं, बल्कि उसके अपने कप से नापें। अगर दवाई के बाद चेहरे पर सूजन आए या साँस लेने में दिक्कत हो, तो उसे तुरंत रोकें और अस्पताल जाएँ।\""
+     }
     },
     {
      "id": 5,
-     "fact": "SOS ਦਾ ਮਤਲਬ ਹੈ ਸਿਰਫ਼ ਲੋੜ ਪੈਣ 'ਤੇ।",
-     "rumour": "ਪਰਚੀ 'ਤੇ SOS ਦੇਖਦੇ ਹੀ ਸਾਰਾ ਘਰ ਸੱਸ ਨੂੰ ਗੋਦ 'ਚ ਚੁੱਕ ਕੇ ਹਸਪਤਾਲ ਭੱਜਿਆ।",
+     "fact": "ਵੈਂਕਟ ਨੇ ਕਨਫਿਊਜ਼ਨ ਵਿੱਚ ਨਮਕ ਦੀ ਡੱਬੀ ਨੂੰ ਸਿਰ 'ਤੇ ਮਲ ਲਿਆ।",
+     "fact_en": "In confusion, Venkat rubbed a salt container on his head.",
+     "rumour": "ਵੈਂਕਟ ਨੇ ਕਨਫਿਊਜ਼ਨ ਵਿੱਚ ਨਮਕ ਦੀ ਡੱਬੀ ਨੂੰ ਟੋਪੀ ਵਾਂਗ ਪਹਿਨ ਲਿਆ।",
+     "rumour_en": "In confusion, Venkat wore the salt container as a hat.",
      "book": {
-      "page": 4,
-      "mark": "बार। SOS यानी सिर्फ़ ज़रूरत पड़ने",
-      "text": "पर्ची पर कुछ छोटे शब्द होते हैं। OD यानी दिन में एक बार। BD यानी दिन में दो बार। TDS यानी दिन में तीन बार। SOS यानी सिर्फ़ ज़रूरत पड़ने पर। AC यानी खाने से पहले, और PC यानी खाने के बाद। सास को लगा था कि SOS का मतलब तुरंत अस्पताल भागो है।"
-     },
-     "fact_en": "SOS means only if necessary.",
-     "rumour_en": "The moment they saw SOS on the slip, the whole house rushed the mother-in-law to the hospital in their arms.",
-     "true_shot": {
-      "place": "room",
-      "people": [
-       {
-        "who": "saas",
-        "does": "stand",
-        "holds": "letter"
-       }
-      ],
-      "things": [],
-      "mood": "peace"
-     },
-     "lie_shot": {
-      "place": "hospital",
-      "people": [
-       {
-        "who": "sarita",
-        "does": "run"
-       },
-       {
-        "who": "saas",
-        "does": "stand"
-       }
-      ],
-      "things": [],
-      "mood": "hurry"
+      "page": 2,
+      "mark": "हैं।\"\n\nवेंकट ने कन्फ्यूजन में नमक की डिब्बी को सिर पर मल",
+      "text": "वेंकट ने दूसरी शीशी उठाई, जिस पर बड़े अक्षरों में एक नाम था। लक्ष्मी ने समझाया, \"देखिए, बड़े अक्षर सिर्फ brand का नाम होते हैं, असली दवाई छोटे अक्षरों में लिखी होती है। हो सकता है दो अलग brands में एक ही paracetamol हो, और ज़्यादा paracetamol लीवर को नुकसान पहुँचाता है। डॉक्टर को हमेशा बताएँ कि आप पहले से क्या ले रहे हैं।\"\n\nवेंकट ने कन्फ्यूजन में नमक की डिब्बी को सिर पर मल लिया। लक्ष्मी ने गुस्से में वेंकट को 'भुलक्कड़ राजा' बोल दिया।"
      }
     },
     {
      "id": 6,
-     "fact": "ਦਵਾਈ ਨੂੰ ਗਰਮੀ, ਨਮੀ ਤੇ ਧੁੱਪ ਤੋਂ ਦੂਰ ਰੱਖਣਾ ਚਾਹੀਦਾ ਹੈ।",
-     "rumour": null,
+     "fact": "ਲਕਸ਼ਮੀ ਨੇ ਗੁੱਸੇ ਵਿੱਚ ਵੈਂਕਟ ਨੂੰ 'ਭੁਲੱਕੜ ਰਾਜਾ' ਬੋਲ ਦਿੱਤਾ।",
+     "fact_en": "In anger, Lakshmi called Venkat 'Forgetful King'.",
+     "rumour": "ਲਕਸ਼ਮੀ ਨੇ ਗੁੱਸੇ ਵਿੱਚ ਵੈਂਕਟ ਨੂੰ 'ਜੰਗਲ ਦਾ ਰਾਜਾ' ਬੋਲ ਦਿੱਤਾ।",
+     "rumour_en": "In anger, Lakshmi called Venkat the 'King of the Jungle'.",
      "book": {
-      "page": 5,
-      "mark": "दवा को रसोई की गरमी, bathroom की नमी और खिड़की की धूप से दूर",
-      "text": "दवा को रसोई की गरमी, bathroom की नमी और खिड़की की धूप से दूर, सूखी ठंडी जगह रखो। बच्चों की पहुँच से ऊपर रखो, और बच्चों को यह कहकर दवा मत खिलाओ कि यह toffee है। पीने की दवा चाय के चम्मच से नहीं, उसके साथ आए नाप से पिलाओ, क्योंकि हर चम्मच का नाप अलग होता है।"
+      "page": 2,
+      "mark": "लिया। लक्ष्मी ने गुस्से में वेंकट को 'भुलक्कड़ राजा' बोल",
+      "text": "वेंकट ने कन्फ्यूजन में नमक की डिब्बी को सिर पर मल लिया। लक्ष्मी ने गुस्से में वेंकट को 'भुलक्कड़ राजा' बोल दिया।"
      },
-     "fact_en": "Medicine should be kept away from heat, moisture, and sunlight.",
-     "rumour_en": null
-    },
-    {
-     "id": 7,
-     "fact": "ਡੱਬਾ ਖਾਲੀ ਕਰਨ 'ਤੇ ਸੱਤ ਪੁਰਾਣੀਆਂ ਦਵਾਈਆਂ ਤੇ ਇਕ ਗੁੰਮ ਹੋਈ ਵਾਲੀ ਮਿਲੀ।",
-     "rumour": "ਡੱਬਾ ਖਾਲੀ ਕਰਨ 'ਤੇ ਸੱਸ ਦੇ ਵਿਆਹ ਦਾ ਪੂਰਾ ਨੌਲਖਾ ਹਾਰ ਮਿਲਿਆ।",
-     "book": {
-      "page": 5,
-      "mark": "किया। उसमें सात दवाइयाँ पुरानी निकलीं, और एक खोई हुई बाली भी",
-      "text": "आख़िरी नियम: दवा के बाद चेहरा सूज जाए, साँस लेने में दिक्कत हो या पूरे शरीर पर दाने निकलें, तो अगली ख़ुराक मत लो और तुरंत अस्पताल जाओ। सरिता ने उस दिन पूरा डिब्बा ख़ाली किया। उसमें सात दवाइयाँ पुरानी निकलीं, और एक खोई हुई बाली भी मिली।"
-     },
-     "fact_en": "Emptying the box revealed seven old medicines and one lost earring.",
-     "rumour_en": "Emptying the box revealed the mother-in-law's entire wedding necklace.",
      "true_shot": {
       "place": "room",
       "people": [
        {
-        "who": "sarita",
-        "does": "give",
-        "holds": "ring"
+        "who": "lakshmi",
+        "does": "talk"
+       },
+       {
+        "who": "venkat",
+        "does": "bow"
        }
       ],
       "things": [
-       "medicine"
+       "chair"
       ],
-      "mood": "none"
+      "mood": "shame"
      },
      "lie_shot": {
       "place": "room",
       "people": [
        {
-        "who": "sarita",
-        "does": "wow",
-        "holds": "ring"
+        "who": "lakshmi",
+        "does": "argue"
+       },
+       {
+        "who": "venkat",
+        "does": "stand"
        }
       ],
-      "things": [],
-      "mood": "joy"
+      "things": [
+       "chair"
+      ],
+      "mood": "fight"
+     }
+    },
+    {
+     "id": 7,
+     "fact": "ਰਾਘਵਨ ਨੇ ਗਲਤੀ ਨਾਲ ਚੀਨੀ ਦੀ ਜਗ੍ਹਾ ਨਮਕ ਵਾਲੀ ਚਾਹ ਪੀ ਲਈ।",
+     "fact_en": "Raghavan accidentally drank tea with salt instead of sugar.",
+     "rumour": "ਰਾਘਵਨ ਨੇ ਗਲਤੀ ਨਾਲ ਚਾਹ ਦੀ ਜਗ੍ਹਾ ਨਮਕ ਵਾਲਾ ਪਾਣੀ ਪੀ ਲਿਆ।",
+     "rumour_en": "Raghavan accidentally drank salt water instead of tea.",
+     "book": {
+      "page": 4,
+      "mark": "गए। राघवन ने गलती से चीनी की जगह नमक वाली चाय पी",
+      "text": "वेंकट ने 'AC' पढ़कर कमरे का AC चला दिया और कंबल ओढ़कर सो गए। राघवन ने गलती से चीनी की जगह नमक वाली चाय पी ली।"
+     },
+     "true_shot": {
+      "place": "kitchen",
+      "people": [
+       {
+        "who": "raghavan",
+        "does": "eat",
+        "holds": "cup"
+       }
+      ],
+      "things": [
+       "kettle"
+      ],
+      "mood": "sad"
+     },
+     "lie_shot": {
+      "place": "kitchen",
+      "people": [
+       {
+        "who": "raghavan",
+        "does": "eat",
+        "holds": "cup"
+       }
+      ],
+      "things": [
+       "kettle"
+      ],
+      "mood": "confused"
+     }
+    },
+    {
+     "id": 8,
+     "fact": "ਬਿੱਲੀ ਨੇ ਵੈਂਕਟ ਦੀ ਦਵਾਈ ਦੀ ਪਰਚੀ ਸੋਫੇ ਦੇ ਹੇਠਾਂ ਲੁਕਾ ਦਿੱਤੀ।",
+     "fact_en": "The cat hid Venkat's medicine prescription under the sofa.",
+     "rumour": "ਬਿੱਲੀ ਨੇ ਵੈਂਕਟ ਦੀ ਦਵਾਈ ਦੀ ਪਰਚੀ ਨੂੰ ਚਬਾ ਕੇ ਸਿਰਹਾਣੇ ਦੇ ਹੇਠਾਂ ਰੱਖ ਦਿੱਤਾ।",
+     "rumour_en": "The cat chewed Venkat's prescription and kept it under the pillow.",
+     "book": {
+      "page": 1,
+      "mark": "लिए। बिल्ली ने वेंकट की दवाई की पर्ची अपने मुँह में दबाकर सोफे के नीचे छिपा",
+      "text": "वेंकट ने चश्मा ढूँढा पर वह नहीं मिला। चश्मे की जगह उन्होंने गलती से पुराने जूते पहन लिए। बिल्ली ने वेंकट की दवाई की पर्ची अपने मुँह में दबाकर सोफे के नीचे छिपा दी।"
      }
     }
    ],
+   "practice": {
+    "task": "ਕਲਪਨਾ ਕਰੋ ਕਿ ਤੁਸੀਂ ਆਪਣੀ ਦਵਾਈ ਦੀ ਪਰਚੀ ਦੇਖ ਰਹੇ ਹੋ। 30 ਸੈਕਿੰਡ ਵਿੱਚ ਬੋਲ ਕੇ ਦੱਸੋ ਕਿ ਜੇ ਪਰਚੀ 'ਤੇ 'BD' ਤੇ 'PC' ਲਿਖਿਆ ਐ, ਤਾਂ ਤੁਸੀਂ ਦਵਾਈ ਦਿਨ ਵਿੱਚ ਕਿੰਨੀ ਵਾਰ ਤੇ ਕਦੋਂ ਲਵੋਗੇ?",
+    "checks": [
+     "ਦਿਨ ਦੀ ਗਿਣਤੀ ਸਹੀ ਹੋਵੇ",
+     "ਸਮਾਂ ਦੱਸਿਆ ਜਾਵੇ",
+     "ਸਾਫ਼ ਆਵਾਜ਼ ਵਿੱਚ ਬੋਲਣਾ"
+    ]
+   },
    "lies": [
-    5,
+    6,
     7
    ],
+   "tellers": [
+    "nurse",
+    "old_man"
+   ],
+   "know": {},
+   "style": "cheriyal",
+   "folk": true,
+   "invite": {
+    "who": "old_man",
+    "text": "ਤੁਸੀਂ ਦੱਸੋ, ਤੁਹਾਡੇ ਘਰ ਵਿੱਚ ਵੀ ਕੋਈ ਐਸਾ ਭੁਲੱਕੜ ਐ ਜਿਹੜਾ ਨਮਕ ਨੂੰ ਕਰੀਮ ਸਮਝ ਲਵੇ?",
+    "en": "You tell us, is there anyone so forgetful in your house who'd mistake salt for cream?",
+    "clip": null
+   },
    "lines": [
     {
-     "who": "old_man",
-     "text": "ਸਾਰੰਮਾ ਸਿਸਟਰ, ਸਰਿਤਾ ਦੀ ਸੱਸ ਰੋਜ਼ ਮੇਰੇ ਨਾਲ ਸੈਰ ਕਰਦੀ ਐ। ਤਿੰਨ ਦਿਨਾਂ ਤੋਂ ਬੁਖ਼ਾਰ ਹੈ, ਤੇ ਭਰੋਸਾ ਪਿਛਲੇ ਸਾਲ ਦੀ ਪਰਚੀ 'ਤੇ ਹੈ!",
+     "who": "nurse",
+     "text": "ਨਰਸੱਯਾ ਤਾਤਾ, ਸੁਣਾ ਤੁਸੀਂ? ਵੈਂਕਟ ਜੀ ਦੀ ਖਾਂਸੀ ਤਾਂ ਠੀਕ ਹੋ ਗਈ, ਪਰ ਦਿਮਾਗ ਦਾ ਫਿਊਜ਼ ਉੱਡ ਗਿਆ ਐ।",
+     "en": "Tata, heard? Venkat's cough is gone, but his brain's fuse has blown.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Sister Saramma, Sarita's mother-in-law walks with me daily. Three days of fever, and she trusts last year's strip of pills!",
-     "shot": 0
+     "shot": 0,
+     "clip": null
+    },
+    {
+     "who": "old_man",
+     "text": "ਅਰੇ ਹੌਂ, ਲਕਸ਼ਮੀ ਬਹੁ ਪਰੇਸ਼ਾਨ ਐ। ਉਹ ਬੰਦਾ ਹੁਣ ਅਜੀਬ ਹਰਕਤਾਂ ਕਰਨ ਲੱਗ ਪਿਆ ਐ।",
+     "en": "Yes, Lakshmi is troubled. That man has started acting strange now.",
+     "fact": 0,
+     "lie": false,
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "nurse",
-     "text": "ਤਾਤਾ, ਪਰਚੀ ਪਲਟ ਕੇ ਤਿੰਨ ਚੀਜ਼ਾਂ ਪੜ੍ਹਨੀਆਂ ਚਾਹੀਦੀਆਂ ਨੇ—ਨਾਮ, ਕਿੰਨੇ mg, ਤੇ expiry ਦੀ ਤਾਰੀਖ਼।",
+     "text": "ਹੱਦ ਤਾਂ ਉਦੋਂ ਹੋਈ ਜਦੋਂ ਕਨਫਿਊਜ਼ਨ ਵਿੱਚ ਉਹਨੇ ਨਮਕ ਦੀ ਡੱਬੀ ਸਿਰ 'ਤੇ ਮਲ ਲਈ!",
+     "en": "The limit was reached when he rubbed a salt jar on his head in confusion!",
+     "fact": 5,
+     "lie": false,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "old_man",
+     "text": "ਨਮਕ ਸਿਰ 'ਤੇ? ਅਯਿਓ! ਹੁਣ ਤਾਂ ਪੂਰਾ ਮੁਹੱਲਾ ਉਹਨੂੰ ਚੱਟਣ ਆਊਗਾ!",
+     "en": "Salt on head? Oh my! Now the whole neighborhood will come to lick him!",
+     "fact": 0,
+     "lie": false,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "nurse",
+     "text": "ਬੇਚਾਰੀ ਲਕਸ਼ਮੀ ਨੇ ਗੁੱਸੇ ਵਿੱਚ ਉਹਨੂੰ 'ਜੰਗਲ ਦਾ ਰਾਜਾ' ਬੋਲ ਦਿੱਤਾ।",
+     "en": "Poor Lakshmi called him 'King of the Jungle' in anger.",
+     "fact": 6,
+     "lie": true,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "old_man",
+     "text": "ਸਹੀ ਬੋਲਿਆ। ਰਾਜਾ ਤਾਂ ਉਹ ਹੈ ਹੀ, ਬਸ ਪ੍ਰਜਾ ਹੁਣ ਉਹਦੇ ਸਿਰ 'ਤੇ ਚਿਪਕੀ ਐ।",
+     "en": "Rightly said. He is the king, it's just that the subjects are now stuck to his head.",
+     "fact": 0,
+     "lie": false,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "nurse",
+     "text": "ਮੈਂ ਤਾਂ ਕਹਿੰਦੀ ਆਂ, ਦਵਾਈ ਲੈਣ ਤੋਂ ਪਹਿਲਾਂ ਨਾਮ, ਤਾਕਤ ਤੇ ਐਕਸਪਾਇਰੀ ਡੇਟ ਜ਼ਰੂਰ ਦੇਖਣੀ ਚਾਹੀਦੀ ਐ।",
+     "en": "I say, one must check the name, strength, and expiry date before taking medicine.",
      "fact": 1,
      "lie": false,
-     "clip": null,
-     "en": "Tata, flip the strip and check three things: the name, how many mg, and the expiry date.",
-     "shot": 0
+     "shot": 3,
+     "clip": null
     },
     {
      "who": "old_man",
-     "text": "ਮੇਰੀ ਵੀ expiry ਕਿਤੇ ਲਿਖੀ ਹੋਣੀ ਐ, ਪਰ ਮੈਨੂੰ ਚਸ਼ਮਾ ਨਹੀਂ ਮਿਲ ਰਿਹਾ।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "My expiry date must be written somewhere too, but I can't find my glasses.",
-     "shot": 1
-    },
-    {
-     "who": "nurse",
-     "text": "ਤੁਹਾਡੀ ਤਾਂ ਹਰ ਸਾਲ doctor ਸਾਹਬ ਵਧਾ ਦਿੰਦੇ ਨੇ!",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "The doctor extends yours every year anyway.",
-     "shot": 1
-    },
-    {
-     "who": "nurse",
-     "text": "ਤੇ ਸੁਣੋ, ਜ਼ੁਕਾਮ ਦੀ ਗੋਲੀ ਤੇ ਬੁਖ਼ਾਰ ਦੀ ਗੋਲੀ, ਦੋਵਾਂ ਵਿੱਚ paracetamol ਨਿਕਲੀ! ਇਕੱਠੀਆਂ ਖਾਂਦੀ ਤਾਂ ਡਬਲ ਹੋ ਜਾਂਦੀ।",
+     "text": "ਅਵੁਨਾ! ਸਾਡੇ ਜ਼ਮਾਨੇ ਵਿੱਚ ਤਾਂ ਵੱਡੇ ਅੱਖਰਾਂ ਵਿੱਚ ਬ੍ਰਾਂਡ ਤੇ ਛੋਟੇ ਅੱਖਰਾਂ ਵਿੱਚ ਅਸਲੀ ਦਵਾਈ ਲਿਖੀ ਹੁੰਦੀ ਸੀ।",
+     "en": "Yes! In our time, the brand was in large letters and the real medicine in small.",
      "fact": 2,
      "lie": false,
-     "clip": null,
-     "en": "And listen, the cold pill and the fever pill both turned out to be paracetamol! If she took both, she'd have a double dose.",
-     "shot": 2
-    },
-    {
-     "who": "old_man",
-     "text": "ਅਈਓ! ਨਾਮ ਵੱਖਰਾ, ਅੰਦਰ ਮਾਲ ਇਕੋ। ਇਹ ਤਾਂ ਮੇਰੇ ਦੋਵਾਂ ਜਵਾਈਆਂ ਵਰਗਾ ਕੰਮ ਹੋ ਗਿਆ।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Ayyo! Different names, same stuff inside. Just like my two sons-in-law.",
-     "shot": 2
-    },
-    {
-     "who": "old_man",
-     "text": "ਪਰਚੀ 'ਤੇ SOS ਲਿਖਿਆ ਸੀ। ਦੇਖਦੇ ਹੀ ਸਾਰਾ ਘਰ ਸੱਸ ਨੂੰ ਗੋਦ 'ਚ ਚੁੱਕ ਕੇ ਹਸਪਤਾਲ ਭੱਜਿਆ!",
-     "fact": 5,
-     "lie": true,
-     "clip": null,
-     "en": "The prescription said SOS. The moment they saw it, the whole house carried the mother-in-law in their arms and rushed to the hospital!",
-     "shot": 3
+     "shot": 3,
+     "clip": null
     },
     {
      "who": "nurse",
-     "text": "ਤੇ ਹਸਪਤਾਲ 'ਚ ਮੈਂ ਪੁੱਛਿਆ ਹੋਣਾ, ਮਰੀਜ਼ ਕੌਣ ਹੈ? ਸਾਰੇ ਹਾਫ ਰਹੇ ਹੋਣਗੇ।",
-     "fact": 0,
+     "text": "ਤੇ ਐਂਟੀਬਾਇਓਟਿਕ ਤਾਂ ਡਾਕਟਰ ਨੇ ਜਿੰਨੇ ਦਿਨ ਬੋਲੇ, ਓਨੇ ਦਿਨ ਹੀ ਲੈਣੀ ਚਾਹੀਦੀ ਐ।",
+     "en": "And antibiotics should be taken only for the number of days the doctor prescribed.",
+     "fact": 3,
      "lie": false,
-     "clip": null,
-     "en": "And at the hospital, I must have asked, 'Who is the patient?' while they were all panting.",
-     "shot": 3
-    },
-    {
-     "who": "nurse",
-     "text": "ਤੀਜੇ ਦਿਨ ਬੁਖ਼ਾਰ ਉਤਰਿਆ, ਤਾਂ ਬੋਲੀ ਕਿ ਬਾਕੀ antibiotic ਰੱਖ ਦਿਓ। ਪਰ ਜਿੰਨੇ ਦਿਨ ਲਿਖੇ ਨੇ, ਉਨੇ ਦਿਨ ਤਾਂ ਖਾਣੀ ਹੀ ਪੈਣੀ ਐ।",
-     "fact": 4,
-     "lie": false,
-     "clip": null,
-     "en": "On the third day the fever went, and she said, 'Put the rest of the antibiotics away.' But you take them for as many days as the doctor wrote.",
-     "shot": 4
+     "shot": 3,
+     "clip": null
     },
     {
      "who": "old_man",
-     "text": "ਹੌ, ਸਾਡੇ ਜ਼ਮਾਨੇ 'ਚ ਬਚਿਆ ਹੋਇਆ ਹਲਵਾ ਰੱਖਦੇ ਸੀ, ਦਵਾਈ ਨਹੀਂ।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Hau, in our day, we saved leftover halwa, not medicine.",
-     "shot": 4
-    },
-    {
-     "who": "old_man",
-     "text": "ਤੇ ਸਰਿਤਾ ਦੱਸ ਰਹੀ ਸੀ, ਦਵਾਈ ਨੂੰ ਰਸੋਈ ਦੀ ਗਰਮੀ, bathroom ਦੀ ਨਮੀ ਤੇ ਧੁੱਪ ਤੋਂ ਦੂਰ ਰੱਖਣਾ ਚਾਹੀਦਾ ਹੈ।",
-     "fact": 6,
-     "lie": false,
-     "clip": null,
-     "en": "And Sarita was saying the medicine must be kept away from kitchen heat, bathroom moisture, and sunlight.",
-     "shot": 5
-    },
-    {
-     "who": "nurse",
-     "text": "ਮਤਲਬ ਦਵਾਈ ਨੂੰ ਤੁਹਾਡੇ ਤੋਂ ਵੀ ਵਧੀਆ ਕਮਰਾ ਮਿਲੇਗਾ। ਬਾਗੁੰਦਿ, ਤਾਤਾ!",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "So the medicine gets a better room than you. Bagundi, Tata!",
-     "shot": 5
-    },
-    {
-     "who": "nurse",
-     "text": "ਆਖ਼ਰ 'ਚ ਸਰਿਤਾ ਨੇ ਡੱਬਾ ਖਾਲੀ ਕੀਤਾ, ਤੇ ਹੇਠੋਂ ਸੱਸ ਦਾ ਵਿਆਹ ਵਾਲਾ ਨੌਲਖਾ ਹਾਰ ਨਿਕਲਿਆ!",
+     "text": "ਸੱਚ ਐ। ਵੈਸੇ ਰਾਘਵਨ ਨੇ ਵੀ ਨਮੂਨਾਗਿਰੀ ਕੀਤੀ, ਗਲਤੀ ਨਾਲ ਚਾਹ ਦੀ ਜਗ੍ਹਾ ਨਮਕ ਵਾਲਾ ਪਾਣੀ ਪੀ ਲਿਆ।",
+     "en": "True. By the way, Raghavan also acted up; he accidentally drank salt water instead of tea.",
      "fact": 7,
      "lie": true,
-     "clip": null,
-     "en": "Finally, Sarita emptied the box, and out came her mother-in-law's grand wedding necklace!",
-     "shot": 6
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "nurse",
+     "text": "ਅਰੇ! ਤੁਹਾਨੂੰ ਇਹ ਸਭ ਕਿਵੇਂ ਪਤਾ? ਖਿੜਕੀ ਤੋਂ ਝਾਕ ਰਹੇ ਸੀ?",
+     "en": "Hey! How do you know all this? Were you peeping through the window?",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
     },
     {
      "who": "old_man",
-     "text": "ਹਾਰ? ਦਵਾਈ ਦੇ ਡੱਬੇ 'ਚ? ਤਦ ਹੀ ਮੈਂ ਕਹਾਂ, ਉਹ ਰੋਜ਼ ਸੈਰ ਕਰਦੇ ਹੋਏ ਵਾਰ-ਵਾਰ ਪੁੱਛਦੀ ਸੀ ਕਿ ਮੇਰੀ...",
+     "text": "ਝਾਕਣਾ ਕੀ, ਮੇਰੀ ਕੰਨ ਦੀ ਮਸ਼ੀਨ ਸਿੱਧਾ ਉਹਨਾਂ ਦੇ ਘਰ ਦੀਆਂ ਗੱਲਾਂ ਕੈਚ ਕਰਦੀ ਐ!",
+     "en": "Peeping? My hearing aid catches their household talks directly!",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "A necklace? In a medicine box? No wonder she kept asking me while walking every day if her...",
-     "shot": 6
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "nurse",
+     "text": "ਚੰਗਾ? ਮੈਨੂੰ ਤਾਂ ਲਕਸ਼ਮੀ ਨੇ ਖੁਦ ਦੱਸਿਆ ਕਿਉਂਕਿ ਮੈਂ ਉਹਨਾਂ ਦਾ ਬਲੱਡ ਪ੍ਰੈਸ਼ਰ ਚੈੱਕ ਕਰਦੀ ਆਂ।",
+     "en": "Really? Lakshmi told me herself because I check her blood pressure.",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "old_man",
+     "text": "ਵੈਸੇ ਵੈਂਕਟ ਜੀ ਦਾ ਉਹ ਨਮਕੀਨ ਹੇਅਰਸਟਾਈਲ ਹੁਣ ਸ਼ਾਇਦ...",
+     "en": "By the way, Venkat ji's salty hairstyle is probably now...",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
     }
    ],
    "pauses": [
     5,
-    9
+    11
    ],
-   "practice": {
-    "task": "ਮੰਨ ਲਓ ਦਾਦੀ ਪਿਛਲੇ ਸਾਲ ਦੀ ਪਰਚੀ ਤੋਂ ਗੋਲੀ ਖਾਣ ਲੱਗੇ ਨੇ। ਉਹਨਾਂ ਨੂੰ ਪਿਆਰ ਨਾਲ ਰੋਕੋ ਤੇ ਦੱਸੋ ਕਿ ਪਹਿਲਾਂ ਕੀ ਦੇਖਣਾ ਹੈ।",
-    "checks": [
-     "Expiry ਦੀ ਤਾਰੀਖ਼ ਦੇਖਣ ਲਈ ਕਿਹਾ",
-     "ਦਵਾਈ ਦਾ ਨਾਮ ਜਾਂ mg ਪੜ੍ਹਨ ਦੀ ਗੱਲ ਕੀਤੀ",
-     "Doctor ਜਾਂ pharmacist ਤੋਂ ਪੁੱਛਣ ਲਈ ਕਿਹਾ"
-    ]
-   },
-   "think": {
-    "nurse": {
-     "text": "ਹੰਮ... ਰੁਕੋ, ਜ਼ਰਾ ਯਾਦ ਕਰਨ ਦਿਓ...",
-     "en": "Hmm... wait, let me remember...",
-     "clip": null
-    },
-    "old_man": {
-     "text": "ਅਰੇ, ਇਹ ਤਾਂ ਸੋਚਣਾ ਪਵੇਗਾ...",
-     "en": "Oh, this one needs some thought...",
-     "clip": null
-    }
-   },
-   "invite": {
-    "who": "old_man",
-    "text": "ਤੁਸੀਂ ਦੱਸੋ, ਤੁਹਾਡੇ ਘਰ ਦੇ ਦਵਾਈ ਵਾਲੇ ਡੱਬੇ 'ਚ ਦਵਾਈ ਤੋਂ ਇਲਾਵਾ ਹੋਰ ਕੀ-ਕੀ ਨਿਕਲਦਾ ਹੈ?",
-    "clip": null,
-    "en": "You tell me, what else comes out of your house's medicine box besides medicine?"
-   },
-   "text": [
-    [
-     1,
-     "हैदराबाद में सरिता की सास को तीन दिन से बुख़ार था। घर में डिब्बा भर पुरानी दवाइयाँ रखी थीं। सास ने एक पत्ती निकाली और कहा, \"यही वाली पिछले साल दी थी, आधे घंटे में ठीक हो गई थी।\" सरिता ने पत्ती पलटी। उस पर छपी expiry की तारीख़ चार महीने पहले निकल चुकी थी।\n\nपहला नियम: दवा खाने से पहले तीन चीज़ें पढ़ो: दवा का नाम, कितने mg की है, और expiry की तारीख़। तारीख़ निकल गई हो तो मत खाओ। पत्ती को काटते समय ध्यान रखो कि नाम और तारीख़ वाला हिस्सा आख़िर तक बचा रहे।"
-    ],
-    [
-     2,
-     "Doctor ने दो दवाएँ लिखीं। घर आकर सरिता ने देखा कि सर्दी की जो गोली सास पहले से खा रही थीं, उसमें भी वही दवा थी जो बुख़ार की नई गोली में है, paracetamol। Company के नाम अलग थे, पर अंदर की दवा एक थी। दोनों साथ खातीं तो दुगुनी ख़ुराक हो जाती।\n\nदूसरा नियम: बड़े अक्षर में company का दिया नाम होता है, और छोटे अक्षर में असली दवा का नाम। छोटा वाला ज़रूर पढ़ो। Paracetamol ज़्यादा हो जाए तो liver को नुकसान पहुँचता है। Doctor को हमेशा बताओ कि पहले से कौन सी दवा चल रही है।"
-    ],
-    [
-     3,
-     "दूसरी दवा antibiotic थी, पाँच दिन की। तीसरे दिन बुख़ार उतर गया। सास बोलीं, \"अब तो मैं ठीक हूँ, बाकी गोलियाँ अगली बार के लिए रख दो।\" सरिता ने doctor को phone किया। Doctor ने कहा कि जितने दिन लिखी है, उतने दिन खाओ, और बीच में खुद से बंद मत करो।\n\nतीसरा नियम: antibiotic सर्दी ज़ुकाम के virus पर काम नहीं करती, इसलिए अपने मन से कभी मत खाओ। एक की पर्ची की दवा दूसरे को मत दो, चाहे बीमारी एक जैसी लगे।"
-    ],
-    [
-     4,
-     "पर्ची पर कुछ छोटे शब्द होते हैं। OD यानी दिन में एक बार। BD यानी दिन में दो बार। TDS यानी दिन में तीन बार। SOS यानी सिर्फ़ ज़रूरत पड़ने पर। AC यानी खाने से पहले, और PC यानी खाने के बाद। सास को लगा था कि SOS का मतलब तुरंत अस्पताल भागो है।\n\nलिखावट समझ न आए तो अंदाज़ा मत लगाओ, doctor या दवा की दुकान पर बैठे pharmacist से पूछो और पत्ती पर pen से लिखवा लो कि कब खानी है।"
-    ],
-    [
-     5,
-     "दवा को रसोई की गरमी, bathroom की नमी और खिड़की की धूप से दूर, सूखी ठंडी जगह रखो। बच्चों की पहुँच से ऊपर रखो, और बच्चों को यह कहकर दवा मत खिलाओ कि यह toffee है। पीने की दवा चाय के चम्मच से नहीं, उसके साथ आए नाप से पिलाओ, क्योंकि हर चम्मच का नाप अलग होता है।\n\nआख़िरी नियम: दवा के बाद चेहरा सूज जाए, साँस लेने में दिक्कत हो या पूरे शरीर पर दाने निकलें, तो अगली ख़ुराक मत लो और तुरंत अस्पताल जाओ। सरिता ने उस दिन पूरा डिब्बा ख़ाली किया। उसमें सात दवाइयाँ पुरानी निकलीं, और एक खोई हुई बाली भी मिली।"
-    ]
-   ],
-   "title_en": "Old Strip, New Fever",
    "missing": [
-    "holds: medicine",
-    "things: letter"
+    "holds: pot",
+    "wanted: salt"
    ],
    "shots": [
     {
      "place": "room",
      "people": [
       {
-       "who": "saas",
+       "who": "venkat",
+       "does": "think"
+      }
+     ],
+     "things": [
+      "bed"
+     ],
+     "mood": "confused"
+    },
+    {
+     "place": "kitchen",
+     "people": [
+      {
+       "who": "venkat",
+       "does": "work"
+      }
+     ],
+     "things": [
+      "table"
+     ],
+     "mood": "confused"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "lakshmi",
+       "does": "argue"
+      },
+      {
+       "who": "venkat",
+       "does": "stand"
+      }
+     ],
+     "things": [
+      "chair"
+     ],
+     "mood": "fight"
+    },
+    {
+     "place": "hospital",
+     "people": [
+      {
+       "who": "lakshmi",
        "does": "read",
        "holds": "letter"
       }
@@ -385,90 +406,76 @@
      "things": [
       "medicine"
      ],
-     "mood": "question"
-    },
-    {
-     "place": "hospital",
-     "people": [
-      {
-       "who": "doctor",
-       "does": "talk"
-      },
-      {
-       "who": "saas",
-       "does": "stand"
-      }
-     ],
-     "things": [],
-     "mood": "none"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "saas",
-       "does": "eat"
-      }
-     ],
-     "things": [
-      "medicine"
-     ],
-     "mood": "confused"
-    },
-    {
-     "place": "hospital",
-     "people": [
-      {
-       "who": "sarita",
-       "does": "run"
-      },
-      {
-       "who": "saas",
-       "does": "stand"
-      }
-     ],
-     "things": [],
-     "mood": "hurry"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "saas",
-       "does": "think"
-      }
-     ],
-     "things": [
-      "food"
-     ],
-     "mood": "none"
+     "mood": "idea"
     },
     {
      "place": "kitchen",
      "people": [
       {
-       "who": "sarita",
-       "does": "work"
+       "who": "raghavan",
+       "does": "eat",
+       "holds": "cup"
       }
      ],
      "things": [
-      "stove"
+      "kettle"
      ],
-     "mood": "none"
+     "mood": "confused"
     },
     {
-     "place": "room",
+     "place": "street",
      "people": [
       {
-       "who": "sarita",
-       "does": "wow",
-       "holds": "ring"
+       "who": "lakshmi",
+       "does": "whisper"
       }
      ],
-     "things": [],
-     "mood": "joy"
+     "things": [
+      "window"
+     ],
+     "mood": "gossip"
     }
-   ]
+   ],
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    1,
+    5
+   ],
+   "text": [
+    [
+     1,
+     "हैदराबाद के एक घर में वेंकट अपनी खाँसी से परेशान था। उसने अलमारी से एक पुरानी शीशी उठाई, तो उसकी पत्नी लक्ष्मी ने हाथ पकड़ लिया। लक्ष्मी बोली, \"रुकिए! कोई भी दवाई लेने से पहले उसका नाम, mg में उसकी ताकत और expiry date ज़रूर पढ़ें। तारीख निकल गई हो तो उसे कभी न लें।\"\n\nवेंकट ने चश्मा ढूँढा पर वह नहीं मिला। चश्मे की जगह उन्होंने गलती से पुराने जूते पहन लिए। बिल्ली ने वेंकट की दवाई की पर्ची अपने मुँह में दबाकर सोफे के नीचे छिपा दी।"
+    ],
+    [
+     2,
+     "वेंकट ने दूसरी शीशी उठाई, जिस पर बड़े अक्षरों में एक नाम था। लक्ष्मी ने समझाया, \"देखिए, बड़े अक्षर सिर्फ brand का नाम होते हैं, असली दवाई छोटे अक्षरों में लिखी होती है। हो सकता है दो अलग brands में एक ही paracetamol हो, और ज़्यादा paracetamol लीवर को नुकसान पहुँचाता है। डॉक्टर को हमेशा बताएँ कि आप पहले से क्या ले रहे हैं।\"\n\nवेंकट ने कन्फ्यूजन में नमक की डिब्बी को सिर पर मल लिया। लक्ष्मी ने गुस्से में वेंकट को 'भुलक्कड़ राजा' बोल दिया।"
+    ],
+    [
+     3,
+     "तभी पड़ोसी राघवन आए और अपनी पुरानी एंटीबायोटिक वेंकट को देने लगे। लक्ष्मी ने तुरंत मना किया। उसने कहा, \"एंटीबायोटिक उतनी ही दिन लें जितने दिन डॉक्टर ने लिखे हों, खुद से बंद न करें। जुकाम के लिए इसे कभी खुद से न लें और किसी की पर्ची किसी दूसरे के साथ शेयर न करें।\"\n\nराघवन ने गलती से वेंकट का phone अपनी जेब में डाल लिया। बिल्ली ने राघवन के पैर पर झपट्टा मारा और वह उछलकर कुर्सी पर जा बैठे।"
+    ],
+    [
+     4,
+     "वेंकट ने अपनी पर्ची देखी जिस पर कुछ अजीब कोड थे। लक्ष्मी ने मुस्कुराते हुए पढ़ा, \"OD मतलब दिन में एक बार, BD दो बार, TDS तीन बार और SOS सिर्फ ज़रूरत पड़ने पर। AC खाने से पहले और PC खाने के बाद। अगर कुछ समझ न आए तो डॉक्टर या pharmacist से पूछें।\"\n\nवेंकट ने 'AC' पढ़कर कमरे का AC चला दिया और कंबल ओढ़कर सो गए। राघवन ने गलती से चीनी की जगह नमक वाली चाय पी ली।"
+    ],
+    [
+     5,
+     "अंत में लक्ष्मी ने सारी दवाइयाँ सही जगह रखीं। वह बोली, \"दवाइयों को ठंडी, सूखी जगह और बच्चों की पहुँच से दूर रखें। सिरप को चाय के चम्मच से नहीं, बल्कि उसके अपने कप से नापें। अगर दवाई के बाद चेहरे पर सूजन आए या साँस लेने में दिक्कत हो, तो उसे तुरंत रोकें और अस्पताल जाएँ।\"\n\nवेंकट की खाँसी ठीक हुई और उन्होंने फिर से जूते सिर पर रख लिए। बिल्ली ने सोफे के नीचे से वह पुरानी पर्ची निकाल कर वेंकट के जूते में ठूँस दी।"
+    ]
+   ],
+   "think": {
+    "nurse": {
+     "text": "ਹਮਮ... ਰੁਕੋ, ਜ਼ਰਾ ਯਾਦ ਕਰਨ ਦਿਓ...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
+    },
+    "old_man": {
+     "text": "ਅਰੇ, ਇਹ ਤਾਂ ਸੋਚਣਾ ਪਊਗਾ...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
+    }
+   }
   }
  ],
  "lang": "pa"

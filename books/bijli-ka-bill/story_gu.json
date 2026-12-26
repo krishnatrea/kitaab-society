@@ -6,411 +6,369 @@
  "unit": "page",
  "scenes": [
   {
-   "title": "મીટરનો ચોર કોણ?",
-   "about": "રમેશના ઘરનું લાઈટ બિલ ૧,૩૦૦ થી વધીને ૨,૪૦૦ રૂપિયા થઈ ગયું છે. રમેશને પાડોશી પર શંકા છે. દીકરી કવિતા બિલ અને મીટર લઈને બેસી જાય છે.",
-   "style": "cheriyal",
-   "folk": true,
-   "mohalla": "",
-   "mohalla_en": "",
-   "pages": [
-    1,
-    5
-   ],
-   "tellers": [
-    "man",
-    "teen_girl"
-   ],
-   "know": {
-    "man": "रमेश का bill ग़लती से इनके घर आ गया था",
-    "teen_girl": "कविता इसके साथ college जाती है"
-   },
+   "title": "લાઈટના બિલનો ખેલ",
+   "title_en": "The Electricity Bill Game",
+   "about": "વેંકટ રાવ ગારુ પોતાના લાઈટના ભારે બિલથી પરેશાન છે. એનો દોસ્ત સમીર એને યુનિટ્સ અને લાઈટ બચાવવાની રીતો સમજાવે છે. છેલ્લે તેઓ એક ફ્રોડ મેસેજથી બચે છે અને બિલનો પ્રોબ્લેમ સોલ્વ કરે છે.",
    "cast": {
-    "ramesh": {
-     "name": "રમેશ",
-     "kaun": "घर के मालिक, bill से परेशान",
+    "venkat": {
+     "name": "વેંકટ રાવ ગારુ",
+     "kaun": "समीर का दोस्त",
      "look": "man",
      "colour": 0
     },
-    "kavita": {
-     "name": "કવિતા",
-     "kaun": "रमेश की बेटी",
-     "look": "teen_girl",
+    "samir": {
+     "name": "સમીર",
+     "kaun": "वेंकट का दोस्त",
+     "look": "man",
      "colour": 1
-    },
-    "padosi": {
-     "name": "પાડોશી",
-     "kaun": "जिस पर रमेश को शक है",
-     "look": "merchant",
-     "colour": 2
     }
    },
    "facts": [
     {
      "id": 1,
-     "fact": "બિલમાં રૂપિયા પહેલા યુનિટ જોવા જોઈએ.",
-     "rumour": null,
+     "fact": "એક યુનિટ એટલે 1 કિલોવોટ અવર થાય.",
+     "fact_en": "One unit means 1 kilowatt hour.",
+     "rumour": "એક યુનિટ એટલે 10 કિલોવોટ અવર થાય.",
+     "rumour_en": "One unit means 10 kilowatt hours.",
      "book": {
-      "page": 1,
-      "mark": "नियम: रुपये से पहले unit",
-      "text": "पहला नियम: रुपये से पहले unit देखो। कविता ने meter पर जाकर देखा, bill में लिखी reading और meter की reading मेल खा रही थी। यानी bill सही था, चोर कोई नहीं था।"
-     },
-     "fact_en": "Check the units before the total amount on the bill.",
-     "rumour_en": null
+      "page": 2,
+      "mark": "देख, 1 unit मतलब 1 kilowatt hour होता",
+      "text": "वेंकट अब भी परेशान था कि इतने units कैसे आ गए। समीर ने समझाया, \"देख, 1 unit मतलब 1 kilowatt hour होता है। तेरा 10 watt का LED bulb एक unit खर्च करने में 100 घंटे लेगा, लेकिन 2,000 watt का geyser सिर्फ आधे घंटे में एक unit उड़ा देगा। जो चीज़ें घर को गर्म या ठंडा करती हैं, वही सबसे ज़्यादा बिजली खाती हैं।\""
+     }
     },
     {
      "id": 2,
-     "fact": "બિલ અને મીટરનું રીડિંગ મેલ ખાતું હતું, ચોર કોઈ નહોતું.",
-     "rumour": "પાડોશી સાચે જ રમેશની લાઈન પર પોતાનું AC ચલાવતો હતો.",
+     "fact": "ઘર બંધ હોય ત્યારે પણ ફિક્સ ચાર્જ આપવો પડે છે.",
+     "fact_en": "Fixed charges must be paid even if the house is closed.",
+     "rumour": "ઘર બંધ હોય ત્યારે સરકાર લાઈટ બિલ માફ કરી દે છે.",
+     "rumour_en": "The government waives the electricity bill if the house is closed.",
      "book": {
-      "page": 1,
-      "mark": "यानी bill सही था, चोर कोई नहीं",
-      "text": "पहला नियम: रुपये से पहले unit देखो। कविता ने meter पर जाकर देखा, bill में लिखी reading और meter की reading मेल खा रही थी। यानी bill सही था, चोर कोई नहीं था।"
-     },
-     "fact_en": "The bill and meter reading matched; there was no thief.",
-     "rumour_en": "The neighbor really was running his AC on Ramesh's line.",
-     "true_shot": {
-      "place": "room",
-      "people": [
-       {
-        "who": "ramesh",
-        "does": "read",
-        "holds": "letter"
-       }
-      ],
-      "things": [
-       "table"
-      ],
-      "mood": "peace"
-     },
-     "lie_shot": {
-      "place": "yard",
-      "people": [
-       {
-        "who": "padosi",
-        "does": "argue"
-       }
-      ],
-      "things": [
-       "tools"
-      ],
-      "mood": "betrayal"
+      "page": 3,
+      "mark": "अगर घर बंद भी हो, तब भी fixed charge तो देना ही पड़ेगा",
+      "text": "वेंकट ने पूछा, \"क्या हर unit का दाम एक ही होता है?\" समीर ने जवाब दिया, \"नहीं, ज़्यादातर राज्यों में ऊँचे slabs का दाम ज़्यादा होता है, लेकिन सिर्फ उसी slab में आने वाले units महंगे पड़ते हैं। और याद रख, अगर घर बंद भी हो, तब भी fixed charge तो देना ही पड़ेगा, उससे कोई नहीं बच सकता।\""
      }
     },
     {
      "id": 3,
-     "fact": "૧૦ વોટનો LED બલ્બ સો કલાકે એક યુનિટ વાપરે છે.",
-     "rumour": null,
+     "fact": "AC ને પંખા સાથે 24 થી 26 ડિગ્રી પર રાખવું જોઈએ.",
+     "fact_en": "Set the AC between 24 to 26 degrees along with a fan.",
+     "rumour": "AC ને પંખા સાથે 10 થી 12 ડિગ્રી પર રાખવું જોઈએ.",
+     "rumour_en": "Set the AC between 10 to 12 degrees along with a fan.",
      "book": {
-      "page": 2,
-      "mark": "है। 10 watt का LED bulb सौ घंटे चले, तब जाकर एक unit जलती",
-      "text": "एक unit का मतलब है एक किलोवाट घंटा। यानी 1,000 watt की चीज़ एक घंटा चले तो एक unit जलती है। 10 watt का LED bulb सौ घंटे चले, तब जाकर एक unit जलती है। पर 2,000 watt का geyser सिर्फ़ आधे घंटे में एक unit जला देता है।"
-     },
-     "fact_en": "A 10 watt LED bulb uses one unit in a hundred hours.",
-     "rumour_en": null
+      "page": 4,
+      "mark": "सुन, AC को पंखे के साथ 24 से 26 degrees पर सेट",
+      "text": "वेंकट अब बिजली बचाना चाहता था। समीर ने उसे टिप्स दिए, \"सुन, AC को पंखे के साथ 24 से 26 degrees पर सेट कर। नहाने के तुरंत बाद geyser बंद कर दे और TV को रिमोट के बजाय सीधे switch से बंद किया कर। बस इतनी सी बात है और bill कम हो जाएगा।\""
+     }
     },
     {
      "id": 4,
-     "fact": "૨,૦૦૦ વોટનું ગીઝર અડધા કલાકમાં એક યુનિટ ખાઈ જાય છે.",
-     "rumour": null,
+     "fact": "બિલ અને મીટરની રીડિંગ અલગ હોય તો કંપનીને ફરિયાદ કરો.",
+     "fact_en": "Complain to the company if the bill and meter readings differ.",
+     "rumour": "બિલ અને મીટરની રીડિંગ અલગ હોય તો મીટર જાતે જ ઠીક કરો.",
+     "rumour_en": "Fix the meter yourself if the bill and meter readings differ.",
      "book": {
-      "page": 2,
-      "mark": "पर 2,000 watt का geyser सिर्फ़ आधे घंटे में एक unit जला देता",
-      "text": "एक unit का मतलब है एक किलोवाट घंटा। यानी 1,000 watt की चीज़ एक घंटा चले तो एक unit जलती है। 10 watt का LED bulb सौ घंटे चले, तब जाकर एक unit जलती है। पर 2,000 watt का geyser सिर्फ़ आधे घंटे में एक unit जला देता है।"
-     },
-     "fact_en": "A 2,000 watt geyser burns one unit in half an hour.",
-     "rumour_en": null
+      "page": 5,
+      "mark": "देख, अगर bill और meter की reading अलग हो, तो फोटो खींचकर company को शिकायत",
+      "text": "अचानक वेंकट को एक message आया कि 'आज रात बिजली कट जाएगी, इस number पर कॉल करें'। समीर चिल्लाया, \"यह fraud है! और देख, अगर bill और meter की reading अलग हो, तो फोटो खींचकर company को शिकायत कर।\" वेंकट ने फोटो ली और मामला सुलझ गया।"
+     }
     },
     {
      "id": 5,
-     "fact": "વધારે યુનિટ વપરાય તો ઉપરના યુનિટ મોંઘા પડે છે.",
-     "rumour": null,
+     "fact": "વેંકટ રાવ ગારુએ ગુસ્સામાં રસોડાનો ડબ્બો માથા પર પહેરી લીધો.",
+     "fact_en": "In anger, Venkat wore a kitchen box on his head.",
+     "rumour": "વેંકટ રાવ ગારુએ ગુસ્સામાં માથા પર એક મોટું કોળું મૂકી દીધું.",
+     "rumour_en": "In anger, Venkat placed a large pumpkin on his head.",
      "book": {
-      "page": 3,
-      "mark": "में पहली कुछ unit सस्ती होती हैं, और उसके बाद की unit महँगी होती जाती",
-      "text": "Bill में एक और चीज़ होती है, slab। ज़्यादातर राज्यों में पहली कुछ unit सस्ती होती हैं, और उसके बाद की unit महँगी होती जाती हैं। इसलिए unit दुगुनी होने पर bill दुगुने से भी ज़्यादा हो सकता है। महँगा दाम सिर्फ़ ऊपर वाली unit पर लगता है, सारी unit पर नहीं। हर राज्य के दाम अलग हैं, और वे bill के पीछे या बिजली company की website पर लिखे होते हैं।"
+      "page": 1,
+      "mark": "है।\"\n\nवेंकट गुस्से में अपना चश्मा भूलकर किचन का डब्बा पहन",
+      "text": "हैदराबाद के एक घर में वेंकट अपने बिजली के bill को देखकर चिल्लाया, \"इतना पैसा! लूट मचा है!\" पास खड़े उसके दोस्त समीर ने बिल छीना और मुस्कुराते हुए कहा, \"अरे भाई, पहले रुपये मत देख। बस ये देख कि इस बार की reading में से पिछली reading घटाने पर कितने units आए हैं। असली खेल इन्हीं units का है।\"\n\nवेंकट गुस्से में अपना चश्मा भूलकर किचन का डब्बा पहन लिया। समीर ने घबराहट में गलती से मिर्च का अचार चाट लिया।"
      },
-     "fact_en": "Higher unit consumption leads to more expensive slabs.",
-     "rumour_en": null
-    },
-    {
-     "id": 6,
-     "fact": "ફિક્સ્ડ ચાર્જ ઘર બંધ હોય તો પણ આપવો પડે છે.",
-     "rumour": "ઘર બંધ રહે તો ફિક્સ્ડ ચાર્જ ન લાગે, એટલે રમેશે આખા ફેમિલીને મામાના ઘરે મોકલી દીધા.",
-     "book": {
-      "page": 3,
-      "mark": "है। वह connection का दाम है, और घर बंद रहे तब भी देना पड़ता",
-      "text": "Bill में fixed charge भी होता है। वह connection का दाम है, और घर बंद रहे तब भी देना पड़ता है।"
-     },
-     "fact_en": "Fixed charges must be paid even if the house is closed.",
-     "rumour_en": "Ramesh sent his family to his uncle's place thinking fixed charges don't apply to closed houses.",
      "true_shot": {
+      "place": "kitchen",
+      "people": [
+       {
+        "who": "venkat",
+        "does": "stand"
+       }
+      ],
+      "things": [
+       "pot"
+      ],
+      "mood": "fight"
+     },
+     "lie_shot": {
       "place": "room",
       "people": [
        {
-        "who": "ramesh",
-        "does": "think",
-        "holds": "letter"
+        "who": "venkat",
+        "does": "stand"
        }
       ],
       "things": [
-       "lamp"
+       "fruits"
       ],
-      "mood": "money"
+      "mood": "fight"
+     }
+    },
+    {
+     "id": 6,
+     "fact": "સમીરે ભૂલથી મરચાનું અથાણું ચાટી લીધું.",
+     "fact_en": "Samir accidentally licked chili pickle.",
+     "rumour": "સમીરે ગભરામણમાં ભૂલથી સાબુની ટિકી ચાટી લીધી.",
+     "rumour_en": "In panic, Samir accidentally licked a bar of soap.",
+     "book": {
+      "page": 1,
+      "mark": "लिया। समीर ने घबराहट में गलती से मिर्च का अचार चाट",
+      "text": "वेंकट गुस्से में अपना चश्मा भूलकर किचन का डब्बा पहन लिया। समीर ने घबराहट में गलती से मिर्च का अचार चाट लिया।"
+     }
+    },
+    {
+     "id": 7,
+     "fact": "વેંકટ રાવ ગારુએ AC નો રિમોટ ફ્રિજમાં મૂકી દીધો.",
+     "fact_en": "Venkat put the AC remote in the fridge.",
+     "rumour": "વેંકટ રાવ ગારુએ જોશમાં આવીને AC નો રિમોટ વોશિંગ મશીન માં નાખી દીધો.",
+     "rumour_en": "In excitement, Venkat put the AC remote in the washing machine.",
+     "book": {
+      "page": 2,
+      "mark": "हैं।\"\n\nवेंकट ने जोश में आकर AC का रिमोट फ्रिज में रख",
+      "text": "वेंकट अब भी परेशान था कि इतने units कैसे आ गए। समीर ने समझाया, \"देख, 1 unit मतलब 1 kilowatt hour होता है। तेरा 10 watt का LED bulb एक unit खर्च करने में 100 घंटे लेगा, लेकिन 2,000 watt का geyser सिर्फ आधे घंटे में एक unit उड़ा देगा। जो चीज़ें घर को गर्म या ठंडा करती हैं, वही सबसे ज़्यादा बिजली खाती हैं।\"\n\nवेंकट ने जोश में आकर AC का रिमोट फ्रिज में रख दिया। समीर ने डर के मारे अपनी शर्ट उल्टी पहन ली।"
      },
-     "lie_shot": {
-      "place": "street",
+     "true_shot": {
+      "place": "kitchen",
       "people": [
        {
-        "who": "ramesh",
-        "does": "leave",
-        "holds": "bag"
+        "who": "venkat",
+        "does": "give",
+        "holds": "phone"
        }
       ],
       "things": [
-       "car"
+       "cupboard"
+      ],
+      "mood": "none"
+     },
+     "lie_shot": {
+      "place": "room",
+      "people": [
+       {
+        "who": "venkat",
+        "does": "work",
+        "holds": "phone"
+       }
+      ],
+      "things": [
+       "computer"
       ],
       "mood": "hurry"
      }
     },
     {
-     "id": 7,
-     "fact": "લાઈટ કપાઈ જશે એવો ડરામણો મેસેજ કોઈ ઠગનો હોઈ શકે છે.",
-     "rumour": null,
+     "id": 8,
+     "fact": "સમીરે ભૂલથી ચા માં મીઠું નાખી દીધું.",
+     "fact_en": "Samir accidentally put salt in the tea.",
+     "rumour": "સમીરે ભૂલથી ચા માં લાલ મરચાનો પાવડર નાખી દીધો.",
+     "rumour_en": "Samir accidentally put red chili powder in the tea.",
      "book": {
-      "page": 5,
-      "mark": "वह ठग हो सकता है। Bill हमेशा company की अपनी app, website या दफ़्तर में ही देखो",
-      "text": "आख़िरी नियम: bill की reading और meter की reading मेल न खाए, तो meter की photo खींचो और बिजली company में शिकायत लिखो। शिकायत का number सँभालकर रखो। और phone पर message आए कि \"आज रात बिजली कट जाएगी, इस number पर call करो,\" तो घबराओ मत। वह ठग हो सकता है। Bill हमेशा company की अपनी app, website या दफ़्तर में ही देखो और भरो।"
-     },
-     "fact_en": "Scary messages about power cuts could be from scammers.",
-     "rumour_en": null
+      "page": 4,
+      "mark": "गिरी। समीर ने गलती से चाय में नमक डाल",
+      "text": "वेंकट ने जोश में आकर पंखे की रफ़्तार इतनी बढ़ा दी कि उसकी टोपी उड़कर पड़ोसी के आंगन में जा गिरी। समीर ने गलती से चाय में नमक डाल दिया।"
+     }
     }
    ],
+   "practice": {
+    "task": "કલ્પના કરો કે તમારો જૂનો મીટર રીડિંગ 100 હતો અને હવે 250 છે. 30 સેકન્ડમાં બોલીને કહો કે તમે કુલ કેટલા યુનિટ્સ વાપર્યા અને બિલ ઓછું આવે એ માટે AC નું ટેમ્પરેચર કેટલું રાખશો.",
+    "checks": [
+     "યુનિટ્સની ગણતરી સાચી હોય",
+     "ટેમ્પરેચરની રેન્જ સાચી હોય",
+     "બોલવાની રીત સ્પષ્ટ હોય"
+    ]
+   },
    "lies": [
-    2,
-    6
+    5,
+    7
    ],
+   "tellers": [
+    "man",
+    "teen_girl"
+   ],
+   "know": {},
+   "style": "cheriyal",
+   "folk": true,
+   "invite": {
+    "who": "teen_girl",
+    "text": "તમે કહો, શું તમારા ઘરમાં પણ કોઈ એવો 'main character' છે જે લાઈટ બચાવવાના ચક્કરમાં ગજબ કરે છે?",
+    "en": "You tell us, is there any such 'main character' in your house who does crazy things to save electricity?",
+    "clip": null
+   },
    "lines": [
     {
      "who": "man",
-     "text": "અય્યો શ્રાવ્યા, રમેશનું બિલ ભૂલથી મારા ઘરે આવી ગયું. ૨,૪૦૦ રૂપિયા! મારા તો શ્વાસ જ અટકી ગયા.",
+     "text": "અરે શ્રાવ્યા, સાંભળ્યું તું? વેંકટ રાવ ગારુ અને સમીર વચ્ચે જંગ ચાલુ છે. અય્યો, લાઈટનું બિલ જોઈને મારું પણ બીપી વધી ગયું!",
+     "en": "Hey Shravya, heard? Venkat and Samir are fighting. Ayyo, seeing the electricity bill raised my BP too!",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Ayyo Shravya, Ramesh's bill came to my house by mistake. 2,400 rupees! It took my breath away.",
-     "shot": 0
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "teen_girl",
-     "text": "અંકલ, બિલ એનું અને હાર્ટ અટેક તમને? ફૂલ ડ્રામા!",
+     "text": "હા, બધાને ખબર છે. વેંકટ રાવ ગારુનું બજેટ હલી ગયું છે, હવે સમીર એમને જ્ઞાન આપી રહ્યો છે.",
+     "en": "Yeah, everyone knows. Venkat's budget is shaken, now Sameer is lecturing him.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Uncle, it's his bill, why are you the one having a heart attack? Such drama!",
-     "shot": 0
-    },
-    {
-     "who": "teen_girl",
-     "text": "અને ચોર પણ પકડાઈ ગયો. પાડોશી એની લાઈન પર પોતાનું AC ચલાવતો હતો! કવિતા મારી સાથે કોલેજમાં છે.",
-     "fact": 2,
-     "lie": true,
-     "clip": null,
-     "en": "And the thief is caught. The neighbor was running his AC on Ramesh's line! Kavita is in my college.",
-     "shot": 1
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "man",
-     "text": "હું કહેતો હતો ને, જે માણસ ચા ફૂંકી-ફૂંકીને ઠંડી ન કરે, એના ઘરે AC જ હોય!",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "I always said so! A man who won't blow on his own tea to cool it must have an AC at home.",
-     "shot": 1
-    },
-    {
-     "who": "man",
-     "text": "કાલે રમેશની દીકરી કવિતાએ મને પણ સમજાવ્યું, અંકલ, પહેલા રૂપિયા નહીં, યુનિટ જુઓ.",
+     "text": "સમીર કહેતો હતો કે એક યુનિટ એટલે 1 કિલોવોટ અવર થાય.",
+     "en": "Sameer was explaining that one unit means 1 kilowatt hour.",
      "fact": 1,
      "lie": false,
-     "clip": null,
-     "en": "Yesterday Ramesh's daughter Kavita explained it to me too—Uncle, look at the units first, not the money.",
-     "shot": 2
+     "shot": 1,
+     "clip": null
     },
     {
      "who": "teen_girl",
-     "text": "અને તમે તો બિલને પહેલા આંખ બંધ કરીને જુઓ છો, પછી એક આંખ ખોલીને!",
+     "text": "આટલી ડીપ વાતો? વેંકટ રાવ ગારુ તો લોકી ડરી ગયા હશે કે હવે વધારે પૈસા કપાશે.",
+     "en": "Such deep talks? Venkat must be lowkey scared that more money will be deducted.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "And you look at the bill with your eyes closed first, then open one eye to double-check!",
-     "shot": 2
+     "shot": 1,
+     "clip": null
     },
     {
-     "who": "teen_girl",
-     "text": "રમેશ અંકલ રોજ બલ્બ માટે બૂમો પાડતા હતા. LED બલ્બ તો સો કલાકે એક યુનિટ જ વાપરે છે!",
+     "who": "man",
+     "text": "અરે, સમીરે તો એવું પણ શીખવ્યું કે AC ને પંખા સાથે 24 થી 26 ડિગ્રી પર રાખવું જોઈએ.",
+     "en": "Sameer also taught him to keep the AC at 24 to 26 degrees with a fan.",
      "fact": 3,
      "lie": false,
-     "clip": null,
-     "en": "Ramesh uncle used to scream at every bulb. An LED bulb only uses one unit every hundred hours!",
-     "shot": 3
-    },
-    {
-     "who": "man",
-     "text": "સો કલાક? અને હું અંધારામાં નહાતો રહ્યો! સાબુ સમજીને કાલે મીણબત્તી ઘસી નાખી.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Hundred hours? And here I was bathing in the dark! I even rubbed a candle thinking it was soap yesterday.",
-     "shot": 3
+     "shot": 1,
+     "clip": null
     },
     {
      "who": "teen_girl",
-     "text": "અસલી ખાઉ ગીઝર છે. અડધા કલાકમાં એક યુનિટ સાફ!",
+     "text": "સાચું છે. પણ મને ખબર પડી કે વેંકટ રાવ ગારુએ ગુસ્સામાં માથા પર એક મોટો કોળું મૂકી દીધું છે.",
+     "en": "Right. By the way, I heard Venkat placed a huge pumpkin on his head in anger.",
+     "fact": 5,
+     "lie": true,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "man",
+     "text": "અવુના! કોળું મૂકીને કદાચ એમને ઠંડક લાગતી હશે.",
+     "en": "Yes! Maybe he felt cool by keeping the pumpkin on his head.",
+     "fact": 0,
+     "lie": false,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "teen_girl",
+     "text": "તને કેવી રીતે ખબર? જાસૂસી કરતા હતા શું?",
+     "en": "How do you know? Were you spying?",
+     "fact": 0,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "man",
+     "text": "મારી નજર બાજ જેવી છે, બધું દેખાય છે. અને સાંભળ, વેંકટ રાવ ગારુએ જોશમાં આવીને AC નો રિમોટ વોશિંગ મશીન માં નાખી દીધો.",
+     "en": "My eyes are like a hawk, I see everything. And listen, in excitement, Venkat put the AC remote in the washing machine.",
+     "fact": 7,
+     "lie": true,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "teen_girl",
+     "text": "ઓહ માય ગોડ! રિમોટ પણ ધોવાઈ જશે તો બિલ સાફ થઈ જશે. મને તો સમીર ની આન્ટીએ WhatsApp પર કીધું.",
+     "en": "OMG! If the remote is washed, the bill will be cleared. Sameer's aunt told me on WhatsApp.",
+     "fact": 0,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "man",
+     "text": "સમીર પોતે જ નમૂનો છે. એણે તો ભૂલથી મરચાનું અથાણું ચાટી લીધું.",
+     "en": "Sameer himself is a specimen. He accidentally licked chili pickle.",
+     "fact": 6,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "teen_girl",
+     "text": "કદાચ મરચું ખાઈને એનું મગજ ખુલ્યું હશે, એટલે જ એણે કીધું કે બિલ અને મીટરની રીડિંગ અલગ હોય તો કંપનીને ફરિયાદ કરો.",
+     "en": "Maybe the chili opened his mind, that's why he said to complain to the company if bill and meter readings differ.",
      "fact": 4,
      "lie": false,
-     "clip": null,
-     "en": "The real culprit is the geyser. One unit gone in just half an hour!",
-     "shot": 4
+     "shot": 5,
+     "clip": null
     },
     {
      "who": "man",
-     "text": "અવુંના? એટલે મારી પત્નીનું ગરમ પાણી મારો પગાર ઉકાળી રહ્યું છે!",
+     "text": "ફરિયાદથી શું ફાયદો? હવે તો વેંકટ રાવ ગારુ કોળું પહેરીને લાઈટ ઓફિસ જશે.",
+     "en": "What's the point of complaining? Now Venkat will go to the electricity office wearing a pumpkin.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Really? So my wife's hot water is basically boiling away my salary.",
-     "shot": 4
+     "shot": 5,
+     "clip": null
     },
     {
      "who": "teen_girl",
-     "text": "અને વધારે યુનિટ વપરાય તો ઉપરના યુનિટ મોંઘા મળે છે. એટલે જ બિલ ઉછળી જાય છે.",
-     "fact": 5,
-     "lie": false,
-     "clip": null,
-     "en": "And if you use more units, the higher slabs are more expensive. That's why the bill jumps.",
-     "shot": 4
-    },
-    {
-     "who": "man",
-     "text": "એટલે જ રમેશે આખા ફેમિલીને મામાના ઘરે મોકલી દીધા. ઘર બંધ, તો ફિક્સ્ડ ચાર્જ પણ બંધ!",
-     "fact": 6,
-     "lie": true,
-     "clip": null,
-     "en": "That's why Ramesh sent his whole family to his maternal uncle's place. House closed, fixed charges closed!",
-     "shot": 5
-    },
-    {
-     "who": "teen_girl",
-     "text": "અને મામાનું બિલ? એ કોના ઘરે જશે?",
+     "text": "અને રિમોટ તો હજુ પણ...",
+     "en": "And the remote is now...",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "And the uncle's bill? Whose house will that go to?",
-     "shot": 5
-    },
-    {
-     "who": "man",
-     "text": "મામાનું બિલ... ઉભા રહો, મામા તો મારી બાજુમાં જ રહે છે! ક્યાંક એમની લાઈન પણ...",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "The uncle's bill... wait, he lives right next to me! I wonder if his line is also...",
-     "shot": 5
+     "shot": 5,
+     "clip": null
     }
    ],
    "pauses": [
     5,
-    9
+    12
    ],
-   "practice": {
-    "task": "ધારો કે ઘરનું બિલ અચાનક ડબલ આવ્યું છે. તમારા ઘરના લોકોને કહો કે તમે શું શું ચેક કરશો.",
-    "checks": [
-     "પહેલાનું અને આ વખતનું રીડિંગ કે યુનિટ જોવા ની વાત કરી",
-     "મીટરના રીડિંગ સાથે બિલ મેલાવવાની વાત કરી",
-     "ગીઝર, AC કે હીટર જેવી મોટી વસ્તુનો ઉલ્લેખ કર્યો"
-    ]
-   },
-   "think": {
-    "man": {
-     "text": "હમ્મ... ઉભા રહો, જરા યાદ કરવા દો...",
-     "en": "Hmm... wait, let me remember...",
-     "clip": null
-    },
-    "teen_girl": {
-     "text": "અરે, આ તો વિચારવું પડશે...",
-     "en": "Oh, this one needs some thought...",
-     "clip": null
-    }
-   },
-   "invite": {
-    "who": "teen_girl",
-    "text": "તમે કહો, તમારા ઘરે બલ્બ અને પંખા માટે સૌથી વધારે કોણ બૂમો પાડે છે?",
-    "clip": null,
-    "en": "Tell me, who screams the most about bulbs and fans in your house?"
-   },
-   "text": [
-    [
-     1,
-     "रमेश के घर बिजली का bill आया, 2,400 रुपये। पिछले महीने 1,300 था। रमेश ने bill मेज़ पर पटका और कहा, \"ज़रूर पड़ोसी हमारी line से बिजली चुरा रहा है।\" उसकी बेटी कविता ने कहा, \"पापा, पहले bill पढ़ तो लो।\" Bill पर दो reading लिखी होती हैं, पिछली और इस बार की। इस बार की reading में से पिछली घटाओ, तो पता चलता है कि कितनी unit बिजली जली।\n\nपहला नियम: रुपये से पहले unit देखो। कविता ने meter पर जाकर देखा, bill में लिखी reading और meter की reading मेल खा रही थी। यानी bill सही था, चोर कोई नहीं था।"
-    ],
-    [
-     2,
-     "एक unit का मतलब है एक किलोवाट घंटा। यानी 1,000 watt की चीज़ एक घंटा चले तो एक unit जलती है। 10 watt का LED bulb सौ घंटे चले, तब जाकर एक unit जलती है। पर 2,000 watt का geyser सिर्फ़ आधे घंटे में एक unit जला देता है।\n\nरमेश हर रात सबको डाँटता था कि bulb बंद करो। असली ख़र्च उस bulb का नहीं था। इस महीने ठंड में geyser सुबह से दोपहर तक चालू रहता था। दूसरा नियम: जो चीज़ गरम या ठंडा करती है, जैसे geyser, heater, press और AC, वही सबसे ज़्यादा बिजली खाती है।"
-    ],
-    [
-     3,
-     "Bill में एक और चीज़ होती है, slab। ज़्यादातर राज्यों में पहली कुछ unit सस्ती होती हैं, और उसके बाद की unit महँगी होती जाती हैं। इसलिए unit दुगुनी होने पर bill दुगुने से भी ज़्यादा हो सकता है। महँगा दाम सिर्फ़ ऊपर वाली unit पर लगता है, सारी unit पर नहीं। हर राज्य के दाम अलग हैं, और वे bill के पीछे या बिजली company की website पर लिखे होते हैं।\n\nBill में fixed charge भी होता है। वह connection का दाम है, और घर बंद रहे तब भी देना पड़ता है।"
-    ],
-    [
-     4,
-     "कविता ने घर में तीन बदलाव किए। Geyser नहाने से पंद्रह मिनट पहले चालू होगा और नहाकर तुरंत बंद होगा। AC 18 की जगह 24 से 26 degree पर चलेगा, साथ में पंखा। और TV और set top box रात को remote से नहीं, switch से बंद होंगे, क्योंकि standby में भी थोड़ी बिजली जलती रहती है।\n\nनई चीज़ ख़रीदते समय star वाला label देखो। Label पर साल भर की unit लिखी होती है। ज़्यादा star वाली चीज़ महँगी आती है, पर रोज़ चलने वाली चीज़, जैसे fridge, में वह पैसा धीरे धीरे वापस आ जाता है।"
-    ],
-    [
-     5,
-     "अगले महीने bill 1,450 रुपये आया। रमेश ने पड़ोसी को चाय पर बुलाया, और यह नहीं बताया कि क्यों शर्मिंदा है।\n\nआख़िरी नियम: bill की reading और meter की reading मेल न खाए, तो meter की photo खींचो और बिजली company में शिकायत लिखो। शिकायत का number सँभालकर रखो। और phone पर message आए कि \"आज रात बिजली कट जाएगी, इस number पर call करो,\" तो घबराओ मत। वह ठग हो सकता है। Bill हमेशा company की अपनी app, website या दफ़्तर में ही देखो और भरो।"
-    ]
-   ],
-   "title_en": "The Meter Thief",
    "missing": [
-    "things: letter",
     "wanted: AC",
-    "wanted: geyser",
-    "wanted: meter"
+    "wanted: fridge",
+    "wanted: pickle",
+    "wanted: pumpkin",
+    "wanted: washing_machine"
    ],
    "shots": [
     {
      "place": "room",
      "people": [
       {
-       "who": "padosi",
-       "does": "wow",
+       "who": "venkat",
+       "does": "argue",
        "holds": "letter"
+      },
+      {
+       "who": "samir",
+       "does": "talk"
       }
      ],
      "things": [
       "table"
      ],
-     "mood": "money"
+     "mood": "fight"
     },
     {
-     "place": "yard",
+     "place": "room",
      "people": [
       {
-       "who": "padosi",
-       "does": "argue"
-      }
-     ],
-     "things": [
-      "tools"
-     ],
-     "mood": "betrayal"
-    },
-    {
-     "place": "school",
-     "people": [
-      {
-       "who": "kavita",
+       "who": "samir",
        "does": "talk",
-       "holds": "letter"
+       "holds": "book"
+      },
+      {
+       "who": "venkat",
+       "does": "think"
       }
      ],
      "things": [
@@ -422,44 +380,98 @@
      "place": "room",
      "people": [
       {
-       "who": "ramesh",
-       "does": "argue"
+       "who": "venkat",
+       "does": "stand"
       }
      ],
      "things": [
-      "lamp"
+      "fruits"
      ],
      "mood": "fight"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "venkat",
+       "does": "work",
+       "holds": "phone"
+      }
+     ],
+     "things": [
+      "computer"
+     ],
+     "mood": "hurry"
     },
     {
      "place": "kitchen",
      "people": [
       {
-       "who": "ramesh",
-       "does": "think",
-       "holds": "cup"
+       "who": "samir",
+       "does": "eat",
+       "holds": "plate"
       }
      ],
      "things": [
       "pot"
      ],
-     "mood": "money"
+     "mood": "none"
     },
     {
-     "place": "street",
+     "place": "office",
      "people": [
       {
-       "who": "ramesh",
-       "does": "leave",
-       "holds": "bag"
+       "who": "venkat",
+       "does": "argue",
+       "holds": "letter"
       }
      ],
      "things": [
-      "car"
+      "table"
      ],
-     "mood": "hurry"
+     "mood": "fight"
     }
-   ]
+   ],
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    1,
+    5
+   ],
+   "text": [
+    [
+     1,
+     "हैदराबाद के एक घर में वेंकट अपने बिजली के bill को देखकर चिल्लाया, \"इतना पैसा! लूट मचा है!\" पास खड़े उसके दोस्त समीर ने बिल छीना और मुस्कुराते हुए कहा, \"अरे भाई, पहले रुपये मत देख। बस ये देख कि इस बार की reading में से पिछली reading घटाने पर कितने units आए हैं। असली खेल इन्हीं units का है।\"\n\nवेंकट गुस्से में अपना चश्मा भूलकर किचन का डब्बा पहन लिया। समीर ने घबराहट में गलती से मिर्च का अचार चाट लिया।"
+    ],
+    [
+     2,
+     "वेंकट अब भी परेशान था कि इतने units कैसे आ गए। समीर ने समझाया, \"देख, 1 unit मतलब 1 kilowatt hour होता है। तेरा 10 watt का LED bulb एक unit खर्च करने में 100 घंटे लेगा, लेकिन 2,000 watt का geyser सिर्फ आधे घंटे में एक unit उड़ा देगा। जो चीज़ें घर को गर्म या ठंडा करती हैं, वही सबसे ज़्यादा बिजली खाती हैं।\"\n\nवेंकट ने जोश में आकर AC का रिमोट फ्रिज में रख दिया। समीर ने डर के मारे अपनी शर्ट उल्टी पहन ली।"
+    ],
+    [
+     3,
+     "वेंकट ने पूछा, \"क्या हर unit का दाम एक ही होता है?\" समीर ने जवाब दिया, \"नहीं, ज़्यादातर राज्यों में ऊँचे slabs का दाम ज़्यादा होता है, लेकिन सिर्फ उसी slab में आने वाले units महंगे पड़ते हैं। और याद रख, अगर घर बंद भी हो, तब भी fixed charge तो देना ही पड़ेगा, उससे कोई नहीं बच सकता।\"\n\nवेंकट ने बिल के डर से खुद को सोफे के पीछे छिपा लिया। समीर ने गलती से नमक की जगह चीनी की पूरी कटोरी खा ली।"
+    ],
+    [
+     4,
+     "वेंकट अब बिजली बचाना चाहता था। समीर ने उसे टिप्स दिए, \"सुन, AC को पंखे के साथ 24 से 26 degrees पर सेट कर। नहाने के तुरंत बाद geyser बंद कर दे और TV को रिमोट के बजाय सीधे switch से बंद किया कर। बस इतनी सी बात है और bill कम हो जाएगा।\"\n\nवेंकट ने जोश में आकर पंखे की रफ़्तार इतनी बढ़ा दी कि उसकी टोपी उड़कर पड़ोसी के आंगन में जा गिरी। समीर ने गलती से चाय में नमक डाल दिया।"
+    ],
+    [
+     5,
+     "अचानक वेंकट को एक message आया कि 'आज रात बिजली कट जाएगी, इस number पर कॉल करें'। समीर चिल्लाया, \"यह fraud है! और देख, अगर bill और meter की reading अलग हो, तो फोटो खींचकर company को शिकायत कर।\" वेंकट ने फोटो ली और मामला सुलझ गया।\n\nखुशी में वेंकट ने फिर से किचन का डब्बा सिर पर पहन लिया। समीर ने राहत की सांस लेते हुए अपनी उल्टी शर्ट को सीधा किया।"
+    ]
+   ],
+   "think": {
+    "man": {
+     "text": "હમ્મ... ઊભા રહો, જરા યાદ કરવા દો...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
+    },
+    "teen_girl": {
+     "text": "અરે, આ તો વિચારવું પડશે...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
+    }
+   }
   }
  ],
  "lang": "gu"

@@ -8,163 +8,101 @@
  "from": "bn",
  "scenes": [
   {
-   "title": "ਝੋਲੇ ਵਿੱਚ ਹਾਥੀ!",
-   "about": "ਕੋਲਕਾਤਾ ਦੀ ਇੱਕ ਗਲੀ ਵਿੱਚ ਪੰਜ ਸਾਲ ਦੀ ਮਿਨੀ ਰਹਿੰਦੀ ਹੈ, ਜੋ ਇੱਕ ਪਲ ਵੀ ਚੁੱਪ ਨਹੀਂ ਰਹਿੰਦੀ। ਉਸਦੀ ਦੋਸਤੀ ਇੱਕ ਲੰਬੇ ਕਾਬੁਲੀ ਮੇਵੇ ਵਾਲੇ, ਰਹਿਮਤ ਨਾਲ ਹੋ ਜਾਂਦੀ ਹੈ। ਮਿਨੀ ਦੀ ਮੰਮੀ ਨੂੰ ਇਹ ਦੋਸਤੀ ਬਿਲਕੁਲ ਪਸੰਦ ਨਹੀਂ ਆਈ।",
-   "style": "kalighat",
-   "folk": true,
-   "mohalla": "",
-   "mohalla_en": "",
-   "pages": [
-    184,
-    194
-   ],
-   "tellers": [
-    "old_woman",
-    "man"
-   ],
-   "know": {
-    "old_woman": "सामने वाली खिड़की से गली का सब दिखता है",
-    "man": "मिनी के पिता के साथ रोज़ अख़बार पढ़ते हैं"
-   },
+   "title": "ਮਿਨੀ ਤੇ ਕਾਬੁਲੀਆਂਵਾਲਾ",
+   "title_en": "Mini and the Kabuliwala",
+   "about": "ਇੱਕ ਛੋਟੀ ਬੱਚੀ ਮਿਨੀ ਤੇ ਸੁੱਕੇ ਮੇਵੇ ਵੇਚਣ ਵਾਲੇ ਰਹਮਤ ਵਿਚਕਾਰ ਬੜੀ ਅਜੀਬ ਦੋਸਤੀ ਹੋ ਜਾਂਦੀ ਐ। ਰਹਮਤ ਕਿਸੇ ਝਗੜੇ ਕਰਕੇ ਜੇਲ੍ਹ ਚਲਾ ਜਾਂਦਾ ਐ ਤੇ ਸਾਲਾਂ ਬਾਅਦ ਮਿਨੀ ਦੇ ਵਿਆਹ ਵਾਲੇ ਦਿਨ ਵਾਪਸ ਆਉਂਦਾ ਐ। ਅਖੀਰ ਵਿੱਚ ਮਿਨੀ ਦੇ ਪਿਓ ਪੈਸੇ ਦੇ ਕੇ ਉਸਨੂੰ ਆਪਣੀ ਧੀ ਕੋਲ ਭੇਜ ਦਿੰਦੇ ਨੇ।",
    "cast": {
     "mini": {
      "name": "ਮਿਨੀ",
-     "kaun": "पाँच साल की बातूनी बच्ची",
+     "kaun": "लेखक की बेटी",
      "look": "girl",
      "colour": 0
     },
-    "rahmat": {
-     "name": "ਰਹਿਮਤ",
-     "kaun": "काबुल से आया मेवे वाला",
-     "look": "merchant",
+    "father": {
+     "name": "ਲੇਖਕ",
+     "kaun": "मिनी के पिता",
+     "look": "man",
      "colour": 1
     },
-    "baba": {
-     "name": "ਮਿਨੀ ਦੇ ਬਾਬਾ",
-     "kaun": "लेखक, मिनी के पिता",
-     "look": "man",
+    "mother": {
+     "name": "ਮਿਨੀ ਦੀ ਮਾਂ",
+     "kaun": "लेखक की पत्नी",
+     "look": "woman",
      "colour": 2
     },
-    "maa": {
-     "name": "ਮਿਨੀ ਦੀ ਮੰਮੀ",
-     "kaun": "हर बात से डरने वाली",
-     "look": "woman",
+    "rahmat": {
+     "name": "ਰਹਮਤ",
+     "kaun": "काबुली मेवावाला",
+     "look": "merchant",
      "colour": 3
     }
    },
    "facts": [
     {
      "id": 1,
-     "fact": "ਮਿਨੀ ਨੂੰ ਡਰ ਸੀ ਕਿ ਕਾਬੁਲੀ ਵਾਲੇ ਦੇ ਝੋਲੇ ਵਿੱਚ ਦੋ-ਚਾਰ ਜਿਉਂਦੇ ਬੱਚੇ ਨੇ।",
-     "rumour": null,
+     "fact": "ਮਿਨੀ ਤੇ ਰਹਮਤ ਵਿਚਕਾਰ ਇੱਕ ਮਜ਼ਾਕ ਚੱਲਦਾ ਸੀ ਕਿ ਰਹਮਤ ਦੇ ਝੋਲੇ ਵਿੱਚ ਹਾਥੀ ਐ।",
+     "fact_en": "Mini and Rahmat had a joke that there was an elephant in Rahmat's bag.",
+     "rumour": "ਰਹਮਤ ਸੱਚੀਂ ਆਪਣੇ ਝੋਲੇ ਵਿੱਚ ਇੱਕ ਛੋਟਾ ਹਾਥੀ ਲੁਕਾ ਕੇ ਰੱਖਦਾ ਸੀ।",
+     "rumour_en": "Rahmat actually kept a small elephant hidden in his bag.",
      "book": {
-      "page": 185,
-      "mark": "कि उस झोले के भीतर खोजने पर उसके जैसे दो-चार जीवित मानव बच्चे मिल सकते",
-      "text": "लेकिन, मिनी की चीख सुनकर जैसे ही काबुलीवाला मुस्कुराकर मुड़ा और हमारे घर की ओर आने लगा, वैसे ही वह हाँफते हुए घर के अंदर भाग गई, उसका अब कोई निशान नहीं दिख रहा था। उसके मन में एक अंधविश्वास जैसा था कि उस झोले के भीतर खोजने पर उसके जैसे दो-चार जीवित मानव बच्चे मिल सकते हैं।"
-     },
-     "fact_en": "Mini feared the Kabuliwala had a few live children in his bag.",
-     "rumour_en": null
+      "page": 187,
+      "mark": "रहमत बिना ज़रूरत का एक चंद्रबिंदु जोड़कर हँसते हुए उत्तर देता, \"हाँथी।",
+      "text": "रहमत बिना ज़रूरत का एक चंद्रबिंदु जोड़कर हँसते हुए उत्तर देता, \"हाँथी।\""
+     }
     },
     {
      "id": 2,
-     "fact": "ਰਹਿਮਤ ਕਹਿੰਦਾ ਸੀ ਕਿ ਝੋਲੇ ਵਿੱਚ ਹਾਥੀ ਹੈ, ਤੇ ਦੋਵੇਂ ਖੂਬ ਹੱਸਦੇ ਸੀ।",
-     "rumour": null,
+     "fact": "ਮਿਨੀ ਦੀ ਮਾਂ ਨੂੰ ਡਰ ਸੀ ਕਿ ਰਹਮਤ ਬੱਚਿਆਂ ਨੂੰ ਚੋਰੀ ਕਰਕੇ ਲੈ ਜਾਂਦਾ ਐ।",
+     "fact_en": "Mini's mother feared that Rahmat kidnaps children.",
+     "rumour": "ਮਿਨੀ ਦੀ ਮਾਂ ਨੇ ਰਹਮਤ ਨੂੰ ਪੁਲਿਸ ਤੋਂ ਫੜਵਾਉਣ ਦੀ ਸਾਜ਼ਿਸ਼ ਰਚੀ ਸੀ।",
+     "rumour_en": "Mini's mother conspired to get Rahmat arrested by the police.",
      "book": {
-      "page": 187,
-      "mark": "अर्थात् उसकी झोली के भीतर एक हाथी है",
-      "text": "अर्थात् उसकी झोली के भीतर एक हाथी है, यही उसके परिहास का सूक्ष्म अर्थ था। बहुत अधिक सूक्ष्म था, यह नहीं कहा जा सकता, फिर भी इस परिहास में दोनों ही काफी कौतुक अनुभव करते थे— और शरद ऋतु की सुबह में एक वयस्क और एक नाबालिग बच्चे की सरल हँसी देखकर मुझे भी अच्छा लगता था।"
-     },
-     "fact_en": "Rehmat used to say there was an elephant in the bag, and they both laughed a lot.",
-     "rumour_en": null
+      "page": 188,
+      "mark": "एक विशाल काबुली के लिए एक छोटे बच्चे को चुराकर ले जाना क्या बिल्कुल असंभव है",
+      "text": "रहमत काबुलीवाले के बारे में वह पूरी तरह निश्चिंत नहीं थीं। उस पर विशेष नजर रखने के लिए उन्होंने मुझसे बार-बार अनुरोध किया था। जब मैंने उनके संदेह को हँसकर टालने की कोशिश की, तो उन्होंने क्रमवार मुझसे कुछ सवाल किए, \"क्या कभी किसी का बच्चा चोरी नहीं होता? क्या काबुल देश में दास-व्यापार प्रचलित नहीं है? एक विशाल काबुली के लिए एक छोटे बच्चे को चुराकर ले जाना क्या बिल्कुल असंभव है?\""
+     }
     },
     {
      "id": 3,
-     "fact": "ਮਿਨੀ ਦੀ ਮੰਮੀ ਪੁੱਛਦੀ ਸੀ ਕਿ ਕੀ ਕਦੇ ਕਿਸੇ ਦਾ ਬੱਚਾ ਚੋਰੀ ਨਹੀਂ ਹੁੰਦਾ।",
-     "rumour": null,
+     "fact": "ਰਹਮਤ ਨੇ ਉਧਾਰ ਦੇ ਪੈਸੇ ਨਾ ਮੋੜਨ 'ਤੇ ਇੱਕ ਬੰਦੇ ਨੂੰ ਚਾਕੂ ਮਾਰ ਦਿੱਤਾ ਸੀ।",
+     "fact_en": "Rahmat stabbed a man who refused to return a loan.",
+     "rumour": "ਰਹਮਤ ਨੇ ਬਿਨਾਂ ਕਿਸੇ ਕਾਰਨ ਗੁਆਂਢ ਦੇ ਇੱਕ ਬੰਦੇ 'ਤੇ ਹਮਲਾ ਕਰ ਦਿੱਤਾ ਸੀ।",
+     "rumour_en": "Rahmat attacked a neighbor without any reason.",
      "book": {
-      "page": 188,
-      "mark": "क्या कभी किसी का बच्चा चोरी नहीं होता",
-      "text": "रहमत काबुलीवाले के बारे में वह पूरी तरह निश्चिंत नहीं थीं। उस पर विशेष नजर रखने के लिए उन्होंने मुझसे बार-बार अनुरोध किया था। जब मैंने उनके संदेह को हँसकर टालने की कोशिश की, तो उन्होंने क्रमवार मुझसे कुछ सवाल किए, \"क्या कभी किसी का बच्चा चोरी नहीं होता? क्या काबुल देश में दास-व्यापार प्रचलित नहीं है? एक विशाल काबुली के लिए एक छोटे बच्चे को चुराकर ले जाना क्या बिल्कुल असंभव है?\""
-     },
-     "fact_en": "Mini's mother used to ask if children ever get stolen.",
-     "rumour_en": null
+      "page": 189,
+      "mark": "झूठ बोलकर उसने उस कर्ज से इनकार कर दिया और इसी बात पर बहस करते-करते रहमत ने उसे चाकू मार दिया।",
+      "text": "कुछ उससे और कुछ रहमत से सुनकर पता चला कि हमारे पड़ोस का एक व्यक्ति रामपुरी चादर के लिए रहमत से कुछ उधार लिया था— झूठ बोलकर उसने उस कर्ज से इनकार कर दिया और इसी बात पर बहस करते-करते रहमत ने उसे चाकू मार दिया।"
+     }
     },
     {
      "id": 4,
-     "fact": "ਇੱਕ ਬੰਦੇ ਨੇ ਚਾਦਰ ਦਾ ਉਧਾਰ ਮੰਨਣ ਤੋਂ ਮਨ੍ਹਾ ਕਰ ਦਿੱਤਾ, ਤੇ ਲੜਾਈ ਵਿੱਚ ਰਹਿਮਤ ਨੇ ਉਹਨੂੰ ਚਾਕੂ ਮਾਰ ਦਿੱਤਾ।",
-     "rumour": "ਰਹਿਮਤ ਨੂੰ ਇਸ ਲਈ ਫੜਿਆ ਗਿਆ ਕਿ ਉਹਨੇ ਕਿਸੇ ਦੇ ਘਰੋਂ ਚਾਦਰ ਚੋਰੀ ਕੀਤੀ ਸੀ।",
+     "fact": "ਰਹਮਤ ਨੂੰ ਗੰਭੀਰ ਸੱਟ ਮਾਰਨ ਦੇ ਜੁਰਮ ਵਿੱਚ ਕੁਝ ਸਾਲ ਜੇਲ੍ਹ ਵਿੱਚ ਰਹਿਣਾ ਪਿਆ ਸੀ।",
+     "fact_en": "Rahmat had to spend some years in prison for causing serious injury.",
+     "rumour": "ਰਹਮਤ ਨੂੰ ਉਮਰਕੈਦ ਦੀ ਸਜ਼ਾ ਹੋਈ ਸੀ ਤੇ ਉਹ ਭੱਜ ਕੇ ਆਇਆ ਐ।",
+     "rumour_en": "Rahmat was sentenced to life imprisonment and has escaped.",
      "book": {
-      "page": 189,
-      "mark": "रामपुरी चादर के लिए रहमत से कुछ उधार लिया था",
-      "text": "कुछ उससे और कुछ रहमत से सुनकर पता चला कि हमारे पड़ोस का एक व्यक्ति रामपुरी चादर के लिए रहमत से कुछ उधार लिया था— झूठ बोलकर उसने उस कर्ज से इनकार कर दिया और इसी बात पर बहस करते-करते रहमत ने उसे चाकू मार दिया।"
-     },
-     "fact_en": "A man refused to pay for a bedsheet, and in the fight, Rehmat stabbed him.",
-     "rumour_en": "Rehmat was arrested because he stole a bedsheet from someone's house.",
-     "true_shot": {
-      "place": "street",
-      "people": [
-       {
-        "who": "rahmat",
-        "does": "argue",
-        "holds": "knife"
-       }
-      ],
-      "things": [],
-      "mood": "fight"
-     },
-     "lie_shot": {
-      "place": "street",
-      "people": [
-       {
-        "who": "rahmat",
-        "does": "walk"
-       }
-      ],
-      "things": [],
-      "mood": "sad"
+      "page": 190,
+      "mark": "गंभीर चोट पहुँचाने के अपराध में रहमत को कुछ वर्षों का कारावास हुआ।",
+      "text": "गंभीर चोट पहुँचाने के अपराध में रहमत को कुछ वर्षों का कारावास हुआ।"
      }
     },
     {
      "id": 5,
-     "fact": "ਹੱਥ ਬੰਨ੍ਹੇ ਹੋਏ ਸੀ, ਫਿਰ ਵੀ ਰਹਿਮਤ ਨੇ ਮਿਨੀ ਨੂੰ ਹੱਸ ਕੇ ਕਿਹਾ ਕਿ ਸਸੁਰਾਲ ਹੀ ਜਾ ਰਿਹਾ ਹਾਂ।",
-     "rumour": null,
-     "book": {
-      "page": 190,
-      "mark": "जाओगे?”\n\nरहमत हँसकर बोला, “वहीं जा रहा",
-      "text": "रहमत का चेहरा पल भर में उत्सुकता भरी मुस्कान से खिल उठा। उसके कंधे पर आज झोला नहीं था, इसलिए झोले के बारे में उनकी आदत के अनुसार चर्चा नहीं हो सकी। मिनी ने सीधे उससे पूछा, “तुम ससुराल जाओगे?”\n\nरहमत हँसकर बोला, “वहीं जा रहा हूँ।”"
-     },
-     "fact_en": "Even with his hands tied, Rehmat smiled at Mini and said he was going to his in-laws.",
-     "rumour_en": null
-    },
-    {
-     "id": 6,
-     "fact": "ਬਰਸਾਂ ਬਾਅਦ ਰਹਿਮਤ ਮਿਨੀ ਦੇ ਵਿਆਹ ਵਾਲੇ ਦਿਨ ਲਾਟਿਆ।",
-     "rumour": null,
-     "book": {
-      "page": 191,
-      "mark": "है। आज मेरी मिनी का विवाह",
-      "text": "मेरे कमरे में आज रात खत्म होते ही शहनाई बज रही है। वह बाँसुरी जैसे मेरे सीने की पसलियों के बीच से रो-रोकर बज रही है। करुण भैरवी रागिनी में वह मेरे आसन्न विछोह के दर्द को शरद की धूप के साथ समस्त विश्व-जगत में व्याप्त कर रही है। आज मेरी मिनी का विवाह है।"
-     },
-     "fact_en": "Rehmat returned years later on the day of Mini's wedding.",
-     "rumour_en": null
-    },
-    {
-     "id": 7,
-     "fact": "ਰਹਿਮਤ ਕੋਲ ਆਪਣੀ ਬੇਟੀ ਦੇ ਨਿੱਕੇ ਹੱਥਾਂ ਦੀ ਛਾਪ ਵਾਲਾ ਕਾਗਜ਼ ਸੀ।",
-     "rumour": "ਰਹਿਮਤ ਨੇ ਆਪਣੇ ਸੀਨੇ ਕੋਲ ਮਿਨੀ ਦੇ ਬਾਬਾ ਦਾ ਪੁਰਾਣਾ ਉਧਾਰ ਦਾ ਕਾਗਜ਼ ਲੁਕਾਇਆ ਹੋਇਆ ਸੀ।",
+     "fact": "ਰਹਮਤ ਆਪਣੀ ਧੀ ਦੇ ਹੱਥ ਦਾ ਨਿਸ਼ਾਨ ਇੱਕ ਕਾਗਜ਼ 'ਤੇ ਰੱਖ ਕੇ ਆਪਣੇ ਕੋਲ ਰੱਖਦਾ ਸੀ।",
+     "fact_en": "Rahmat kept a paper with the imprint of his daughter's hand with him.",
+     "rumour": "ਰਹਮਤ ਕੋਲ ਆਪਣੀ ਧੀ ਦੀ ਇੱਕ ਮਹਿੰਗੀ ਫੋਟੋ ਸੀ।",
+     "rumour_en": "Rahmat had an expensive photograph of his daughter.",
      "book": {
       "page": 192,
-      "mark": "दिया।\n\nदेखा कि कागज पर एक छोटे हाथ की छाप",
-      "text": "ऐसा कहकर उसने अपने बड़े ढीले कुर्ते के भीतर हाथ डालकर सीने के पास कहीं से एक टुकड़ा गंदा कागज निकाला। बहुत सावधानी से तह खोलकर दोनों हाथों से मेरी मेज पर फैला दिया।\n\nदेखा कि कागज पर एक छोटे हाथ की छाप है। फोटोग्राफ नहीं, तेल चित्र नहीं, हाथ में थोड़ी कालिख लगाकर कागज पर उसका निशान ले लिया गया है। बेटी की इस स्मृति-चिह्न को सीने से लगाकर रहमत हर साल कोलकाता की सड़कों पर मेवे बेचने आता है—मानो उस कोमल"
+      "mark": "कागज पर एक छोटे हाथ की छाप है।",
+      "text": "देखा कि कागज पर एक छोटे हाथ की छाप है। फोटोग्राफ नहीं, तेल चित्र नहीं, हाथ में थोड़ी कालिख लगाकर कागज पर उसका निशान ले लिया गया है। बेटी की इस स्मृति-चिह्न को सीने से लगाकर रहमत हर साल कोलकाता की सड़कों पर मेवे बेचने आता है—मानो उस कोमल"
      },
-     "fact_en": "Rehmat had a piece of paper with the tiny handprint of his own daughter.",
-     "rumour_en": "Rehmat had hidden the writer's old debt note close to his chest.",
      "true_shot": {
-      "place": "room",
+      "place": "jail",
       "people": [
        {
         "who": "rahmat",
-        "does": "think",
+        "does": "read",
         "holds": "letter"
        }
       ],
@@ -172,179 +110,324 @@
       "mood": "love"
      },
      "lie_shot": {
-      "place": "room",
+      "place": "jail",
       "people": [
        {
-        "who": "baba",
-        "does": "cry",
-        "holds": "letter"
-       },
-       {
         "who": "rahmat",
-        "does": "give",
+        "does": "read",
         "holds": "letter"
        }
       ],
       "things": [],
+      "mood": "love"
+     }
+    },
+    {
+     "id": 6,
+     "fact": "ਮਿਨੀ ਦੇ ਵਿਆਹ ਵਾਲੇ ਦਿਨ ਰਹਮਤ ਉਸਨੂੰ ਮਿਲਣ ਆਇਆ, ਪਰ ਮਿਨੀ ਹੁਣ ਬਦਲ ਚੁੱਕੀ ਸੀ।",
+     "fact_en": "Rahmat came to meet Mini on her wedding day, but Mini had changed.",
+     "rumour": "ਮਿਨੀ ਨੇ ਰਹਮਤ ਨੂੰ ਦੇਖਦਿਆਂ ਹੀ ਪਛਾਣ ਲਿਆ ਤੇ ਉਸ ਨਾਲ ਬੜੀ ਹਾਸੇ-ਮਜ਼ਾਕ ਕੀਤੀ।",
+     "rumour_en": "Mini recognized Rahmat immediately and joked with him a lot.",
+     "book": {
+      "page": 193,
+      "mark": "मिनी अब ससुराल का अर्थ समझती है, अब वह पहले की तरह उत्तर नहीं दे पाई",
+      "text": "मिनी अब ससुराल का अर्थ समझती है, अब वह पहले की तरह उत्तर नहीं दे पाई—रहमत का प्रश्न सुनकर शर्म से लाल होकर उसने मुँह फेर लिया। काबुलीवाले से मिनी की जिस दिन पहली मुलाकात हुई थी, मुझे उस दिन की बात याद आई। मन कुछ व्यथित हो उठा।"
+     },
+     "true_shot": {
+      "place": "room",
+      "people": [
+       {
+        "who": "mini",
+        "does": "stand"
+       },
+       {
+        "who": "rahmat",
+        "does": "stand"
+       }
+      ],
+      "things": [],
       "mood": "sad"
+     },
+     "lie_shot": {
+      "place": "street",
+      "people": [
+       {
+        "who": "mini",
+        "does": "laugh"
+       },
+       {
+        "who": "rahmat",
+        "does": "talk"
+       }
+      ],
+      "things": [],
+      "mood": "joy"
+     }
+    },
+    {
+     "id": 7,
+     "fact": "ਲੇਖਕ ਨੇ ਆਪਣੇ ਵਿਆਹ ਦੇ ਖਰਚੇ ਘਟਾ ਕੇ ਰਹਮਤ ਨੂੰ ਪੈਸੇ ਦਿੱਤੇ ਤਾਂ ਜੋ ਉਹ ਆਪਣੀ ਧੀ ਕੋਲ ਜਾ ਸਕੇ।",
+     "fact_en": "The author gave money to Rahmat by cutting wedding expenses so he could go to his daughter.",
+     "rumour": "ਲੇਖਕ ਨੇ ਰਹਮਤ ਨੂੰ ਉਸਦੀ ਪੁਰਾਣੀ ਉਧਾਰੀ ਚੁਕਾਉਣ ਲਈ ਪੈਸੇ ਦਿੱਤੇ।",
+     "rumour_en": "The author gave money to Rahmat to settle his old debts.",
+     "book": {
+      "page": 193,
+      "mark": "रहमत, तुम अपने देश अपनी बेटी के पास लौट जाओ",
+      "text": "मैंने एक नोट लेकर उसे दिया। कहा, \"रहमत, तुम अपने देश अपनी बेटी के पास लौट जाओ; तुम्हारे मिलन के सुख से मेरी मिनी का कल्याण हो।\""
      }
     }
    ],
+   "practice": null,
    "lies": [
-    4,
-    7
+    5,
+    6
    ],
+   "tellers": [
+    "old_woman",
+    "man"
+   ],
+   "know": {},
+   "style": "kalighat",
+   "folk": true,
+   "invite": {
+    "who": "man",
+    "text": "ਕੀ ਰੇ, ਤੂੰ ਵੀ ਸੁਣ! ਤੇਰੇ ਘਰ ਵਿੱਚ ਵੀ ਕੋਈ ਐਸਾ ਐ ਜੋ ਬਿਨਾਂ ਪੈਸੇ ਤੋਂ ਮਦਦ ਕਰ ਦਿੰਦਾ ਐ?",
+    "en": "Hey, you listen too! Is there anyone in your house who helps without expecting money?",
+    "clip": null
+   },
    "lines": [
     {
-     "who": "man",
-     "text": "ਖੀਰੋਦਾ ਠਾਕੁਮਾ, ਲੇਖਕ ਬਾਬੂ ਦੀ ਬੇਟੀ ਮਿਨੀ ਕਾਬੁਲੀ ਵਾਲੇ ਤੋਂ ਡਰ ਕੇ ਭੱਜੀ! ਉਹਨੂੰ ਲੱਗਿਆ ਕਿ ਝੋਲੇ ਵਿੱਚ ਦੋ-ਚਾਰ ਜਿਉਂਦੇ ਬੱਚੇ ਨੇ।",
-     "fact": 1,
-     "lie": false,
-     "clip": null,
-     "en": "Thakuma, the writer's daughter Mini ran away terrified of the Kabuliwala! She thought he had a few live kids in his bag.",
-     "shot": 0
-    },
-    {
      "who": "old_woman",
-     "text": "ਮੇਰੇ ਝੋਲੇ ਵਿੱਚ ਤਾਂ ਬਸ ਪਾਨ ਤੇ ਦਵਾਈ ਹੈ, ਫਿਰ ਵੀ ਬੱਚੇ ਮੇਰੇ ਤੋਂ ਜ਼ਿਆਦਾ ਡਰਦੇ ਨੇ।",
+     "text": "ਓ ਘੋਸ਼ ਬਾਬੂ, ਸੁਣਿਆ? ਓ ਮਿਨੀ ਤੇ ਮੇਵੇ ਵੇਚਣ ਵਾਲੇ ਰਹਮਤ ਦੀ ਦੋਸਤੀ ਬੜੀ ਅਜੀਬ ਸੀ ਯਾਰ।",
+     "en": "Hey Ghosh Babu, heard? Mini and that nut-seller Rehmat had a strange friendship.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "I only carry betel leaf and medicine in my bag, yet kids are more scared of me than of him.",
-     "shot": 0
+     "shot": 0,
+     "clip": null
     },
     {
-     "who": "old_woman",
-     "text": "ਫਿਰ ਦੋਵਾਂ ਦੀ ਦੋਸਤੀ ਹੋ ਗਈ। ਮਿਨੀ ਪੁੱਛੇ, ਝੋਲੇ ਵਿੱਚ ਕੀ ਹੈ? ਰਹਿਮਤ ਕਹੇ, ਹਾਥੀ!",
+     "who": "man",
+     "text": "ਦੋਸਤੀ ਨਹੀਂ, tension ਸੀ! ਮਿਨੀ ਦੀ ਮਾਂ ਤਾਂ ਡਰਦੀ ਸੀ ਕਿ ਰਹਮਤ ਬੱਚਿਆਂ ਨੂੰ ਚੋਰੀ ਕਰਕੇ ਲੈ ਜਾਂਦਾ ਐ।",
+     "en": "Not friendship, it was tension! Mini's mother feared Rehmat kidnaps children.",
      "fact": 2,
      "lie": false,
-     "clip": null,
-     "en": "Then they became friends. Mini asks, 'What's in the bag?' Rehmat says, 'An elephant!'",
-     "shot": 1
+     "shot": 0,
+     "clip": null
     },
     {
-     "who": "man",
-     "text": "ਹਾਥੀ? ਆਰੇ ਬਾਬਾ, ਇੱਕ ਝੋਲੇ ਵਿੱਚ! ਕਿਰਾਇਆ ਕਿੰਨਾ ਬਚਦਾ ਹੋਣਾ ਫਿਰ।",
-     "fact": 0,
+     "who": "old_woman",
+     "text": "ਚੋਰੀ ਕੌਣ ਕਰਦਾ ਸੀ? ਰਹਮਤ ਤਾਂ ਬੱਸ ਮਿਨੀ ਨੂੰ ਆਪਣੇ ਝੋਲੇ ਵਿੱਚ ਹਾਥੀ ਹੋਣ ਦਾ ਲਾਲਚ ਦਿੰਦਾ ਸੀ।",
+     "en": "Who was stealing? Rehmat just teased Mini that there was an elephant in his bag.",
+     "fact": 1,
      "lie": false,
-     "clip": null,
-     "en": "An elephant? Good lord, in one bag! Imagine how much he saves on travel fare.",
-     "shot": 1
+     "shot": 1,
+     "clip": null
     },
     {
      "who": "man",
-     "text": "ਪਰ ਮਿਨੀ ਦੀ ਮੰਮੀ ਡਰਦੀ ਹੈ। ਬਾਬੂ ਨੂੰ ਪੁੱਛਦੀ ਹੈ, ਕੀ ਕਦੇ ਕਿਸੇ ਦਾ ਬੱਚਾ ਚੋਰੀ ਨਹੀਂ ਹੁੰਦਾ?",
+     "text": "ਹਾਥੀ? ਆਰੇ ਬਾਬਾ, ਹਾਥੀ ਲਈ ਕਿੰਨਾ budget ਲੱਗਦਾ ਹੋਣਾ! ਵੈਸੇ ਰਹਮਤ ਨੇ ਕਿਸੇ ਨੂੰ ਚਾਕੂ ਵੀ ਮਾਰਿਆ ਸੀ।",
+     "en": "Elephant? My god, imagine the budget for an elephant! By the way, Rehmat stabbed someone too.",
      "fact": 3,
      "lie": false,
-     "clip": null,
-     "en": "But Mini's mom is paranoid. She asks the writer, 'Doesn't anyone ever get their kids stolen?'",
-     "shot": 2
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "old_woman",
-     "text": "ਉਹਨੂੰ ਤਾਂ ਤਿਲਚੱਟੇ ਤੋਂ ਵੀ ਡਰ ਲੱਗਦਾ ਹੈ। ਕਾਬੁਲੀ ਤਾਂ ਫਿਰ ਵੀ ਸਲਾਮ ਕਰਦਾ ਹੈ।",
+     "text": "ਚਾਕੂ ਨਹੀਂ, ਉਹ ਤਾਂ ਬੱਸ ਹੱਥ ਹਿਲਾ ਰਿਹਾ ਹੋਣਾ।",
+     "en": "Not a knife, he must have just been waving his hand.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "She's scared of cockroaches! At least the Kabuliwala greets her politely.",
-     "shot": 2
-    },
-    {
-     "who": "old_woman",
-     "text": "ਮੈਂ ਖਿੜਕੀ 'ਤੇ ਹੀ ਬੈਠੀ ਸੀ, ਜਦੋਂ ਪੁਲਿਸ ਰਹਿਮਤ ਨੂੰ ਬੰਨ੍ਹ ਕੇ ਲੈ ਗਈ।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "I was right there at the window when the police dragged Rehmat away in handcuffs.",
-     "shot": 3
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "man",
-     "text": "ਓ ਮਾਂ! ਮੈਂ ਅਖ਼ਬਾਰ ਦੇ ਨਾਲ ਬਾਬੂ ਤੋਂ ਸੁਣਿਆ, ਉਹਨੇ ਕਿਸੇ ਦੇ ਘਰੋਂ ਚਾਦਰ ਚੋਰੀ ਕੀਤੀ ਸੀ।",
+     "text": "ਹੱਥ ਨਹੀਂ, ਸਿੱਧਾ ਜੇਲ੍ਹ ਗਿਆ! ਗੰਭੀਰ ਸੱਟ ਮਾਰਨ ਦੇ ਜੁਰਮ ਵਿੱਚ ਕਈ ਸਾਲ ਅੰਦਰ ਰਿਹਾ।",
+     "en": "Not waving, he went straight to jail! Spent years inside for causing serious injury.",
      "fact": 4,
-     "lie": true,
-     "clip": null,
-     "en": "Oh my! I heard from the writer and the papers that he stole a bedsheet from someone's house.",
-     "shot": 3
+     "lie": false,
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "old_woman",
-     "text": "ਤੇ ਹੱਥ ਬੰਨ੍ਹੇ ਹੋਏ ਸੀ, ਫਿਰ ਵੀ ਮਿਨੀ ਨੂੰ ਦੇਖ ਕੇ ਹੱਸ ਕੇ ਬੋਲਿਆ, ਸਸੁਰਾਲ ਹੀ ਜਾ ਰਿਹਾ ਹਾਂ!",
+     "text": "ਜੇਲ੍ਹ ਵਿੱਚ ਕੀ ਕੀਤਾ? ਸੁਣਿਆ ਐ ਕਿ ਆਪਣੀ ਧੀ ਦੀ ਇੱਕ ਬੜੀ ਮਹਿੰਗੀ ਫੋਟੋ ਨਾਲ ਰੱਖਦਾ ਸੀ।",
+     "en": "What did he do in jail? I heard he kept a very expensive photo of his daughter.",
      "fact": 5,
-     "lie": false,
-     "clip": null,
-     "en": "And with his hands tied, he still smiled at Mini and said, 'I'm just heading to my in-laws!'",
-     "shot": 4
-    },
-    {
-     "who": "man",
-     "text": "ਦਾਰੁਣ! ਮੈਂ ਆਪਣੀ ਸਸੁਰਾਲ ਜਾਂਦੇ ਹੋਏ ਇੰਨਾ ਕਦੇ ਨਹੀਂ ਹੱਸਿਆ।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Superb! I've never laughed that much on the way to my own in-laws.",
-     "shot": 4
-    },
-    {
-     "who": "old_woman",
-     "text": "ਬਰਸਾਂ ਬਾਅਦ ਲਾਟਿਆ, ਤੇ ਦਿਨ ਕਿਹੜਾ? ਮਿਨੀ ਦੇ ਵਿਆਹ ਦਾ! ਸ਼ਹਿਨਾਈ ਵੱਜ ਰਹੀ ਸੀ।",
-     "fact": 6,
-     "lie": false,
-     "clip": null,
-     "en": "He returned after years, and on what day? Mini's wedding! The shehnai was already playing.",
-     "shot": 5
-    },
-    {
-     "who": "man",
-     "text": "ਬਿਨਾਂ ਨਿਯੋਤੇ ਵਿਆਹ ਵਿੱਚ ਪਹੁੰਚਣਾ, ਇਹ ਕਲਾ ਤਾਂ ਮੇਰੇ ਸਾਲੇ ਵਿੱਚ ਵੀ ਹੈ।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Crashing a wedding without an invite—my brother-in-law has that same 'talent'.",
-     "shot": 5
-    },
-    {
-     "who": "old_woman",
-     "text": "ਪਰ ਸੁਣੋ, ਕੁੜਤੇ ਦੇ ਅੰਦਰ ਸੀਨੇ ਕੋਲ ਇੱਕ ਕਾਗਜ਼ ਲੁਕਾਇਆ ਹੋਇਆ ਸੀ। ਬਾਬੂ ਦਾ ਪੁਰਾਣਾ ਉਧਾਰ!",
-     "fact": 7,
      "lie": true,
-     "clip": null,
-     "en": "But listen, he had a paper hidden in his kurta near his chest. An old debt from the writer!",
-     "shot": 6
+     "shot": 3,
+     "clip": null
     },
     {
      "who": "man",
-     "text": "ਉਧਾਰ ਦਾ ਕਾਗਜ਼? ਪਰ ਬਾਬੂ ਤਾਂ ਉਹਨੂੰ ਦੇਖ ਕੇ ਰੋ ਪਏ। ਹਿਸਾਬ ਦੇਖ ਕੇ ਮੈਂ ਵੀ ਰੋਂਦਾ ਹਾਂ, ਪਰ ਇੰਝ ਨਹੀਂ...",
+     "text": "ਮਹਿੰਗੀ ਫੋਟੋ! ਆਰੇ ਬਾਬਾ, ਅੱਜ-ਕੱਲ੍ਹ ਲੋਕ ਮੁਫ਼ਤ ਦੇ ਫਿਟਰ ਲਾ ਕੇ ਕੰਮ ਚਲਾ ਲੈਂਦੇ ਨੇ। ਫਾਲਤੂ ਖਰਚਾ!",
+     "en": "Expensive photo! These days people use free filters. Waste of money!",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "A debt note? But the writer burst into tears seeing it. I cry when I see my bills, but not like that...",
-     "shot": 6
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "old_woman",
+     "text": "ਤੂੰ ਇਹ ਸਭ ਕਿੱਥੋਂ ਜਾਣਿਆ?",
+     "en": "Where did you learn all this?",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "man",
+     "text": "ਮੇਰੇ ਕੰਨ ਬੜੇ ਤੇਜ਼ ਨੇ, ਕੀ ਰੇ! ਮੁਹੱਲੇ ਦਾ ਪੂਰਾ ਹਿਸਾਬ ਮੇਰੇ ਕੋਲ ਐ।",
+     "en": "My ears are very sharp! I have the full account of the neighborhood.",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "old_woman",
+     "text": "ਮੈਂ ਤਾਂ ਮਿਨੀ ਦੇ ਪਿਓ ਤੋਂ ਆਪ ਸੁਣਿਆ। ਜਦੋਂ ਰਹਮਤ ਵਾਪਸ ਆਇਆ, ਮਿਨੀ ਨੇ ਉਸਨੂੰ ਦੇਖਦਿਆਂ ਹੀ ਪਛਾਣ ਲਿਆ।",
+     "en": "I heard it from Mini's father. When Rehmat returned, Mini recognized him instantly.",
+     "fact": 6,
+     "lie": true,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "man",
+     "text": "ਪਛਾਣ ਲਿਆ? ਕਮਾਲ ਐ! ਇੰਨੀ ਵੱਡੀ ਬੱਚੀ ਹੋ ਗਈ ਫਿਰ ਵੀ ਯਾਦ ਸੀ।",
+     "en": "Recognized him? Amazing! She grew up but still remembered.",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "old_woman",
+     "text": "ਤੇ ਸੁਣੋ, ਲੇਖਕ ਨੇ ਆਪਣੀ ਧੀ ਦੇ ਵਿਆਹ ਦੇ ਖਰਚੇ ਵਿੱਚੋਂ ਪੈਸੇ ਕੱਟ ਕੇ ਰਹਮਤ ਨੂੰ ਦਿੱਤੇ।",
+     "en": "And listen, the author cut down his daughter's wedding expenses to give Rehmat money.",
+     "fact": 7,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "man",
+     "text": "ਵਿਆਹ ਦਾ budget ਕੱਟਿਆ? ਓ ਮਾਂ! ਇਹ ਬੜਾ ਵੱਡਾ risk ਐ, ਜੇ ਘਰਵਾਲੀ ਨੂੰ ਪਤਾ ਲੱਗ ਗਿਆ ਤਾਂ...",
+     "en": "Cut the wedding budget? Oh my! That's a huge risk, if the wife finds out...",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
     }
    ],
    "pauses": [
     5,
-    9
+    10
    ],
-   "practice": null,
-   "think": {
-    "old_woman": {
-     "text": "ਹੰਮ... ਰੁਕੋ, ਜ਼ਰਾ ਯਾਦ ਕਰਨ ਦਿਓ...",
-     "en": "Hmm... wait, let me remember...",
-     "clip": null
+   "missing": [
+    "places: mandap",
+    "wanted: elephant",
+    "wanted: handprint",
+    "wanted: photograph"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "people": [
+      {
+       "who": "mother",
+       "does": "think"
+      },
+      {
+       "who": "rahmat",
+       "does": "walk",
+       "holds": "bag"
+      }
+     ],
+     "things": [],
+     "mood": "fear"
     },
-    "man": {
-     "text": "ਅਰੇ, ਇਹ ਤਾਂ ਸੋਚਣਾ ਪਵੇਗਾ...",
-     "en": "Oh, this one needs some thought...",
-     "clip": null
+    {
+     "place": "market",
+     "people": [
+      {
+       "who": "rahmat",
+       "does": "talk",
+       "holds": "bag"
+      },
+      {
+       "who": "mini",
+       "does": "wow"
+      }
+     ],
+     "things": [],
+     "mood": "joy"
+    },
+    {
+     "place": "jail",
+     "people": [
+      {
+       "who": "rahmat",
+       "does": "sit",
+       "holds": "knife"
+      }
+     ],
+     "things": [],
+     "mood": "fight"
+    },
+    {
+     "place": "jail",
+     "people": [
+      {
+       "who": "rahmat",
+       "does": "read",
+       "holds": "letter"
+      }
+     ],
+     "things": [],
+     "mood": "love"
+    },
+    {
+     "place": "street",
+     "people": [
+      {
+       "who": "mini",
+       "does": "laugh"
+      },
+      {
+       "who": "rahmat",
+       "does": "talk"
+      }
+     ],
+     "things": [],
+     "mood": "joy"
+    },
+    {
+     "place": "office",
+     "people": [
+      {
+       "who": "father",
+       "does": "give",
+       "holds": "money"
+      },
+      {
+       "who": "rahmat",
+       "does": "bow"
+      }
+     ],
+     "things": [],
+     "mood": "money"
     }
-   },
-   "invite": {
-    "who": "old_woman",
-    "text": "ਕੀ ਰੇ, ਘੋਸ਼ ਬਾਬੂ ਤੁਸੀਂ ਵੀ ਕੁਝ ਬੋਲੋ! ਬਚਪਨ ਵਿੱਚ ਕਿਸ ਅਣਜਾਣ ਬੰਦੇ ਤੋਂ ਡਰ ਲੱਗਦਾ ਸੀ, ਜੋ ਬਾਅਦ ਵਿੱਚ ਚੰਗਾ ਨਿਕਲਿਆ?",
-    "clip": null,
-    "en": "Hey, you say something too! Which stranger did you fear as a kid who turned out to be nice?"
-   },
+   ],
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    184,
+    194
+   ],
    "text": [
     [
      184,
@@ -391,121 +474,18 @@
      "इस पैसे को दान करने के कारण हिसाब से उत्सव-समारोह के एक-दो अंगों को हटाना पड़ा। जैसा मैंने सोचा था, वैसा बिजली की रोशनी नहीं जला सका, बैंड-बाजा भी नहीं आया, अंतःपुर में महिलाएँ बहुत असंतोष व्यक्त करने लगीं, लेकिन मंगल-ज्योति में मेरा शुभ उत्सव उज्ज्वल हो उठा।"
     ]
    ],
-   "title_en": "Elephant in the Bag",
-   "missing": [
-    "things: rope"
-   ],
-   "shots": [
-    {
-     "place": "street",
-     "people": [
-      {
-       "who": "mini",
-       "does": "run"
-      },
-      {
-       "who": "rahmat",
-       "does": "stand",
-       "holds": "bag"
-      }
-     ],
-     "things": [],
-     "mood": "fear"
+   "think": {
+    "old_woman": {
+     "text": "ਹਮਮ... ਰੁਕੋ, ਜ਼ਰਾ ਯਾਦ ਕਰਨ ਦਿਓ...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
     },
-    {
-     "place": "street",
-     "people": [
-      {
-       "who": "mini",
-       "does": "laugh"
-      },
-      {
-       "who": "rahmat",
-       "does": "talk",
-       "holds": "bag"
-      }
-     ],
-     "things": [
-      "elephant"
-     ],
-     "mood": "joy"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "maa",
-       "does": "argue"
-      },
-      {
-       "who": "baba",
-       "does": "talk"
-      }
-     ],
-     "things": [],
-     "mood": "question"
-    },
-    {
-     "place": "street",
-     "people": [
-      {
-       "who": "rahmat",
-       "does": "walk"
-      }
-     ],
-     "things": [],
-     "mood": "sad"
-    },
-    {
-     "place": "street",
-     "people": [
-      {
-       "who": "rahmat",
-       "does": "laugh"
-      },
-      {
-       "who": "mini",
-       "does": "wow"
-      }
-     ],
-     "things": [],
-     "mood": "joy"
-    },
-    {
-     "place": "yard",
-     "people": [
-      {
-       "who": "rahmat",
-       "does": "stand"
-      },
-      {
-       "who": "mini",
-       "does": "dance"
-      }
-     ],
-     "things": [
-      "mandap"
-     ],
-     "mood": "joy"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "baba",
-       "does": "cry",
-       "holds": "letter"
-      },
-      {
-       "who": "rahmat",
-       "does": "give",
-       "holds": "letter"
-      }
-     ],
-     "things": [],
-     "mood": "sad"
+    "man": {
+     "text": "ਅਰੇ, ਇਹ ਤਾਂ ਸੋਚਣਾ ਪੈਣਾ...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
     }
-   ]
+   }
   }
  ],
  "lang": "pa"
