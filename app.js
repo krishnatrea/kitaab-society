@@ -214,7 +214,7 @@ async function library() {
   }));
     const own = [...mem.made.map(b => bookIn(b)), special(bare(ART.thing('madhubani', 'gift'), true), t('+ Apni kitaab'), '#/nayi'), special(bare(ART.hold('kalighat', 'letter'), HAND), t('+ Kaam ki baat'), '#/roz')];
   const mine = part(t('Tumhari kitaabein'), t('Jo kitaabein tumne banayi ya kisi ke link se kholi. Yeh sirf tumhe yahan dikhti hain.'), rack(full(own), t('Tumhari kitaabein')));
-  lib.append(sky(t('Library'), t('Har kitaab ek mohalla hai. Koi bhi kitaab uthao.')), 
+  lib.append(sky(t('Library'), t('Har kitaab ek mohalla hai. Koi bhi kitaab uthao.')), ...[recallCard()].filter(Boolean),
     part(t('Kahaniyan'), t('Har kahani ek alag lekhak ki, Bharat ke ek alag kone se.'), rack(full(shelfList.filter(b => b.kind !== 'skill').map(b => bookIn(b, '', writer(b)))), t('Kahaniyan'), 'names')),
     part(t('Kaam ki baatein'), t('Roz ke kaam ki chhoti chhoti kitaabein.'), rack(full(shelfList.filter(b => b.kind === 'skill').map(b => bookIn(b))), t('Kaam ki baatein'))),
     mine,
@@ -252,7 +252,7 @@ async function home(path) {
     const one = b.scenes.length === 1, arts = [...new Set(b.scenes.map(s => s.style))].filter(k => ART.STYLE[k]), jacket = [...shelfList, ...mem.made].find(x => x.book === path);
     top = sky(b.title, about, arts.length ? arts : STYLES, one ? galis.querySelector('.gali') : jacket && cover(jacket), ...c);
   }
-  land.append(top); if (galis.children.length) land.append(band('', '', galis)); const foot = band('', t('Kitaabein'), near); if (streaks) foot.firstChild.prepend(streaks); foot.firstChild.append(button('🎨 ' + t('Hamari kala kahan se aayi'), () => location.hash = '#/kala', 'art')); land.append(foot);
+  land.append(top); const asks = recallCard(); if (asks) land.append(asks); if (galis.children.length) land.append(band('', '', galis)); const foot = band('', t('Kitaabein'), near); if (streaks) foot.firstChild.prepend(streaks); foot.firstChild.append(button('🎨 ' + t('Hamari kala kahan se aayi'), () => location.hash = '#/kala', 'art')); land.append(foot);
   $('home').replaceChildren(land); $('home').hidden = false; $('lane').hidden = true; document.title = (b ? b.title + ' · ' : '') + 'Kitaab Society'; scrollTo({top: 0, behavior: 'instant'});
 }
 
@@ -609,7 +609,7 @@ async function play() {
 }
 // Any line, recorded or live: picture, words, voice, and a place in the memory of this talk.
 async function line(l, me) {
-  if (l.fact) told.add(l.fact); talk.push({who: l.who, text: l.text});
+  if (l.fact) told.add(l.fact); owe(l.fact); talk.push({who: l.who, text: l.text});
   const shot = l.shot ?? scene.lines.find(x => x.fact && x.fact === l.fact)?.shot; if (shot != null) picture(scene.shots[shot]);
   show(nb(l.who), l.text, l.en); lineButtons(l); await speak(l.who, l, me); await rest(200, me); return me === run;
 }
@@ -718,6 +718,63 @@ async function practice(me) {
   }
 }
 
+// ================= before you go: nobody leaves with a lie that the diary has not put right =================
+// Kept on the phone until it is shown, so it also waits for someone who closed the whole page. The diary clears it.
+function owe(id) {
+  const f = scene.lies.includes(id) && !st.done && fact(id); if (!f) return; const from = `${path}/${idx}`;
+  if (mem.owed?.from !== from) mem.owed = {from, title: scene.title, lies: []};
+  if (!mem.owed.lies.some(x => x.id === id)) mem.owed.lies.push({id, heard: f.rumour, heard_en: f.rumour_en || '', truth: f.fact, truth_en: f.fact_en || ''}); keep();
+}
+function beforeYouGo(here) {
+  const o = mem.owed; if (!o || o.from === here) return; delete mem.owed; keep();  // cleared first: it is never shown twice
+  $('byeS').textContent = `${o.title} · ${t('Is gali mein kya jhooth tha, aur sach kya hai:')}`;
+  $('byeN').replaceChildren(...o.lies.map(x => { const n = el('div', 'note lie'), d = el('div'); d.append(el('p', 'heard', x.heard), el('div', 't', x.heard_en), el('p', '', x.truth), el('div', 't', x.truth_en)); n.append(el('span', 'stamp', t('Jhooth')), d); return n; }));
+  $('bye').showModal(); $('bye').scrollTop = 0;
+}
+
+// ================= do you remember? A day after a lane, a neighbour asks what was true =================
+// Right: asked again after 3 days, then after 7, then never. Wrong: asked again the next day. Everything stays on this phone and costs nothing.
+const GAPS = [3, 7], ASK = 5, said = (s, id) => s.lines.find(l => l.fact === id)?.who, mix = a => a.map(x => [Math.random(), x]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
+const due = () => Object.entries(mem.recall ||= {}).filter(([, r]) => r.due <= dayOf()).sort((a, b) => a[1].due.localeCompare(b[1].due)).map(([k]) => k);
+let fresh = [];  // the lane whose diary was just opened, for whoever wants to try at once
+function learn() {
+  const ids = scene.facts.filter(f => said(scene, f.id)); mem.recall ||= {};
+  for (const f of ids) mem.recall[`${path}/${idx}/${f.id}`] ||= {due: dayOf(-1), step: 0, mark: f.book.mark.slice(0, 40)};
+  const lies = mix(ids.filter(f => scene.lies.includes(f.id))), rest = mix(ids.filter(f => !scene.lies.includes(f.id))); fresh = mix([...lies, ...rest].slice(0, ASK)).map(f => `${path}/${idx}/${f.id}`); keep();
+}
+function graded(key, right) {  // only a question whose day has come moves on: right after the diary everybody remembers
+  const r = mem.recall[key]; if (!r || r.due > dayOf()) return;
+  if (!right) { r.step = 0; r.due = dayOf(-1); } else if (r.step >= GAPS.length) r.due = '9999'; else { r.due = dayOf(-GAPS[r.step]); r.step++; } keep();
+}
+function recallCard() {
+  const n = Math.min(ASK, due().length); if (!n) return null; const c = el('div', 'card recall'), words = el('div');
+  words.append(el('h2', '', t('Yaad hai?')), el('p', '', t('Padosi aaj {n} sawaal poochhenge. Ek minute lagega.', {n}))); c.append(words, button(t('Shuru karo'), () => { location.hash = '#/yaad'; }, 'green')); return c;
+}
+async function recall(now) {
+  const me = ++view, list = []; await loadShelf();
+  for (const key of now && fresh.length ? fresh : due()) {
+    const [, p, i, id] = key.match(/^(.+)\/(\d+)\/(\d+)$/), b = await load(p).catch(e => e), s = b?.scenes?.[i], f = s?.facts.find(x => x.id === +id); if (me !== view) return;
+    if (!f || !said(s, +id) || f.book.mark.slice(0, 40) !== mem.recall[key]?.mark) { if (b?.scenes || b?.message === '404') { delete mem.recall[key]; keep(); } continue; }  // the book was made anew, or is gone
+    list.push({key, b, s, f, lie: s.lies.includes(f.id), who: said(s, f.id), p}); if (list.length === ASK) break;
+  }
+  const land = el('div', 'land'), box = el('div', 'card quiz'), stand = el('div', 'band'); box.setAttribute('aria-live', 'polite'); stand.append(box); land.append(stand); let k = 0;
+  const put = (...x) => { box.replaceChildren(...x); const h = box.querySelector('h2'); h.tabIndex = -1; h.focus({preventScroll: true}); }, row = (...x) => { const d = el('div', 'row'); d.append(...x); return d; };
+  const books = button(t('Kitaabein'), () => { location.hash = '#/library'; }, 'green');
+  const ask = n => {
+    const {b, s, f, lie, who, p, key} = list[n], face = el('div', 'asker'), art = artOf(s); face.innerHTML = ART.teller(s.style, who, s.tellers.indexOf(who) * 2); face.setAttribute('aria-hidden', 'true');
+    const top = el('p', 'sub', `${titleOf({book: p, title: b.title})} · ${n + 1} / ${list.length}`), line = el('p', 'line', `“${lie ? f.rumour : f.fact}”`), en = el('p', 't', (lie ? f.rumour_en : f.fact_en) || '');
+    const tell = pick => {
+      const right = pick === (lie ? 'lie' : 'true'); if (right) k++; graded(key, right); const page = el('blockquote', 'leafpage', f.book.mark); page.lang = 'hi';
+      const out = [face, top, el('h2', right ? 'right' : 'wrong', t(right ? 'Sahi yaad raha!' : lie ? 'Yeh jhooth tha.' : 'Yeh sach tha.')), line, en]; if (lie) { line.classList.add('heard'); out.push(el('p', 'line', f.fact), el('p', 't', f.fact_en || '')); }
+      put(...out, el('p', 'sub', `${t('Kitaab mein likha hai')} (${unit(b, f.book.page)}):`), page, row(button(t(n + 1 < list.length ? 'Agla sawaal' : 'Dekho kitna yaad raha'), () => n + 1 < list.length ? ask(n + 1) : end(), 'green')));
+    };
+    put(face, top, el('h2', '', t('Yaad hai, {who} ne kya kaha tha?', {who: name(who, art)})), line, en, row(button(t('Sach tha'), () => tell('true'), 'green'), button(t('Jhooth tha'), () => tell('lie')), button(t('Yaad nahi'), () => tell(''), 'soft')));
+  };
+  const end = () => put(el('p', 'big', `${k} / ${list.length}`), el('h2', '', t('{m} mein se {k} baatein yaad rahi.', {k, m: list.length})), el('p', '', t(now ? 'Yeh sab kal phir poochhenge.' : k < list.length ? 'Jo bhool gaye, woh kal phir poochhenge.' : 'Aaj ke sawaal ho gaye. Kal phir aana.')), row(books));
+  if (list.length) ask(0); else put(el('h2', '', t('Yaad hai?')), el('p', '', t('Aaj ke sawaal ho gaye. Kal phir aana.')), row(books));
+  page(t('Yaad hai?'), land);
+}
+
 // ================= the real page, and the secret diary =================
 let at = 0, looking = 0;
 function openPage(k, hit) {
@@ -737,7 +794,7 @@ async function proof(num, hit) {
 }
 const openFact = f => { openPage(Math.max(0, scene.text.findIndex(([n]) => n === f.book.page)), f.book.mark); if (story.lang) { $('bookF').textContent = f.fact; $('bookF').hidden = false; } }; // the page stays in the book's language, so say in yours what it proves
 function diary(trust) {
-  st.gold = !!st.gold || perfect(scene, st); st.done = true; save(); readToday(); const lies = scene.facts.filter(f => scene.lies.includes(f.id)), liars = new Set(lies.map(f => scene.lines.find(l => l.fact === f.id)?.who));
+  st.gold = !!st.gold || perfect(scene, st); st.done = true; delete mem.owed; save(); readToday(); learn(); $('now').hidden = !fresh.length; const lies = scene.facts.filter(f => scene.lies.includes(f.id)), liars = new Set(lies.map(f => scene.lines.find(l => l.fact === f.id)?.who));
   const count = () => [t('Jhooth the {n}, tumne pakde {k}.', {n: lies.length, k: st.found}), trust && t(liars.has(trust) ? '{who} par bharosa? Jhooth unhi ki baaton mein tha!' : '{who} par bharosa sahi tha.', {who: nb(trust)}), st.pages.length ? t('Tumne asli kitaab ke panne khole: {n}.', {n: st.pages.length}) : t('Ab asli panna kholkar dekho.')].filter(Boolean).join(' ');
   $('score').textContent = count();
   $('share').textContent = t('Score bhejo');
@@ -759,7 +816,7 @@ function diary(trust) {
 const leave = () => { location.hash = '#/' + path; };
 $('back').onclick = leave; $('out').onclick = () => { $('diary').close(); leave(); }; $('again').onclick = () => { $('diary').close(); play(); };
 $('langX').onclick = () => smooth(() => $('langs').close()); $('langs').onclick = e => { if (e.target === $('langs')) smooth(() => $('langs').close()); };
-$('bookX').onclick = () => $('book').close(); $('prevP').onclick = () => openPage(at - 1); $('nextP').onclick = () => openPage(at + 1);
+$('now').onclick = () => { $('diary').close(); location.hash = '#/yaad/abhi'; }; $('byeX').onclick = () => $('bye').close(); $('bookX').onclick = () => $('book').close(); $('prevP').onclick = () => openPage(at - 1); $('nextP').onclick = () => openPage(at + 1);
 $('pause').onclick = () => { paused = !paused; $('pause').textContent = t(paused ? 'Chalo' : 'Ruko'); };
 addEventListener('keydown', e => {  // on a keyboard, in a lane: Space stops and starts the gossip, Esc goes back to the book
   if ($('lane').hidden || document.querySelector('dialog[open]') || e.target.closest('input,textarea') || e.repeat || e.metaKey || e.ctrlKey || e.altKey) return;
@@ -770,8 +827,9 @@ $('enBtn').onclick = () => { mem.en = !mem.en; keep(); captions(); };
 function route() {
   menu();
   run++; hushNow(); document.querySelectorAll('dialog[open]').forEach(d => d.close());
-  const m = location.hash.match(/^#\/(books\/[a-z0-9-]+|made\/[\w-]{16})(?:\/(\d{1,2}))?$/), go = location.hash.match(/^#\/(aage|shelf|mera|kala)(?:\/([\w-]{4,64}))?$/);
+  const m = location.hash.match(/^#\/(books\/[a-z0-9-]+|made\/[\w-]{16})(?:\/(\d{1,2}))?$/), go = location.hash.match(/^#\/(aage|shelf|mera|kala)(?:\/([\w-]{4,64}))?$/); beforeYouGo(m?.[2] ? `${m[1]}/${+m[2]}` : '');
   if (/^(#\/?|#\/shuru)?$/.test(location.hash)) return landing();
+  else if (/^#\/yaad(\/abhi)?$/.test(location.hash)) return recall(location.hash.endsWith('abhi'));
   else if (go?.[1] === 'kala' && ART.STYLE[go[2]]) return artWorld(go[2]);
   else if (go?.[1] === 'kala') return artPage().then(() => go[2] && document.getElementById('kala-' + go[2])?.scrollIntoView({block: 'start'}));
   else if (go) { const [, where, id] = go, m = where === 'aage' && myBook('made/' + id); if (where === 'mera') return id ? takeShelf(id) : myShelf(); if (where === 'shelf' && id) return theirShelf(id); return nextFrom(m) ? newBook(false, m) : home(id ? 'made/' + id : 'books/nirmala'); }

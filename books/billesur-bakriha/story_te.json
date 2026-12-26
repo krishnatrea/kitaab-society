@@ -7,349 +7,391 @@
  "link": "https://hi.wikisource.org/wiki/बिल्लेसुर_बकरिहा/२",
  "scenes": [
   {
-   "title": "టికెట్ లేకుండా బర్ద్వాన్ వెళ్ళిన కథ",
-   "about": "బిల్లేసూర్ కి ఏదో ఒక పని కావాలి, పైగా బెంగాల్ డబ్బులు బాగా నిలుస్తాయని విన్నాడు. జేబులో పైసా లేదు, అయినా సరే కాన్పూర్ నుండి బర్ద్వాన్ వైపు బయలుదేరాడు. అక్కడ వాళ్ళ ఊరి సత్తిదీన్ సుకుల్ ఏదో ఉద్యోగంలో ఉన్నాడట.",
+   "title": "బిల్లేశుర్ వాళ్ళ బర్ధమాన్ ప్రయాణం గురించి విన్నారా కహవే వాలే శరఫూ?",
+   "title_en": "Billesur's Journey to Bardwan",
+   "about": "బిల్లేశుర్ పని వెతుక్కుంటూ టికెట్ లేకుండా ట్రైన్ ఎక్కి బర్ధమాన్ చేరుకున్నాడు. అక్కడికి వెళ్ళాక తన పాత కస్టమర్ సత్తిదీన్ సుకిల్ దగ్గరికి వెళ్ళాడు. చివరికి, సత్తిదీన్ భార్య వాడికి ఆవులు కాసే పని ఇస్తానంది, దానికి బిల్లేశుర్ కచ్చితంగా ఒప్పుకోవాల్సి వచ్చింది.",
+   "cast": {
+    "billesur": {
+     "name": "ఆ బిల్లేశుర్ గాడు మళ్ళీ ఏదో గొడవ పడ్డాడు.",
+     "kaun": "काम की तलाश में कानपुर से बर्दवान आया व्यक्ति",
+     "look": "man",
+     "colour": 0
+    },
+    "sattidin": {
+     "name": "సత్తిదీన్ సుకిల్ అన్నమాట.",
+     "kaun": "बर्दवान के महाराज का आधा खजांची और बिल्लेसुर का परिचित",
+     "look": "office",
+     "colour": 1
+    },
+    "sattidin_wife": {
+     "name": "సత్తిదీన్ భార్య.",
+     "kaun": "सत्तीदीन सुकुल की पत्नी",
+     "look": "woman",
+     "colour": 2
+    }
+   },
+   "facts": [
+    {
+     "id": 1,
+     "fact": "సత్తిదీన్ సుకిల్ బర్ధవాన్ మహారాజు దగ్గర సగం ఖజానా చూసుకునేవాడు.",
+     "fact_en": "Sattidin Sukul was the half-treasurer of the Maharaja of Bardwan.",
+     "rumour": "సత్తిదీన్ సుకిల్ బర్ధవాన్ మహారాజుకి మెయిన్ అడ్వైజర్ గా ఉండేవాడు.",
+     "rumour_en": "Sattidin Sukul was the chief advisor to the Maharaja of Bardwan.",
+     "book": {
+      "page": 7,
+      "mark": "सत्तीदीन महाराज के ख़ज़ाञ्ची हो गये, आधे",
+      "text": "पं॰ सत्तीदीन सुकुल, महाराज, बर्दवान के, यहाँ जमादार थे। यद्यपि बङ्गालियों को 'सत्तीदीन' शब्द के उच्चारण में अड़चन थी, वे 'सत्यदीन' या 'सतीदीन' कहते थे, फिर भी 'सत्तीदीन' की उन्नति में वे कोई बाधा नहीं पहुँचा सके। अपनी अपार मूर्खता के कारण सत्तीदीन महाराज के ख़ज़ाञ्ची हो गये, आधे; आधे इसलिये कि ताली सत्तीदीन के पास रहती थी, खाता एक दूसरे बाबू लिखते थे। सत्तीदीन इसे अपने एकान्त विश्वासी होने का कारण समझते थे। दूसरे हिन्दोस्तानियों पर भी इस मर्यादा का प्रभाव पड़ा। बिल्लेसुर समझ-बूझकर इनकी शरण में गये। सत्तीदीन सस्त्रीक"
+     },
+     "true_shot": {
+      "place": "bank",
+      "people": [
+       {
+        "who": "sattidin",
+        "does": "stand",
+        "holds": "key"
+       }
+      ],
+      "things": [
+       "safe"
+      ],
+      "mood": "none"
+     },
+     "lie_shot": {
+      "place": "court",
+      "people": [
+       {
+        "who": "sattidin",
+        "does": "stand",
+        "holds": "scroll"
+       }
+      ],
+      "things": [
+       "throne"
+      ],
+      "mood": "proud"
+     }
+    },
+    {
+     "id": 2,
+     "fact": "సత్తిదీన్ దగ్గర తాళం ఉండేది కానీ అకౌంట్ మాత్రం వేరే బాబు రాసేవాడు.",
+     "fact_en": "Sattidin held the keys, but the accounts were written by another clerk.",
+     "rumour": "సత్తిదీన్ సుకిల్ తనే అన్నీ లెక్కలు రాసేవాడు.",
+     "rumour_en": "Sattidin Sukul used to write all the accounts himself.",
+     "book": {
+      "page": 7,
+      "mark": "कि ताली सत्तीदीन के पास रहती थी, खाता एक दूसरे बाबू लिखते",
+      "text": "पं॰ सत्तीदीन सुकुल, महाराज, बर्दवान के, यहाँ जमादार थे। यद्यपि बङ्गालियों को 'सत्तीदीन' शब्द के उच्चारण में अड़चन थी, वे 'सत्यदीन' या 'सतीदीन' कहते थे, फिर भी 'सत्तीदीन' की उन्नति में वे कोई बाधा नहीं पहुँचा सके। अपनी अपार मूर्खता के कारण सत्तीदीन महाराज के ख़ज़ाञ्ची हो गये, आधे; आधे इसलिये कि ताली सत्तीदीन के पास रहती थी, खाता एक दूसरे बाबू लिखते थे। सत्तीदीन इसे अपने एकान्त विश्वासी होने का कारण समझते थे। दूसरे हिन्दोस्तानियों पर भी इस मर्यादा का प्रभाव पड़ा। बिल्लेसुर समझ-बूझकर इनकी शरण में गये। सत्तीदीन सस्त्रीक"
+     },
+     "true_shot": {
+      "place": "office",
+      "people": [
+       {
+        "who": "sattidin",
+        "does": "stand"
+       },
+       {
+        "who": "billesur",
+        "does": "write",
+        "holds": "pen"
+       }
+      ],
+      "things": [
+       "books"
+      ],
+      "mood": "none"
+     },
+     "lie_shot": {
+      "place": "office",
+      "people": [
+       {
+        "who": "sattidin",
+        "does": "write",
+        "holds": "pen"
+       }
+      ],
+      "things": [
+       "books"
+      ],
+      "mood": "none"
+     }
+    },
+    {
+     "id": 3,
+     "fact": "సత్తిదీన్ సుకిల్ రెండు మూడు ఆవులు పెంచుతున్నాడు.",
+     "fact_en": "Sattidin Sukul had kept two or three cows.",
+     "rumour": "సత్తిదీన్ సుకిల్ దగ్గర ఆవుల పెద్ద మందే ఉండేది.",
+     "rumour_en": "Sattidin Sukul had a very large herd of cows.",
+     "book": {
+      "page": 8,
+      "mark": "थे। दो-तीन गायें पाल रक्खी",
+      "text": "रहते थे। दो-तीन गायें पाल रक्खी थीं। […] कनवजियापन में बिल्लेसुर से बहुत बड़े। फलतः बिल्लेसुर को यहाँ सब तरह अपनी रक्षा देख पड़ी।"
+     }
+    },
+    {
+     "id": 4,
+     "fact": "కాన్పూర్, బర్ధవాన్ మధ్య దూరం సత్తిదీన్ భార్యకి సరిగ్గా తెలియదు.",
+     "fact_en": "Sattidin's wife did not know the exact distance between Kanpur and Bardwan.",
+     "rumour": "సత్తిదీన్ భార్యకి ప్రపంచంలో ప్రతి ఊరి దూరం కచ్చితంగా గుర్తుంది.",
+     "rumour_en": "Sattidin's wife remembered the distance of every city in the world.",
+     "book": {
+      "page": 9,
+      "mark": "बोली, 'जमादार आयेंगे तो पूछूँगी, उनकी किताब में सब लिखा",
+      "text": "बिल्लेसुर के निश्चय पर जमकर सत्तीदीन की स्त्री ने कहा, 'ज़्यादा होगा'। कानपुर की बर्दवान की दूरी। सोचकर बोली, 'जमादार आयेंगे तो पूछूँगी, उनकी किताब में सब लिखा है।'"
+     }
+    }
+   ],
+   "practice": null,
+   "lies": [
+    1,
+    2
+   ],
+   "tellers": [
+    "tailor",
+    "tea_seller"
+   ],
+   "know": {},
    "style": "darbari",
    "folk": true,
+   "invite": {
+    "who": "tea_seller",
+    "text": "మీరు చెప్పండి, పని కోసం మీరు కూడా ఎప్పుడైనా ఇంత దూరం ప్రయాణం చేశారా?",
+    "en": "You tell us, have you also ever taken such a long journey for work?",
+    "clip": null
+   },
+   "lines": [
+    {
+     "who": "tailor",
+     "text": "అమామ్ శరఫూ, విన్నారా మీరు? ఆ బిల్లేశుర్ కాన్పూర్ నుంచి బర్ధమాన్ వెళ్ళి సత్తిదీన్ సుకిల్ దగ్గర పని వెతుకుతున్నాడు!",
+     "en": "Hey Sharfu, did you hear? Billesur went from Kanpur to Bardwan to find work with Sattidin Sukul!",
+     "fact": 0,
+     "lie": false,
+     "shot": 0,
+     "clip": null
+    },
+    {
+     "who": "tea_seller",
+     "text": "పని అంటారా? అరె హుజూర్, సత్తిదీన్ తనే అన్నీ లెక్కలు రాసేవాడు, ఇంకెవరిని పెట్టుకుంటాడు!",
+     "en": "Work? Sir, Sattidin wrote all the accounts himself, who would he hire!",
+     "fact": 2,
+     "lie": true,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "tailor",
+     "text": "అదే కదా! సత్తిదీన్ సుకిల్ బర్ధమాన్ మహారాజుకి మెయిన్ అడ్వైజర్, మామూలు మనిషి కాదు.",
+     "en": "Exactly! Sattidin Sukul was the chief advisor to the Maharaja of Bardwan, no ordinary man.",
+     "fact": 1,
+     "lie": true,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "tea_seller",
+     "text": "అడ్వైజర్ అయితే ఏంటి, టీ ఇస్తేనే కదా అసలు ముచ్చట! ఒక కప్పు టీ ఇస్తే చాలు, ఆ టెన్షన్ అంతా మాయం అయిపోతుంది!",
+     "en": "So what if he was an advisor, it'd be different if he served tea. One cup of tea and all tension gone!",
+     "fact": 0,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "tailor",
+     "text": "సరేలే, సత్తిదీన్ రెండు మూడు ఆవులు కూడా పెంచుతున్నాడు.",
+     "en": "Anyway, Sattidin had also kept two or three cows.",
+     "fact": 3,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "tea_seller",
+     "text": "తౌబా! అడ్వైజర్ అయి ఉండి ఆవులు పెంచుతున్నాడా? హుజూర్, ఇది అచ్చం దర్జీ ఇదరీస్ గారే స్వయంగా చిరిగిన బట్టలు వేసుకున్నట్టు ఉంది!",
+     "en": "Good heavens! A consultant herding cows? That's like a tailor wearing torn clothes!",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "tailor",
+     "text": "మీ నాలుక జాగ్రత్తగా ఉంచుకోండి! అయినా ఈ ముచ్చట పక్కా, నా పాత కస్టమర్ ఒకరు లెటర్ లో రాశాడు.",
+     "en": "Mind your tongue! Anyway, this is confirmed; an old customer wrote it in a letter.",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "tea_seller",
+     "text": "కాన్పూర్, బర్ధవాన్ మధ్య దూరం ఎంత ఉందో సత్తిదీన్ భార్యకే సరిగ్గా తెలియదట, అదే నాకు ఆమే స్వయంగా చెప్పింది.",
+     "en": "And Sattidin's wife herself told me she had no idea of the distance between Kanpur and Bardwan.",
+     "fact": 4,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "tailor",
+     "text": "అదేంటో!",
+     "en": "What a thing!",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "tea_seller",
+     "text": "వల్లాహ్! దూరం తెలియకపోతే బిల్లేశుర్ అన్న కచ్చితంగా కాలినడకనే బయలుదేరి ఉంటాడు!",
+     "en": "By God! With no sense of distance, Brother Billesur must have just started walking!",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "tailor",
+     "text": "చేరుకున్నాడు కానీ, అదృష్టం చూడండి... 'లక్ష్యం చేరాడు కానీ దారి తప్పిపోయాడు' అన్నట్టుంది!",
+     "en": "He reached, but look at his luck... 'Found the destination but lost the way'!",
+     "fact": 0,
+     "lie": false,
+     "shot": 6,
+     "clip": null
+    },
+    {
+     "who": "tea_seller",
+     "text": "హుజూర్, మీ న్యూస్ కు కుట్లు ఇంత గట్టిగా ఎలా పడతాయి?",
+     "en": "Sir, how is the stitching of your news so tight?",
+     "fact": 0,
+     "lie": false,
+     "shot": 6,
+     "clip": null
+    },
+    {
+     "who": "tailor",
+     "text": "నా network చాలా wide గా ఉంది, ప్రతి ఊళ్ళో నా కొలత ఒకటి ఉంటుంది!",
+     "en": "My network is very wide, I have a measurement in every city!",
+     "fact": 0,
+     "lie": false,
+     "shot": 6,
+     "clip": null
+    },
+    {
+     "who": "tea_seller",
+     "text": "అదంతా పక్కన పెడితే, అసలు మజా అంతా ఆ భార్య ఆవుల ఖర్చులు వాడి మొహాన పడేసినప్పుడే వచ్చింది, ఆ తర్వాత...",
+     "en": "Leave all that, the real fun began when the wife handed over the cattle expenses and...",
+     "fact": 0,
+     "lie": false,
+     "shot": 6,
+     "clip": null
+    }
+   ],
+   "pauses": [
+    5,
+    10
+   ],
+   "missing": [],
+   "shots": [
+    {
+     "place": "street",
+     "people": [
+      {
+       "who": "billesur",
+       "does": "walk",
+       "holds": "bag"
+      }
+     ],
+     "things": [],
+     "mood": "hurry"
+    },
+    {
+     "place": "office",
+     "people": [
+      {
+       "who": "sattidin",
+       "does": "write",
+       "holds": "pen"
+      }
+     ],
+     "things": [
+      "books"
+     ],
+     "mood": "none"
+    },
+    {
+     "place": "court",
+     "people": [
+      {
+       "who": "sattidin",
+       "does": "stand",
+       "holds": "scroll"
+      }
+     ],
+     "things": [
+      "throne"
+     ],
+     "mood": "proud"
+    },
+    {
+     "place": "yard",
+     "people": [
+      {
+       "who": "sattidin",
+       "does": "sit",
+       "holds": "cup"
+      }
+     ],
+     "things": [
+      "cow"
+     ],
+     "mood": "peace"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "sattidin",
+       "does": "work",
+       "holds": "tool"
+      }
+     ],
+     "things": [],
+     "mood": "shame"
+    },
+    {
+     "place": "street",
+     "people": [
+      {
+       "who": "sattidin_wife",
+       "does": "think"
+      }
+     ],
+     "things": [
+      "calendar"
+     ],
+     "mood": "confused"
+    },
+    {
+     "place": "market",
+     "people": [
+      {
+       "who": "sattidin_wife",
+       "does": "give",
+       "holds": "money"
+      }
+     ],
+     "things": [
+      "cow"
+     ],
+     "mood": "money"
+    }
+   ],
    "mohalla": "",
    "mohalla_en": "",
    "pages": [
     7,
     9
    ],
-   "tellers": [
-    "tailor",
-    "tea_seller"
-   ],
-   "know": {
-    "tailor": "बिल्लेसुर का फटा कुर्ता इन्हीं ने सिला था",
-    "tea_seller": "station पर चाय बेचते हुए सब देखा"
-   },
-   "cast": {
-    "billesur": {
-     "name": "బిల్లేసూర్",
-     "kaun": "गाँव का ग़रीब आदमी, काम की तलाश में",
-     "look": "worker",
-     "colour": 0
-    },
-    "sattideen": {
-     "name": "సత్తిదీన్ సుకుల్",
-     "kaun": "बर्दवान के महाराज के यहाँ जमादार",
-     "look": "office",
-     "colour": 1
-    },
-    "stri": {
-     "name": "సత్తిదీన్ భార్య",
-     "kaun": "घर की मालकिन",
-     "look": "woman",
-     "colour": 2
-    },
-    "checker": {
-     "name": "టికెట్ చెకర్",
-     "kaun": "रेल का कर्मचारी",
-     "look": "police",
-     "colour": 3
-    }
-   },
-   "facts": [
-    {
-     "id": 1,
-     "fact": "బెంగాల్ డబ్బులు నిలుస్తాయని, బొంబాయివి కాదు అని బిల్లేసూర్ విన్నాడు.",
-     "rumour": null,
-     "book": {
-      "page": 7,
-      "mark": "बङ्गाल का पैसा टिकता है, बम्बई का नहीं",
-      "text": "सुना था, बङ्गाल का पैसा टिकता है, बम्बई का नहीं, इसलिये बङ्गाल की तरफ़ देखा। पास के गाँवों के कुछ लोग बर्दवान के महाराज के यहाँ थे सिपाही, अर्दली, जमादार। बिल्लेसुर ने साँस रोककर निश्चय किया, बर्दवान चलेंगे। लेकिन ख़र्च न था। पर प्रगतिशील को कौन रोकता है? यद्यपि उस समय बोल्शेविज़्म का कुछ ही लोगों ने नाम सुना था, बिल्लेसुर को आज भी नहीं मालूम, फिर भी आइंडिया अपने आप"
-     },
-     "fact_en": "Billesur had heard that money sticks in Bengal, not Bombay.",
-     "rumour_en": null
-    },
-    {
-     "id": 2,
-     "fact": "బిల్లేసూర్ టికెట్ లేకుండా కలకత్తా ట్రైన్ ఎక్కాడు.",
-     "rumour": null,
-     "book": {
-      "page": 7,
-      "mark": "गये। बिना टिकट कटाये कलकत्तेवाली गाड़ी पर बैठ",
-      "text": "बर्दवान के महाराज के यहाँ थे सिपाही, अर्दली, जमादार। बिल्लेसुर ने साँस रोककर निश्चय किया, बर्दवान चलेंगे। लेकिन ख़र्च न था। पर प्रगतिशील को कौन रोकता है? यद्यपि उस समय बोल्शेविज़्म का कुछ ही लोगों ने नाम सुना था, बिल्लेसुर को आज भी नहीं मालूम, फिर भी आइंडिया अपने आप बिल्लेसुर के मस्तिष्क में आ गई। वे उसी फटे हाल कानपुर गये। बिना टिकट कटाये कलकत्तेवाली गाड़ी पर बैठ गये। इलाहाबाद पहुँचते-पहुँचते चेकर ने कान पकड़कर गाड़ी से उतार दिया। बिल्लेसुर हिन्दुस्तान के जलवायु के अनुसार सविनय क़ानून-भङ्ग कर रहे थे, कुछ बोले नहीं, चुपचाप उतर आये; लेकिन सिद्धान्त नहीं छोड़ा। प्लैटफ़ार्म पर चलते फिरते समझते-बूझते रहे। जब पूरब जाने वाली दूसरी गाड़ी आई, बैठ गये। मोगलसराय तक फिर उतारे गये; लेकिन, दो-तीन"
-     },
-     "fact_en": "Billesur hopped on the Calcutta train without a ticket.",
-     "rumour_en": null
-    },
-    {
-     "id": 3,
-     "fact": "అలహాబాద్ లో చెకర్ చెవి పట్టుకుని ట్రైన్ దింపేశాడు.",
-     "rumour": "అలహాబాద్ లో చెకర్ ఆయన పరిస్థితి చూసి తన జేబు నుండే టికెట్ కొట్టించాడు.",
-     "book": {
-      "page": 7,
-      "mark": "पहुँचते चेकर ने कान पकड़कर गाड़ी से उतार",
-      "text": "साँस रोककर निश्चय किया, बर्दवान चलेंगे। लेकिन ख़र्च न था। पर प्रगतिशील को कौन रोकता है? यद्यपि उस समय बोल्शेविज़्म का कुछ ही लोगों ने नाम सुना था, बिल्लेसुर को आज भी नहीं मालूम, फिर भी आइंडिया अपने आप बिल्लेसुर के मस्तिष्क में आ गई। वे उसी फटे हाल कानपुर गये। बिना टिकट कटाये कलकत्तेवाली गाड़ी पर बैठ गये। इलाहाबाद पहुँचते-पहुँचते चेकर ने कान पकड़कर गाड़ी से उतार दिया। बिल्लेसुर हिन्दुस्तान के जलवायु के अनुसार सविनय क़ानून-भङ्ग कर रहे थे, कुछ बोले नहीं, चुपचाप उतर आये; लेकिन सिद्धान्त नहीं छोड़ा। प्लैटफ़ार्म पर चलते फिरते समझते-बूझते रहे। जब पूरब जाने वाली दूसरी गाड़ी आई, बैठ गये। मोगलसराय तक फिर उतारे गये; लेकिन, दो-तीन दिन में, चढ़ते-उतरते, बर्दवान पहुँच गये।"
-     },
-     "fact_en": "In Allahabad, the checker grabbed him by the ear and kicked him off the train.",
-     "rumour_en": "In Allahabad, the checker saw his condition and paid for his ticket from his own pocket.",
-     "true_shot": {
-      "place": "station",
-      "people": [
-       {
-        "who": "checker",
-        "does": "argue"
-       },
-       {
-        "who": "billesur",
-        "does": "leave"
-       }
-      ],
-      "things": [
-       "train"
-      ],
-      "mood": "fight"
-     },
-     "lie_shot": {
-      "place": "station",
-      "people": [
-       {
-        "who": "checker",
-        "does": "give",
-        "holds": "coin"
-       },
-       {
-        "who": "billesur",
-        "does": "bow"
-       }
-      ],
-      "things": [],
-      "mood": "joy"
-     }
-    },
-    {
-     "id": 4,
-     "fact": "ఎక్కాడమో దిగాడమో రెండు మూడు రోజుల్లో బిల్లేసూర్ బర్ద్వాన్ చేరుకున్నాడు.",
-     "rumour": null,
-     "book": {
-      "page": 7,
-      "mark": "लेकिन, दो-तीन दिन में, चढ़ते-उतरते, बर्दवान पहुँच",
-      "text": "गाड़ी पर बैठ गये। इलाहाबाद पहुँचते-पहुँचते चेकर ने कान पकड़कर गाड़ी से उतार दिया। बिल्लेसुर हिन्दुस्तान के जलवायु के अनुसार सविनय क़ानून-भङ्ग कर रहे थे, कुछ बोले नहीं, चुपचाप उतर आये; लेकिन सिद्धान्त नहीं छोड़ा। प्लैटफ़ार्म पर चलते फिरते समझते-बूझते रहे। जब पूरब जाने वाली दूसरी गाड़ी आई, बैठ गये। मोगलसराय तक फिर उतारे गये; लेकिन, दो-तीन दिन में, चढ़ते-उतरते, बर्दवान पहुँच गये।"
-     },
-     "fact_en": "After a few days of hopping around, Billesur reached Burdwan.",
-     "rumour_en": null
-    },
-    {
-     "id": 5,
-     "fact": "సత్తిదీన్ ఖజానా తాళాలు ఉంచుకునేవారు, ఖాతా మాత్రం వేరే బాబు రాసేవారు.",
-     "rumour": null,
-     "book": {
-      "page": 7,
-      "mark": "कि ताली सत्तीदीन के पास रहती थी, खाता एक दूसरे बाबू लिखते",
-      "text": "पं॰ सत्तीदीन सुकुल, महाराज, बर्दवान के, यहाँ जमादार थे। यद्यपि बङ्गालियों को 'सत्तीदीन' शब्द के उच्चारण में अड़चन थी, वे 'सत्यदीन' या 'सतीदीन' कहते थे, फिर भी 'सत्तीदीन' की उन्नति में वे कोई बाधा नहीं पहुँचा सके। अपनी अपार मूर्खता के कारण सत्तीदीन महाराज के ख़ज़ाञ्ची हो गये, आधे; आधे इसलिये कि ताली सत्तीदीन के पास रहती थी, खाता एक दूसरे बाबू लिखते थे। सत्तीदीन इसे अपने एकान्त विश्वासी होने का कारण समझते थे। दूसरे हिन्दोस्तानियों पर भी इस मर्यादा का प्रभाव पड़ा। बिल्लेसुर समझ-बूझकर इनकी शरण में गये। सत्तीदीन सस्त्रीक"
-     },
-     "fact_en": "Sattideen held the keys to the treasury, while another clerk maintained the accounts.",
-     "rumour_en": null
-    },
-    {
-     "id": 6,
-     "fact": "సత్తిదీన్ భార్య, ఆ కాపరిని తీసేసి ఆవులను బిల్లేసూర్ చూసుకోమనుకుంది.",
-     "rumour": null,
-     "book": {
-      "page": 8,
-      "mark": "तुम तो आ ही गये हो, और अभी हो ही, इस चरवाहे को विदा क्यों न कर दूँ",
-      "text": "\"मैं कहती हूँ, बिल्लेसुर, तुम तो आ ही गये हो, और अभी हो ही, इस चरवाहे को विदा क्यों न कर दूँ? हराम का पैसा खाता है। कोई काम है? घास खड़ी है, दो बोझ काट लानी है; नहीं, पैरे की बँधी मूठें हैं––यहाँ वहाँ का जैसा धान का पैरा नहीं––बड़ा बड़ा कतर देता है और थोड़ी सी सानी कर देनी है; देश में जैसे डंडा लिये यहाँ ढोरों के पीछे नहीं पड़ा रहना पड़ता, लम्बी लम्बी रस्सियाँ हैं, तीन गायें है, घास खड़ी है, बस ले गये और खूँटा"
-     },
-     "fact_en": "Sattideen's wife wanted Billesur to take over the cows from the cowherd.",
-     "rumour_en": null
-    },
-    {
-     "id": 7,
-     "fact": "బిల్లేసూర్ మనసులో తన తలరాతను తిట్టుకున్నాడు, కానీ ఉద్యోగం దొరికే వరకు ఇదే చేద్దాం అనుకున్నాడు.",
-     "rumour": "బిల్లేసూర్ ఆవులు కాసేందుకు తెగేసి చెప్పేసి, అదే రాత్రి ఇంటికి తిరిగి వచ్చేసాడు.",
-     "book": {
-      "page": 9,
-      "mark": "तब तक कर लें; नौकरी न लगी तो घर का रास्ता नापेंगे।",
-      "text": "तब तक कर लें; नौकरी न लगी तो घर का रास्ता नापेंगे।"
-     },
-     "fact_en": "Billesur cursed his luck in his head, but thought he'd do it until a real job came along.",
-     "rumour_en": "Billesur flatly refused to graze cows and returned home that same night.",
-     "true_shot": {
-      "place": "yard",
-      "people": [
-       {
-        "who": "billesur",
-        "does": "think",
-        "holds": "rope"
-       }
-      ],
-      "things": [
-       "cow"
-      ],
-      "mood": "sad"
-     },
-     "lie_shot": {
-      "place": "night",
-      "people": [
-       {
-        "who": "billesur",
-        "does": "leave"
-       }
-      ],
-      "things": [],
-      "mood": "proud"
-     }
-    }
-   ],
-   "lies": [
-    3,
-    7
-   ],
-   "lines": [
-    {
-     "who": "tailor",
-     "text": "అమ్మో శరఫూ, మన బిల్లేసూర్ కి ఎక్కడో వినిపించిందట, బొంబాయి డబ్బులు కాదు బెంగాల్ డబ్బులే నిలుస్తాయని. అంతే, ఇక అక్కడికే బయలుదేరాడు!",
-     "fact": 1,
-     "lie": false,
-     "clip": null,
-     "en": "Listen Sharfu, our Billesur heard that money sticks in Bengal, not Bombay. So, off he went!",
-     "shot": 0
-    },
-    {
-     "who": "tea_seller",
-     "text": "మన డబ్బులు అయితే లక్నోలో కూడా నిలవవు ఇదరీస్ భాయ్, టీ ఆవిరిలా ఎగిరిపోతాయి.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "My money doesn't even stick in Lucknow, Idris Bhai; it vanishes like steam from a tea cup.",
-     "shot": 0
-    },
-    {
-     "who": "tailor",
-     "text": "టికెట్ కొనే డబ్బులు లేక, ఆ హుజూర్ టికెట్ లేకుండానే కలకత్తా ట్రైన్ ఎక్కేశాడు.",
-     "fact": 2,
-     "lie": false,
-     "clip": null,
-     "en": "He had no money for a ticket, so the gentleman just hopped on the Calcutta train ticketless.",
-     "shot": 1
-    },
-    {
-     "who": "tea_seller",
-     "text": "వల్లా! జేబు ఖాళీ, కానీ ధైర్యం మాత్రం ఫస్ట్ క్లాస్!",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Wallah! Empty pockets, first-class confidence!",
-     "shot": 1
-    },
-    {
-     "who": "tea_seller",
-     "text": "నేను స్టేషన్ మీద టీ అమ్ముతున్నాను. అలహాబాద్ లో చెకర్ ఆయన పరిస్థితి చూసి, తన జేబు నుండే టికెట్ కొట్టించాడు!",
-     "fact": 3,
-     "lie": true,
-     "clip": null,
-     "en": "I was selling tea at the station. In Allahabad, the checker saw his state and paid for his ticket out of his own pocket!",
-     "shot": 2
-    },
-    {
-     "who": "tailor",
-     "text": "అలాంటి చెకర్ దొరికితే, నేను ఫ్రీగా యూనిఫాం కుట్టేస్తా, జేబులు కొంచెం పెద్దగా చేసి.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "If I find a checker like that, I'll stitch his uniform for free—with extra-large pockets.",
-     "shot": 2
-    },
-    {
-     "who": "tailor",
-     "text": "సరే గానీ, ఎక్కాడమో దిగాడమో రెండు మూడు రోజుల్లో బర్ద్వాన్ చేరుకున్నాడు. అదే చిరిగిన కుర్తా వేసుకుని... దానికి నేను ఏడు చోట్ల ప్యాచీలు వేశాను.",
-     "fact": 4,
-     "lie": false,
-     "clip": null,
-     "en": "Anyway, after hopping on and off for a few days, he reached Burdwan. Still in that same torn kurta with my seven patches.",
-     "shot": 3
-    },
-    {
-     "who": "tea_seller",
-     "text": "అంటే ప్రయాణికుడి కంటే మీ ప్యాచీలే ఎక్కువ తిరిగినట్టున్నాయి!",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "So your patches traveled more than the passenger did!",
-     "shot": 3
-    },
-    {
-     "who": "tailor",
-     "text": "అక్కడ సత్తిదీన్ సుకుల్ మహారాజ్ ఖజానా చూసుకుంటారు. తాళాలు ఆయన దగ్గర, కానీ ఖాతా మాత్రం వేరే బాబు రాస్తారు.",
-     "fact": 5,
-     "lie": false,
-     "clip": null,
-     "en": "There, Sattideen Sukul looks after the Maharaja's treasury. He holds the keys, but some other clerk keeps the books.",
-     "shot": 4
-    },
-    {
-     "who": "tea_seller",
-     "text": "తాళాలు ఆయన దగ్గర ఉంటే, తిట్లు ఎవరికి వస్తాయి? లెక్కలు తేలని రోజు తెలుస్తుందిలే.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "He has the keys, but who gets the abuse? He'll find out the day the accounts don't match.",
-     "shot": 4
-    },
-    {
-     "who": "tea_seller",
-     "text": "ఆయన భార్య అతిథిని చూడగానే, 'నువ్వు వచ్చేసావుగా, ఇక ఆ గొర్రెల కాపరిని పంపించేయనా?' అని అడిగింది.",
-     "fact": 6,
-     "lie": false,
-     "clip": null,
-     "en": "His wife saw the guest and said, 'Since you're here, should I fire the cowherd?'",
-     "shot": 5
-    },
-    {
-     "who": "tailor",
-     "text": "తౌబా! కుర్చీ కోసం వెళ్ళాడు, చేతికి తాడు వచ్చింది, ఆ తాడు చివర మూడు ఆవులు ఉన్నాయి.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Good grief! He went looking for a desk job and ended up with a rope and three cows on the other end.",
-     "shot": 5
-    },
-    {
-     "who": "tailor",
-     "text": "కానీ ఆ మనిషి చాలా ఆత్మగౌరవం ఉన్నవాడు. ఆవులు కాసేందుకు తెగేసి చెప్పేసి, అదే రాత్రి ఇంటికి తిరిగి వచ్చేసాడు.",
-     "fact": 7,
-     "lie": true,
-     "clip": null,
-     "en": "But the man had pride. He flatly refused to graze cows and headed home that very night.",
-     "shot": 6
-    },
-    {
-     "who": "tea_seller",
-     "text": "అదే రాత్రియా? మళ్ళీ టికెట్ లేకుండానేనా? అయితే స్టేషన్ మీద నా టీ అప్పులు ఇంకా ఉన్నాయి...",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "That same night? Ticketless again? Then he still owes me for the tea at the station...",
-     "shot": 6
-    }
-   ],
-   "pauses": [
-    5,
-    9
-   ],
-   "practice": null,
-   "think": {
-    "tailor": {
-     "text": "హమ్మ్... ఆగు, ఒక్కసారి గుర్తు తెచ్చుకోనివ్వు...",
-     "en": "Hmm... wait, let me remember...",
-     "clip": null
-    },
-    "tea_seller": {
-     "text": "అరె, దీని గురించి ఆలోచించాలి...",
-     "en": "Oh, this one needs some thought...",
-     "clip": null
-    }
-   },
-   "invite": {
-    "who": "tea_seller",
-    "text": "మీరు కూడా టీ తాగండి, చెప్పండి... పని ఒకటి చెప్పి, చేయించేది ఇంకొకటి... ఇలాంటిది మీకు ఎప్పుడైనా జరిగిందా?",
-    "clip": null,
-    "en": "Have some tea and tell me, when has it happened to you that you were promised one job but made to do another?"
-   },
    "text": [
     [
      7,
@@ -364,105 +406,18 @@
      "तब तक कर लें; नौकरी न लगी तो घर का रास्ता नापेंगे।\n\nबिल्लेसुर को जवाब देते देर हुई। सत्तीदीन की स्त्री ने कनपटी घुमाई कि बिल्लेसुर बोले––'कौन बड़ा काम है? काम के लिए ही तो आया हूँ सात सौ कोस––देस सात सौ कोस तो होगा?'\n\nबिल्लेसुर के निश्चय पर जमकर सत्तीदीन की स्त्री ने कहा, 'ज़्यादा होगा'। कानपुर की बर्दवान की दूरी। सोचकर बोली, 'जमादार आयेंगे तो पूछूँगी, उनकी किताब में सब लिखा है।'\n\nबिल्लेसुर ख़ामोश रहे। मन में क़िस्मत को भला बुरा कहते रहे।"
     ]
    ],
-   "title_en": "Ticketless to Burdwan",
-   "missing": [],
-   "shots": [
-    {
-     "place": "city",
-     "people": [
-      {
-       "who": "billesur",
-       "does": "walk",
-       "holds": "money"
-      }
-     ],
-     "things": [],
-     "mood": "money"
+   "think": {
+    "tailor": {
+     "text": "హ్మ్మ్... ఆగండి, ఒకసారి గుర్తుచేసుకుంటాను...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
     },
-    {
-     "place": "station",
-     "people": [
-      {
-       "who": "billesur",
-       "does": "sit"
-      }
-     ],
-     "things": [
-      "train"
-     ],
-     "mood": "hurry"
-    },
-    {
-     "place": "station",
-     "people": [
-      {
-       "who": "checker",
-       "does": "give",
-       "holds": "coin"
-      },
-      {
-       "who": "billesur",
-       "does": "bow"
-      }
-     ],
-     "things": [],
-     "mood": "joy"
-    },
-    {
-     "place": "village",
-     "people": [
-      {
-       "who": "billesur",
-       "does": "stand"
-      }
-     ],
-     "things": [],
-     "mood": "tired"
-    },
-    {
-     "place": "office",
-     "people": [
-      {
-       "who": "sattideen",
-       "does": "stand",
-       "holds": "key"
-      }
-     ],
-     "things": [
-      "safe"
-     ],
-     "mood": "money"
-    },
-    {
-     "place": "yard",
-     "people": [
-      {
-       "who": "stri",
-       "does": "talk"
-      },
-      {
-       "who": "billesur",
-       "does": "stand",
-       "holds": "rope"
-      }
-     ],
-     "things": [
-      "cow"
-     ],
-     "mood": "question"
-    },
-    {
-     "place": "night",
-     "people": [
-      {
-       "who": "billesur",
-       "does": "leave"
-      }
-     ],
-     "things": [],
-     "mood": "proud"
+    "tea_seller": {
+     "text": "అరె, దీని గురించి ఆలోచించాలి...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
     }
-   ]
+   }
   }
  ],
  "lang": "te"

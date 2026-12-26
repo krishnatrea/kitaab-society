@@ -354,3 +354,8 @@ label.btn:focus-within{outline:3px solid #2b6cd4;outline-offset:2px}
 .wall .tags a{display:inline-flex;align-items:center;min-height:32px;padding:3px 11px;background:#fff8e4;color:#3a120c;border:2px solid var(--ink);border-radius:99px;font-size:14px;font-weight:700;line-height:1.2;text-decoration:none}.wall .tags a:is(:hover,:focus-visible){background:#f2b21c}
 @media(min-width:1024px){.library .wall{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:759px){.library .wall{grid-template-columns:1fr;gap:38px;padding-top:26px}.wall figcaption{margin:12px 6px 0;padding:12px 14px 14px}.wall .name{font-size:20px}.wall .tags a{min-height:38px}}
+/* Do you remember? The question, and the card that calls you to it */
+.quiz{max-width:640px;margin:26px auto;padding:20px 24px 24px;text-align:center}.asker{height:180px;margin:0 auto 6px;pointer-events:none}.asker svg{height:100%}
+.quiz h2{color:var(--red);font-size:24px;line-height:1.3;outline:none}.quiz h2.right{color:var(--green)}.quiz .line{margin:10px 0 2px;font-size:20px;font-weight:700;line-height:1.4}.quiz .heard{text-decoration:line-through;text-decoration-color:var(--red);font-weight:500}
+.quiz .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:18px}.quiz .row button{min-height:48px;padding-inline:20px}.quiz .big{font-size:58px;font-weight:800;color:var(--green);line-height:1.1}.quiz .leafpage{margin:6px 0 0;text-align:left}
+.recall{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;width:min(760px,calc(100% - 28px));margin:22px auto;padding:14px 22px}.recall h2{color:var(--red);font-size:22px}

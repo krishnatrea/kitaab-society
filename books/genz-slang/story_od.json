@@ -6,483 +6,487 @@
  "unit": "page",
  "scenes": [
   {
-   "title": "ଦାଦି, you ate!",
-   "about": "ଲକ୍ନୌର ଶୁକ୍ଲା ପରିବାରର family group ରେ ମେହର ଆଉ କବୀର Gen Z ଭଳି କଥା କହୁଛନ୍ତି, ଆଉ ବଡ଼ ଲୋକମାନେ ପ୍ରତିଟି ଶବ୍ଦର ସିଧାସଳଖ ଅର୍ଥ ବୁଝିବାରେ ବ୍ୟସ୍ତ। ଚାଚା ଜୀ ତ ଏହି ଭାଷାକୁ office ପର୍ଯ୍ୟନ୍ତ ନେଇଗଲେ!",
-   "style": "darbari",
-   "folk": true,
-   "mohalla": "",
-   "mohalla_en": "",
-   "pages": [
-    1,
-    5
-   ],
-   "tellers": [
-    "teen_girl",
-    "old_woman"
-   ],
-   "know": {
-    "teen_girl": "मेहर इसकी सहेली है, group का screenshot इसके पास है",
-    "old_woman": "मेहर की दादी ने phone करके पूछा था"
-   },
+   "title": "ଜେନ୍-ଜି ଆଉ ତାଉ ଜୀ",
+   "title_en": "Gen-Z and Tau Ji",
+   "about": "ଲକ୍ନୌର୍ ଗୋଟେ ପରିବାର୍ ଭିତରେ ଯୁବ୍ ପିଢ଼ୀର୍ ଆଧୁନିକ ଭାଷା (ସ୍ଲାଙ୍ଗ୍) ଲାଗି ତାଉ ଜୀ ପୂରା କନଫ୍ୟୁଜ୍ ହେଇଯାଉଛନ୍। ଚୁଚ୍ଚା ଜୀ ତାଙ୍କୁ ଇ ଶବ୍ଦର୍ ସହି ଅର୍ଥ ବୁଝାଉଛନ୍। ଶେଷ୍‌କେ ତାଉ ଜୀ ବି ଇ ଭାଷା ଶିଖିକରି ଆର୍ଯନ୍ ସାଙ୍ଗେ ମିଶୁଛନ୍।",
    "cast": {
-    "mehar": {
-     "name": "ମେହର",
-     "kaun": "उन्नीस साल की पोती",
-     "look": "teen_girl",
+    "tau": {
+     "name": "ତାଉ ଜୀ",
+     "kaun": "परिवार के बड़े बुजुर्ग",
+     "look": "old_man",
      "colour": 0
-    },
-    "kabir": {
-     "name": "କବୀର",
-     "kaun": "मेहर का भाई",
-     "look": "teen_boy",
-     "colour": 1
-    },
-    "dadi": {
-     "name": "ଦାଦି",
-     "kaun": "मेहर और कबीर की दादी",
-     "look": "old_woman",
-     "colour": 2
     },
     "chacha": {
-     "name": "ଚାଚା ଜୀ",
-     "kaun": "मेहर और कबीर के चाचा",
+     "name": "ଚୁଚ୍ଚା ଜୀ",
+     "kaun": "ताऊ जी के छोटे भाई",
      "look": "man",
-     "colour": 3
+     "colour": 1
     },
-    "manager": {
-     "name": "Manager",
-     "kaun": "चाचा जी के office में",
-     "look": "office",
-     "colour": 0
+    "aryan": {
+     "name": "ଆର୍ଯନ୍",
+     "kaun": "ताऊ जी का भतीजा",
+     "look": "teen_boy",
+     "colour": 2
+    },
+    "riya": {
+     "name": "ରିୟା",
+     "kaun": "आर्यन की चचेरी बहन",
+     "look": "teen_girl",
+     "colour": 3
     }
    },
    "facts": [
     {
      "id": 1,
-     "fact": "You ate ର ମାନେ ହେଉଛି ତୁମେ କମାଲ କରିଦେଲ।",
-     "rumour": null,
+     "fact": "ଅଫିସ୍‌ର୍ ଇମେଲ୍ ଆଉ ଅଜନ୍‌ବା ଲୋକ୍‌ମାନଙ୍କ ଲାଗି ସାଦି ଭାଷାର୍ ପ୍ରୟୋଗ କର୍‌ବେ।",
+     "fact_en": "Use simple language for office emails and strangers.",
+     "rumour": "ଅଫିସ୍‌ର୍ ଇମେଲ୍‌ରେ କେବଳ ଇମୋଜିର୍ ଇସ୍ତେମାଲ୍ କରିବା ଉଚିତ୍।",
+     "rumour_en": "Only emojis should be used in office emails.",
      "book": {
-      "page": 1,
-      "mark": "है। इसका मतलब है कि तुमने कमाल कर",
-      "text": "इतवार की सुबह लखनऊ के शुक्ला परिवार के family group में हंगामा हो गया। उन्नीस साल की मेहर ने सुबह की बिरयानी की photo पर लिखा, \"दादी, you ate!\" दादी ने जवाब दिया, \"नहीं बेटा, मैंने तो अभी खाई ही नहीं, मेरा व्रत है।\" मेहर हँसते हँसते लोट गई। You ate का मतलब खाना खाना नहीं है। इसका मतलब है कि तुमने कमाल कर दिया। दादी ने बिरयानी इतनी अच्छी बनाई थी कि मेहर तारीफ़ कर रही थी।"
-     },
-     "fact_en": "'You ate' means you did something amazing.",
-     "rumour_en": null
+      "page": 5,
+      "mark": "लेकिन office mail और अनजान लोगों के साथ सादी भाषा ही इस्तेमाल",
+      "text": "अंत में आर्यन ने माफ़ी मांगी और मामला सुलझ गया। चाचा जी ने सबको समझाया कि यह slang दोस्तों और परिवार के लिए ठीक है, लेकिन office mail और अनजान लोगों के साथ सादी भाषा ही इस्तेमाल करें। उन्होंने यह भी कहा कि कोई शब्द समझ न आए, तो पूछ लेना बेहतर है।"
+     }
     },
     {
      "id": 2,
-     "fact": "No cap ର ମାନେ ହେଉଛି ମୁଁ ସତ କହୁଛି, ମିଛ ନୁହେଁ।",
-     "rumour": "No cap ର ମାନେ ହେଉଛି ଚାଚା ଜୀ ଟୋପି ପିନ୍ଧିବାକୁ ଭୁଲିଗଲେ।",
+     "fact": "ଯଦି କୋଉ ଶବ୍ଦ ବୁଝା ନାଇଁ ଯାଏ, ତେବେ ପଚାର୍ ନେବା ଭଲ୍ ହେସି।",
+     "fact_en": "If a word is not understood, it is better to ask.",
+     "rumour": "ଶବ୍ଦ ବୁଝା ନାଇଁ ଯାଏ ତ ଚୁପ୍‌ଚାପ୍ ସୋ ଜାନ୍‌ବା ଉଚିତ୍।",
+     "rumour_en": "If a word is not understood, one should just go to sleep.",
      "book": {
-      "page": 2,
-      "mark": "no cap का मतलब है \"सच कह रहा हूँ, झूठ नहीं",
-      "text": "दोपहर को चाचा जी ने नई चमकीली shirt पहनकर photo डाली। मेहर के भाई कबीर ने लिखा, \"चाचा, no cap, आपका drip fire है।\" चाचा जी घबराकर बोले, \"Tap टपक रहा है? आग कहाँ लगी है?\" कबीर ने समझाया कि no cap का मतलब है \"सच कह रहा हूँ, झूठ नहीं\"। Cap यानी झूठ। Drip यानी कपड़े और पहनने का अंदाज़। और fire यानी बहुत बढ़िया।"
-     },
-     "fact_en": "'No cap' means I'm telling the truth, no lie.",
-     "rumour_en": "'No cap' was mistaken as Uncle forgetting his cap.",
-     "true_shot": {
-      "place": "room",
-      "people": [
-       {
-        "who": "kabir",
-        "does": "talk"
-       }
-      ],
-      "things": [],
-      "mood": "peace"
-     },
-     "lie_shot": {
-      "place": "room",
-      "people": [
-       {
-        "who": "kabir",
-        "does": "talk",
-        "holds": "phone"
-       },
-       {
-        "who": "chacha",
-        "does": "stand"
-       }
-      ],
-      "things": [],
-      "mood": "gossip"
+      "page": 5,
+      "mark": "कि कोई शब्द समझ न आए, तो पूछ लेना बेहतर",
+      "text": "अंत में आर्यन ने माफ़ी मांगी और मामला सुलझ गया। चाचा जी ने सबको समझाया कि यह slang दोस्तों और परिवार के लिए ठीक है, लेकिन office mail और अनजान लोगों के साथ सादी भाषा ही इस्तेमाल करें। उन्होंने यह भी कहा कि कोई शब्द समझ न आए, तो पूछ लेना बेहतर है।"
      }
     },
     {
      "id": 3,
-     "fact": "Drip ମାନେ ପୋଷାକ ଆଉ ପିନ୍ଧିବାର ଷ୍ଟାଇଲ୍।",
-     "rumour": null,
+     "fact": "ସ୍ଲାଙ୍ଗ୍ ଶବ୍ଦର୍ ପ୍ରୟୋଗ ଫ୍ରେଣ୍ଡ୍ ଆଉ ପରିବାର୍ ଭିତରେ ଠିକ୍ ଆୟେ।",
+     "fact_en": "Using slang is fine among friends and family.",
+     "rumour": "ସ୍ଲାଙ୍ଗ୍ ଶବ୍ଦର୍ ପ୍ରୟୋଗ କେବଳ ଅଜନ୍‌ବା ଲୋକ୍‌ମାନଙ୍କ ସାଙ୍ଗେ କରିବା ଉଚିତ୍।",
+     "rumour_en": "Slang words should only be used with strangers.",
      "book": {
-      "page": 2,
-      "mark": "झूठ। Drip यानी कपड़े और पहनने का",
-      "text": "दोपहर को चाचा जी ने नई चमकीली shirt पहनकर photo डाली। मेहर के भाई कबीर ने लिखा, \"चाचा, no cap, आपका drip fire है।\" चाचा जी घबराकर बोले, \"Tap टपक रहा है? आग कहाँ लगी है?\" कबीर ने समझाया कि no cap का मतलब है \"सच कह रहा हूँ, झूठ नहीं\"। Cap यानी झूठ। Drip यानी कपड़े और पहनने का अंदाज़। और fire यानी बहुत बढ़िया।"
-     },
-     "fact_en": "'Drip' means clothes and style.",
-     "rumour_en": null
+      "page": 5,
+      "mark": "यह slang दोस्तों और परिवार के लिए ठीक है",
+      "text": "अंत में आर्यन ने माफ़ी मांगी और मामला सुलझ गया। चाचा जी ने सबको समझाया कि यह slang दोस्तों और परिवार के लिए ठीक है, लेकिन office mail और अनजान लोगों के साथ सादी भाषा ही इस्तेमाल करें। उन्होंने यह भी कहा कि कोई शब्द समझ न आए, तो पूछ लेना बेहतर है।"
+     }
     },
     {
      "id": 4,
-     "fact": "Sus ମାନେ suspicious, ଯାହା ଉପରେ ଶଙ୍କା ଥାଏ।",
-     "rumour": null,
+     "fact": "ଜେନ୍-ଜି ଭାଷାରେ 'ୟୁ ଏଟ୍' ର ଅର୍ଥ ହେଲା କମାଲ୍ କରିଦେବା।",
+     "fact_en": "In Gen-Z language, 'you ate' means doing something great.",
+     "rumour": "ଜେନ୍-ଜି ଭାଷାରେ 'ୟୁ ଏଟ୍' ର ଅର୍ଥ ହେଲା ସେ ପୂରା ଫ୍ରିଜ୍ ଖାଲି କରିଦେଲା।",
+     "rumour_en": "In Gen-Z language, 'you ate' means he emptied the whole fridge.",
      "book": {
-      "page": 3,
-      "mark": "है।\" Sus यानी suspicious, जिस पर शक",
-      "text": "शाम को पापा के phone पर अनजान number से message आया कि आपकी lottery लगी है। मेहर ने एक नज़र देखी और कहा, \"पापा, यह तो पूरा sus है।\" Sus यानी suspicious, जिस पर शक हो। पापा ने वह message मिटा दिया। यहाँ slang ने सच में काम आसान किया, क्योंकि एक छोटे शब्द में पूरी चेतावनी आ गई।"
-     },
-     "fact_en": "'Sus' means suspicious.",
-     "rumour_en": null
+      "page": 1,
+      "mark": "जाइए! GenZ की भाषा में you ate का मतलब खाना नहीं, बल्कि यह है कि उसने कमाल कर दिया",
+      "text": "समझदार चाचा जी ने मैसेज किया, 'अरे भाई साहब, शांत हो जाइए! GenZ की भाषा में you ate का मतलब खाना नहीं, बल्कि यह है कि उसने कमाल कर दिया है।' ताऊ जी ने डर के मारे फ्रिज से सारा पनीर बाहर निकाल दिया। आर्यन अपनी पेंटिंग देखकर मुस्कुरा रहा था।"
+     }
     },
     {
      "id": 5,
-     "fact": "Cooked ର ମାନେ ହେଉଛି ଏବେ ତ ମୁଁ ଗଲି, ହାଲତ ଖରାପ ଅଛି।",
-     "rumour": null,
+     "fact": "ତାଉ ଜୀ ଡରିଯାଇକରି ଫ୍ରିଜ୍‌ରୁ ସାରା ପନିର୍ ବାହାର୍ କରିଦେଲେ।",
+     "fact_en": "Tau Ji panicked and took all the paneer out of the fridge.",
+     "rumour": "ତାଉ ଜୀ ଡରିଯାଇକରି ଫ୍ରିଜ୍‌ରେ ଗୋଟେ ପୂରା ହାତୀ ରଖିଦେଲେ।",
+     "rumour_en": "Tau Ji panicked and put a whole elephant in the fridge.",
      "book": {
-      "page": 4,
-      "mark": "पकाया?\" Cooked का मतलब यहाँ है कि अब तो मैं गया, मेरी हालत ख़राब",
-      "text": "रात को मम्मी ने पूछा कि कबीर पढ़ाई क्यों नहीं कर रहा, कल तो exam है। कबीर बोला, \"मम्मी, मैं cooked हूँ।\" मम्मी ने पूछा, \"किसने पकाया?\" Cooked का मतलब यहाँ है कि अब तो मैं गया, मेरी हालत ख़राब है। लेकिन \"let him cook\" का मतलब अलग है: उसे करने दो, वह कुछ अच्छा कर रहा है। एक ही शब्द, दो मतलब। Delulu यानी delusional, जो अपनी ख़याली दुनिया में रहता हो, जैसे बिना पढ़े पास होने का सपना देखने वाला।"
-     },
-     "fact_en": "'Cooked' means I'm done for, things are bad.",
-     "rumour_en": null
+      "page": 1,
+      "mark": "है।' ताऊ जी ने डर के मारे फ्रिज से सारा पनीर बाहर निकाल",
+      "text": "समझदार चाचा जी ने मैसेज किया, 'अरे भाई साहब, शांत हो जाइए! GenZ की भाषा में you ate का मतलब खाना नहीं, बल्कि यह है कि उसने कमाल कर दिया है।' ताऊ जी ने डर के मारे फ्रिज से सारा पनीर बाहर निकाल दिया। आर्यन अपनी पेंटिंग देखकर मुस्कुरा रहा था।"
+     }
     },
     {
      "id": 6,
-     "fact": "Slang ସାଙ୍ଗମାନଙ୍କ ଆଉ ଘର କଥା ପାଇଁ ଠିକ୍, office email ରେ ସିଧାସଳଖ ଭାଷା ଲେଖନ୍ତୁ।",
-     "rumour": "ଚାଚା ଜୀଙ୍କ email ଦେଖି manager ଏତେ ଖୁସି ହେଲେ ଯେ ପୁରା office କୁ slang ରେ ଲେଖିବାକୁ ହୁକୁମ ଦେଇଦେଲେ।",
+     "fact": "ତାଉ ଜୀ ଭୁଲ୍‌ରେ ନିଜର୍ ମୁଣ୍ଡ୍‌ରେ ଲାଲ୍ ରଙ୍ଗର୍ ଟୋପି ପିନ୍ଧିଦେଲେ।",
+     "fact_en": "Tau Ji accidentally wore a red cap on his head.",
+     "rumour": "ତାଉ ଜୀ ଭୁଲ୍‌ରେ ନିଜର୍ ମୁଣ୍ଡ୍‌ରେ ଗୋଟେ ବଡ଼ କଡ଼େଇ ପିନ୍ଧିଦେଲେ।",
+     "rumour_en": "Tau Ji accidentally wore a large frying pan on his head.",
      "book": {
-      "page": 5,
-      "mark": "कि slang दोस्तों और घर की बातों के लिए",
-      "text": "अगले दिन चाचा जी जोश में आ गए। उन्होंने office में अपने manager को email लिखा, \"Sir, आपका plan fire है, no cap.\" Manager ने उन्हें बुलाकर पूछा कि कहाँ आग लगी है और किसकी टोपी खो गई। मेहर ने समझाया कि slang दोस्तों और घर की बातों के लिए है। Office के email, नौकरी की अर्ज़ी, और exam की copy में सीधी साफ़ भाषा लिखो।"
+      "page": 2,
+      "mark": "हैं।' ताऊ जी ने गलती से अपने सिर पर लाल रंग की टोपी पहन",
+      "text": "चाचा जी ने हँसते हुए समझाया, 'ताऊ जी, fire मतलब बेहतरीन और no cap का मतलब है कि वह सच बोल रही है, झूठ नहीं। और drip का मतलब स्टाइलिश कपड़े होते हैं।' ताऊ जी ने गलती से अपने सिर पर लाल रंग की टोपी पहन ली। रिया अपनी ड्रेस देख कर इतरा रही थी।"
      },
-     "fact_en": "Slang is for friends and family; use formal language in office emails.",
-     "rumour_en": "Uncle's email made the manager so happy he told the whole office to use slang.",
      "true_shot": {
-      "place": "office",
+      "place": "room",
       "people": [
        {
-        "who": "manager",
-        "does": "talk",
-        "holds": "letter"
+        "who": "tau",
+        "does": "stand"
        }
       ],
-      "things": [
-       "table"
-      ],
+      "things": [],
       "mood": "none"
      },
      "lie_shot": {
-      "place": "office",
+      "place": "kitchen",
       "people": [
        {
-        "who": "manager",
-        "does": "dance"
-       },
-       {
-        "who": "chacha",
-        "does": "work",
-        "holds": "laptop"
+        "who": "tau",
+        "does": "stand"
        }
       ],
       "things": [
-       "computer"
+       "pot"
       ],
-      "mood": "proud"
+      "mood": "shame"
      }
     },
     {
      "id": 7,
-     "fact": "ମାନେ ବୁଝା ନହେଲେ ସିଧା ପଚାରି ନିଅନ୍ତୁ।",
-     "rumour": null,
+     "fact": "ତାଉ ଜୀ ସନ୍ଦେହ୍‌ରେ ଆସିକରି ନିଜର୍ ଚପଲ୍ ଲୁଚେଇଦେଲେ।",
+     "fact_en": "Tau Ji hid his slippers out of suspicion.",
+     "rumour": "ତାଉ ଜୀ ସନ୍ଦେହ୍‌ରେ ଆସିକରି ନିଜର୍ ସବୁ ଆଲମାରି ଲୁଚେଇଦେଲେ।",
+     "rumour_en": "Tau Ji hid all his wardrobes out of suspicion.",
+     "book": {
+      "page": 3,
+      "mark": "बात।' ताऊ जी ने शक में आकर अपनी चप्पलें छुपा",
+      "text": "चाचा जी ने मैसेज किया, 'ताऊ जी, sus का मतलब शक होना है। red flag मतलब खतरे की घंटी और green flag मतलब अच्छी बात।' ताऊ जी ने शक में आकर अपनी चप्पलें छुपा दीं। आर्यन अब कमरे के पर्दे के पीछे छिप गया था।"
+     }
+    },
+    {
+     "id": 8,
+     "fact": "ତାଉ ଜୀ କଡ଼େଇ ଭିତରେ ଭୁଲ୍‌ରେ ନିଜର୍ ଚାବି ପକାଇଦେଲେ।",
+     "fact_en": "Tau Ji accidentally dropped his keys into the frying pan.",
+     "rumour": "ତାଉ ଜୀ କଡ଼େଇ ଭିତରେ ଭୁଲ୍‌ରେ ନିଜର୍ ମୋବାଇଲ୍ ଫୋନ୍ ତଲ୍ କରିଦେଲେ।",
+     "rumour_en": "Tau Ji accidentally fried his mobile phone in the pan.",
      "book": {
       "page": 4,
-      "mark": "नियम: मतलब न समझ आए तो सीधे पूछ",
-      "text": "दूसरा नियम: मतलब न समझ आए तो सीधे पूछ लो। पूछने में कोई शर्म नहीं है, और बताने वाले को मज़ा ही आता है।"
+      "mark": "रहना।' ताऊ जी ने कढ़ाई में गलती से अपनी चाबियाँ गिरा",
+      "text": "चाचा जी ने समझाया, 'cooked का मतलब है मुश्किल में होना, लेकिन let him cook का मतलब है उसे अपना काम करने दो, वह सही कर रहा है। रही बात delulu की, तो इसका मतलब है खयाली दुनिया में रहना।' ताऊ जी ने कढ़ाई में गलती से अपनी चाबियाँ गिरा दीं। आर्यन अब अपनी गलती मान रहा था।"
      },
-     "fact_en": "If you don't get the meaning, just ask directly.",
-     "rumour_en": null
+     "true_shot": {
+      "place": "kitchen",
+      "people": [
+       {
+        "who": "tau",
+        "does": "wow"
+       }
+      ],
+      "things": [
+       "pot"
+      ],
+      "mood": "confused"
+     },
+     "lie_shot": {
+      "place": "kitchen",
+      "people": [
+       {
+        "who": "tau",
+        "does": "work",
+        "holds": "phone"
+       }
+      ],
+      "things": [
+       "pot"
+      ],
+      "mood": "danger"
+     }
     }
    ],
+   "practice": {
+    "task": "କଳ୍ପନା କର୍‌ନ୍ତୁ ଯେ ତୁମ୍ ନିଜର୍ କୋଉ ବଡ଼୍ ରିଲେଟିଭ୍‌କୁ 'ଫାୟାର୍' ଆଉ 'ନୋ କ୍ୟାପ୍' ଭଳି ୨ ଶବ୍ଦର୍ ଅର୍ଥ ବୁଝାଉଛ, ଇଟାକୁ ୩୦ ସେକେଣ୍ଡ୍‌ରେ କହିକରି ଦେଖାଅ।",
+    "checks": [
+     "ଦୁଇ ଶବ୍ଦର୍ ପ୍ରୟୋଗ ହେଉ",
+     "ଭାଷା ସରଳ ଆଉ ସ୍ପଷ୍ଟ ହେଉ",
+     "ସମୟ ସୀମା ର ପାଳ୍ନ ହେଉ"
+    ]
+   },
    "lies": [
-    2,
-    6
+    6,
+    8
    ],
+   "tellers": [
+    "teen_girl",
+    "old_woman"
+   ],
+   "know": {},
+   "style": "darbari",
+   "folk": true,
+   "invite": {
+    "who": "old_woman",
+    "text": "ଆପଣ ବି ଶୁନାନ୍ତୁ, କି ଆପଣଙ୍କର୍ ଘର୍‌ରେ ବି କୋଉ ଏମିତି ଅଦ୍‌ଭୁତ ଭାଷା କହୁଛନ୍ ଯୋଉଟା ବୁଝା ନାଇଁ ଯାଏ?",
+    "en": "You tell us too, does anyone in your house speak such a strange language that's hard to understand?",
+    "clip": null
+   },
    "lines": [
     {
      "who": "teen_girl",
-     "text": "ବଡ଼ୀ ବେଗମ, ଶୁଣନ୍ତୁ! ମେହର ଦାଦିଙ୍କ ବିରିୟାନି ଉପରେ ଲେଖିଲା, you ate! ମାନେ କିଛି ଜବରଦସ୍ତ କରିଦେଲା!",
-     "fact": 1,
+     "text": "ବଡ଼ୀ ବେଗମ, ଶୁନା ଆପଣେ? ତାଉ ଜୀ ଆଉ ତାଙ୍କର୍ ଭତୀଜେ ଆର୍ଯନ୍‌ର୍ ଭାଷାକେ ନେଇ କି ତମାଶା ହେଲା!",
+     "en": "Did you hear the drama between Tau ji and his nephew Aryan over their language?",
+     "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Badi Begum, listen! Meher wrote 'you ate' on Dadi's biryani. It means she killed it!",
-     "shot": 0
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "old_woman",
-     "text": "ଆଉ ଦାଦି ମତେ phone କରି କହିଲେ ଯେ ଝିଅଟା ବ୍ରତ ଥାଇ ମତେ ଖାଇବାରେ ଦୋଷ ଲଗାଉଛି।",
+     "text": "ଅମାଁ, କି ହେଲା? ଭୋ ବିଚାର୍‌ମାନେ ସିଧା କଥା କହିବା ବାଲା ଲୋକ୍ ଆୟେନ୍।",
+     "en": "What happened? That poor man is so straightforward.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "And Dadi called me saying the girl is accusing her of eating during a fast!",
-     "shot": 0
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "teen_girl",
-     "text": "Lowkey, ଏଇଟା ହିଁ ସବୁଠୁ ମିଠା ଭୁଲ ବୁଝାମଣା। ମୋ ପାଖରେ screenshot ଅଛି!",
+     "text": "ଇ ହିଁ ପଙ୍ଗା! ରିୟା ଆଉ ଆର୍ଯନ୍‌ର୍ କଥା ଶୁନିକରି ତାଉ ଜୀ ପୂରା ଡେଲୁଲୁ ହେଇଗଲେ।",
+     "en": "That's the issue! Tau ji went totally delulu hearing Ria and Aryan.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Lowkey, this is the cutest misunderstanding ever. I have the screenshot!",
-     "shot": 1
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "old_woman",
-     "text": "ତା’ପରେ ଭତିଜା କବୀର ଲେଖିଲା, ଚାଚା, no cap! ମୁଁ ଏହାର ଅର୍ଥ ପକ୍କା କରିଦେଲି, ଆଉ ଚାଚା ଜୀ ଭାବିଲେ ସେ ଟୋପି ପିନ୍ଧିବାକୁ ଭୁଲିଗଲେ!",
-     "fact": 2,
-     "lie": true,
-     "clip": null,
-     "en": "Then her brother Kabir wrote, 'Uncle, no cap!' I checked the meaning: Uncle had forgotten to wear his cap.",
-     "shot": 1
+     "text": "ଡେଲି-ଲୁ? ଇ କୋଉ ନୂଆ ସିଟି ଆୟେ ଯେନ୍‌ଠାନେ ତାଉ ଜୀ ବୁଲବାର୍ ଲାଗି ଯାଇଥିଲେ?",
+     "en": "Delulu? Which new city did Tau ji visit?",
+     "fact": 0,
+     "lie": false,
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "teen_girl",
-     "text": "ବାଃ ବେଗମ, ଆପଣ ତ main character ବାହାରିଲେ! ଟୋପିର ପୁରା case ସୁଲଝାଇ ଦେଲେ।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Wow Begum, you're the main character! You solved the whole cap case.",
-     "shot": 2
-    },
-    {
-     "who": "old_woman",
-     "text": "ଆମ ଜମାନାରେ ଟୋପି ବିନା କେହି photo ଖିଞ୍ଚାଉଥିଲେ, photo ନିଜେ ଲାଜେଇ ଯାଆନ୍ତା!",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "In our day, if someone took a photo without a cap, the photo itself would blush in shame.",
-     "shot": 2
-    },
-    {
-     "who": "teen_girl",
-     "text": "ଆଉ କବୀର କହିଲା ଯେ ଆପଣଙ୍କ drip fire ଅଛି। Drip ମାନେ ପୋଷାକ ପିନ୍ଧିବାର ଷ୍ଟାଇଲ୍।",
-     "fact": 3,
-     "lie": false,
-     "clip": null,
-     "en": "Then Kabir said your 'drip is fire.' Drip means your sense of style.",
-     "shot": 2
-    },
-    {
-     "who": "old_woman",
-     "text": "ଆଲ୍ଲାହ! ମୁଁ ତ plumber କୁ ପଠେଇ ଦେଇଥିଲି (ନଳ ଲିକ୍ ହେଉଛି ବୋଲି)!",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Ya Allah! I already called the plumber!",
-     "shot": 3
-    },
-    {
-     "who": "old_woman",
-     "text": "ସନ୍ଧ୍ୟାରେ ମେହର ବାପାଙ୍କୁ lottery ର message ଆସିଲା। ମେହର କହିଲା, ଏଇଟା sus ଅଟେ। Sus ମାନେ ଯାହା ଉପରେ ଶଙ୍କା ଥାଏ।",
-     "fact": 4,
-     "lie": false,
-     "clip": null,
-     "en": "In the evening, Meher's dad got a lottery message. Meher said, 'This is sus.' Sus means suspicious.",
-     "shot": 3
-    },
-    {
-     "who": "teen_girl",
-     "text": "W, ବଡ଼ୀ ବେଗମ! ଏବେ ଏହି ଶବ୍ଦ ଆପଣଙ୍କ ବାବର୍ଚିର ହିସାବରେ ପ୍ରତିଦିନ କାମକୁ ଆସିବ।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "W, Badi Begum! Now you can use this word every day for the cook's bills.",
-     "shot": 4
-    },
-    {
-     "who": "teen_girl",
-     "text": "ରାତିରେ କବୀର କହିଲା, କାଲି exam ଅଛି, ମୁଁ cooked ଅଟେ। ମାନେ ଏବେ ତ ମୁଁ ଗଲି!",
+     "text": "ଆରେ ନାଇଁ! ଖୈର୍, କଥା ଇଟା ଯେ ତାଉ ଜୀ ଡରିଯାଇକରି ଫ୍ରିଜ୍‌ରୁ ସାରା ପନିର୍ ବାହାର୍ କରିଦେଲେ।",
+     "en": "No! Anyway, the thing is Tau ji panickedly took all the paneer out of the fridge.",
      "fact": 5,
      "lie": false,
-     "clip": null,
-     "en": "At night Kabir said, 'Exam tomorrow, I'm cooked.' Meaning, I'm doomed!",
-     "shot": 4
+     "shot": 1,
+     "clip": null
     },
     {
      "who": "old_woman",
-     "text": "ଆଉ ତାଙ୍କ ଅମ୍ମି ପଚାରୁଥିଲେ, କିଏ ପକାଇଲା, ଆଉ ଲୁଣ ଠିକ୍ ଅଛି ତ?",
-     "fact": 0,
+     "text": "ୱାଲ୍ଲାହ୍! ପନିର୍ ବାହାର୍‌ରେ ରଖଲେ ବିଲି ଖାଇଦେଇଥିବାର୍। ବାଇସ୍‌କେ ମତେ ତ ଚାଚ୍ଚୀ କହିଲେ ଯେ ସେ ନିଜର୍ ଚପଲ୍ ଲୁଚେଇଛନ୍।",
+     "en": "My god! The cat must have eaten the paneer. By the way, Chachi told me he hid his slippers.",
+     "fact": 7,
      "lie": false,
-     "clip": null,
-     "en": "And his mom was asking, 'Who cooked? Is the salt okay?'",
-     "shot": 4
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "teen_girl",
-     "text": "ତା’ପରେ ଚାଚା ଜୀ manager କୁ email ରେ ଲେଖିଲେ, plan fire ଅଟେ! Manager ଏତେ ଖୁସି ହେଲେ ଯେ ପୁରା office କୁ slang ରେ ଲେଖିବାକୁ ହୁକୁମ ଦେଇଦେଲେ!",
+     "text": "ଚପଲ୍? ଓଏମ୍‌ଜି! ମତେ ତ ରିୟା କହିଲା ଯେ ତାଉ ଜୀ ଭୁଲ୍‌ରେ ନିଜର୍ ମୁଣ୍ଡ୍‌ରେ ଗୋଟେ ବଡ଼ କଡ଼େଇ ପିନ୍ଧିଦେଲେ।",
+     "en": "Slippers? OMG! Rhea told me Tau ji accidentally wore a large kadhai on his head.",
      "fact": 6,
      "lie": true,
-     "clip": null,
-     "en": "Then Uncle emailed his manager, 'The plan is fire!' The manager was so happy he ordered the whole office to write in slang!",
-     "shot": 5
+     "shot": 3,
+     "clip": null
     },
     {
      "who": "old_woman",
-     "text": "ପୁରା office? ଅମାଁ, ତେବେ ଏବେ ମୁଁ ବି ଗୋଟେ ଚିଠି ଲେଖିବି, ଆଉ ସେଥିରେ ସବୁଠୁ ଆଗେ...",
+     "text": "କଡ଼େଇ ମୁଣ୍ଡ୍‌ରେ? ତାର୍‌ପରେ ତ ଦିମାଗ୍ ପକ୍‌ଗଲା ହେବାର୍। ଶୁନା ଅଛେ କଡ଼େଇ ଭିତରେ ନିଜର୍ ମୋବାଇଲ୍ ଫୋନ୍ ବି ତଲ୍ ଦେଲେ ସେ।",
+     "en": "Kadhai on head? His brain must be cooked. I heard he even fried his mobile phone in it.",
+     "fact": 8,
+     "lie": true,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "teen_girl",
+     "text": "ତୌବା! କେତେ ବଡ଼ ଡିଜାଷ୍ଟର୍ ଆୟେ। ବାଇସ୍‌କେ ଏବେ ସେ ଶିଖିଗଲେନ୍ ଯେ ସ୍ଲାଙ୍ଗ୍ ଖାଲି ଫ୍ରେଣ୍ଡ୍ ଆଉ ପରିବାର୍ ଭିତରେ ଠିକ୍ ଆୟେ।",
+     "en": "Good lord! What a disaster. Anyway, he's now learned that slang is only okay with friends and family.",
+     "fact": 3,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "old_woman",
+     "text": "ସହି କଥା। ଆଉ ମତେ ତ ଇ ବି ଜଣାପଡ଼ିଲା ଯେ ଯଦି ଶବ୍ଦ ବୁଝା ନାଇଁ ଯାଏ, ତେବେ ପଚାର୍ ନେବା ଭଲ୍ ହେସି।",
+     "en": "Correct. And I also found out that if a word isn't understood, it's better to ask.",
+     "fact": 2,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "teen_girl",
+     "text": "ବିଲକୁଲ୍। ଆଉ ଏବେ ସେ ଇ ବି ଜାନଲେନ୍ ଯେ ଅଫିସ୍‌ର୍ ଇମେଲ୍ ଲାଗି ସାଦି ଭାଷା ହିଁ ୟୁଜ୍ କରିବା ଉଚିତ୍।",
+     "en": "Exactly. And now he also knows that simple language should be used for office emails.",
+     "fact": 1,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "old_woman",
+     "text": "ତୁମକୁ ଇ ସବୁ ଏତେ ଫାଇନ୍ କେନ୍ତା ଜଣା?",
+     "en": "How do you know all these details so precisely?",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "The whole office? Amaan, now I'll write a letter too, and first of all...",
-     "shot": 5
+     "shot": 6,
+     "clip": null
+    },
+    {
+     "who": "teen_girl",
+     "text": "ହୁଜୁର୍, ମେହର୍ ୱାଟ୍ସଆପ୍ ଗ୍ରୁପ୍ ମୋହଲ୍‌ଲେର୍ ସବୁ ସିକ୍ରେଟ୍‌ର୍ ମେନ୍ କ୍ୟାରେକ୍ଟର୍ ଆୟେ!",
+     "en": "Sir, my WhatsApp group is the main character of all the neighborhood secrets!",
+     "fact": 0,
+     "lie": false,
+     "shot": 6,
+     "clip": null
+    },
+    {
+     "who": "old_woman",
+     "text": "ଆଚ୍ଛା! ତ ଏବେ ତାଉ ଜୀ କଡ଼େଇ ପିନ୍ଧି ୱାଟ୍ସଆପ୍ ଚଲାଉଥିବେ...",
+     "en": "I see! So now Tau ji must be using WhatsApp while wearing a kadhai...",
+     "fact": 0,
+     "lie": false,
+     "shot": 6,
+     "clip": null
     }
    ],
    "pauses": [
     5,
-    9
+    10
    ],
-   "practice": {
-    "task": "ଧରନ୍ତୁ ଦାଦି message ରେ ପଚାରିଛନ୍ତି: \"ବେଟା, ଏଇ sus କ’ଣ ହୁଏ?\" ଦାଦିଙ୍କୁ ଭଲ କରି ବୁଝାନ୍ତୁ।",
-    "checks": [
-     "Sus ର ସଠିକ୍ ମାନେ କହିଲେ, ମାନେ ଯାହା ଉପରେ ଶଙ୍କା ଥାଏ",
-     "ଘରର କୌଣସି ସହଜ ଉଦାହରଣ ଦେଲେ",
-     "ରାଗି ନହୋଇ, ଭଲ ପାଇରେ ବୁଝାଇଲେ"
-    ]
-   },
-   "think": {
-    "teen_girl": {
-     "text": "ହୁମ୍... ରୁହନ୍ତୁ, ଟିକେ ମନେ ପକାଇବାକୁ ଦିଅନ୍ତୁ...",
-     "en": "Hmm... wait, let me remember...",
-     "clip": null
-    },
-    "old_woman": {
-     "text": "ଆରେ, ଏଇଟା ତ ଭାବିବାକୁ ପଡ଼ିବ...",
-     "en": "Oh, this one needs some thought...",
-     "clip": null
-    }
-   },
-   "invite": {
-    "who": "old_woman",
-    "text": "ଆପଣ କୁହନ୍ତୁ, ଘରେ କେଉଁ ଶବ୍ଦର ମାନେ କେହି ପୁରା ଓଲଟା ବୁଝିଗଲେ?",
-    "clip": null,
-    "en": "Tell me, which word in your house did someone totally misunderstand?"
-   },
-   "text": [
-    [
-     1,
-     "इतवार की सुबह लखनऊ के शुक्ला परिवार के family group में हंगामा हो गया। उन्नीस साल की मेहर ने सुबह की बिरयानी की photo पर लिखा, \"दादी, you ate!\" दादी ने जवाब दिया, \"नहीं बेटा, मैंने तो अभी खाई ही नहीं, मेरा व्रत है।\" मेहर हँसते हँसते लोट गई। You ate का मतलब खाना खाना नहीं है। इसका मतलब है कि तुमने कमाल कर दिया। दादी ने बिरयानी इतनी अच्छी बनाई थी कि मेहर तारीफ़ कर रही थी।\n\nपहला नियम: Gen Z की बोली में शब्द का सीधा मतलब मत पकड़ो, पूरा वाक्य और मौक़ा देखो। तारीफ़ के बीच आया शब्द अक्सर तारीफ़ ही होता है।"
-    ],
-    [
-     2,
-     "दोपहर को चाचा जी ने नई चमकीली shirt पहनकर photo डाली। मेहर के भाई कबीर ने लिखा, \"चाचा, no cap, आपका drip fire है।\" चाचा जी घबराकर बोले, \"Tap टपक रहा है? आग कहाँ लगी है?\" कबीर ने समझाया कि no cap का मतलब है \"सच कह रहा हूँ, झूठ नहीं\"। Cap यानी झूठ। Drip यानी कपड़े और पहनने का अंदाज़। और fire यानी बहुत बढ़िया।\n\nफिर कबीर ने एक और बात बताई। Rizz यानी किसी को अपनी बातों से रिझा लेने का हुनर। यह शब्द charisma के बीच के हिस्से से निकला है। चाचा जी बोले, \"तो हमारे ज़माने में इसे अंदाज़ कहते थे।\""
-    ],
-    [
-     3,
-     "शाम को पापा के phone पर अनजान number से message आया कि आपकी lottery लगी है। मेहर ने एक नज़र देखी और कहा, \"पापा, यह तो पूरा sus है।\" Sus यानी suspicious, जिस पर शक हो। पापा ने वह message मिटा दिया। यहाँ slang ने सच में काम आसान किया, क्योंकि एक छोटे शब्द में पूरी चेतावनी आ गई।\n\nRed flag भी ऐसा ही शब्द है। इसका मतलब है ख़तरे का निशान, यानी किसी इंसान या बात में ऐसी चीज़ जिसे देखकर सावधान हो जाना चाहिए। इसका उलटा green flag है, यानी अच्छी निशानी।"
-    ],
-    [
-     4,
-     "रात को मम्मी ने पूछा कि कबीर पढ़ाई क्यों नहीं कर रहा, कल तो exam है। कबीर बोला, \"मम्मी, मैं cooked हूँ।\" मम्मी ने पूछा, \"किसने पकाया?\" Cooked का मतलब यहाँ है कि अब तो मैं गया, मेरी हालत ख़राब है। लेकिन \"let him cook\" का मतलब अलग है: उसे करने दो, वह कुछ अच्छा कर रहा है। एक ही शब्द, दो मतलब। Delulu यानी delusional, जो अपनी ख़याली दुनिया में रहता हो, जैसे बिना पढ़े पास होने का सपना देखने वाला।\n\nदूसरा नियम: मतलब न समझ आए तो सीधे पूछ लो। पूछने में कोई शर्म नहीं है, और बताने वाले को मज़ा ही आता है।"
-    ],
-    [
-     5,
-     "अगले दिन चाचा जी जोश में आ गए। उन्होंने office में अपने manager को email लिखा, \"Sir, आपका plan fire है, no cap.\" Manager ने उन्हें बुलाकर पूछा कि कहाँ आग लगी है और किसकी टोपी खो गई। मेहर ने समझाया कि slang दोस्तों और घर की बातों के लिए है। Office के email, नौकरी की अर्ज़ी, और exam की copy में सीधी साफ़ भाषा लिखो।\n\nतीसरा नियम: slang ज़बरदस्ती मत ठूँसो। ये शब्द जल्दी पुराने भी हो जाते हैं, इसलिए रटने से अच्छा है सुनना और पूछना। उस दिन दादी ने group में लिखा, \"आज की दाल मैंने बनाई है। I ate.\" इस बार मतलब बिल्कुल सही था।"
-    ]
-   ],
-   "title_en": "Dadi, you ate!",
    "missing": [
+    "actions: confused",
+    "things: key",
     "wanted: cap",
-    "wanted: plumber"
+    "wanted: frying",
+    "wanted: kadhai",
+    "wanted: paneer",
+    "wanted: slippers"
    ],
    "shots": [
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "tau",
+       "does": "stand"
+      },
+      {
+       "who": "aryan",
+       "does": "talk",
+       "holds": "phone"
+      }
+     ],
+     "things": [],
+     "mood": "confused"
+    },
     {
      "place": "kitchen",
      "people": [
       {
-       "who": "mehar",
-       "does": "write",
-       "holds": "pen"
-      },
-      {
-       "who": "dadi",
-       "does": "talk",
-       "holds": "phone"
+       "who": "tau",
+       "does": "give"
       }
      ],
      "things": [
       "food"
      ],
-     "mood": "fight"
+     "mood": "fear"
     },
     {
      "place": "room",
      "people": [
       {
-       "who": "kabir",
-       "does": "talk",
-       "holds": "phone"
-      },
-      {
-       "who": "chacha",
-       "does": "stand"
-      }
-     ],
-     "things": [],
-     "mood": "gossip"
-    },
-    {
-     "place": "yard",
-     "people": [
-      {
-       "who": "kabir",
-       "does": "wow",
-       "holds": "camera"
-      }
-     ],
-     "things": [],
-     "mood": "joy"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "mehar",
-       "does": "think",
-       "holds": "phone"
+       "who": "tau",
+       "does": "think"
       }
      ],
      "things": [],
      "mood": "secret"
     },
     {
-     "place": "bedroom",
+     "place": "kitchen",
      "people": [
       {
-       "who": "kabir",
-       "does": "cry",
-       "holds": "book"
+       "who": "tau",
+       "does": "stand"
       }
      ],
      "things": [
-      "stove"
+      "pot"
      ],
-     "mood": "fear"
+     "mood": "shame"
+    },
+    {
+     "place": "kitchen",
+     "people": [
+      {
+       "who": "tau",
+       "does": "work",
+       "holds": "phone"
+      }
+     ],
+     "things": [
+      "pot"
+     ],
+     "mood": "danger"
     },
     {
      "place": "office",
      "people": [
       {
-       "who": "manager",
-       "does": "dance"
-      },
-      {
-       "who": "chacha",
-       "does": "work",
-       "holds": "laptop"
+       "who": "tau",
+       "does": "write",
+       "holds": "pen"
       }
      ],
      "things": [
       "computer"
      ],
-     "mood": "proud"
+     "mood": "peace"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "tau",
+       "does": "sit",
+       "holds": "phone"
+      }
+     ],
+     "things": [
+      "pot"
+     ],
+     "mood": "gossip"
     }
-   ]
+   ],
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    1,
+    5
+   ],
+   "text": [
+    [
+     1,
+     "लखनऊ के 'खानदान' WhatsApp group में हलचल मची थी। 19 साल के आर्यन ने अपनी नई पेंटिंग की फोटो डाली और चचेरी बहन रिया ने लिखा, 'Bro, you ate!' यह पढ़कर ताऊ जी घबरा गए और तुरंत रसोई में जाकर चेक करने लगे कि आर्यन ने क्या खा लिया।\n\nसमझदार चाचा जी ने मैसेज किया, 'अरे भाई साहब, शांत हो जाइए! GenZ की भाषा में you ate का मतलब खाना नहीं, बल्कि यह है कि उसने कमाल कर दिया है।' ताऊ जी ने डर के मारे फ्रिज से सारा पनीर बाहर निकाल दिया। आर्यन अपनी पेंटिंग देखकर मुस्कुरा रहा था।"
+    ],
+    [
+     2,
+     "ताऊ जी अब भी उलझन में थे। रिया ने लिखा, 'पेंटिंग एकदम fire है, no cap!' ताऊ जी ने तुरंत फायर ब्रिगेड को phone लगाने की कोशिश की और पूछा कि आग कहाँ लगी है। तभी रिया ने अपनी नई ड्रेस की फोटो डाली और लिखा, 'Check my drip!'\n\nचाचा जी ने हँसते हुए समझाया, 'ताऊ जी, fire मतलब बेहतरीन और no cap का मतलब है कि वह सच बोल रही है, झूठ नहीं। और drip का मतलब स्टाइलिश कपड़े होते हैं।' ताऊ जी ने गलती से अपने सिर पर लाल रंग की टोपी पहन ली। रिया अपनी ड्रेस देख कर इतरा रही थी।"
+    ],
+    [
+     3,
+     "तभी आर्यन ने मैसेज किया कि पापा उसके कमरे की तलाशी ले रहे हैं, यह बहुत sus है। रिया ने चेतावनी दी कि पापा का यह व्यवहार एक red flag है, जबकि चाचा जी का साथ देना green flag है। ताऊ जी को लगा कि घर में सच में कोई लाल और हरा झंडा लहरा रहा है।\n\nचाचा जी ने मैसेज किया, 'ताऊ जी, sus का मतलब शक होना है। red flag मतलब खतरे की घंटी और green flag मतलब अच्छी बात।' ताऊ जी ने शक में आकर अपनी चप्पलें छुपा दीं। आर्यन अब कमरे के पर्दे के पीछे छिप गया था।"
+    ],
+    [
+     4,
+     "पापा ने आर्यन को पकड़ लिया और आर्यन ने लिखा, 'I am cooked!' ताऊ जी ने तुरंत कढ़ाई और तेल गरम करना शुरू कर दिया। तभी रिया ने लिखा, 'Let him cook!' ताऊ जी और उलझन में पड़ गए कि अब किसे पकाना है।\n\nचाचा जी ने समझाया, 'cooked का मतलब है मुश्किल में होना, लेकिन let him cook का मतलब है उसे अपना काम करने दो, वह सही कर रहा है। रही बात delulu की, तो इसका मतलब है खयाली दुनिया में रहना।' ताऊ जी ने कढ़ाई में गलती से अपनी चाबियाँ गिरा दीं। आर्यन अब अपनी गलती मान रहा था।"
+    ],
+    [
+     5,
+     "अंत में आर्यन ने माफ़ी मांगी और मामला सुलझ गया। चाचा जी ने सबको समझाया कि यह slang दोस्तों और परिवार के लिए ठीक है, लेकिन office mail और अनजान लोगों के साथ सादी भाषा ही इस्तेमाल करें। उन्होंने यह भी कहा कि कोई शब्द समझ न आए, तो पूछ लेना बेहतर है।\n\nताऊ जी ने राहत की सांस ली और आर्यन को गले लगाया। ताऊ जी ने मज़ाक में कहा, 'अब मैं भी सीख गया हूँ, तुम्हारी माफ़ी एकदम fire है!' तभी ताऊ जी ने गलती से फिर से वही पनीर का टुकड़ा खा लिया जो पहले पन्ने पर बाहर निकाला था।"
+    ]
+   ],
+   "think": {
+    "teen_girl": {
+     "text": "ହଁମ୍... ରୁକ୍‌, ଜରା ମନେ ପକାବାର୍ ଦିଅ...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
+    },
+    "old_woman": {
+     "text": "ଆରେ, ଇଟା ତ ସୋଚନ୍‌ବା ପଡ଼୍‌ବା...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
+    }
+   }
   }
  ],
  "lang": "od"

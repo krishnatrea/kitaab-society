@@ -6,46 +6,31 @@
  "unit": "page",
  "scenes": [
   {
-   "title": "ಮದುವೆ ಅಡುಗೆ ಮನೆಯಲ್ಲಿ ರಾದ್ಧಾಂತ!",
-   "about": "ಮಂಡಲದ ಹತ್ತಿರ ಒಂದು ಹಳ್ಳಿಯಲ್ಲಿ ಮದುವೆ ಇತ್ತು. ಒಂದೇ ದಿನದಲ್ಲಿ ದುರ್ಗಾ ಕೈ ಸುಟ್ಟುಕೊಂಡಳು, ಬಲ್ಲೂ ಬೆರಳು ಕಟ್ ಆಗಿಬಿಡ್ತು, ಮದುಮಗನ ಚಾಚಾ ಕಾಲಿಗೆ ಮಚಕಿತು. ಸಲಹೆ ಕೊಡೋಕೆ ನೂರು ಜನ ಇದ್ದ್ರು, ಆದ್ರೆ ಎಲ್ಲವನ್ನೂ ನಿಭಾಯಿಸಿದ್ದು ಒಬ್ಬಳೇ ಸುಮನ್.",
-   "style": "gond",
-   "folk": true,
-   "mohalla": "",
-   "mohalla_en": "",
-   "pages": [
-    1,
-    5
-   ],
-   "tellers": [
-    "teacher",
-    "nurse"
-   ],
-   "know": {
-    "teacher": "शादी में मेहमान थे",
-    "nurse": "सुमन की साथी हैं, डिब्बा इन्हीं ने दिया था"
-   },
+   "title": "ಲಲ್ಲು ಕೀ ಫಸ್ಟ್ ಏಡ್",
+   "title_en": "Lallu's First Aid",
+   "about": "ಮಂಡಲದ ಮದುವೆಲಿ ಸುಖ್ಖು ಬಾರಿ ಗಾಯ ಆಗ್ತಾ ಇದ್ದ, ಲಲ್ಲು ಅವನಿಗೆ ಪ್ರೈಮರಿ ಟ್ರೀಟ್ಮೆಂಟ್ ರೂಲ್ಸ್ ಹೇಳ್ತಾ ಕಾಪಾಡ್ತಾ ಇದ್ದ. ಕೊನೆಗೆ ಸುಖ್ಖು ಬೇಹೋಷಾಗಿ ಬಿದ್ದ, ಮತ್ತೆ ಫೂಫಾ ಜೀ ಸ್ಟೇಜ್ ಮೇಲೆ ಸ್ವೀಟ್ ತಿನ್ನೋಕೆ ಶುರು ಮಾಡಿದ್ರು.",
    "cast": {
-    "suman": {
-     "name": "ಸುಮನ್",
-     "kaun": "गाँव की स्वास्थ्य कार्यकर्ता",
-     "look": "nurse",
+    "lallu": {
+     "name": "ಲಲ್ಲು",
+     "kaun": "शादी में मौजूद एक समझदार व्यक्ति",
+     "look": "teen_boy",
      "colour": 0
     },
-    "durga": {
-     "name": "ದುರ್ಗಾ",
-     "kaun": "जिसका हाथ जला",
-     "look": "woman",
+    "sukkhu": {
+     "name": "ಸುಖ್ಖು",
+     "kaun": "शादी में दुर्घटनाओं का शिकार होने वाला व्यक्ति",
+     "look": "man",
      "colour": 1
     },
-    "ballu": {
-     "name": "ಬಲ್ಲೂ",
-     "kaun": "जिसकी उँगली कटी",
-     "look": "teen_boy",
+    "chachi": {
+     "name": "ಆಂಟಿ",
+     "kaun": "सुक्खू की चाची",
+     "look": "woman",
      "colour": 2
     },
-    "chacha": {
-     "name": "ಚಾಚಾ",
-     "kaun": "दूल्हे के चाचा",
+    "phupha": {
+     "name": "ಫೂಫಾ ಜೀ",
+     "kaun": "शादी में आए रिश्तेदार",
      "look": "old_man",
      "colour": 3
     }
@@ -53,124 +38,81 @@
    "facts": [
     {
      "id": 1,
-     "fact": "ಸುಟ್ಟ ಜಾಗಕ್ಕೆ ಇಪ್ಪತ್ತು ನಿಮಿಷ ತಣ್ಣಗಿರೋ ಹರಿಯುವ ನೀರನ್ನು ಹಾಕಬೇಕು.",
-     "rumour": null,
+     "fact": "ಬೆಂದಾಗ 20 ನಿಮಿಷ ಟ್ಯಾಪ್ ಕೋಲ್ಡ್ ವಾಟರ್ ಬಿಡೋಕೆ ಮತ್ತೆ ಏನೂ ಹಚ್ಚಬಾರ್ದು.",
+     "fact_en": "In case of burns, let cool tap water run for 20 minutes and apply nothing.",
+     "rumour": "ಬೆಂದಾಗ 20 ನಿಮಿಷ ಟ್ಯಾಪ್ ಹಾಟ್ ವಾಟರ್ ಬಿಡೋಕೆ ಮತ್ತೆ ತುಪ್ಪ ಹಚ್ಚೋಕೆ.",
+     "rumour_en": "In case of burns, let hot tap water run for 20 minutes and apply ghee.",
      "book": {
       "page": 1,
-      "mark": "नियम: जली हुई जगह पर तुरंत ठंडा, सादा, बहता पानी डालो, पूरे बीस",
-      "text": "पहला नियम: जली हुई जगह पर तुरंत ठंडा, सादा, बहता पानी डालो, पूरे बीस मिनट। इससे अंदर की गरमी निकलती है और दर्द कम होता है। बर्फ़ मत लगाओ, उससे चमड़ी को और नुकसान होता है। Toothpaste, घी, तेल, हल्दी कुछ नहीं।"
-     },
-     "fact_en": "Run cold water over a burn for twenty minutes.",
-     "rumour_en": null
+      "mark": "रुकिए! जलने पर सिर्फ बीस मिनट तक नल का ठंडा पानी एक साथ बहने",
+      "text": "मंडला की शादी में हलवाई की कड़ाही से गरम तेल छिटककर सुक्खू के हाथ पर गिर गया। सुक्खू चिल्लाया तो चाची हल्दी और घी लेकर दौड़ीं, पर समझदार लल्लू ने उन्हें रोका। लल्लू बोला, 'चाची, रुकिए! जलने पर सिर्फ बीस मिनट तक नल का ठंडा पानी एक साथ बहने दें। बर्फ, टूथपेस्ट, घी, तेल या हल्दी बिल्कुल न लगाएँ।'"
+     }
     },
     {
      "id": 2,
-     "fact": "ಸುಟ್ಟ ಜಾಗಕ್ಕೆ ಟೂತ್‌ಪೇಸ್ಟ್, ತುಪ್ಪ, ಎಣ್ಣೆ ಅಥವಾ ಐಸ್ ಹಚ್ಚಬಾರದು.",
-     "rumour": null,
+     "fact": "ಕಟ್ ಆದಾಗ ಕ್ಲೀನ್ ಬಟ್ಟೆಲಿ 10 ನಿಮಿಷ ಪ್ರೆಸ್ ಮಾಡೋಕೆ ಮತ್ತೆ ಕಾಲು ಮೇಲೆ ಎತ್ತೋಕೆ.",
+     "fact_en": "For cuts, press with a clean cloth for 10 minutes and elevate the leg.",
+     "rumour": "ಕಟ್ ಆದಾಗ ಕ್ಲೀನ್ ಬಟ್ಟೆಲಿ 10 ನಿಮಿಷ ಸವರಿೋಕೆ ಮತ್ತೆ ಕಾಲು ಕೆಳಗೆ ಇಡೋಕೆ.",
+     "rumour_en": "For cuts, stroke with a clean cloth for 10 minutes and keep the leg down.",
      "book": {
-      "page": 1,
-      "mark": "है। Toothpaste, घी, तेल, हल्दी कुछ",
-      "text": "पहला नियम: जली हुई जगह पर तुरंत ठंडा, सादा, बहता पानी डालो, पूरे बीस मिनट। इससे अंदर की गरमी निकलती है और दर्द कम होता है। बर्फ़ मत लगाओ, उससे चमड़ी को और नुकसान होता है। Toothpaste, घी, तेल, हल्दी कुछ नहीं।"
-     },
-     "fact_en": "Do not apply toothpaste, ghee, oil, or ice to a burn.",
-     "rumour_en": null
+      "page": 3,
+      "mark": "साफ कपड़े से दस मिनट तक दबाकर रखो, बार-बार उठाकर देखना मत",
+      "text": "तभी सुक्खू खड़ा हुआ और पास रखे कांच के टुकड़े से उसका पैर कट गया। लोग फिर घबराए, तो लल्लू बोला, 'साफ कपड़े से दस मिनट तक दबाकर रखो, बार-बार उठाकर देखना मत और पैर को ऊपर उठाओ। अगर खून न रुके, घाव गहरा हो या जंग लगे लोहे से कटा हो, तो doctor को दिखाओ और tetanus के बारे में पूछो।'"
+     }
     },
     {
      "id": 3,
-     "fact": "ಊತ ಬಂದಾಗ ಕೈಯಲ್ಲಿ ಸಿಕ್ಕಿಹಾಕಿಕೊಳ್ಳಬಾರದು ಅಂತ ಬಳೆಗಳನ್ನು ಕಳಿಸಿದ್ರು.",
-     "rumour": "ಸುಮನ್ ದುರ್ಗಾಳ ಬಳೆಗಳನ್ನು ಕಳಿಸಿದಿದ್ದು ಯಾಕಂದ್ರೆ ಅವಳಿಗೆ ಅವು ತುಂಬಾ ಇಷ್ಟ ಆಗಿದ್ವು.",
+     "fact": "ಸ್ಟ್ರೈನ್ ಆದಾಗ ಫಸ್ಟ್ ಡೇ ಮಸಾಜ್ ಮಾಡಬಾರ್ದು ಮತ್ತೆ ಐಸ್ 15 ನಿಮಿಷ ಹಚ್ಚೋಕೆ.",
+     "fact_en": "For sprains, do not massage on the first day and apply ice for 15 minutes.",
+     "rumour": "ಸ್ಟ್ರೈನ್ ಆದಾಗ ಫಸ್ಟ್ ಡೇ ಮಸಾಜ್ ಮಾಡೋಕೆ ಮತ್ತೆ ಐಸ್ 15 ನಿಮಿಷ ಉಜ್ಜೋಕೆ.",
+     "rumour_en": "For sprains, massage on the first day and rub ice for 15 minutes.",
      "book": {
-      "page": 2,
-      "mark": "क्योंकि थोड़ी देर में हाथ सूज जाता है और फिर वे फँस जाती",
-      "text": "पानी डालते हुए सुमन ने दुर्गा की चूड़ियाँ और अँगूठी उतार दीं, क्योंकि थोड़ी देर में हाथ सूज जाता है और फिर वे फँस जाती हैं। कपड़ा चमड़ी से चिपका हो तो उसे खींचो मत। छाला निकले तो फोड़ो मत। छाला चमड़ी की अपनी पट्टी है।"
-     },
-     "fact_en": "Bangles are removed because they get stuck if the hand swells.",
-     "rumour_en": "Suman removed Durga's bangles because she liked them too much.",
-     "true_shot": {
-      "place": "festival",
-      "people": [
-       {
-        "who": "suman",
-        "does": "work"
-       },
-       {
-        "who": "durga",
-        "does": "stand"
-       }
-      ],
-      "things": [],
-      "mood": "danger"
-     },
-     "lie_shot": {
-      "place": "festival",
-      "people": [
-       {
-        "who": "suman",
-        "does": "give",
-        "holds": "ring"
-       },
-       {
-        "who": "durga",
-        "does": "stand"
-       }
-      ],
-      "things": [],
-      "mood": "secret"
+      "page": 4,
+      "mark": "चिल्लाया, 'पहले दिन मालिश या सिकाई बिल्कुल नहीं! आराम करो, पैर ऊपर रखो और कपड़े में लिपटी बर्फ पंद्रह मिनट",
+      "text": "भागते-दौड़ते सुक्खू का पैर मुड़ गया और मोच आ गई। चाची फिर मालिश करने चलीं, पर लल्लू चिल्लाया, 'पहले दिन मालिश या सिकाई बिल्कुल नहीं! आराम करो, पैर ऊपर रखो और कपड़े में लिपटी बर्फ पंद्रह मिनट लगाओ। अगर पैर टेढ़ा दिखे या उस पर वजन न रखा जा सके, तो hospital जाना होगा।'"
      }
     },
     {
      "id": 4,
-     "fact": "ಕಟ್ ಆಗಿದ ಜಾಗಕ್ಕೆ ಕ್ಲೀನ್ ಬಟ್ಟೆಯಿಂದ ಹತ್ತು ನಿಮಿಷ ಸತತವಾಗಿ ಒತ್ತಿ ಹಿಡಿಯಬೇಕು, ಮಧ್ಯದಲ್ಲಿ ನೋಡ್ಬಾರದು.",
-     "rumour": null,
+     "fact": "ಬೇಹೋಸ್ ಆದವನ ಬಾಯಿಗೆ ನೀರು ಹಾಕಬಾರ್ದು ಮತ್ತೆ ಅವನ ಸೈಡ್ ತಿರುಗಿಸಿ ಮಲಗಿಸೋಕೆ.",
+     "fact_en": "Do not put water in an unconscious person's mouth and lay them on their side.",
+     "rumour": "ಬೇಹೋಸ್ ಆದವನ ಬಾಯಿಗೆ ಜ್ಯೂಸ್ ಹಾಕೋಕೆ ಮತ್ತೆ ಅವನ ನೇರ ಮಲಗಿಸೋಕೆ.",
+     "rumour_en": "Put juice in an unconscious person's mouth and lay them flat.",
      "book": {
-      "page": 3,
-      "mark": "कटे पर साफ़ कपड़े से लगातार दबाओ और बीच में उठाकर मत देखो",
-      "text": "दूसरा नियम: कटे पर साफ़ कपड़े से लगातार दबाओ और बीच में उठाकर मत देखो, नहीं तो जमता हुआ ख़ून फिर बहने लगता है। हाथ को दिल से ऊपर उठाकर रखो। ख़ून रुकने पर घाव को साफ़ पानी से धोओ और पट्टी बाँधो। दस मिनट दबाने पर भी न रुके, घाव गहरा हो, या लोहे से कटा हो, तो doctor को दिखाओ और tetanus के टीके के बारे में पूछो।"
-     },
-     "fact_en": "Apply continuous pressure to a cut with a clean cloth for ten minutes without checking.",
-     "rumour_en": null
+      "page": 5,
+      "mark": "मुँह में पानी कभी मत डालना! अगर सांस चल रही है तो उसे करवट दिलाकर लिटाओ",
+      "text": "अचानक सुक्खू चक्कर खाकर गिर पड़ा और बेहोश हो गया। लोग पानी पिलाने दौड़े तो लल्लू ने हाथ पकड़ लिया, 'मुँह में पानी कभी मत डालना! अगर सांस चल रही है तो उसे करवट दिलाकर लिटाओ और 112 पर phone करो। हमेशा bandage, tape, कैंची और plastic wrap का एक box तैयार रखना चाहिए।'"
+     }
     },
     {
      "id": 5,
-     "fact": "ಮಚಕಿದಾಗ ಮೊದಲ ದಿನ ಮಸಾಜ್ ಮಾಡಬಾರದು, ಬಟ್ಟೆಯಲ್ಲಿ ಸುತ್ತಿದ ಐಸ್ ಇಡಬೇಕು.",
-     "rumour": null,
+     "fact": "ಫೂಫಾ ಜೀ ಪನೀರ್ ಬದ್ಲು ಹಸಿ ಪಾಪಡ್ ಕಚ್ಚಿದ್ರು.",
+     "fact_en": "Phupha ji chewed raw papad instead of paneer.",
+     "rumour": "ಫೂಫಾ ಜೀ ಪನೀರ್ ಬದ್ಲು ಹಸಿ ಶೂ ಕಚ್ಚಿದ್ರು.",
+     "rumour_en": "Phupha ji chewed a raw shoe instead of paneer.",
      "book": {
-      "page": 4,
-      "mark": "दिया। मोच में पहले दिन मालिश और सेंक से सूजन बढ़ सकती",
-      "text": "रात को नाचते हुए दूल्हे के चाचा का पैर मुड़ गया। लोग मालिश करने दौड़े। सुमन ने रोक दिया। मोच में पहले दिन मालिश और सेंक से सूजन बढ़ सकती है। चाचा को बैठाया, पैर तकिए पर ऊँचा रखा, और कपड़े में लपेटी बर्फ़ पंद्रह मिनट रखी। बर्फ़ सीधे चमड़ी पर मत रखो।"
-     },
-     "fact_en": "Do not massage a sprain on the first day; use ice wrapped in a cloth.",
-     "rumour_en": null
+      "page": 1,
+      "mark": "उधर फूफा जी ने गलती से पनीर की जगह कच्चा पापड़ चबा",
+      "text": "सुक्खू घबराहट में दूल्हे की शेरवानी पहनकर नाचने लगा था। उधर फूफा जी ने गलती से पनीर की जगह कच्चा पापड़ चबा लिया।"
+     }
     },
     {
      "id": 6,
-     "fact": "ಎಮರ್ಜೆನ್ಸಿಯಲ್ಲಿ 112 ಗೆ ಕಾಲ್ ಮಾಡಬೇಕು.",
-     "rumour": null,
+     "fact": "ಸುಖ್ಖು ವರನ ಶೇರ್ವಾನಿ ಹಾಕೊಂಡು ಡ್ಯಾನ್ಸ್ ಮಾಡೋಕೆ ಶುರು ಮಾಡಿದ.",
+     "fact_en": "Sukkhu started dancing wearing the groom's sherwani.",
+     "rumour": "ಸುಖ್ಖು ವರನ ಶೇರ್ವಾನಿ ಹಾಕೊಂಡು ಕುಸ್ತಿ ಆಡೋಕೆ ಶುರು ಮಾಡಿದ.",
+     "rumour_en": "Sukkhu started wrestling wearing the groom's sherwani.",
      "book": {
-      "page": 5,
-      "mark": "बुलाओ। भारत में किसी भी emergency के लिए 112",
-      "text": "कोई बेहोश हो जाए तो उसके मुँह में पानी मत डालो। पानी साँस की नली में जा सकता है। उसे करवट से लिटाओ और मदद बुलाओ। भारत में किसी भी emergency के लिए 112 मिलाओ। बहुत से राज्यों में ambulance के लिए 108 भी चलता है।"
+      "page": 1,
+      "mark": "लगाएँ।'\n\nसुक्खू घबराहट में दूल्हे की शेरवानी पहनकर नाचने लगा",
+      "text": "मंडला की शादी में हलवाई की कड़ाही से गरम तेल छिटककर सुक्खू के हाथ पर गिर गया। सुक्खू चिल्लाया तो चाची हल्दी और घी लेकर दौड़ीं, पर समझदार लल्लू ने उन्हें रोका। लल्लू बोला, 'चाची, रुकिए! जलने पर सिर्फ बीस मिनट तक नल का ठंडा पानी एक साथ बहने दें। बर्फ, टूथपेस्ट, घी, तेल या हल्दी बिल्कुल न लगाएँ।'\n\nसुक्खू घबराहट में दूल्हे की शेरवानी पहनकर नाचने लगा था। उधर फूफा जी ने गलती से पनीर की जगह कच्चा पापड़ चबा लिया।"
      },
-     "fact_en": "Dial 112 in an emergency.",
-     "rumour_en": null
-    },
-    {
-     "id": 7,
-     "fact": "ಚಾಚಾ ಬಾಕ್ಸ್‌ನಲ್ಲೆಲ್ಲಾ ಮೇಲೆ ಲಾಡುಗಳನ್ನು ಇಟ್ಟಿದ್ರು.",
-     "rumour": "ಚಾಚಾ ಕಾಲು ಮಚಕಿದ್ದರೂ ಬೆಳಗ್ಗೆಯವರೆಗೆ ಡ್ಯಾನ್ಸ್ ಮಾಡಿ ಮೊದಲನೇ ಪ್ರೈಜ್ ಗೆದ್ದ್ರು.",
-     "book": {
-      "page": 5,
-      "mark": "बनाया। सबसे बड़ा डिब्बा चाचा का था, और उसमें सबसे ऊपर लड्डू रखे",
-      "text": "आख़िरी नियम: घर में एक डिब्बा तैयार रखो: साफ़ पट्टी, चिपकने वाला tape, कैंची, plastic wrap, और उस पर बड़े अक्षर में 112 लिखा हो। शादी के अगले दिन पूरे गाँव ने अपना अपना डिब्बा बनाया। सबसे बड़ा डिब्बा चाचा का था, और उसमें सबसे ऊपर लड्डू रखे थे।"
-     },
-     "fact_en": "Uncle had kept laddoos right on top in his kit.",
-     "rumour_en": "Uncle kept dancing until morning despite the sprain and won first prize.",
      "true_shot": {
       "place": "festival",
       "people": [
        {
-        "who": "chacha",
-        "does": "eat"
+        "who": "sukkhu",
+        "does": "dance"
        }
       ],
       "things": [],
@@ -180,235 +122,243 @@
       "place": "festival",
       "people": [
        {
-        "who": "chacha",
-        "does": "dance"
+        "who": "sukkhu",
+        "does": "argue",
+        "holds": "sword"
+       }
+      ],
+      "things": [],
+      "mood": "fight"
+     }
+    },
+    {
+     "id": 7,
+     "fact": "ಆಂಟಿ ತನ್ನ ಕನ್ನಡಕ ಹಾಲವಾಯಿ ಕಡಾಯಿ ಒಳಗೆ ಹಾಕಿದ್ರು.",
+     "fact_en": "Chachi dropped her glasses into the confectioner's cauldron.",
+     "rumour": "ಆಂಟಿ ಹೆದರಿ ತನ್ನ ಮೊಬೈಲ್ ಹಾಲವಾಯಿ ಕಡಾಯಿ ಒಳಗೆ ಹಾಕಿದ್ರು.",
+     "rumour_en": "Chachi dropped her mobile into the confectioner's cauldron out of fear.",
+     "book": {
+      "page": 2,
+      "mark": "गया। चाची ने डर के मारे अपना चश्मा हलवाई की कड़ाही में डाल",
+      "text": "सुक्खू की शेरवानी इतनी लंबी थी कि वह खुद उसमें उलझकर गिर गया। चाची ने डर के मारे अपना चश्मा हलवाई की कड़ाही में डाल दिया।"
+     },
+     "true_shot": {
+      "place": "festival",
+      "people": [
+       {
+        "who": "chachi",
+        "does": "give",
+        "holds": "mirror"
        }
       ],
       "things": [
-       "bed"
+       "pot"
       ],
-      "mood": "joy"
+      "mood": "fear"
+     },
+     "lie_shot": {
+      "place": "festival",
+      "people": [
+       {
+        "who": "chachi",
+        "does": "give",
+        "holds": "phone"
+       }
+      ],
+      "things": [
+       "pot"
+      ],
+      "mood": "fear"
+     }
+    },
+    {
+     "id": 8,
+     "fact": "ಫೂಫಾ ಜೀ ವರನ ಸಫಾ ತಲೆಗೆ ಸುತ್ತಿಕೊಂಡ್ರು.",
+     "fact_en": "Phupha ji wrapped the groom's turban around his head.",
+     "rumour": "ಫೂಫಾ ಜೀ ಹೆದರಿ ವರನ ಸಫಾ ಕೈಗೆ ಕಟ್ಟಿಕೊಂಡ್ರು.",
+     "rumour_en": "Phupha ji tied the groom's turban around his hand out of fear.",
+     "book": {
+      "page": 3,
+      "mark": "पूछो।'\n\nफूफा जी ने डर के मारे दूल्हे का साफा अपने सिर पर लपेट",
+      "text": "तभी सुक्खू खड़ा हुआ और पास रखे कांच के टुकड़े से उसका पैर कट गया। लोग फिर घबराए, तो लल्लू बोला, 'साफ कपड़े से दस मिनट तक दबाकर रखो, बार-बार उठाकर देखना मत और पैर को ऊपर उठाओ। अगर खून न रुके, घाव गहरा हो या जंग लगे लोहे से कटा हो, तो doctor को दिखाओ और tetanus के बारे में पूछो।'\n\nफूफा जी ने डर के मारे दूल्हे का साफा अपने सिर पर लपेट लिया। सुक्खू की शेरवानी का एक कोना कड़ाही के तेल में डूब गया।"
      }
     }
    ],
+   "practice": {
+    "task": "ಇಮ್ಯಾಜಿನ್ ಮಾಡ್ಕೋ, ನಿನ್ನ ಮುಂದೆ ಯಾರೋ ಕೈ ಸುಟ್ಟುಕೊಂಡಿದ್ದಾರೆ. ನೀನು 30 ಸೆಕೆಂಡ್ಸ್ ಅಲ್ಲಿ ಆಕ್ಟ್ ಮಾಡಿ ತೋರಿಸು, 20 ನಿಮಿಷ ಕೋಲ್ಡ್ ವಾಟರ್ ಹಾಕೋಕೆ ಹೆಂಗೆ ಹೇಳ್ತೀಯಾ ಮತ್ತೆ ತುಪ್ಪ ಅಥವಾ ಹಳದಿ ಹಚ್ಚೋದನ್ನ ಹೆಂಗೆ ತಡೀತೀಯಾ ಅಂತ.",
+    "checks": [
+     "ಕೋಲ್ಡ್ ವಾಟರ್ ಬಗ್ಗೆ ಹೇಳೋದು",
+     "20 ನಿಮಿಷ ಟೈಮ್ ಕರೆಕ್ಟ್ ಆಗಿ ಇರೋದು",
+     "ತುಪ್ಪ-ಹಳದಿ ಹಚ್ಚಬಾರ್ದು ಅಂತ ಹೇಳೋದು"
+    ]
+   },
    "lies": [
-    3,
+    6,
     7
    ],
+   "tellers": [
+    "teacher",
+    "nurse"
+   ],
+   "know": {},
+   "style": "gond",
+   "folk": true,
+   "invite": {
+    "who": "nurse",
+    "text": "ನೀನೇ ಹೇಳು, ನಿಮ್ಮ ಮನೆಲಿ ಪನೀರ್ ಮತ್ತೆ ಪಾಪಡ್ ವ್ಯತ್ಯಾಸ ಗೊತ್ತಿಲ್ಲದವರು ಇದ್ದಾರಾ?",
+    "en": "You tell us, is there anyone in your house who can't tell the difference between paneer and papad?",
+    "clip": null
+   },
    "lines": [
     {
      "who": "teacher",
-     "text": "ಸಿಸ್ಟರ್ ಸುಖಿಯಾ, ನಾನು ಮದುವೆಗೆ ಗೆಸ್ಟ್ ಆಗಿ ಹೋಗಿದ್ದೆ, ಆದ್ರೆ ನನಗೇನೋ ಡಿಸಾಸ್ಟರ್ ಮ್ಯಾನೇಜ್ಮೆಂಟ್ ಕ್ಲಾಸ್‌ನಲ್ಲಿ ಕೂತಿದ್ದೀನಿ ಅನಿಸಿತು.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Sister Sukhiya, I was a guest at the wedding, but it felt like I was in a disaster management class.",
-     "shot": 0
-    },
-    {
-     "who": "nurse",
-     "text": "ದುರ್ಗಾ ಕೈ ಸುಟ್ಟಾಗ, ನನ್ನ ಜೊತೆಗಿದ್ದ ಸುಮನ್ ಅವಳ ಕೈಯನ್ನು ನಲ್ಲಿಯ ಕೆಳಗೆ ಇಟ್ಟಳು. ಪೂರ್ತಿ ಇಪ್ಪತ್ತು ನಿಮಿಷ, ತಣ್ಣಗಿರೋ ಸಾಧಾರಣ ನೀರು.",
-     "fact": 1,
-     "lie": false,
-     "clip": null,
-     "en": "When Durga burnt her hand, my colleague Suman put it under the tap. Twenty full minutes of cold running water.",
-     "shot": 0
-    },
-    {
-     "who": "teacher",
-     "text": "ಆದ್ರೆ ಸುತ್ತಮುತ್ತ ಇದ್ದ ಜನ ಮಾತ್ರ ಕೂಗಾಡ್ತಿದ್ರು, ಟೂತ್‌ಪೇಸ್ಟ್ ತನ್ನಿ, ತುಪ್ಪ ತನ್ನಿ ಅಂತ! ಸುಮನ್ ಹೇಳಿದ್ಲು, ಏನೂ ಹಚ್ಚಬಾರದು ಅಂತ.",
-     "fact": 2,
-     "lie": false,
-     "clip": null,
-     "en": "The crowd was screaming, 'Get toothpaste! Get ghee!' Suman said, 'Apply nothing.'",
-     "shot": 1
-    },
-    {
-     "who": "nurse",
-     "text": "ಹೌದು, ಸುಟ್ಟ ಕೈಗೆ ತುಪ್ಪ ಮತ್ತೆ ಟೂತ್‌ಪೇಸ್ಟ್! ಕೈನಾ ಅಥವಾ ತಿಂಡಿ ತಟ್ಟೆನಾ?",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Exactly! Ghee and toothpaste on a burn? Is it a hand or a breakfast platter?",
-     "shot": 1
-    },
-    {
-     "who": "teacher",
-     "text": "ಆಮೇಲೆ ಸುಮನ್ ದುರ್ಗಾಳ ಬಳೆಗಳನ್ನು ಕಳಿಸಿದಳು, ಯಾಕಂದ್ರೆ ಅವಳಿಗೆ ಆ ಬಳೆಗಳು ತುಂಬಾ ಇಷ್ಟ ಆಗಿದ್ವು. ನಾನು ಸ್ವತಃ ನೋಡಿದ್ದೀನಿ.",
-     "fact": 3,
+     "text": "ಅರೆ ಸುಖಿಯಾ, ಕೇಳಿದ್ಯಾ? ಮಂಡಲದ ಮದುವೆಲಿ ಸುಖ್ಖು ವರನ ಶೇರ್ವಾನಿ ಹಾಕೊಂಡು ಕುಸ್ತಿ ಆಡೋಕೆ ಶುರು ಮಾಡಿದ!",
+     "en": "Hey Sukhiya, heard? Sukkhu started wrestling in the groom's sherwani at the Mandla wedding!",
+     "fact": 6,
      "lie": true,
-     "clip": null,
-     "en": "Then Suman took off Durga's bangles, because she liked them too much. I saw it myself.",
-     "shot": 2
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "nurse",
-     "text": "ಮಾಸ್ಟರಜೀ, ನಿಮ್ಮ ಕಣ್ಣು ಎಕ್ಸಾಮ್‌ನಲ್ಲಿ ನಕಲು ಮಾಡೋದನ್ನ ಕೂಡ ಹೀಗೆಯೇ ಹಿಡೀತಾ ಇರಬೇಕು!",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Masterji, I bet that's how you catch students cheating in exams too.",
-     "shot": 2
-    },
-    {
-     "who": "nurse",
-     "text": "ಆಮೇಲೆ ಬಲ್ಲೂ ಬೆರಳು ಕಟ್ ಆಯ್ತು. ಒಂದು ಕ್ಲೀನ್ ಬಟ್ಟೆಯಿಂದ ಹತ್ತು ನಿಮಿಷ ಒತ್ತಿ ಹಿಡಿಯಬೇಕಿತ್ತು, ಆದ್ರೆ ಅವನು ಪ್ರತಿ ನಿಮಿಷಕ್ಕೂ ಎತ್ತಿ ನೋಡ್ತಿದ್ದ!",
-     "fact": 4,
-     "lie": false,
-     "clip": null,
-     "en": "Then Ballu cut his finger. He had to press it with a clean cloth for ten minutes, but he kept lifting it every minute to peek!",
-     "shot": 3
-    },
-    {
-     "who": "teacher",
-     "text": "ಇವನೇ ಆ ಬಲ್ಲೂ, ಬೀಜ ಬಿತ್ತಿ ಪ್ರತಿದಿನ ಮಣ್ಣು ಅಗೆದು ನೋಡ್ತಿದ್ದ, ಮೊಳಕೆ ಬಂದಿದೆಯಾ ಇಲ್ಲವಾ ಅಂತ.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "This is the same Ballu who used to dig up the soil every day after planting seeds to see if they'd grown.",
-     "shot": 3
-    },
-    {
-     "who": "teacher",
-     "text": "ರಾತ್ರಿ ಮದುಮಗನ ಚಾಚಾ ಕಾಲು ಮಚಕಿತು. ಎಲ್ಲರೂ ಮಸಾಜ್ ಮಾಡೋಕೆ ಓಡಿ ಬಂದ್ರು, ಸುಮನ್ ತಡೆದಳು, ಮೊದಲು ಬಟ್ಟೆಯಲ್ಲಿ ಸುತ್ತಿದ ಐಸ್ ಇಟ್ಟಳು!",
-     "fact": 5,
-     "lie": false,
-     "clip": null,
-     "en": "At night, the groom's uncle sprained his ankle. Everyone rushed to massage it, but Suman stopped them—ice wrapped in a cloth first!",
-     "shot": 4
-    },
-    {
-     "who": "nurse",
-     "text": "ಒಳ್ಳೆಯದೇ ಮಾಡಿದ್ದು! ಮಸಾಜ್ ಮಾಡೋಕೆ ಬಂದವರು ಯಾರಿಗೆ ತಮ್ಮ ಸೊಂಟ ಎಲ್ಲಿಯೋ ಗೊತ್ತಿಲ್ಲದವರೇ ಆಗಿದ್ರು.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Good call! The ones offering massages didn't even know where their own backs were.",
-     "shot": 4
-    },
-    {
-     "who": "nurse",
-     "text": "ಆದ್ರೆ ಚಾಚಾ ಎಲ್ಲಿ ಕೇಳ್ತಾರೆ! ಕಾಲು ಮಚಕಿದ್ದರೂ ಬೆಳಗ್ಗೆಯವರೆಗೆ ಡ್ಯಾನ್ಸ್ ಮಾಡ್ತಿದ್ರು, ಅಷ್ಟೇ ಅಲ್ಲ ಮೊದಲನೇ ಪ್ರೈಜ್ ಕೂಡ ತಗೊಂಡ್ರು.",
+     "text": "ಹೌದೋ, ಮತ್ತೆ ಅವನ ಆಂಟಿ ಅಷ್ಟು ಹೆದರಿ ತನ್ನ ಮೊಬೈಲ್ ಅನ್ನೇ ಹಾಲವಾಯಿ ಕಡಾಯಿ ಒಳಗೆ ಹಾಕಿದ್ರು.",
+     "en": "Yes, and his aunt got so scared she dropped her phone into the halwai's cauldron.",
      "fact": 7,
      "lie": true,
-     "clip": null,
-     "en": "But Uncle wouldn't listen! Even with a sprain, he danced until morning and won first prize.",
-     "shot": 5
+     "shot": 1,
+     "clip": null
     },
     {
      "who": "teacher",
-     "text": "ಪ್ರೈಜ್? ನನಗೆ ಬೆಳಗ್ಗೆ ಅವರ ಕಾಲು ದಿಂಬಿನ ಮೇಲೆ ಇರೋದು ಕಂಡಿತ್ತು, ಆ ದಿಂಬು ಕೂಡ ಸುಸ್ತಾಗಿ ಹೋಗಿತ್ತು.",
-     "fact": 0,
+     "text": "ಏನ್ ಕಾಯ್! ಈಗ ಮೊಬೈಲ್ ಇಂದ ಪೂರಿ ಕರಿಯೋದಾ? ಸುಖ್ಖುಗೆ ಏಟು ಬಿದ್ದಾಗ ಲಲ್ಲು ಹೇಳಿದ, ಬೆಂದ್ರೆ 20 ನಿಮಿಷ ಕೋಲ್ಡ್ ವಾಟರ್ ಸುರಿಯೋಕೆ, ಏನೂ ಹಚ್ಚಬಾರ್ದು ಅಂತ.",
+     "en": "What! Now we'll fry puris with phones? Anyway, when Sukkhu got burned, Lallu said run cold water for 20 mins, apply nothing.",
+     "fact": 1,
      "lie": false,
-     "clip": null,
-     "en": "Prize? I saw his foot on a pillow in the morning, and the pillow looked exhausted too.",
-     "shot": 5
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "nurse",
-     "text": "ಏನೇ ಇರಲಿ, ಹಳ್ಳಿಯ ಜನ ಈಗ ಒಂದು ನಂಬರ್ ಪಕ್ಕಾ ನೆನಪಿಟ್ಕೊಂಡಿದ್ದಾರೆ, ಎಮರ್ಜೆನ್ಸಿಗೆ 112.",
-     "fact": 6,
+     "text": "ಹೌದು ಕರೆದೋ. ಆಮೇಲೆ ಕಟ್ ಆದಾಗ ಲಲ್ಲು ಹೇಳಿದ, ಕ್ಲೀನ್ ಬಟ್ಟೆಲಿ 10 ನಿಮಿಷ ಪ್ರೆಸ್ ಮಾಡೋಕೆ ಮತ್ತೆ ಕಾಲು ಮೇಲೆ ಎತ್ತೋಕೆ.",
+     "en": "Right. Then for the cut, Lallu said press with a clean cloth for 10 mins and lift the leg.",
+     "fact": 2,
      "lie": false,
-     "clip": null,
-     "en": "Whatever happened, the village memorized one number: 112 for emergencies.",
-     "shot": 6
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "teacher",
-     "text": "ಮತ್ತೆ ಎಲ್ಲರೂ ತಮ್ಮದೇ ಆದ ಫಸ್ಟ್ ಏಡ್ ಬಾಕ್ಸ್ ಮಾಡಿಕೊಂಡ್ರು. ಆದ್ರೆ ಚಾಚಾ ಬಾಕ್ಸ್‌ನಿಂದ ಇರುವೆಗಳು ಯಾಕೆ ಹೊರಬರ್ತಿದ್ವು...",
+     "text": "ಲಲ್ಲು ದೊಡ್ಡ ಜ್ಞಾನಿಯಾಗೇ ಬಿಟ್ಟ. ಸ್ಟ್ರೈನ್ ಆದಾಗ ಅವನು ಹೇಳಿದ್ನಂತೆ- ಫಸ್ಟ್ ಡೇ ಮಸಾಜ್ ಮಾಡ್ಬಾರ್ದು, ಬರೀ 15 ನಿಮಿಷ ಐಸ್ ಹಚ್ಚೋಕೆ.",
+     "en": "Lallu has become quite a scholar. For the sprain, he explained- no massage on day one, just 15 mins of ice.",
+     "fact": 3,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "nurse",
+     "text": "ಅಷ್ಟೇ, ಆಮೇಲೆ ಸುಖ್ಖು ಬೇಹೋಸ್ ಆದ. ಲಲ್ಲು ಹೇಳಿದ, ಬಾಯಿಗೆ ನೀರು ಹಾಕಬ್ಯಾಡ, ಬರೀ ಸೈಡ್ ತಿರುಗಿಸಿ ಮಲಗಿಸು ಅಂತ.",
+     "en": "Then Sukkhu fainted. Lallu forbid putting water in the mouth, just lay him on his side.",
+     "fact": 4,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "teacher",
+     "text": "ಅರೆ, ನಿನಗೆ ಇದೆಲ್ಲಾ ಹೆಂಗೆ ಗೊತ್ತು?",
+     "en": "Wait, how do you know all this?",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "And everyone made their own first-aid kit. But why were ants coming out of Uncle's kit...",
-     "shot": 6
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "nurse",
+     "text": "ನನ್ನ ಪರಿಚಯದವರು ಅಲ್ಲೇ ಇದ್ರು, ನೇರ WhatsApp ಕಾಲ್ ಅಲ್ಲಿ ಲೈವ್ ಅಪ್ಡೇಟ್ ಸಿಕ್ತು!",
+     "en": "My acquaintances were there, got live updates directly on WhatsApp call!",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "teacher",
+     "text": "ಸುಮ್ಸುಮ್ ಮಾಡು! ನನಗೆ ವರನ ಫೂಫಾ ಜೀ ಅವರೇ ಫೋನ್ ಮಾಡಿ ಹೇಳಿದ್ರು, ನನ್ನ ರಸೂಕ್ ಇದೆ ಕಣೋ.",
+     "en": "Move aside! The groom's uncle called me himself, I have influence, brother.",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "nurse",
+     "text": "ಅದೇ ಫೂಫಾ ಜೀನಾ, ವರನ ಸಫಾ ಅವರ ತಲೆಗೆ ಸುತ್ತಿಕೊಂಡಿದ್ದಾ?",
+     "en": "The same uncle who wrapped the groom's turban around his own head?",
+     "fact": 8,
+     "lie": false,
+     "shot": 6,
+     "clip": null
+    },
+    {
+     "who": "teacher",
+     "text": "ಹೌದೋ, ಆದ್ರೆ ಅಸಲಿ ಕಥೆ ಏನಂದ್ರೆ, ಅವರು ಪನೀರ್ ಅಂತ ಅಂದುಕೊಂಡು ಹಸಿ ಪಾಪಡ್ ಕಚ್ಚಿದ್ರು.",
+     "en": "Yes, but the real disaster was he chewed raw papad thinking it was paneer.",
+     "fact": 5,
+     "lie": false,
+     "shot": 7,
+     "clip": null
+    },
+    {
+     "who": "nurse",
+     "text": "ಪಾಪಡ್ ಕಚ್ಚಿದ್ರಾ? ಈಗೇ ಹೇಳು, ಹಲ್ಲುಗಳಾದ್ರೂ ನೀಕೋ ಉಳಿದಿದ್ದಾವಾ?",
+     "en": "Chewed papad? I hope his teeth are still fine!",
+     "fact": 0,
+     "lie": false,
+     "shot": 7,
+     "clip": null
+    },
+    {
+     "who": "teacher",
+     "text": "ಹಲ್ಲು ಉಳಿದಿವೆ, ಆದ್ರೆ ಸುಖ್ಖು ಕಂಡೀಷನ್ ಹಾಗಿತ್ತು ಅಂದ್ರೆ...",
+     "en": "Teeth survived, but Sukkhu's condition was such that...",
+     "fact": 0,
+     "lie": false,
+     "shot": 7,
+     "clip": null
+    },
+    {
+     "who": "nurse",
+     "text": "ಹಾಗಿದೆ ಅಂದ್ರೆ ಏನು?",
+     "en": "Such what?",
+     "fact": 0,
+     "lie": false,
+     "shot": 7,
+     "clip": null
     }
    ],
    "pauses": [
     5,
-    9
+    10
    ],
-   "practice": {
-    "task": "ಇಟ್ಟುಕೊಳ್ಳಿ, ಅಡುಗೆ ಮನೆಯಲ್ಲಿ ನಿಮ್ಮ ತಂಗಿ ಕೈಗೆ ಸ್ಟೀಮ್ ಬಂದು ಸುಟ್ಟಿದೆ, ಯಾರೋ ಟೂತ್‌ಪೇಸ್ಟ್ ತಗೊಂಡು ಓಡಿ ಬರ್ತಿದ್ದಾರೆ. ನೀವು ಏನು ಹೇಳ್ತೀರಾ ಮತ್ತು ಏನು ಮಾಡ್ತೀರಾ?",
-    "checks": [
-     "ಟೂತ್‌ಪೇಸ್ಟ್ ಅಥವಾ ತುಪ್ಪ ಹಚ್ಚೋದನ್ನ ತಡೆದಿದ್ದು",
-     "ಇಪ್ಪತ್ತು ನಿಮಿಷ ತಣ್ಣಗಿರೋ ಹರಿಯುವ ನೀರಿನ ಬಗ್ಗೆ ಹೇಳಿದ್ದು",
-     "ಬಳೆ ಅಥವಾ ಉಂಗುರ ಕಳಿಸೋದು ಅಥವಾ ಹಾಸ್ಪಿಟಲ್‌ಗೆ ಹೋಗೋ ಬಗ್ಗೆ ಹೇಳಿದ್ದು"
-    ]
-   },
-   "think": {
-    "teacher": {
-     "text": "ಹೂಂ... ಇರಿ, ಸ್ವಲ್ಪ ನೆನಪಿಸಿಕೊಳ್ಳೋಣ...",
-     "en": "Hmm... wait, let me remember...",
-     "clip": null
-    },
-    "nurse": {
-     "text": "ಅಯ್ಯೋ, ಇದನ್ನ ಸ್ವಲ್ಪ ಯೋಚನೆ ಮಾಡಬೇಕಲ್ಲ...",
-     "en": "Oh, this one needs some thought...",
-     "clip": null
-    }
-   },
-   "invite": {
-    "who": "teacher",
-    "text": "ನೀವು ಹೇಳಿ, ಗಾಯವಾದಾಗ ನಿಮ್ಮ ಮನೆಯಲ್ಲಿ ಯಾರಾದರೂ ವಿಚಿತ್ರ ಸಲಹೆ ಕೊಟ್ಟಿದ್ದಾರಾ?",
-    "clip": null,
-    "en": "Tell me, who gave the weirdest medical advice in your house?"
-   },
-   "text": [
-    [
-     1,
-     "मंडला के पास एक गाँव में शादी की रसोई चल रही थी। उबलते पानी का भगोना उलटा और दुर्गा का हाथ जल गया। चारों तरफ़ से आवाज़ें आने लगीं: \"Toothpaste लाओ!\" \"घी लगाओ!\" \"बर्फ़ रख दो!\" गाँव की स्वास्थ्य कार्यकर्ता सुमन ने सबको हटाया और दुर्गा का हाथ नल के नीचे रख दिया।\n\nपहला नियम: जली हुई जगह पर तुरंत ठंडा, सादा, बहता पानी डालो, पूरे बीस मिनट। इससे अंदर की गरमी निकलती है और दर्द कम होता है। बर्फ़ मत लगाओ, उससे चमड़ी को और नुकसान होता है। Toothpaste, घी, तेल, हल्दी कुछ नहीं।"
-    ],
-    [
-     2,
-     "पानी डालते हुए सुमन ने दुर्गा की चूड़ियाँ और अँगूठी उतार दीं, क्योंकि थोड़ी देर में हाथ सूज जाता है और फिर वे फँस जाती हैं। कपड़ा चमड़ी से चिपका हो तो उसे खींचो मत। छाला निकले तो फोड़ो मत। छाला चमड़ी की अपनी पट्टी है।\n\nबीस मिनट बाद उसने जली जगह को साफ़ plastic wrap से हल्के से ढक दिया, रूई से नहीं, क्योंकि रूई घाव में चिपक जाती है। जला हुआ हिस्सा हथेली से बड़ा हो, चेहरे, हाथ या जोड़ पर हो, या बच्चा जला हो, तो अस्पताल ले जाओ। दुर्गा को भी अस्पताल भेजा गया।"
-    ],
-    [
-     3,
-     "उसी शाम सब्ज़ी काटते हुए बल्लू की उँगली कट गई। ख़ून देखकर वह उँगली मुँह में डालने लगा। सुमन ने साफ़ कपड़ा लिया, घाव पर रखा और दस मिनट तक लगातार दबाया। बल्लू हर मिनट कपड़ा हटाकर देखना चाहता था कि ख़ून रुका या नहीं।\n\nदूसरा नियम: कटे पर साफ़ कपड़े से लगातार दबाओ और बीच में उठाकर मत देखो, नहीं तो जमता हुआ ख़ून फिर बहने लगता है। हाथ को दिल से ऊपर उठाकर रखो। ख़ून रुकने पर घाव को साफ़ पानी से धोओ और पट्टी बाँधो। दस मिनट दबाने पर भी न रुके, घाव गहरा हो, या लोहे से कटा हो, तो doctor को दिखाओ और tetanus के टीके के बारे में पूछो।"
-    ],
-    [
-     4,
-     "रात को नाचते हुए दूल्हे के चाचा का पैर मुड़ गया। लोग मालिश करने दौड़े। सुमन ने रोक दिया। मोच में पहले दिन मालिश और सेंक से सूजन बढ़ सकती है। चाचा को बैठाया, पैर तकिए पर ऊँचा रखा, और कपड़े में लपेटी बर्फ़ पंद्रह मिनट रखी। बर्फ़ सीधे चमड़ी पर मत रखो।\n\nपैर टेढ़ा दिखे या उस पर बिल्कुल वज़न न रखा जाए, तो हड्डी टूटी हो सकती है। उसे हिलाओ मत, सीधा अस्पताल ले जाओ।"
-    ],
-    [
-     5,
-     "कोई बेहोश हो जाए तो उसके मुँह में पानी मत डालो। पानी साँस की नली में जा सकता है। उसे करवट से लिटाओ और मदद बुलाओ। भारत में किसी भी emergency के लिए 112 मिलाओ। बहुत से राज्यों में ambulance के लिए 108 भी चलता है।\n\nआख़िरी नियम: घर में एक डिब्बा तैयार रखो: साफ़ पट्टी, चिपकने वाला tape, कैंची, plastic wrap, और उस पर बड़े अक्षर में 112 लिखा हो। शादी के अगले दिन पूरे गाँव ने अपना अपना डिब्बा बनाया। सबसे बड़ा डिब्बा चाचा का था, और उसमें सबसे ऊपर लड्डू रखे थे।"
-    ]
-   ],
-   "title_en": "Wedding Kitchen Chaos",
    "missing": [
-    "things: plate",
-    "wanted: ants",
-    "wanted: bangles",
-    "wanted: cloth",
+    "actions: proud",
+    "wanted: glasses",
     "wanted: ice",
-    "wanted: laddu",
-    "wanted: swelling",
-    "wanted: tap",
-    "wanted: toothpaste"
+    "wanted: kadhai",
+    "wanted: papad",
+    "wanted: safa",
+    "wanted: sherwani",
+    "wanted: tap"
    ],
    "shots": [
     {
      "place": "festival",
      "people": [
       {
-       "who": "suman",
-       "does": "work"
-      },
-      {
-       "who": "durga",
-       "does": "cry"
-      }
-     ],
-     "things": [],
-     "mood": "danger"
-    },
-    {
-     "place": "festival",
-     "people": [
-      {
-       "who": "suman",
-       "does": "argue"
+       "who": "sukkhu",
+       "does": "argue",
+       "holds": "sword"
       }
      ],
      "things": [],
@@ -418,74 +368,131 @@
      "place": "festival",
      "people": [
       {
-       "who": "suman",
+       "who": "chachi",
        "does": "give",
-       "holds": "ring"
-      },
-      {
-       "who": "durga",
-       "does": "stand"
-      }
-     ],
-     "things": [],
-     "mood": "secret"
-    },
-    {
-     "place": "festival",
-     "people": [
-      {
-       "who": "ballu",
-       "does": "think"
+       "holds": "phone"
       }
      ],
      "things": [
-      "plant"
+      "pot"
      ],
-     "mood": "confused"
+     "mood": "fear"
     },
     {
-     "place": "festival",
+     "place": "hospital",
      "people": [
       {
-       "who": "suman",
-       "does": "work"
+       "who": "lallu",
+       "does": "talk"
+      }
+     ],
+     "things": [],
+     "mood": "idea"
+    },
+    {
+     "place": "hospital",
+     "people": [
+      {
+       "who": "lallu",
+       "does": "talk"
+      }
+     ],
+     "things": [],
+     "mood": "idea"
+    },
+    {
+     "place": "hospital",
+     "people": [
+      {
+       "who": "sukkhu",
+       "does": "sleep"
       },
       {
-       "who": "chacha",
-       "does": "stand"
+       "who": "lallu",
+       "does": "work"
       }
      ],
      "things": [],
      "mood": "danger"
     },
     {
-     "place": "festival",
+     "place": "street",
      "people": [
       {
-       "who": "chacha",
-       "does": "dance"
+       "who": "sukkhu",
+       "does": "talk",
+       "holds": "phone"
       }
      ],
-     "things": [
-      "bed"
-     ],
-     "mood": "joy"
+     "things": [],
+     "mood": "gossip"
     },
     {
      "place": "festival",
      "people": [
       {
-       "who": "chacha",
-       "does": "stand",
-       "holds": "phone"
+       "who": "phupha",
+       "does": "stand"
+      }
+     ],
+     "things": [],
+     "mood": "proud"
+    },
+    {
+     "place": "festival",
+     "people": [
+      {
+       "who": "phupha",
+       "does": "eat",
+       "holds": "plate"
       }
      ],
      "things": [
-      "trunk"
+      "food"
      ],
-     "mood": "question"
+     "mood": "confused"
     }
-   ]
+   ],
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    1,
+    5
+   ],
+   "text": [
+    [
+     1,
+     "मंडला की शादी में हलवाई की कड़ाही से गरम तेल छिटककर सुक्खू के हाथ पर गिर गया। सुक्खू चिल्लाया तो चाची हल्दी और घी लेकर दौड़ीं, पर समझदार लल्लू ने उन्हें रोका। लल्लू बोला, 'चाची, रुकिए! जलने पर सिर्फ बीस मिनट तक नल का ठंडा पानी एक साथ बहने दें। बर्फ, टूथपेस्ट, घी, तेल या हल्दी बिल्कुल न लगाएँ।'\n\nसुक्खू घबराहट में दूल्हे की शेरवानी पहनकर नाचने लगा था। उधर फूफा जी ने गलती से पनीर की जगह कच्चा पापड़ चबा लिया।"
+    ],
+    [
+     2,
+     "सुक्खू का हाथ लाल हो रहा था। लल्लू ने झट से उसकी अंगूठी और चूड़ियाँ उतरवा दीं क्योंकि हाथ सूज जाता है। उसने चेतावनी दी, 'अगर कपड़ा चिपक गया हो तो उसे खींचना मत और फफोले मत फोड़ना। इसे रुई से नहीं, बल्कि साफ plastic wrap से ढीला ढक दो। अगर जलन बड़ी हो, चेहरे, हाथ, जोड़ पर हो या बच्चे को लगी हो, तो सीधा hospital जाओ।'\n\nसुक्खू की शेरवानी इतनी लंबी थी कि वह खुद उसमें उलझकर गिर गया। चाची ने डर के मारे अपना चश्मा हलवाई की कड़ाही में डाल दिया।"
+    ],
+    [
+     3,
+     "तभी सुक्खू खड़ा हुआ और पास रखे कांच के टुकड़े से उसका पैर कट गया। लोग फिर घबराए, तो लल्लू बोला, 'साफ कपड़े से दस मिनट तक दबाकर रखो, बार-बार उठाकर देखना मत और पैर को ऊपर उठाओ। अगर खून न रुके, घाव गहरा हो या जंग लगे लोहे से कटा हो, तो doctor को दिखाओ और tetanus के बारे में पूछो।'\n\nफूफा जी ने डर के मारे दूल्हे का साफा अपने सिर पर लपेट लिया। सुक्खू की शेरवानी का एक कोना कड़ाही के तेल में डूब गया।"
+    ],
+    [
+     4,
+     "भागते-दौड़ते सुक्खू का पैर मुड़ गया और मोच आ गई। चाची फिर मालिश करने चलीं, पर लल्लू चिल्लाया, 'पहले दिन मालिश या सिकाई बिल्कुल नहीं! आराम करो, पैर ऊपर रखो और कपड़े में लिपटी बर्फ पंद्रह मिनट लगाओ। अगर पैर टेढ़ा दिखे या उस पर वजन न रखा जा सके, तो hospital जाना होगा।'\n\nफूफा जी साफे के चक्कर में अंधे हो गए और सीधे फूलों की सजावट में जा घुसे। सुक्खू अब अपनी फटी शेरवानी में किसी फकीर जैसा दिख रहा था।"
+    ],
+    [
+     5,
+     "अचानक सुक्खू चक्कर खाकर गिर पड़ा और बेहोश हो गया। लोग पानी पिलाने दौड़े तो लल्लू ने हाथ पकड़ लिया, 'मुँह में पानी कभी मत डालना! अगर सांस चल रही है तो उसे करवट दिलाकर लिटाओ और 112 पर phone करो। हमेशा bandage, tape, कैंची और plastic wrap का एक box तैयार रखना चाहिए।'\n\nसुक्खू होश में आते ही बोला कि उसे अब घी और हल्दी की मालिश चाहिए। फूफा जी ने अंत में दूल्हे की जगह स्टेज पर बैठकर मिठाई खाना शुरू कर दिया।"
+    ]
+   ],
+   "think": {
+    "teacher": {
+     "text": "ಹ್ಮ್ಮ್... ಇರು, ಸ್ವಲ್ಪ ನೆನಪು ಮಾಡ್ಕೋತೀನಿ...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
+    },
+    "nurse": {
+     "text": "ಅರೆ, ಅದನ್ನ ಯೋಚನೆ ಮಾಡ್ಬೇಕು...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
+    }
+   }
   }
  ],
  "lang": "kn"

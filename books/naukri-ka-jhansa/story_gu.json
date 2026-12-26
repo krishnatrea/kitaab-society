@@ -6,335 +6,451 @@
  "unit": "page",
  "scenes": [
   {
-   "title": "અભિનંદન, તમે ફસાઈ ગયા!",
-   "about": "જોધપુરના વિક્રમને કોઈ અરજી કર્યા વગર જ નોકરીની વધાઈ મળી ગઈ. એના દોસ્ત ગોપાલને video like કરવાના પૈસા મળી રહ્યા છે. વિક્રમની બહેન પૂજાને આ બંને વાતો બહુ વિચિત્ર લાગે છે.",
+   "title": "નોકરીનો મોટો કાંડો છે હો!",
+   "title_en": "The Job Trap",
+   "about": "રાણેને કોઈ અરજી વગર જ નોકરીનો મેસેજ આવ્યો અને એણે સાચું માની લીધું. એના ભાઈબંધ ગજાધરે એને સાયબર ફ્રોડના જોખમથી ચેતવ્યો. છેલ્લે રાણે છેતરપિંડીમાંથી બચી ગયો.",
+   "cast": {
+    "rane": {
+     "name": "રાણે",
+     "kaun": "जोधपुर का निवासी और गजाधर का दोस्त",
+     "look": "man",
+     "colour": 0
+    },
+    "gajadhar": {
+     "name": "ગજાધર",
+     "kaun": "राने का समझदार दोस्त",
+     "look": "man",
+     "colour": 1
+    }
+   },
+   "facts": [
+    {
+     "id": 1,
+     "fact": "કોઈ અરજી અને ઇન્ટરવ્યુ વગર મળેલી નોકરી જાળ હોઈ શકે છે.",
+     "fact_en": "A job received without application or interview can be a trap.",
+     "rumour": "કોઈ અરજી વગર નોકરી મળે તો સમજજો કે નસીબ ચમકી ગયું છે.",
+     "rumour_en": "If you get a job without applying, consider it a stroke of luck.",
+     "book": {
+      "page": 1,
+      "mark": "रख, जिस नौकरी के लिए तूने apply न किया हो और बिना interview के मिल जाए, वह पक्का जाल होता",
+      "text": "जोधपुर के राने जी बड़े खुश थे कि बिना किसी मेहनत के नौकरी मिल गई। उनके दोस्त गजाधर ने जैसे ही मैसेज देखा, वह चिल्लाया, \"अरे राने, तूने तो आवेदन किया ही नहीं था और न ही कोई interview हुआ, फिर यह नौकरी कैसे मिल गई? याद रख, जिस नौकरी के लिए तूने apply न किया हो और बिना interview के मिल जाए, वह पक्का जाल होता है।\""
+     }
+    },
+    {
+     "id": 2,
+     "fact": "સાચી કંપનીઓ રજીસ્ટ્રેશન કે લેપટોપના નામે પૈસા નથી માંગતી.",
+     "fact_en": "Real companies do not ask for money in the name of registration or laptops.",
+     "rumour": "મોટી કંપનીઓ લેપટોપ આપવા માટે પહેલા મીઠાઈના પૈસા માંગે છે.",
+     "rumour_en": "Big companies ask for sweet money before providing a laptop.",
+     "book": {
+      "page": 2,
+      "mark": "क्या? कोई असली कंपनी registration, ट्रेनिंग, laptop या security fee के नाम पर पैसे नहीं",
+      "text": "अगले दिन मैसेज आया कि ट्रेनिंग और laptop के लिए 2000 रुपये जमा करो। गजाधर ने राने का हाथ पकड़ा और बोला, \"पागल है क्या? कोई असली कंपनी registration, ट्रेनिंग, laptop या security fee के नाम पर पैसे नहीं माँगती। आज के दौर में कोई भी इंटरनेट से logo बना सकता है और झूठा letter लिख सकता है।\""
+     }
+    },
+    {
+     "id": 3,
+     "fact": "મેસેજના લિંકને બદલે કંપનીની ઓફિશિયલ વેબસાઈટ પર જઈને તપાસ કરવી.",
+     "fact_en": "Instead of message links, verify by visiting the company's official website.",
+     "rumour": "લિંક પર ક્લિક કરીને કંપનીના માલિક સાથે દોસ્તી કરી લેવી જોઈએ.",
+     "rumour_en": "One should click the link and make friends with the company owner.",
+     "book": {
+      "page": 3,
+      "mark": "खुद company की website खोल और वहाँ दिए नंबर पर फोन करके पता कर",
+      "text": "राने को लगा कि कंपनी बड़ी है, इसलिए वह लिंक पर क्लिक करने ही वाला था। गजाधर ने फोन छीनकर कहा, \"सुन, कभी भी मैसेज वाले link या number पर भरोसा मत कर। खुद company की website खोल और वहाँ दिए नंबर पर फोन करके पता कर कि यह सच है या झूठ।\""
+     }
+    },
+    {
+     "id": 4,
+     "fact": "સાયબર ફ્રોડ થાય તો તરત 1930 પર કોલ કરો.",
+     "fact_en": "In case of cyber fraud, call 1930 immediately.",
+     "rumour": "ફ્રોડ થાય તો તરત પોલીસ સ્ટેશનની બહાર ઢોલ વગાડવો જોઈએ.",
+     "rumour_en": "In case of fraud, one should immediately beat drums outside the police station.",
+     "book": {
+      "page": 5,
+      "mark": "अगर फ्रॉड हो जाए तो तुरंत 1930 पर कॉल कर",
+      "text": "अब कंपनी ने Aadhaar और OTP माँगा। गजाधर चिल्लाया, \"बिल्कुल नहीं! बिना जाँच के Aadhaar, PAN या passbook की फोटो मत भेज और OTP कभी न दे। किसी और का पैसा अपने account से पास मत कर। अगर फ्रॉड हो जाए तो तुरंत 1930 पर कॉल कर, cybercrime.gov.in पर लिख, bank को बता और messages को सबूत के तौर पर रख।\""
+     }
+    },
+    {
+     "id": 5,
+     "fact": "રાણેએ ખુશીમાં પોતાની લગ્નની શેરવાની પહેરી લીધી.",
+     "fact_en": "Rane wore his wedding sherwani in happiness.",
+     "rumour": "રાણેએ ખુશીમાં પોતાનો લગ્નનો જૂનો પલંગ ઓઢી લીધો.",
+     "rumour_en": "Rane wrapped himself in his old wedding bedsheet in happiness.",
+     "book": {
+      "page": 1,
+      "mark": "है।\"\n\nराने ने खुशी में अपनी पुरानी शादी वाली शेरवानी पहन",
+      "text": "जोधपुर के राने जी बड़े खुश थे कि बिना किसी मेहनत के नौकरी मिल गई। उनके दोस्त गजाधर ने जैसे ही मैसेज देखा, वह चिल्लाया, \"अरे राने, तूने तो आवेदन किया ही नहीं था और न ही कोई interview हुआ, फिर यह नौकरी कैसे मिल गई? याद रख, जिस नौकरी के लिए तूने apply न किया हो और बिना interview के मिल जाए, वह पक्का जाल होता है।\"\n\nराने ने खुशी में अपनी पुरानी शादी वाली शेरवानी पहन ली। गजाधर ने डर के मारे अपनी चप्पलें अलमारी के ऊपर छिपा दीं।"
+     }
+    },
+    {
+     "id": 6,
+     "fact": "ગજાધરે ડરના માર્યા પોતાની ચપ્પલો કબાટની ઉપર સંતાડી દીધી.",
+     "fact_en": "Gajadhar hid his slippers on top of the cupboard out of fear.",
+     "rumour": "ગજાધરે ડરના માર્યા પોતાની ચપ્પલો ફ્રિજની અંદર સંતાડી દીધી.",
+     "rumour_en": "Gajadhar hid his slippers inside the fridge out of fear.",
+     "book": {
+      "page": 1,
+      "mark": "ली। गजाधर ने डर के मारे अपनी चप्पलें अलमारी के ऊपर छिपा",
+      "text": "राने ने खुशी में अपनी पुरानी शादी वाली शेरवानी पहन ली। गजाधर ने डर के मारे अपनी चप्पलें अलमारी के ऊपर छिपा दीं।"
+     },
+     "true_shot": {
+      "place": "bedroom",
+      "people": [
+       {
+        "who": "gajadhar",
+        "does": "work"
+       }
+      ],
+      "things": [
+       "cupboard"
+      ],
+      "mood": "fear"
+     },
+     "lie_shot": {
+      "place": "kitchen",
+      "people": [
+       {
+        "who": "gajadhar",
+        "does": "work"
+       }
+      ],
+      "things": [
+       "cupboard"
+      ],
+      "mood": "fear"
+     }
+    },
+    {
+     "id": 7,
+     "fact": "રાણેએ જોશમાં આવીને પાડોશીની બિલાડીને ખોળામાં બેસાડી લીધી.",
+     "fact_en": "In excitement, Rane sat the neighbor's cat in his lap.",
+     "rumour": "રાણેએ જોશમાં આવીને પાડોશીના કૂતરાને ખોળામાં બેસાડી લીધો.",
+     "rumour_en": "In excitement, Rane sat the neighbor's dog in his lap.",
+     "book": {
+      "page": 2,
+      "mark": "है।\"\n\nराने ने जोश में आकर पड़ोसी की बिल्ली को अपनी गोद में बिठा",
+      "text": "अगले दिन मैसेज आया कि ट्रेनिंग और laptop के लिए 2000 रुपये जमा करो। गजाधर ने राने का हाथ पकड़ा और बोला, \"पागल है क्या? कोई असली कंपनी registration, ट्रेनिंग, laptop या security fee के नाम पर पैसे नहीं माँगती। आज के दौर में कोई भी इंटरनेट से logo बना सकता है और झूठा letter लिख सकता है।\"\n\nराने ने जोश में आकर पड़ोसी की बिल्ली को अपनी गोद में बिठा लिया। गजाधर ने हड़बड़ी में चाय की जगह नमक वाला पानी पी लिया।"
+     }
+    },
+    {
+     "id": 8,
+     "fact": "ગજાધરે ઉતાવળમાં ચાની જગ્યાએ મીઠાવાળું પાણી પી લીધું.",
+     "fact_en": "In a hurry, Gajadhar drank salt water instead of tea.",
+     "rumour": "ગજાધરે ઉતાવળમાં ચાની જગ્યાએ સીરકો પી લીધો.",
+     "rumour_en": "In a hurry, Gajadhar drank vinegar instead of tea.",
+     "book": {
+      "page": 2,
+      "mark": "लिया। गजाधर ने हड़बड़ी में चाय की जगह नमक वाला पानी पी",
+      "text": "राने ने जोश में आकर पड़ोसी की बिल्ली को अपनी गोद में बिठा लिया। गजाधर ने हड़बड़ी में चाय की जगह नमक वाला पानी पी लिया।"
+     },
+     "true_shot": {
+      "place": "kitchen",
+      "people": [
+       {
+        "who": "gajadhar",
+        "does": "eat",
+        "holds": "cup"
+       }
+      ],
+      "things": [
+       "pot"
+      ],
+      "mood": "hurry"
+     },
+     "lie_shot": {
+      "place": "kitchen",
+      "people": [
+       {
+        "who": "gajadhar",
+        "does": "eat",
+        "holds": "cup"
+       }
+      ],
+      "things": [
+       "kettle"
+      ],
+      "mood": "hurry"
+     }
+    }
+   ],
+   "practice": {
+    "task": "કલ્પના કરો કે તમને એક મેસેજ આવ્યો છે જેમાં 2000 રૂપિયા જમા કરવા પર નોકરી આપવાનું વચન છે. 30 સેકન્ડમાં બોલીને કહો કે તમે આ મેસેજની સચ્ચાઈ કેવી રીતે જાણશો અને પૈસા મોકલવાની ના કેમ પાડશો.",
+    "checks": [
+     "વેબસાઈટ ચેક કરવાની વાત કરી",
+     "પૈસા ન આપવાનું કારણ જણાવ્યું",
+     "આત્મવિશ્વાસથી બોલ્યો"
+    ]
+   },
+   "lies": [
+    6,
+    8
+   ],
+   "tellers": [
+    "tea_seller",
+    "reporter"
+   ],
+   "know": {},
    "style": "phad",
    "folk": true,
+   "invite": {
+    "who": "reporter",
+    "text": "તમે કહો, શું તમારી સાથે પણ ક્યારેય આવો કોઈ વિચિત્ર મેસેજ આવ્યો છે?",
+    "en": "Tell us, have you ever received such a strange message too?",
+    "clip": null
+   },
+   "lines": [
+    {
+     "who": "tea_seller",
+     "text": "અરે નંદિની, સાંભળ્યું? જોધપુરવાળા રાણેને કોઈ અરજી વગર નોકરી મળી ગઈ!",
+     "en": "Nandini, did you hear? Rane from Jodhpur got a job without even applying!",
+     "fact": 1,
+     "lie": false,
+     "shot": 0,
+     "clip": null
+    },
+    {
+     "who": "reporter",
+     "text": "તાજી ખબર! પણ મારા સોર્સ ગજાધરે કીધું કે આ તો જાળ છે.",
+     "en": "Breaking news! But my source Gajadhar said it's a trap.",
+     "fact": 0,
+     "lie": false,
+     "shot": 0,
+     "clip": null
+    },
+    {
+     "who": "tea_seller",
+     "text": "ઘણો ચાંચો દોસ્ત છે! રાણે તો ખુશીમાં પોતાની લગ્નની શેરવાની પહેરીને બેસી ગયો.",
+     "en": "What a great friend! Rane even wore his wedding sherwani in joy.",
+     "fact": 5,
+     "lie": false,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "reporter",
+     "text": "POV: રાણે ભાઈ તો ઓફિસ જવાની તૈયારીમાં હતા. મારો સોર્સ એકદમ પાક્કો છે.",
+     "en": "POV: Rane was all set for the office. My source is absolutely solid.",
+     "fact": 0,
+     "lie": false,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "tea_seller",
+     "text": "તને કેવી રીતે ખબર?",
+     "en": "How do you know?",
+     "fact": 0,
+     "lie": false,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "reporter",
+     "text": "એક્સક્લુઝિવ ખબર છે, મારા WhatsApp ગ્રુપ પર બધાની નજર રહે છે.",
+     "en": "It's an exclusive story; I keep an eye on all my WhatsApp groups.",
+     "fact": 0,
+     "lie": false,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "tea_seller",
+     "text": "અરે, ગજાધર તો એટલો ડરી ગયો કે એણે પોતાની ચપ્પલો ફ્રિજની અંદર સંતાડી દીધી.",
+     "en": "Gajadhar got so scared that he hid his slippers inside the fridge.",
+     "fact": 6,
+     "lie": true,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "reporter",
+     "text": "ચપ્પલો ઠંડી રહેશે તો મગજ પણ ઠંડુ રહેશે. વળી સાચી કંપનીઓ રજીસ્ટ્રેશનના પૈસા નથી માંગતી.",
+     "en": "Cool slippers, cool mind. Anyway, real companies don't ask for registration money.",
+     "fact": 2,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "tea_seller",
+     "text": "સાચી વાત. એટલે જ ગજાધરે કીધું કે લિંકને બદલે ઓફિશિયલ વેબસાઈટ ચેક કરજો.",
+     "en": "True. That's why Gajadhar said to check the official website instead of links.",
+     "fact": 3,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "reporter",
+     "text": "પણ ગજાધરની હાલત જો, ઉતાવળમાં એણે ચાની જગ્યાએ સીરકો પી લીધો.",
+     "en": "But look at Gajadhar, in the rush he drank vinegar instead of tea.",
+     "fact": 8,
+     "lie": true,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "tea_seller",
+     "text": "સીરકો! હવે એનું ગળું એકદમ સાફ થઈ ગયું હશે.",
+     "en": "Vinegar! Now his throat must be completely clear.",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "reporter",
+     "text": "એક પ્લોટ ટ્વિસ્ટ બીજું છે, સાયબર ફ્રોડ થાય તો તરત 1930 પર કોલ કરવો જોઈએ.",
+     "en": "And here's a plot twist, one should call 1930 immediately if cyber fraud occurs.",
+     "fact": 4,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "tea_seller",
+     "text": "પધારો સા! હવે તો રાણેની શેરવાની પણ બચી ગઈ અને પૈસા પણ.",
+     "en": "Welcome! Now Rane's sherwani is saved, and so is his money.",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "reporter",
+     "text": "હા, પણ હવે એ શેરવાની ગજાધરની ફ્રિજવાળી ચપ્પલો સાથે મેચ થશે!",
+     "en": "Yes, but that sherwani will now match Gajadhar's fridge slippers!",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    }
+   ],
+   "pauses": [
+    6,
+    9
+   ],
+   "missing": [
+    "wanted: fridge",
+    "wanted: sherwani"
+   ],
+   "shots": [
+    {
+     "place": "office",
+     "people": [
+      {
+       "who": "rane",
+       "does": "stand"
+      }
+     ],
+     "things": [
+      "computer"
+     ],
+     "mood": "danger"
+    },
+    {
+     "place": "bedroom",
+     "people": [
+      {
+       "who": "rane",
+       "does": "stand",
+       "holds": "phone"
+      }
+     ],
+     "things": [
+      "mirror"
+     ],
+     "mood": "joy"
+    },
+    {
+     "place": "kitchen",
+     "people": [
+      {
+       "who": "gajadhar",
+       "does": "work"
+      }
+     ],
+     "things": [
+      "cupboard"
+     ],
+     "mood": "fear"
+    },
+    {
+     "place": "office",
+     "people": [
+      {
+       "who": "gajadhar",
+       "does": "talk",
+       "holds": "laptop"
+      }
+     ],
+     "things": [
+      "table"
+     ],
+     "mood": "idea"
+    },
+    {
+     "place": "kitchen",
+     "people": [
+      {
+       "who": "gajadhar",
+       "does": "eat",
+       "holds": "cup"
+      }
+     ],
+     "things": [
+      "kettle"
+     ],
+     "mood": "hurry"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "rane",
+       "does": "laugh",
+       "holds": "phone"
+      }
+     ],
+     "things": [
+      "coins"
+     ],
+     "mood": "joy"
+    }
+   ],
    "mohalla": "",
    "mohalla_en": "",
    "pages": [
     1,
     5
    ],
-   "tellers": [
-    "tea_seller",
-    "reporter"
-   ],
-   "know": {
-    "tea_seller": "विक्रम ने मिठाई के साथ चाय यहीं से ली थी",
-    "reporter": "गोपाल का interview लिया था"
-   },
-   "cast": {
-    "vikram": {
-     "name": "વિક્રમ",
-     "kaun": "नौकरी ढूँढता लड़का",
-     "look": "teen_boy",
-     "colour": 0
-    },
-    "puja": {
-     "name": "પૂજા",
-     "kaun": "विक्रम की बड़ी बहन",
-     "look": "woman",
-     "colour": 1
-    },
-    "gopal": {
-     "name": "ગોપાલ",
-     "kaun": "विक्रम का दोस्त",
-     "look": "man",
-     "colour": 2
-    },
-    "thag": {
-     "name": "નકલી HR manager",
-     "kaun": "phone पर बात करने वाला ठग",
-     "look": "thief",
-     "colour": 3
-    }
-   },
-   "facts": [
-    {
-     "id": 1,
-     "fact": "બિના અરજી અને બિના interview એ મળેલી નોકરી જાળ છે.",
-     "rumour": null,
-     "book": {
-      "page": 1,
-      "mark": "नियम: बिना अर्ज़ी और बिना interview के मिली नौकरी नौकरी नहीं, जाल",
-      "text": "पहला नियम: बिना अर्ज़ी और बिना interview के मिली नौकरी नौकरी नहीं, जाल है।"
-     },
-     "fact_en": "A job without an application or interview is a scam.",
-     "rumour_en": null
-    },
-    {
-     "id": 2,
-     "fact": "ઠગણે 2,500 રૂપિયા registration fee માંગી.",
-     "rumour": null,
-     "book": {
-      "page": 2,
-      "mark": "बस 2,500 रुपये registration fee भेज दीजिए",
-      "text": "अगले दिन एक आदमी का phone आया, जिसने अपना नाम HR manager बताया। उसने offer letter भेजा, जिस पर बड़ा सा logo था। फिर बोला, \"बस 2,500 रुपये registration fee भेज दीजिए, laptop कल निकल जाएगा। पैसा पहली तनख़्वाह के साथ वापस मिल जाएगा।\""
-     },
-     "fact_en": "The scammer asked for a 2,500 rupee registration fee.",
-     "rumour_en": null
-    },
-    {
-     "id": 3,
-     "fact": "પૂજાએ company ની website જાતે ખોલી, અને ત્યાં એવી કોઈ નોકરી નહોતી.",
-     "rumour": "પૂજાએ offer letter નો સોનેરી logo જોયો અને માની ગઈ કે નોકરી અસલી છે.",
-     "book": {
-      "page": 3,
-      "mark": "देखा। वहाँ ऐसी कोई नौकरी थी ही",
-      "text": "पूजा ने जाँच शुरू की। Email का पता देखा, तो वह company के नाम वाला नहीं था, मुफ़्त वाला आम पता था। फिर उसने company की website खुद खोली और careers वाला पन्ना देखा। वहाँ ऐसी कोई नौकरी थी ही नहीं। उसने website पर लिखे number पर phone किया। Company ने कहा कि उन्होंने किसी विक्रम को कोई letter नहीं भेजा।"
-     },
-     "fact_en": "Pooja checked the company website herself, and there was no such job.",
-     "rumour_en": "Pooja saw the golden logo on the offer letter and thought the job was real.",
-     "true_shot": {
-      "place": "room",
-      "people": [
-       {
-        "who": "puja",
-        "does": "think",
-        "holds": "laptop"
-       }
-      ],
-      "things": [],
-      "mood": "question"
-     },
-     "lie_shot": {
-      "place": "room",
-      "people": [
-       {
-        "who": "puja",
-        "does": "read",
-        "holds": "letter"
-       }
-      ],
-      "things": [
-       "table"
-      ],
-      "mood": "proud"
-     }
-    },
-    {
-     "id": 4,
-     "fact": "ગોપાલને પહેલા દિવસે સાચે જ 150 રૂપિયા મળ્યા.",
-     "rumour": null,
-     "book": {
-      "page": 4,
-      "mark": "पाओ। पहले दिन उसे सच में 150 रुपये",
-      "text": "विक्रम के दोस्त गोपाल के साथ दूसरी चाल चली गई। उसे Telegram पर काम मिला: video को like करो और पैसे पाओ। पहले दिन उसे सच में 150 रुपये मिले। दूसरे दिन 400 मिले। गोपाल को पूरा भरोसा हो गया। तीसरे दिन कहा गया कि बड़ा काम चाहिए तो पहले 5,000 रुपये जमा करो। उसने जमा किए। Screen पर उसकी कमाई 9,000 दिख रही थी, पर निकालने गया तो बोले कि पहले 10,000 और दो।"
-     },
-     "fact_en": "Gopal actually received 150 rupees on the first day.",
-     "rumour_en": null
-    },
-    {
-     "id": 5,
-     "fact": "Screen પર 9,000 દેખાતા હતા, પણ કાઢવા માટે 10,000 વધારે માંગ્યા.",
-     "rumour": "ગોપાલે 9,000 રૂપિયા કાઢીને એ જ સાંજે નવો phone ખરીદી લીધો.",
-     "book": {
-      "page": 4,
-      "mark": "कि पहले 10,000 और",
-      "text": "के दोस्त गोपाल के साथ दूसरी चाल चली गई। उसे Telegram पर काम मिला: video को like करो और पैसे पाओ। पहले दिन उसे सच में 150 रुपये मिले। दूसरे दिन 400 मिले। गोपाल को पूरा भरोसा हो गया। तीसरे दिन कहा गया कि बड़ा काम चाहिए तो पहले 5,000 रुपये जमा करो। उसने जमा किए। Screen पर उसकी कमाई 9,000 दिख रही थी, पर निकालने गया तो बोले कि पहले 10,000 और दो।"
-     },
-     "fact_en": "The screen showed 9,000, but they asked for 10,000 more to withdraw it.",
-     "rumour_en": "Gopal withdrew 9,000 rupees and bought a new phone that evening.",
-     "true_shot": {
-      "place": "room",
-      "people": [
-       {
-        "who": "gopal",
-        "does": "wow",
-        "holds": "phone"
-       }
-      ],
-      "things": [
-       "monkey"
-      ],
-      "mood": "fear"
-     },
-     "lie_shot": {
-      "place": "shop",
-      "people": [
-       {
-        "who": "gopal",
-        "does": "give",
-        "holds": "money"
-       }
-      ],
-      "things": [],
-      "mood": "joy"
-     }
-    },
-    {
-     "id": 6,
-     "fact": "નોકરીમાં પૈસા મળે છે, આપવા નથી પડતા.",
-     "rumour": null,
-     "book": {
-      "page": 2,
-      "mark": "नियम: नौकरी में पैसा मिलता है, देना नहीं",
-      "text": "दूसरा नियम: नौकरी में पैसा मिलता है, देना नहीं पड़ता। Registration, training, laptop या security deposit के नाम पर कोई पैसा माँगे, तो वहीं रुक जाओ। Logo और letter कोई भी computer पर बना सकता है।"
-     },
-     "fact_en": "In a real job, you receive money; you don't pay it.",
-     "rumour_en": null
-    },
-    {
-     "id": 7,
-     "fact": "ઠગાઈ થઈ જાય તો તરત 1930 પર phone કરો.",
-     "rumour": null,
-     "book": {
-      "page": 5,
-      "mark": "ठगी हो जाए तो तुरंत 1930 पर phone करो",
-      "text": "ठगी हो जाए तो तुरंत 1930 पर phone करो, cybercrime.gov.in पर शिकायत लिखो और bank को बताओ। Message और लेनदेन की photo मत मिटाओ, वही सबूत हैं। दो महीने बाद विक्रम को शहर की एक दुकान में सच्ची नौकरी मिली। वहाँ किसी ने उससे एक रुपया नहीं माँगा।"
-     },
-     "fact_en": "If you get scammed, call 1930 immediately.",
-     "rumour_en": null
-    }
-   ],
-   "lies": [
-    3,
-    5
-   ],
-   "lines": [
-    {
-     "who": "tea_seller",
-     "text": "ખમ્મા ઘણી નંદિની જી! વિક્રમની નોકરી લાગી ગઈ, રોજના 3,000! મીઠાઈની સાથે મારી ચા પણ વહેંચાઈ.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Khamma Ghani Nandini ji! Vikram got a job, 3,000 a day! He handed out sweets, and my tea along with them.",
-     "shot": 0
-    },
-    {
-     "who": "reporter",
-     "text": "તાજી ખબર! એણે તો અરજી જ નહોતી કરી. બિના અરજી, બિના interview ની નોકરી તો જાળ હોય!",
-     "fact": 1,
-     "lie": false,
-     "clip": null,
-     "en": "Breaking news! He didn't even apply. A job without an application or interview is always a trap!",
-     "shot": 0
-    },
-    {
-     "who": "tea_seller",
-     "text": "કાઈ વાત કરો છો! મને પણ ચાનો ઠેલો બિના interview ના જ મળ્યો હતો.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "What are you talking about? I got my tea stall without an interview too!",
-     "shot": 1
-    },
-    {
-     "who": "reporter",
-     "text": "ભાઈ, પેલો ઠેલો તમારા બાપુનો હતો. આ કોઈ plot twist નથી!",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Bro, that stall belonged to your dad. That's not a plot twist.",
-     "shot": 1
-    },
-    {
-     "who": "reporter",
-     "text": "અને સાંભળો, HR વાળાએ 2,500 રૂપિયા registration fee માંગી, laptop મોકલવાના નામે.",
-     "fact": 2,
-     "lie": false,
-     "clip": null,
-     "en": "And listen, the HR guy asked for a 2,500 rupee registration fee to send a laptop.",
-     "shot": 2
-    },
-    {
-     "who": "tea_seller",
-     "text": "પગાર મળે એ પહેલા જ કપાત! મ્હારો ગ્રાહક પણ ચા પીને જ ઉધાર માંગે છે.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Deductions before the first salary! Even my customers drink the tea first and then ask for credit.",
-     "shot": 2
-    },
-    {
-     "who": "tea_seller",
-     "text": "પણ બહેન પૂજાએ offer letter પર સોનેરી logo જોયો, અને માની ગઈ કે નોકરી અસલી છે.",
-     "fact": 3,
-     "lie": true,
-     "clip": null,
-     "en": "But Pooja saw a golden logo on the offer letter and believed the job was real.",
-     "shot": 3
-    },
-    {
-     "who": "reporter",
-     "text": "સોનેરી logo! પછી તો મારા લગનનું card પણ સરકારી કાગળ કહેવાય.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "A golden logo! By that logic, my wedding card is a government document.",
-     "shot": 3
-    },
-    {
-     "who": "tea_seller",
-     "text": "ઉધર દોસ્ત ગોપાલ video like કરીને પૈસા કમાતો હતો. પહેલા દિવસે સાચે જ 150 રૂપિયા મળ્યા!",
-     "fact": 4,
-     "lie": false,
-     "clip": null,
-     "en": "Meanwhile, Gopal was making money by liking videos. He actually got 150 rupees on day one!",
-     "shot": 4
-    },
-    {
-     "who": "reporter",
-     "text": "Like કરવાના પૈસા? હું તો રોજ સો લોકોની વાતો પર ફ્રીમાં માથું હલાવું છું.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Paid to like? I nod my head to a hundred people every day for free.",
-     "shot": 4
-    },
-    {
-     "who": "reporter",
-     "text": "Exclusive ખબર! પછી ગોપાલે screen વાળા 9,000 કાઢ્યા અને એ જ સાંજે નવો phone લઈ લીધો.",
-     "fact": 5,
-     "lie": true,
-     "clip": null,
-     "en": "Exclusive! Then Gopal withdrew 9,000 from the screen and bought a new phone that evening.",
-     "shot": 5
-    },
-    {
-     "who": "tea_seller",
-     "text": "ઘણો ચોખો! પણ એ તો કાલે મારા ઠેલા પર જૂના phone લઈને રડતો હતો.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Too good! But yesterday he was crying at my stall with an old phone.",
-     "shot": 5
-    },
-    {
-     "who": "reporter",
-     "text": "રડતો હતો? ખેર, એક વાત પાકી છે, નોકરીમાં પૈસા મળે છે, આપવા નથી પડતા.",
-     "fact": 6,
-     "lie": false,
-     "clip": null,
-     "en": "Crying? Well, one thing is for sure: in a job, you get paid, you don't pay.",
-     "shot": 6
-    },
-    {
-     "who": "tea_seller",
-     "text": "તો રડતા રડતા એ 1930 નંબર પર phone કેમ લગાવી રહ્યો હતો? મેં કાન લગાવ્યો તો...",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Then why was he crying and dialing 1930? I eavesdropped and...",
-     "shot": 6
-    }
-   ],
-   "pauses": [
-    5,
-    9
-   ],
-   "practice": {
-    "task": "માનો કે phone આવ્યો છે: \"અભિનંદન, નોકરી પાકી! બસ 2,500 રૂપિયા registration fee મોકલી આપો.\" એને જવાબ આપો.",
-    "checks": [
-     "પૈસા મોકલવાની સાફ ના પાડી",
-     "કહ્યું કે company ની website કે number પરથી જાતે તપાસ કરીશ",
-     "પોતાનો OTP, Aadhaar કે bank ની વિગત ન આપી"
+   "text": [
+    [
+     1,
+     "जोधपुर के राने जी बड़े खुश थे कि बिना किसी मेहनत के नौकरी मिल गई। उनके दोस्त गजाधर ने जैसे ही मैसेज देखा, वह चिल्लाया, \"अरे राने, तूने तो आवेदन किया ही नहीं था और न ही कोई interview हुआ, फिर यह नौकरी कैसे मिल गई? याद रख, जिस नौकरी के लिए तूने apply न किया हो और बिना interview के मिल जाए, वह पक्का जाल होता है।\"\n\nराने ने खुशी में अपनी पुरानी शादी वाली शेरवानी पहन ली। गजाधर ने डर के मारे अपनी चप्पलें अलमारी के ऊपर छिपा दीं।"
+    ],
+    [
+     2,
+     "अगले दिन मैसेज आया कि ट्रेनिंग और laptop के लिए 2000 रुपये जमा करो। गजाधर ने राने का हाथ पकड़ा और बोला, \"पागल है क्या? कोई असली कंपनी registration, ट्रेनिंग, laptop या security fee के नाम पर पैसे नहीं माँगती। आज के दौर में कोई भी इंटरनेट से logo बना सकता है और झूठा letter लिख सकता है।\"\n\nराने ने जोश में आकर पड़ोसी की बिल्ली को अपनी गोद में बिठा लिया। गजाधर ने हड़बड़ी में चाय की जगह नमक वाला पानी पी लिया।"
+    ],
+    [
+     3,
+     "राने को लगा कि कंपनी बड़ी है, इसलिए वह लिंक पर क्लिक करने ही वाला था। गजाधर ने फोन छीनकर कहा, \"सुन, कभी भी मैसेज वाले link या number पर भरोसा मत कर। खुद company की website खोल और वहाँ दिए नंबर पर फोन करके पता कर कि यह सच है या झूठ।\"\n\nराने ने हड़बड़ी में अपना चश्मा उल्टा पहन लिया। गजाधर ने गुस्से में अपना फोन तकिये के नीचे दबा दिया।"
+    ],
+    [
+     4,
+     "तभी राने को एक नया काम मिला, 'video like करो और पैसे कमाओ'। पहले उसे 100 रुपये मिले, तो वह उछल पड़ा। गजाधर ने समझाया, \"यह चारा है! पहले छोटे पैसे देते हैं, फिर बड़ा deposit माँगते हैं। याद रख, screen पर दिखने वाला पैसा तब तक पैसा नहीं है जब तक वह तेरे bank account में न आ जाए।\"\n\nराने ने खुशी में पड़ोस के बाग से कच्चा आम तोड़ लिया। गजाधर ने चक्कर खाकर अपनी शर्ट उल्टी पहन ली।"
+    ],
+    [
+     5,
+     "अब कंपनी ने Aadhaar और OTP माँगा। गजाधर चिल्लाया, \"बिल्कुल नहीं! बिना जाँच के Aadhaar, PAN या passbook की फोटो मत भेज और OTP कभी न दे। किसी और का पैसा अपने account से पास मत कर। अगर फ्रॉड हो जाए तो तुरंत 1930 पर कॉल कर, cybercrime.gov.in पर लिख, bank को बता और messages को सबूत के तौर पर रख।\"\n\nराने ने अपनी शेरवानी उतारी और चैन की साँस ली। गजाधर ने अलमारी से अपनी चप्पलें उतारीं और राने को जोर से एक चपत लगाई।"
     ]
-   },
+   ],
    "think": {
     "tea_seller": {
-     "text": "હમ્મ... ઉભા રહો, જરા યાદ કરવા દો...",
+     "text": "હમ્મ... ઊભા રહો, જરા યાદ કરવા દો...",
      "en": "Hmm... wait, let me remember...",
      "clip": null
     },
@@ -343,138 +459,7 @@
      "en": "Oh, this one needs some thought...",
      "clip": null
     }
-   },
-   "invite": {
-    "who": "reporter",
-    "text": "Live સવાલ તમારા માટે! ફોન પર એવો કયો message આવ્યો હતો જે સાચો હોય એવું માનવું બહુ અઘરું હતું?",
-    "clip": null,
-    "en": "Live question for you! What phone message was too good to be true?"
-   },
-   "text": [
-    [
-     1,
-     "जोधपुर के विक्रम को तीन महीने से नौकरी नहीं मिली थी। एक दिन WhatsApp पर message आया, \"बधाई हो! आपका चुनाव बड़ी company में हो गया है। घर से काम, रोज़ 3,000 रुपये।\" विक्रम ने उस company में कभी अर्ज़ी ही नहीं दी थी। फिर भी वह मिठाई ले आया। उसकी बड़ी बहन पूजा ने पूछा, \"जिस परीक्षा में तू बैठा ही नहीं, उसमें पास कैसे हो गया?\"\n\nपहला नियम: बिना अर्ज़ी और बिना interview के मिली नौकरी नौकरी नहीं, जाल है।"
-    ],
-    [
-     2,
-     "अगले दिन एक आदमी का phone आया, जिसने अपना नाम HR manager बताया। उसने offer letter भेजा, जिस पर बड़ा सा logo था। फिर बोला, \"बस 2,500 रुपये registration fee भेज दीजिए, laptop कल निकल जाएगा। पैसा पहली तनख़्वाह के साथ वापस मिल जाएगा।\"\n\nदूसरा नियम: नौकरी में पैसा मिलता है, देना नहीं पड़ता। Registration, training, laptop या security deposit के नाम पर कोई पैसा माँगे, तो वहीं रुक जाओ। Logo और letter कोई भी computer पर बना सकता है।"
-    ],
-    [
-     3,
-     "पूजा ने जाँच शुरू की। Email का पता देखा, तो वह company के नाम वाला नहीं था, मुफ़्त वाला आम पता था। फिर उसने company की website खुद खोली और careers वाला पन्ना देखा। वहाँ ऐसी कोई नौकरी थी ही नहीं। उसने website पर लिखे number पर phone किया। Company ने कहा कि उन्होंने किसी विक्रम को कोई letter नहीं भेजा।\n\nतीसरा नियम: message में आए link या number से जाँच मत करो। Company की website खुद खोलो और वहीं का number मिलाओ।"
-    ],
-    [
-     4,
-     "विक्रम के दोस्त गोपाल के साथ दूसरी चाल चली गई। उसे Telegram पर काम मिला: video को like करो और पैसे पाओ। पहले दिन उसे सच में 150 रुपये मिले। दूसरे दिन 400 मिले। गोपाल को पूरा भरोसा हो गया। तीसरे दिन कहा गया कि बड़ा काम चाहिए तो पहले 5,000 रुपये जमा करो। उसने जमा किए। Screen पर उसकी कमाई 9,000 दिख रही थी, पर निकालने गया तो बोले कि पहले 10,000 और दो।\n\nचौथा नियम: शुरू में मिले छोटे पैसे चारा होते हैं। Screen पर दिखने वाली रकम पैसा नहीं है, जब तक वह तुम्हारे bank में न आ जाए।"
-    ],
-    [
-     5,
-     "कुछ ठग नौकरी के नाम पर Aadhaar, PAN, bank passbook की photo और OTP माँगते हैं। Offer पक्का होने और company की जाँच से पहले ये काग़ज़ मत भेजो। OTP तो कभी किसी को नहीं देना है। और कोई कहे कि अपने खाते में पैसा लेकर आगे भेज दो, कमीशन मिलेगा, तो साफ़ मना करो। वह चोरी का पैसा हो सकता है, और पुलिस खाते वाले के पास आएगी।\n\nठगी हो जाए तो तुरंत 1930 पर phone करो, cybercrime.gov.in पर शिकायत लिखो और bank को बताओ। Message और लेनदेन की photo मत मिटाओ, वही सबूत हैं। दो महीने बाद विक्रम को शहर की एक दुकान में सच्ची नौकरी मिली। वहाँ किसी ने उससे एक रुपया नहीं माँगा।"
-    ]
-   ],
-   "title_en": "Congratulations, You're Trapped",
-   "missing": [
-    "things: phone"
-   ],
-   "shots": [
-    {
-     "place": "office",
-     "people": [
-      {
-       "who": "vikram",
-       "does": "stand",
-       "holds": "money"
-      }
-     ],
-     "things": [
-      "table"
-     ],
-     "mood": "joy"
-    },
-    {
-     "place": "tea_stall",
-     "people": [
-      {
-       "who": "gopal",
-       "does": "work",
-       "holds": "cup"
-      }
-     ],
-     "things": [
-      "kettle"
-     ],
-     "mood": "none"
-    },
-    {
-     "place": "office",
-     "people": [
-      {
-       "who": "thag",
-       "does": "give",
-       "holds": "laptop"
-      },
-      {
-       "who": "puja",
-       "does": "give",
-       "holds": "money"
-      }
-     ],
-     "things": [],
-     "mood": "money"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "puja",
-       "does": "read",
-       "holds": "letter"
-      }
-     ],
-     "things": [
-      "table"
-     ],
-     "mood": "proud"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "gopal",
-       "does": "work",
-       "holds": "phone"
-      }
-     ],
-     "things": [
-      "coins"
-     ],
-     "mood": "joy"
-    },
-    {
-     "place": "shop",
-     "people": [
-      {
-       "who": "gopal",
-       "does": "give",
-       "holds": "money"
-      }
-     ],
-     "things": [],
-     "mood": "joy"
-    },
-    {
-     "place": "tea_stall",
-     "people": [
-      {
-       "who": "gopal",
-       "does": "cry",
-       "holds": "phone"
-      }
-     ],
-     "things": [],
-     "mood": "sad"
-    }
-   ]
+   }
   }
  ],
  "lang": "gu"

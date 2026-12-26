@@ -6,335 +6,457 @@
  "unit": "page",
  "scenes": [
   {
-   "title": "ਵਿਕੇ ਹੋਏ ਮਾਲ",
-   "about": "ਦਰਭੰਗਾ ਵਿੱਚ ਸੁਸ਼ੀਲ ਦਾ ਨਵਾਂ phone ਸੱਤਵੇਂ ਦਿਨ ਬੰਦ ਹੋ ਗਿਆ। ਦੁਕਾਨਦਾਰ board ਦਿਖਾਉਂਦਾ ਕਿ ਵਿਕਿਆ ਹੋਇਆ ਮਾਲ ਵਾਪਸ ਨਹੀਂ ਹੁੰਦਾ। ਸੁਸ਼ੀਲ ਤਾਂ ਵਾਪਸ ਆ ਗਿਆ, ਪਰ ਭਾਬੀ ਨਿਸ਼ਾ ਨਹੀਂ ਮੰਨੀ।",
-   "style": "madhubani",
-   "folk": true,
-   "mohalla": "",
-   "mohalla_en": "",
-   "pages": [
-    1,
-    5
-   ],
-   "tellers": [
-    "office",
-    "woman"
-   ],
-   "know": {
-    "office": "निशा ने चिट्ठी इन्हें दिखाई थी",
-    "woman": "सुशील की पड़ोसन हैं"
-   },
+   "title": "ਲਲਈ ਤੇ ਚਤੁਰ ਚਾਚਾ",
+   "title_en": "Lallai and Clever Uncle",
+   "about": "ਦਰਭਂਗਾ ਦੇ ਲਲਈ ਦਾ ਨਵਾਂ ਫੋਨ ਖਰਾਬ ਹੋ ਗਿਆ ਤੇ ਦੁਕਾਨਦਾਰ ਮਦਦ ਨਹੀਂ ਕਰ ਰਿਹਾ ਸੀ। ਚਤੁਰ ਚਾਚੇ ਨੇ ਉਹਨੂੰ Consumer Rights ਤੇ ਸ਼ਿਕਾਇਤ ਕਰਨ ਦੇ ਸਹੀ ਤਰੀਕਿਆਂ ਬਾਰੇ ਸਿਖਾ ਦਿੱਤਾ। ਅਖੀਰ ਵਿੱਚ ਲਲਈ ਦਾ ਫੋਨ ਬਦਲ ਗਿਆ।",
    "cast": {
-    "sushil": {
-     "name": "ਸੁਸ਼ੀਲ",
-     "kaun": "जिसका phone ख़राब हुआ",
-     "look": "teen_boy",
+    "lallai": {
+     "name": "ਲਲਈ",
+     "kaun": "एक ग्राहक जिसे नया फोन मिला",
+     "look": "man",
      "colour": 0
     },
-    "nisha": {
-     "name": "ਨਿਸ਼ਾ",
-     "kaun": "सुशील की भाभी",
-     "look": "woman",
+    "chacha": {
+     "name": "ਚਤੁਰ ਚਾਚਾ",
+     "kaun": "ललई को सलाह देने वाले जानकार व्यक्ति",
+     "look": "old_man",
      "colour": 1
     },
-    "dukandar": {
-     "name": "ਦੁਕਾਨਦਾਰ",
-     "kaun": "phone बेचने वाला",
-     "look": "merchant",
+    "bittu": {
+     "name": "ਬਿੱਟੂ",
+     "kaun": "ललई का दोस्त",
+     "look": "man",
      "colour": 2
     }
    },
    "facts": [
     {
      "id": 1,
-     "fact": "ਦੁਕਾਨ ਦਾ board ਕਾਨੂੰਨ ਤੋਂ ਵੱਡਾ ਨਹੀਂ ਹੁੰਦਾ।",
-     "rumour": null,
+     "fact": "ਖਰਾਬ ਸਮਾਨ ਮਿਲਣ 'ਤੇ ਗਾਹਕ ਮੁਰੰਮਤ, ਬਦਲਾਅ ਜਾਂ ਪੈਸੇ ਵਾਪਸ ਮੰਗ ਸਕਦਾ ਹੈ।",
+     "fact_en": "A customer can ask for repair, replacement, or a refund if the product is defective.",
+     "rumour": "ਜੇ ਚੀਜ਼ ਖਰਾਬ ਹੈ, ਤਾਂ ਗਾਹਕ ਦੁਕਾਨਦਾਰ ਦੀ ਦੁਕਾਨ 'ਤੇ ਕਬਜ਼ਾ ਕਰ ਸਕਦਾ ਹੈ।",
+     "rumour_en": "If the product is defective, the customer can take over the shopkeeper's shop.",
      "book": {
       "page": 1,
-      "mark": "नियम: दुकान का board कानून से बड़ा नहीं",
-      "text": "पहला नियम: दुकान का board कानून से बड़ा नहीं होता। चीज़ ख़राब निकले तो ग्राहक मरम्मत, बदली या पैसे वापस माँग सकता है। मन बदल जाने की बात अलग है, वह दुकान के नियम पर चलता है।"
-     },
-     "fact_en": "A shop board isn't bigger than the law.",
-     "rumour_en": null
+      "mark": "है। अगर चीज़ खराब है, तो ग्राहक मरम्मत, बदलाव या पैसा वापस माँग सकता",
+      "text": "दरभंगा के ललई ने नया phone खरीदा, लेकिन दो दिन में स्क्रीन काली हो गई। जब वो दुकान पहुँचा, तो बोर्ड पर लिखा था 'बिका हुआ माल वापस नहीं होगा'। ललई सिर पकड़कर बैठ गया, तभी बगल में खड़े चतुर चाचा बोले, \"अरे ललई, ये बोर्ड कानून से ऊपर नहीं है। अगर चीज़ खराब है, तो ग्राहक मरम्मत, बदलाव या पैसा वापस माँग सकता है। बस अगर तुम्हारा मन बदल गया हो और फोन सही हो, तो वो दुकानदार की मर्ज़ी है।\""
+     }
     },
     {
      "id": 2,
-     "fact": "ਸੁਸ਼ੀਲ ਨੇ 200 ਰੁਪਏ ਬਚਾਉਣ ਲਈ ਕੱਚਾ ਕਾਗ਼ਜ਼ ਲੈ ਲਿਆ ਸੀ।",
-     "rumour": null,
+     "fact": "ਪੱਕਾ ਬਿੱਲ, ਵਾਰੰਟੀ ਕਾਰਡ ਤੇ ਭੁਗਤਾਨ ਦੀ ਰਸੀਦ ਸੰਭਾਲ ਕੇ ਰੱਖਣੀ ਚਾਹੀਦੀ ਹੈ।",
+     "fact_en": "One should keep the original bill, warranty card, and payment receipt safe.",
+     "rumour": "ਪੱਕਾ ਬਿੱਲ ਲੈਣ ਦੀ ਬਜਾਏ ਦੁਕਾਨਦਾਰ ਨਾਲ ਹੱਥ ਮਿਲਾਉਣਾ ਕਾਫੀ ਹੈ।",
+     "rumour_en": "Instead of taking a proper bill, shaking hands with the shopkeeper is enough.",
      "book": {
       "page": 2,
-      "mark": "और उसने 200 रुपये बचाने के लिए कच्चा काग़ज़ ले",
-      "text": "निशा ने पूछा, \"Bill कहाँ है?\" सुशील ने कहा कि दुकानदार ने पूछा था कि पक्का bill चाहिए या कच्चा, और उसने 200 रुपये बचाने के लिए कच्चा काग़ज़ ले लिया। निशा ने सिर पीट लिया। क़िस्मत से online payment की रसीद phone में थी, और warranty card पर दुकान की मुहर लगी थी।"
-     },
-     "fact_en": "Sushil took a scrap paper instead of a bill to save 200 rupees.",
-     "rumour_en": null
+      "mark": "हमेशा पक्का bill ले और उसकी फोटो खींच ले। warranty card, payment receipt",
+      "text": "ललई ने रोते हुए कहा कि दुकानदार उसे पहचान ही नहीं रहा। चाचा ने डाँटकर पूछा, \"क्या bill लिया था?\" ललई ने मुड़ा-तुड़ा कागज़ दिखाया। चाचा बोले, \"देख भाई, हमेशा पक्का bill ले और उसकी फोटो खींच ले। warranty card, payment receipt और फोन की खराबी का सबूत संभालकर रखना ज़रूरी है, वरना हाथ मलते रह जाओगे।\""
+     }
     },
     {
      "id": 3,
-     "fact": "ਨਿਸ਼ਾ ਦੀ ਚਿੱਠੀ ਵਿੱਚ ਨਾ ਗਾਲ ਸੀ, ਨਾ ਧਮਕੀ।",
-     "rumour": "ਨਿਸ਼ਾ ਨੇ ਚਿੱਠੀ ਵਿੱਚ ਦੁਕਾਨਦਾਰ ਨੂੰ ਇੰਨੀਆਂ ਗਾਲਾਂ ਲਿਖੀਆਂ ਕਿ ਡਾਕੀਆ ਪੜ੍ਹ ਕੇ ਸ਼ਰਮਾ ਗਿਆ।",
+     "fact": "Consumer Helpline ਲਈ 1915 'ਤੇ ਕਾਲ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।",
+     "fact_en": "One can call 1915 for the National Consumer Helpline.",
+     "rumour": "Consumer Helpline ਲਈ ਸਿੱਧਾ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਨੂੰ ਚਿੱਠੀ ਲਿਖਣੀ ਪੈਂਦੀ ਹੈ।",
+     "rumour_en": "For the consumer helpline, one has to write a letter directly to the Prime Minister.",
      "book": {
-      "page": 3,
-      "mark": "दिया। उसमें कोई गाली नहीं थी, न कोई",
-      "text": "निशा ने पहले company को लिखकर शिकायत भेजी। Phone पर की गई बात का सबूत नहीं बचता, लिखी हुई बात का बचता है। चिट्ठी छोटी थी: क्या ख़रीदा, कब ख़रीदा, क्या ख़राब हुआ, क्या चाहिए, और कितने दिन में चाहिए। उसने पंद्रह दिन का समय दिया। उसमें कोई गाली नहीं थी, न कोई धमकी।"
-     },
-     "fact_en": "There were no insults or threats in Nisha's letter.",
-     "rumour_en": "Nisha wrote so many insults in the letter that the postman blushed reading it.",
-     "true_shot": {
-      "place": "room",
-      "people": [
-       {
-        "who": "nisha",
-        "does": "write",
-        "holds": "pen"
-       }
-      ],
-      "things": [],
-      "mood": "peace"
-     },
-     "lie_shot": {
-      "place": "room",
-      "people": [
-       {
-        "who": "nisha",
-        "does": "write",
-        "holds": "pen"
-       }
-      ],
-      "things": [],
-      "mood": "fight"
+      "page": 4,
+      "mark": "अब National Consumer Helpline 1915 पर कॉल कर या consumerhelpline.gov.in पर",
+      "text": "कंपनी से जवाब नहीं आया तो ललई हार मान गया। चाचा ने उसे समझाया, \"अब National Consumer Helpline 1915 पर कॉल कर या consumerhelpline.gov.in पर जा। यह मामला सुलझाने में मदद करता है, पर यह कोई कोर्ट नहीं है। उसके बाद consumer commission जाना, जहाँ बिना वकील के खुद बोल सकते हो। कोशिश करना कि दो साल के भीतर ही केस कर दो।\""
      }
     },
     {
      "id": 4,
-     "fact": "ਨਿਸ਼ਾ ਨੇ company ਨੂੰ ਪੰਦਰਾਂ ਦਿਨ ਦਾ ਟਾਈਮ ਦਿੱਤਾ।",
-     "rumour": null,
+     "fact": "Consumer Commission ਵਿੱਚ Case ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਦੋ ਸਾਲ ਦੇ ਅੰਦਰ ਕਰਨੀ ਚਾਹੀਦੀ ਹੈ।",
+     "fact_en": "One should try to file a case in the consumer commission within two years.",
+     "rumour": "Consumer Commission ਵਿੱਚ Case ਕਰਨ ਲਈ ਦਸ ਸਾਲ ਦਾ ਇੰਤਜ਼ਾਰ ਕਰਨਾ ਪੈਂਦਾ ਹੈ।",
+     "rumour_en": "One has to wait for ten years to file a case in the consumer commission.",
      "book": {
-      "page": 3,
-      "mark": "चाहिए। उसने पंद्रह दिन का समय",
-      "text": "निशा ने पहले company को लिखकर शिकायत भेजी। Phone पर की गई बात का सबूत नहीं बचता, लिखी हुई बात का बचता है। चिट्ठी छोटी थी: क्या ख़रीदा, कब ख़रीदा, क्या ख़राब हुआ, क्या चाहिए, और कितने दिन में चाहिए। उसने पंद्रह दिन का समय दिया। उसमें कोई गाली नहीं थी, न कोई धमकी।"
-     },
-     "fact_en": "Nisha gave the company fifteen days.",
-     "rumour_en": null
+      "page": 4,
+      "mark": "हो। कोशिश करना कि दो साल के भीतर ही केस कर",
+      "text": "कंपनी से जवाब नहीं आया तो ललई हार मान गया। चाचा ने उसे समझाया, \"अब National Consumer Helpline 1915 पर कॉल कर या consumerhelpline.gov.in पर जा। यह मामला सुलझाने में मदद करता है, पर यह कोई कोर्ट नहीं है। उसके बाद consumer commission जाना, जहाँ बिना वकील के खुद बोल सकते हो। कोशिश करना कि दो साल के भीतर ही केस कर दो।\""
+     }
     },
     {
      "id": 5,
-     "fact": "1915 ਗਾਹਕਾਂ ਦੀ free ਸਰਕਾਰੀ helpline ਹੈ।",
-     "rumour": null,
+     "fact": "ਲਲਈ ਨੇ ਗਲਤੀ ਨਾਲ ਬਿੱਲ ਦੀ ਥਾਂ ਰਾਸ਼ਨ ਪਰਚੀ ਦੁਕਾਨਦਾਰ ਨੂੰ ਦੇ ਦਿੱਤੀ ਸੀ।",
+     "fact_en": "Lallai mistakenly handed over a ration slip to the shopkeeper instead of the bill.",
+     "rumour": "ਲਲਈ ਨੇ ਕਾਹਲੀ ਵਿੱਚ ਬਿੱਲ ਦੀ ਥਾਂ ਦੁਕਾਨਦਾਰ ਨੂੰ ਆਪਣਾ ਵਿਆਹ ਦਾ ਕਾਰਡ ਫੜਾ ਦਿੱਤਾ ਸੀ।",
+     "rumour_en": "In a hurry, Lallai handed over his wedding card to the shopkeeper instead of the bill.",
      "book": {
-      "page": 4,
-      "mark": "राष्ट्रीय उपभोक्ता helpline 1915 पर phone किया। यह सरकारी helpline है, मुफ़्त है",
-      "text": "पंद्रह दिन बीत गए। तब सुशील ने राष्ट्रीय उपभोक्ता helpline 1915 पर phone किया। यह सरकारी helpline है, मुफ़्त है, और हिंदी समेत कई भाषाओं में बात करती है। शिकायत consumerhelpline.gov.in पर भी लिखी जा सकती है। उन्हें एक शिकायत number मिला। Helpline शिकायत को company तक पहुँचाती है और हल निकालने में मदद करती है। वह अदालत नहीं है, इसलिए सज़ा नहीं सुनाती।"
-     },
-     "fact_en": "1915 is the free government helpline for consumers.",
-     "rumour_en": null
+      "page": 2,
+      "mark": "जाओगे।\"\n\nललई ने हड़बड़ी में bill की जगह अपनी पुरानी राशन पर्ची दुकानदार को थमा",
+      "text": "ललई ने रोते हुए कहा कि दुकानदार उसे पहचान ही नहीं रहा। चाचा ने डाँटकर पूछा, \"क्या bill लिया था?\" ललई ने मुड़ा-तुड़ा कागज़ दिखाया। चाचा बोले, \"देख भाई, हमेशा पक्का bill ले और उसकी फोटो खींच ले। warranty card, payment receipt और फोन की खराबी का सबूत संभालकर रखना ज़रूरी है, वरना हाथ मलते रह जाओगे।\"\n\nललई ने हड़बड़ी में bill की जगह अपनी पुरानी राशन पर्ची दुकानदार को थमा दी। दुकानदार ने उसे देखकर ज़ोर से ठहाका लगाया।"
+     }
     },
     {
      "id": 6,
-     "fact": "Consumer Forum ਵਿੱਚ ਵਕੀਲ ਰੱਖਣਾ ਜ਼ਰੂਰੀ ਨਹੀਂ ਹੈ।",
-     "rumour": null,
+     "fact": "ਲਲਈ ਦੇ ਦੋਸਤ ਬਿੱਟੂ ਨੇ ਕਮੀਜ਼ ਸਾਫ਼ ਕਰਦੇ ਸਮੇਂ ਉਹਨੂੰ ਪਾੜ ਦਿੱਤਾ।",
+     "fact_en": "Lallai's friend Bittu tore the shirt while trying to clean it.",
+     "rumour": "ਲਲਈ ਦੇ ਦੋਸਤ ਬਿੱਟੂ ਨੇ ਕਮੀਜ਼ ਸਾਫ਼ ਕਰਨ ਲਈ ਉਹਨੂੰ washing machine ਵਿੱਚ ਪਾ ਦਿੱਤਾ।",
+     "rumour_en": "Lallai's friend Bittu put the shirt in a washing machine to clean it.",
      "book": {
-      "page": 4,
-      "mark": "हो, वकील रखना ज़रूरी नहीं",
-      "text": "बात वहाँ भी न बने तो उपभोक्ता आयोग में मामला दर्ज होता है। वहाँ अपना मामला खुद भी रख सकते हो, वकील रखना ज़रूरी नहीं है। ख़रीद के दो साल के अंदर शिकायत करना सबसे अच्छा है।"
-     },
-     "fact_en": "It is not mandatory to hire a lawyer in the Consumer Forum.",
-     "rumour_en": null
+      "page": 3,
+      "mark": "ली। उसका दोस्त बिट्टू उसे साफ़ करने के चक्कर में शर्ट ही फाड़",
+      "text": "ललई ने चिट्ठी लिखते समय स्याही अपनी सफ़ेद शर्ट पर गिरा ली। उसका दोस्त बिट्टू उसे साफ़ करने के चक्कर में शर्ट ही फाड़ बैठा।"
+     }
     },
     {
      "id": 7,
-     "fact": "ਨੌਂ ਦਿਨ ਬਾਅਦ phone ਬਦਲ ਕੇ ਨਵਾਂ ਮਿਲ ਗਿਆ।",
-     "rumour": "ਦੁਕਾਨਦਾਰ ਨੇ phone ਦੀ ਜਗ੍ਹਾ ਸੁਸ਼ੀਲ ਨੂੰ ਆਪਣੀ ਦੁਕਾਨ ਵਿੱਚ ਹਿੱਸੇਦਾਰ ਬਣਾ ਲਿਆ।",
+     "fact": "ਦੁਕਾਨ ਦਾ ਕੁੱਤਾ ਲਲਈ ਦੀ ਚੱਪਲ ਖਿੱਚ ਕੇ ਲੈ ਗਿਆ।",
+     "fact_en": "The shop's dog dragged away Lallai's slippers.",
+     "rumour": "ਦੁਕਾਨ ਦਾ ਕੁੱਤਾ ਲਲਈ ਦਾ ਫੋਨ ਮੂੰਹ ਵਿੱਚ ਦੱਬ ਕੇ ਭੱਜ ਗਿਆ।",
+     "rumour_en": "The shop's dog ran away with Lallai's phone in its mouth.",
      "book": {
-      "page": 5,
-      "mark": "आया। Phone बदलकर नया मिल",
-      "text": "Helpline से शिकायत जाने के नौ दिन बाद company का phone आया। Phone बदलकर नया मिल गया। दुकानदार ने खुद चाय पिलाई और पूछा, \"भाभी जी वकील हैं क्या?\" निशा बोलीं, \"नहीं, bill सँभालकर रखने वाली हैं।\""
+      "page": 1,
+      "mark": "देख दुकान का कुत्ता उसकी चप्पल खींच ले",
+      "text": "ललई की घबराहट देख दुकान का कुत्ता उसकी चप्पल खींच ले गया। चतुर चाचा हँसते हुए अपनी फटी हुई बनियान ठीक करने लगे।"
      },
-     "fact_en": "After nine days, the phone was replaced with a new one.",
-     "rumour_en": "Instead of the phone, the shopkeeper made Sushil a partner in his shop.",
      "true_shot": {
       "place": "shop",
-      "people": [
-       {
-        "who": "dukandar",
-        "does": "give",
-        "holds": "phone"
-       },
-       {
-        "who": "sushil",
-        "does": "wow"
-       }
+      "people": [],
+      "things": [
+       "dog"
       ],
-      "things": [],
-      "mood": "joy"
+      "mood": "none"
      },
      "lie_shot": {
       "place": "shop",
+      "people": [],
+      "things": [
+       "dog"
+      ],
+      "mood": "danger"
+     }
+    },
+    {
+     "id": 8,
+     "fact": "ਲਲਈ ਨੇ ਦੁਕਾਨ ਦਾ board ਪੁੱਟ ਕੇ ਆਪਣੇ ਘਰ ਦੇ ਬਾਹਰ ਲਾ ਲਿਆ।",
+     "fact_en": "Lallai uprooted the shop's board and put it outside his house.",
+     "rumour": "ਲਲਈ ਨੇ ਖੁਸ਼ੀ ਵਿੱਚ ਦੁਕਾਨ ਦਾ ਪੂਰਾ counter ਹੀ ਪੁੱਟ ਕੇ ਆਪਣੇ ਘਰ ਦੇ ਬਾਹਰ ਲਾ ਲਿਆ।",
+     "rumour_en": "In happiness, Lallai uprooted the entire shop counter and put it outside his house.",
+     "book": {
+      "page": 5,
+      "mark": "लेना।\"\n\nललई ने खुशी में दुकान के उसी बोर्ड को उखाड़कर अपने घर के बाहर लगा",
+      "text": "आखिरकार ललई का फोन बदल गया। चाचा ने उसे आगाह किया, \"सुन, MRP से ज़्यादा दाम, नकली सामान, कम वज़न या झूठे विज्ञापनों की शिकायत कर सकते हैं। पर झूठी शिकायत मत करना। और हाँ, ऑनलाइन सामान मँगाओ तो पार्सल खोलते समय वीडियो ज़रूर बना लेना।\"\n\nललई ने खुशी में दुकान के उसी बोर्ड को उखाड़कर अपने घर के बाहर लगा लिया। अब उसके घर आने वाले मेहमानों से वह कहता है कि उसके घर का खाना वापस नहीं होगा।"
+     },
+     "true_shot": {
+      "place": "yard",
       "people": [
        {
-        "who": "dukandar",
-        "does": "give",
-        "holds": "key"
-       },
-       {
-        "who": "sushil",
-        "does": "wow"
+        "who": "lallai",
+        "does": "work"
        }
       ],
       "things": [
-       "trunk"
+       "board"
+      ],
+      "mood": "proud"
+     },
+     "lie_shot": {
+      "place": "yard",
+      "people": [
+       {
+        "who": "lallai",
+        "does": "work"
+       }
+      ],
+      "things": [
+       "table"
       ],
       "mood": "joy"
      }
     }
    ],
+   "practice": {
+    "task": "ਕਲਪਨਾ ਕਰੋ ਕਿ ਤੁਸੀਂ ਇੱਕ ਸਮਾਨ ਖਰੀਦਿਆ ਜੋ ਖਰਾਬ ਨਿਕਲਿਆ। ਹੁਣ 30 seconds ਵਿੱਚ ਇਹ ਬੋਲ ਕੇ ਦਿਖਾਓ ਕਿ ਤੁਸੀਂ ਦੁਕਾਨਦਾਰ ਤੋਂ ਆਪਣਾ ਹੱਕ ਕਿਵੇਂ ਮੰਗੋਗੇ ਤੇ ਉਹਨੂੰ ਕਿਹੜੇ documents (ਜਿਵੇਂ bill) ਬਾਰੇ ਦੱਸੋਗੇ।",
+    "checks": [
+     "Documents ਦਾ ਜ਼ਿਕਰ ਹੋਵੇ",
+     "ਗੱਲਬਾਤ ਨਿਮਰ ਹੋਵੇ",
+     "ਸਪੱਸ਼ਟ ਮੰਗ ਕੀਤੀ ਗਈ ਹੋਵੇ"
+    ]
+   },
    "lies": [
-    3,
-    7
+    7,
+    8
    ],
+   "tellers": [
+    "office",
+    "woman"
+   ],
+   "know": {},
+   "style": "madhubani",
+   "folk": true,
+   "invite": {
+    "who": "woman",
+    "text": "ਤੁਸੀਂ ਦੱਸੋ, ਕੀ ਤੁਹਾਡੇ ਨਾਲ ਵੀ ਕਦੇ ਅਜਿਹਾ ਹੋਇਆ ਕਿ ਦੁਕਾਨਦਾਰ ਨੇ ਤੁਹਾਨੂੰ ਚੂਨਾ ਲਾ ਦਿੱਤਾ ਹੋਵੇ?",
+    "en": "Tell us, has it ever happened to you that a shopkeeper cheated you?",
+    "clip": null
+   },
    "lines": [
     {
      "who": "woman",
-     "text": "ਵਕੀਲ ਬਾਬੂ, ਸੁਸ਼ੀਲ ਦਾ 14,000 ਦਾ phone ਸੱਤਵੇਂ ਦਿਨ ਗਰਮ ਹੋ ਕੇ ਬੰਦ! ਦੁਕਾਨਦਾਰ ਕਹਿੰਦਾ, ਵਿਕਿਆ ਮਾਲ ਵਾਪਸ ਨਹੀਂ ਹੁੰਦਾ।",
+     "text": "ਅਰੇ ਵਕੀਲ ਕਮਲੇਸ਼ ਬਾਈ, ਸੁਣਿਆ? ਲਲਈ ਦਾ ਨਵਾਂ ਫੋਨ ਖਰਾਬ ਹੋ ਗਿਆ ਤੇ ਦੁਕਾਨਦਾਰ ਟਾਲ ਰਿਹਾ ਸੀ!",
+     "en": "Hey Kamlesh, heard? Lallai's new phone broke and the shopkeeper was ignoring him!",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Lawyer saab, Sushil's 14,000 phone overheated and died on day seven! The shopkeeper said, 'Sold goods are not returnable.'",
-     "shot": 0
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "office",
-     "text": "ਇਹ board ਤੇ ਲਿਖਿਆ ਸੀ ਨਾ? ਦੁਕਾਨ ਦਾ board ਕਾਨੂੰਨ ਤੋਂ ਵੱਡਾ ਨਹੀਂ ਹੁੰਦਾ।",
+     "text": "ਹੌ, ਸੁਣ ਲਿਆ ਜੀ। ਪਰ ਕੀ ਲਲਈ ਕੋਲ ਪੱਕਾ ਸਬੂਤ ਸੀ? ਬਿਨਾਂ ਸਬੂਤ ਦੇ ਤਾਂ ਮੈਂ ਘਰ ਵਿੱਚ ਚਾਹ ਵੀ ਨਹੀਂ ਮੰਗਦਾ।",
+     "en": "Yes, heard. But did Lallai have proof? I don't even ask for tea at home without proof.",
+     "fact": 0,
+     "lie": false,
+     "shot": 0,
+     "clip": null
+    },
+    {
+     "who": "woman",
+     "text": "ਸਬੂਤ ਦੀ ਚਿੰਤਾ ਛੱਡੋ, ਚਤੁਰ ਚਾਚੇ ਨੇ ਉਹਨੂੰ Consumer Rights ਸਿਖਾ ਦਿੱਤੇ। ਹੁਣ ਲਲਈ ਪੂਰਾ ਸ਼ੇਰ ਹੋ ਗਿਆ ਹੈ!",
+     "en": "Forget proof, Chatur Chacha taught him Consumer Rights. Now Lallai is a lion!",
+     "fact": 0,
+     "lie": false,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "office",
+     "text": "ਸਹੀ ਗੱਲ ਹੈ ਜੀ। ਖਰਾਬ ਸਮਾਨ ਮਿਲੇ ਤਾਂ ਗਾਹਕ ਮੁਰੰਮਤ, ਬਦਲਾਅ ਜਾਂ ਪੈਸੇ ਵਾਪਸ ਮੰਗ ਸਕਦਾ ਹੈ। ਕਾਨੂੰਨ ਹੈ ਇਹ!",
+     "en": "True. If the product is faulty, the customer can ask for repair, replacement, or a refund. It's the law!",
      "fact": 1,
      "lie": false,
-     "clip": null,
-     "en": "Was that written on the board? A shop board isn't bigger than the law.",
-     "shot": 0
+     "shot": 1,
+     "clip": null
     },
     {
      "who": "woman",
-     "text": "ਮੇਰੀ ਰਸੋਈ ਵਿੱਚ ਵੀ ਲਿਖਿਆ ਹੈ, ਰਾਤ ਨੌਂ ਵਜੇ ਤੋਂ ਬਾਅਦ ਖਾਣਾ ਨਹੀਂ। ਕੋਈ ਮੰਨਦਾ ਹੈ?",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "I have a sign in my kitchen saying 'No food after 9 PM.' Does anyone actually follow it?",
-     "shot": 1
-    },
-    {
-     "who": "woman",
-     "text": "ਤੇ ਸੁਣੋ, 200 ਰੁਪਏ ਬਚਾਉਣ ਲਈ ਸੁਸ਼ੀਲ ਨੇ ਪੱਕਾ bill ਨਹੀਂ, ਕੱਚਾ ਕਾਗ਼ਜ਼ ਲਿਆ ਸੀ!",
-     "fact": 2,
-     "lie": false,
-     "clip": null,
-     "en": "And get this—to save 200 rupees, Sushil didn't take a proper bill, just a scrap of paper!",
-     "shot": 1
-    },
-    {
-     "who": "office",
-     "text": "ਹੇ ਭਗਵਾਨ! ਦੋ ਸੌ ਬਚਾਏ, ਤੇ ਚੌਦਾਂ ਹਜ਼ਾਰ ਹਵਾ ਵਿੱਚ ਲਟਕਾ ਦਿੱਤੇ।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Good lord! Saved two hundred and put fourteen thousand at risk.",
-     "shot": 1
-    },
-    {
-     "who": "office",
-     "text": "ਫੇਰ ਭਾਬੀ ਨਿਸ਼ਾ ਨੇ ਚਿੱਠੀ ਲਿਖੀ। ਮੈਂ ਪੜ੍ਹੀ ਹੈ! ਇੰਨੀਆਂ ਗਾਲਾਂ ਕਿ ਡਾਕੀਆ ਵੀ ਸ਼ਰਮਾ ਗਿਆ।",
-     "fact": 3,
-     "lie": true,
-     "clip": null,
-     "en": "Then Bhabhi Nisha wrote a letter. I've read it! So many insults that even the postman blushed.",
-     "shot": 2
-    },
-    {
-     "who": "woman",
-     "text": "ਹੇ ਗੈ! ਸਾਡੀ ਨਿਸ਼ਾ? ਉਹ ਤਾਂ ਮੱਛਰ ਨੂੰ ਵੀ 'ਆਪ' ਕਹਿੰਦੀ ਹੈ।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "What?! Our Nisha? She calls even a mosquito 'sir'.",
-     "shot": 2
-    },
-    {
-     "who": "office",
-     "text": "ਤੇ company ਨੂੰ ਪੰਦਰਾਂ ਦਿਨ ਦਾ ਟਾਈਮ ਦਿੱਤਾ। ਤਾਰੀਖ਼ ਦੇ ਨਾਲ, ਪੱਕਾ ਕੰਮ।",
-     "fact": 4,
-     "lie": false,
-     "clip": null,
-     "en": "And she gave the company fifteen days. With a deadline, strictly.",
-     "shot": 3
-    },
-    {
-     "who": "woman",
-     "text": "ਪੰਦਰਾਂ ਦਿਨ! ਮੈਂ ਤਾਂ ਦੁੱਧ ਵਾਲੇ ਨੂੰ ਪੰਦਰਾਂ ਮਿੰਟ ਦਿੰਦੀ ਹਾਂ।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Fifteen days! I don't even give the milkman fifteen minutes.",
-     "shot": 3
-    },
-    {
-     "who": "woman",
-     "text": "ਜਵਾਬ ਨਹੀਂ ਆਇਆ, ਤਾਂ ਸੁਸ਼ੀਲ ਨੇ 1915 ਮਿਲਾਇਆ। ਗਾਹਕਾਂ ਦੀ ਸਰਕਾਰੀ helpline, ਤੇ ਬਿਲਕੁਲ free!",
+     "text": "ਬੜਾ ਨੀਕ! ਪਰ ਲਲਈ ਤਾਂ ਭੋਲਾ ਹੈ। ਸੁਣਿਆ ਹੈ ਉਹਨੇ ਗਲਤੀ ਨਾਲ ਬਿੱਲ ਦੀ ਥਾਂ ਰਾਸ਼ਨ ਪਰਚੀ ਦੁਕਾਨਦਾਰ ਨੂੰ ਦੇ ਦਿੱਤੀ!",
+     "en": "Too good! But Lallai is naive. I heard he gave the ration slip instead of the bill to the shopkeeper!",
      "fact": 5,
      "lie": false,
-     "clip": null,
-     "en": "When there was no reply, Sushil dialed 1915. The government's free consumer helpline!",
-     "shot": 4
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "office",
-     "text": "ਤੇ ਅੱਗੇ ਜੇ Consumer Forum ਜਾਣਾ ਪਵੇ, ਤਾਂ ਵਕੀਲ ਰੱਖਣਾ ਵੀ ਜ਼ਰੂਰੀ ਨਹੀਂ। ਇਹ ਗੱਲ ਮੈਂ ਹੌਲੀ ਬੋਲਦਾ ਹਾਂ।",
-     "fact": 6,
-     "lie": false,
-     "clip": null,
-     "en": "And if you have to go to the Consumer Forum, you don't even need a lawyer. I'll keep that a secret.",
-     "shot": 4
-    },
-    {
-     "who": "woman",
-     "text": "ਬੜ ਨੀਕ! ਆਪਣੀ ਹੀ ਦੁਕਾਨ ਦਾ ਸ਼ਟਰ ਗਿਰਾ ਦਿੱਤਾ ਤੁਸੀਂ ਤਾਂ।",
+     "text": "ਰਾਸ਼ਨ ਪਰਚੀ? ਹੇ ਗੈ! ਹੁਣ ਦੁਕਾਨਦਾਰ ਸੋਚਦਾ ਹੋਵੇਗਾ ਕਿ ਫੋਨ ਦੇ ਨਾਲ ਚੌਲ ਵੀ ਫ੍ਰੀ ਮਿਲੇ।",
+     "en": "Ration slip? Now the shopkeeper must be thinking he gets free rice with the phone.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Brilliant! You just shut down your own shop's shutters.",
-     "shot": 4
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "woman",
-     "text": "ਤੇ ਅਖੀਰ ਵਿੱਚ ਦੁਕਾਨਦਾਰ ਇੰਨਾ ਘਬਰਾ ਗਿਆ ਕਿ ਸੁਸ਼ੀਲ ਨੂੰ ਆਪਣੀ ਦੁਕਾਨ ਵਿੱਚ ਹਿੱਸੇਦਾਰ ਬਣਾ ਲਿਆ!",
+     "text": "ਹੱਸਿਓ ਨਾ! ਪੱਕਾ ਬਿੱਲ, ਵਾਰੰਟੀ ਕਾਰਡ ਤੇ ਰਸੀਦ ਸੰਭਾਲ ਕੇ ਰੱਖਣੀ ਚਾਹੀਦੀ ਹੈ, ਉਦੋਂ ਹੀ ਕੰਮ ਆਉਂਦੀ ਹੈ। ਮੈਨੂੰ ਸਭ ਪਤਾ ਹੈ।",
+     "en": "Don't laugh! One must keep the bill, warranty card, and receipt safely. I know everything.",
+     "fact": 2,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "office",
+     "text": "ਤੁਹਾਨੂੰ ਕਿਵੇਂ ਪਤਾ?",
+     "en": "How do you know?",
+     "fact": 0,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "woman",
+     "text": "ਅਰੇ, ਚਤੁਰ ਚਾਚੇ ਦੀ ਨੂੰਹ ਮੇਰੀ ਸਹੇਲੀ ਹੈ। ਘਰ ਦੀ ਗੱਲ ਹੈ, ਸਿੱਧੀ News ਆਉਂਦੀ ਹੈ!",
+     "en": "Chatur Chacha's daughter-in-law is my friend. It's a family matter, news comes directly!",
+     "fact": 0,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "office",
+     "text": "ਖੈਰ, ਲਲਈ ਨੇ 1915 'ਤੇ ਕਾਲ ਕੀਤੀ Consumer Helpline ਲਈ। ਮੇਰਾ ਤਾਂ ਪੂਰਾ ਮੁਹੱਲਾ Case ਬਣ ਗਿਆ ਸੀ।",
+     "en": "Anyway, Lallai called 1915 for the Consumer Helpline. My whole neighborhood became a court case.",
+     "fact": 3,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "woman",
+     "text": "ਪਰ ਅਸਲੀ ਹੰਗਾਮਾ ਤਾਂ ਉਦੋਂ ਹੋਇਆ ਜਦੋਂ ਦੁਕਾਨ ਦਾ ਕੁੱਤਾ ਲਲਈ ਦਾ ਫੋਨ ਮੂੰਹ ਵਿੱਚ ਦੱਬ ਕੇ ਭੱਜ ਗਿਆ!",
+     "en": "But the real chaos happened when the shop's dog ran away with Lallai's phone in its mouth!",
      "fact": 7,
      "lie": true,
-     "clip": null,
-     "en": "In the end, the shopkeeper got so scared he made Sushil a partner in his shop!",
-     "shot": 5
+     "shot": 5,
+     "clip": null
     },
     {
      "who": "office",
-     "text": "ਹਿੱਸੇਦਾਰ? ਕਾਗ਼ਜ਼ ਦਿਖਾਓ! ਕੱਲ੍ਹ ਤਾਂ ਸੁਸ਼ੀਲ ਮੇਰੇ ਸਾਹਮਣੇ ਇੱਕ ਨਵਾਂ ਡੱਬਾ ਖੋਲ੍ਹ ਰਿਹਾ ਸੀ...",
+     "text": "ਕੁੱਤਾ ਭੱਜਿਆ? ਬੜਾ ਨੀਕ! ਘੱਟੋ-ਘੱਟ ਫੋਨ ਦੀ delivery ਤਾਂ fast ਹੋਈ। ਬਿੱਟੂ ਦੱਸ ਰਿਹਾ ਸੀ।",
+     "en": "Dog ran away? Great! At least the phone delivery was fast. Bittu was telling me.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Partner? Show me the papers! Just yesterday I saw Sushil opening a new box...",
-     "shot": 5
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "woman",
+     "text": "ਬਿੱਟੂ ਤਾਂ ਖੁਦ ਨਮੂਨਾ ਹੈ। ਲਲਈ ਨੇ ਖੁਸ਼ੀ ਵਿੱਚ ਦੁਕਾਨ ਦਾ ਪੂਰਾ counter ਹੀ ਪੁੱਟ ਕੇ ਆਪਣੇ ਘਰ ਦੇ ਬਾਹਰ ਲਾ ਲਿਆ!",
+     "en": "Bittu himself is a character. In joy, Lallai uprooted the shop's entire counter and put it outside his house!",
+     "fact": 8,
+     "lie": true,
+     "shot": 6,
+     "clip": null
+    },
+    {
+     "who": "office",
+     "text": "Counter ਘਰ ਲੈ ਗਿਆ? ਹੁਣ ਤਾਂ ਲਲਈ ਦੇ ਘਰ ਦੀ ਚਾਹ ਵੀ 'bill' ਬਿਨਾਂ ਨਹੀਂ ਮਿਲੇਗੀ...",
+     "en": "Took the counter home? Now tea at Lallai's house won't even be served without a 'bill'...",
+     "fact": 0,
+     "lie": false,
+     "shot": 6,
+     "clip": null
     }
    ],
    "pauses": [
-    4,
-    8
+    5,
+    10
    ],
-   "practice": {
-    "task": "ਮੰਨ ਲਓ ਤੁਹਾਡਾ ਨਵਾਂ mixer ਪੰਜਵੇਂ ਦਿਨ ਬੰਦ ਹੋ ਗਿਆ। Company ਨੂੰ complaint ਬੋਲ ਕੇ ਸੁਣਾਓ।",
-    "checks": [
-     "ਕੀ ਖ਼ਰੀਦਿਆ ਤੇ ਕਦੋਂ ਖ਼ਰੀਦਿਆ, ਇਹ ਦੱਸਿਆ",
-     "ਕੀ ਖ਼ਰਾਬ ਹੋਇਆ ਤੇ ਕੀ ਚਾਹੀਦਾ, ਇਹ ਦੱਸਿਆ",
-     "ਗੁੱਸੇ ਜਾਂ ਗਾਲਾਂ ਤੋਂ ਬਿਨਾਂ ਟਾਈਮ ਲਿਮਿਟ ਦਿੱਤੀ, ਜਾਂ bill ਦਾ ਜ਼ਿਕਰ ਕੀਤਾ"
+   "missing": [
+    "things: letter",
+    "things: phone",
+    "wanted: slipper"
+   ],
+   "shots": [
+    {
+     "place": "shop",
+     "people": [
+      {
+       "who": "lallai",
+       "does": "argue",
+       "holds": "phone"
+      }
+     ],
+     "things": [
+      "table"
+     ],
+     "mood": "fight"
+    },
+    {
+     "place": "library",
+     "people": [
+      {
+       "who": "chacha",
+       "does": "talk",
+       "holds": "book"
+      },
+      {
+       "who": "lallai",
+       "does": "stand"
+      }
+     ],
+     "things": [
+      "books"
+     ],
+     "mood": "idea"
+    },
+    {
+     "place": "shop",
+     "people": [
+      {
+       "who": "lallai",
+       "does": "give",
+       "holds": "letter"
+      }
+     ],
+     "things": [
+      "table"
+     ],
+     "mood": "confused"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "lallai",
+       "does": "write",
+       "holds": "pen"
+      }
+     ],
+     "things": [],
+     "mood": "proud"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "lallai",
+       "does": "talk",
+       "holds": "phone"
+      }
+     ],
+     "things": [
+      "chair"
+     ],
+     "mood": "none"
+    },
+    {
+     "place": "shop",
+     "people": [],
+     "things": [
+      "dog"
+     ],
+     "mood": "danger"
+    },
+    {
+     "place": "yard",
+     "people": [
+      {
+       "who": "lallai",
+       "does": "work"
+      }
+     ],
+     "things": [
+      "table"
+     ],
+     "mood": "joy"
+    }
+   ],
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    1,
+    5
+   ],
+   "text": [
+    [
+     1,
+     "दरभंगा के ललई ने नया phone खरीदा, लेकिन दो दिन में स्क्रीन काली हो गई। जब वो दुकान पहुँचा, तो बोर्ड पर लिखा था 'बिका हुआ माल वापस नहीं होगा'। ललई सिर पकड़कर बैठ गया, तभी बगल में खड़े चतुर चाचा बोले, \"अरे ललई, ये बोर्ड कानून से ऊपर नहीं है। अगर चीज़ खराब है, तो ग्राहक मरम्मत, बदलाव या पैसा वापस माँग सकता है। बस अगर तुम्हारा मन बदल गया हो और फोन सही हो, तो वो दुकानदार की मर्ज़ी है।\"\n\nललई की घबराहट देख दुकान का कुत्ता उसकी चप्पल खींच ले गया। चतुर चाचा हँसते हुए अपनी फटी हुई बनियान ठीक करने लगे।"
+    ],
+    [
+     2,
+     "ललई ने रोते हुए कहा कि दुकानदार उसे पहचान ही नहीं रहा। चाचा ने डाँटकर पूछा, \"क्या bill लिया था?\" ललई ने मुड़ा-तुड़ा कागज़ दिखाया। चाचा बोले, \"देख भाई, हमेशा पक्का bill ले और उसकी फोटो खींच ले। warranty card, payment receipt और फोन की खराबी का सबूत संभालकर रखना ज़रूरी है, वरना हाथ मलते रह जाओगे।\"\n\nललई ने हड़बड़ी में bill की जगह अपनी पुरानी राशन पर्ची दुकानदार को थमा दी। दुकानदार ने उसे देखकर ज़ोर से ठहाका लगाया।"
+    ],
+    [
+     3,
+     "अब ललई ने सोचा कि वह दुकान पर जाकर हंगामा करेगा। चाचा ने उसे रोका और कहा, \"पहले कंपनी को चिट्ठी लिख। साफ़-साफ़ बता कि क्या खरीदा, कब लिया, क्या खराबी है, तुझे क्या चाहिए और कब तक चाहिए। बस याद रख, कोई गाली-गलौज या धमकी नहीं देनी है, वरना केस कमज़ोर हो जाएगा।\"\n\nललई ने चिट्ठी लिखते समय स्याही अपनी सफ़ेद शर्ट पर गिरा ली। उसका दोस्त बिट्टू उसे साफ़ करने के चक्कर में शर्ट ही फाड़ बैठा।"
+    ],
+    [
+     4,
+     "कंपनी से जवाब नहीं आया तो ललई हार मान गया। चाचा ने उसे समझाया, \"अब National Consumer Helpline 1915 पर कॉल कर या consumerhelpline.gov.in पर जा। यह मामला सुलझाने में मदद करता है, पर यह कोई कोर्ट नहीं है। उसके बाद consumer commission जाना, जहाँ बिना वकील के खुद बोल सकते हो। कोशिश करना कि दो साल के भीतर ही केस कर दो।\"\n\nललई ने गलती से 1915 की जगह अपने पुराने स्कूल के मास्टर जी को फोन लगा दिया। मास्टर जी ने फोन उठाते ही उसे होमवर्क के लिए डाँटना शुरू कर दिया।"
+    ],
+    [
+     5,
+     "आखिरकार ललई का फोन बदल गया। चाचा ने उसे आगाह किया, \"सुन, MRP से ज़्यादा दाम, नकली सामान, कम वज़न या झूठे विज्ञापनों की शिकायत कर सकते हैं। पर झूठी शिकायत मत करना। और हाँ, ऑनलाइन सामान मँगाओ तो पार्सल खोलते समय वीडियो ज़रूर बना लेना।\"\n\nललई ने खुशी में दुकान के उसी बोर्ड को उखाड़कर अपने घर के बाहर लगा लिया। अब उसके घर आने वाले मेहमानों से वह कहता है कि उसके घर का खाना वापस नहीं होगा।"
     ]
-   },
+   ],
    "think": {
     "office": {
-     "text": "ਹੰਮ... ਰੁਕੋ, ਜ਼ਰਾ ਯਾਦ ਕਰਨ ਦਿਓ...",
+     "text": "ਹਮਮ... ਰੁਕੋ, ਜ਼ਰਾ ਯਾਦ ਕਰਨ ਦਿਓ...",
      "en": "Hmm... wait, let me remember...",
      "clip": null
     },
@@ -343,132 +465,7 @@
      "en": "Oh, this one needs some thought...",
      "clip": null
     }
-   },
-   "invite": {
-    "who": "woman",
-    "text": "ਤੁਸੀਂ ਦੱਸੋ, ਕਦੇ ਕੋਈ ਖ਼ਰਾਬ ਚੀਜ਼ ਲੈ ਕੇ ਦੁਕਾਨ ਤੇ ਵਾਪਸ ਗਏ ਹੋ? ਦੁਕਾਨਦਾਰ ਨੇ ਕੀ ਕਿਹਾ ਸੀ?",
-    "clip": null,
-    "en": "Tell me, have you ever returned something faulty to a shop? What did the shopkeeper say?"
-   },
-   "text": [
-    [
-     1,
-     "दरभंगा में सुशील ने 14,000 रुपये का नया phone लिया। सातवें दिन phone गरम होकर बंद हो गया। दुकानदार ने कहा, \"बिका हुआ माल वापस नहीं होता, board पर लिखा है।\" सुशील मुँह लटकाकर लौट आया। उसकी भाभी निशा बोलीं, \"Board पर तो वह यह भी लिख दे कि ग्राहक गधा है, तो क्या तुम मान लोगे?\"\n\nपहला नियम: दुकान का board कानून से बड़ा नहीं होता। चीज़ ख़राब निकले तो ग्राहक मरम्मत, बदली या पैसे वापस माँग सकता है। मन बदल जाने की बात अलग है, वह दुकान के नियम पर चलता है।"
-    ],
-    [
-     2,
-     "निशा ने पूछा, \"Bill कहाँ है?\" सुशील ने कहा कि दुकानदार ने पूछा था कि पक्का bill चाहिए या कच्चा, और उसने 200 रुपये बचाने के लिए कच्चा काग़ज़ ले लिया। निशा ने सिर पीट लिया। क़िस्मत से online payment की रसीद phone में थी, और warranty card पर दुकान की मुहर लगी थी।\n\nदूसरा नियम: पक्का bill हमेशा लो और उसकी photo खींचकर रखो। Bill, warranty card, payment की रसीद और ख़राब चीज़ की photo, यही चार चीज़ें तुम्हारी तरफ़ से बोलेंगी।"
-    ],
-    [
-     3,
-     "निशा ने पहले company को लिखकर शिकायत भेजी। Phone पर की गई बात का सबूत नहीं बचता, लिखी हुई बात का बचता है। चिट्ठी छोटी थी: क्या ख़रीदा, कब ख़रीदा, क्या ख़राब हुआ, क्या चाहिए, और कितने दिन में चाहिए। उसने पंद्रह दिन का समय दिया। उसमें कोई गाली नहीं थी, न कोई धमकी।\n\nतीसरा नियम: ग़ुस्से में नहीं, तारीख़ और सबूत के साथ लिखो। Company ने जवाब में सिर्फ़ इतना लिखा कि आपकी बात हमारे लिए महत्वपूर्ण है।"
-    ],
-    [
-     4,
-     "पंद्रह दिन बीत गए। तब सुशील ने राष्ट्रीय उपभोक्ता helpline 1915 पर phone किया। यह सरकारी helpline है, मुफ़्त है, और हिंदी समेत कई भाषाओं में बात करती है। शिकायत consumerhelpline.gov.in पर भी लिखी जा सकती है। उन्हें एक शिकायत number मिला। Helpline शिकायत को company तक पहुँचाती है और हल निकालने में मदद करती है। वह अदालत नहीं है, इसलिए सज़ा नहीं सुनाती।\n\nबात वहाँ भी न बने तो उपभोक्ता आयोग में मामला दर्ज होता है। वहाँ अपना मामला खुद भी रख सकते हो, वकील रखना ज़रूरी नहीं है। ख़रीद के दो साल के अंदर शिकायत करना सबसे अच्छा है।"
-    ],
-    [
-     5,
-     "Helpline से शिकायत जाने के नौ दिन बाद company का phone आया। Phone बदलकर नया मिल गया। दुकानदार ने खुद चाय पिलाई और पूछा, \"भाभी जी वकील हैं क्या?\" निशा बोलीं, \"नहीं, bill सँभालकर रखने वाली हैं।\"\n\nआख़िरी नियम: MRP से ज़्यादा दाम, नकली सामान, कम तौल, झूठा विज्ञापन, ये सब शिकायत की बातें हैं। छोटी रकम समझकर चुप मत रहो। पर झूठी शिकायत भी मत करो। और online ख़रीदो तो packet खोलते समय video बना लो, ताकि ख़ाली डिब्बा निकले तो सबूत रहे।"
-    ]
-   ],
-   "title_en": "Sold Goods",
-   "missing": [
-    "things: letter"
-   ],
-   "shots": [
-    {
-     "place": "shop",
-     "people": [
-      {
-       "who": "sushil",
-       "does": "argue",
-       "holds": "phone"
-      },
-      {
-       "who": "dukandar",
-       "does": "talk"
-      }
-     ],
-     "things": [
-      "board"
-     ],
-     "mood": "fight"
-    },
-    {
-     "place": "shop",
-     "people": [
-      {
-       "who": "sushil",
-       "does": "give",
-       "holds": "money"
-      },
-      {
-       "who": "dukandar",
-       "does": "give",
-       "holds": "letter"
-      }
-     ],
-     "things": [],
-     "mood": "money"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "nisha",
-       "does": "write",
-       "holds": "pen"
-      }
-     ],
-     "things": [],
-     "mood": "fight"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "nisha",
-       "does": "write",
-       "holds": "pen"
-      }
-     ],
-     "things": [
-      "calendar"
-     ],
-     "mood": "hurry"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "sushil",
-       "does": "talk",
-       "holds": "phone"
-      }
-     ],
-     "things": [],
-     "mood": "idea"
-    },
-    {
-     "place": "shop",
-     "people": [
-      {
-       "who": "dukandar",
-       "does": "give",
-       "holds": "key"
-      },
-      {
-       "who": "sushil",
-       "does": "wow"
-      }
-     ],
-     "things": [
-      "trunk"
-     ],
-     "mood": "joy"
-    }
-   ]
+   }
   }
  ],
  "lang": "pa"

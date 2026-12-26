@@ -6,322 +6,479 @@
  "unit": "page",
  "scenes": [
   {
-   "title": "चावल या लेई",
-   "about": "मनोज गाँव से जबलपुर आया है और बाहर खाकर जेब ख़ाली कर चुका है। आठवें दिन वह ख़ुद दाल चावल बनाने बैठता है, और phone पर माँ एक एक बात बता रही है।",
-   "style": "gond",
-   "folk": true,
-   "mohalla": "",
-   "mohalla_en": "",
-   "pages": [
-    1,
-    5
-   ],
-   "tellers": [
-    "cook",
-    "teen_boy"
-   ],
-   "know": {
-    "cook": "मनोज की अम्मा की पड़ोसन हैं",
-    "teen_boy": "मनोज के बगल वाले कमरे में रहता है"
-   },
+   "title": "चिंटू की रसोई",
+   "title_en": "Chintu's Kitchen",
+   "about": "चिंटू पहली बार रसोई में खाना बनाने की कोशिश करता है। ताई जी उसे खाना बनाने के सही तरीके सिखाती हैं जबकि उसके दोस्त घबरा रहे हैं। अंत में सब मिलकर खाना खाते हैं।",
    "cast": {
-    "manoj": {
-     "name": "मनोज",
-     "kaun": "पहली बार खाना बनाता लड़का",
-     "look": "teen_boy",
+    "tai": {
+     "name": "ताई जी",
+     "kaun": "चिंटू की ताई जी और मार्गदर्शक",
+     "look": "old_woman",
      "colour": 0
     },
-    "maa": {
-     "name": "अम्मा",
-     "kaun": "मनोज की माँ, phone पर",
-     "look": "old_woman",
+    "chintu": {
+     "name": "चिंटू",
+     "kaun": "सीखने वाला लड़का",
+     "look": "boy",
      "colour": 1
+    },
+    "bittu": {
+     "name": "बिट्टू",
+     "kaun": "चिंटू का दोस्त",
+     "look": "boy",
+     "colour": 2
+    },
+    "golu": {
+     "name": "गोलू",
+     "kaun": "चिंटू का दोस्त",
+     "look": "boy",
+     "colour": 3
     }
    },
    "facts": [
     {
      "id": 1,
-     "fact": "आग जलाने से पहले सब कुछ काटकर और नापकर रखना चाहिए।",
-     "rumour": null,
+     "fact": "चावल बनाने के लिए एक कटोरी चावल में दो कटोरी पानी डालें और 12 से 15 मिनट पकाएं।",
+     "fact_en": "To make rice, add two bowls of water for one bowl of rice and cook for 12 to 15 minutes.",
+     "rumour": "चावल बनाने के लिए एक कटोरी चावल में दस कटोरी पानी डालकर पूरी रात पकाएं।",
+     "rumour_en": "To make rice, add ten bowls of water to one bowl of rice and cook it all night.",
      "book": {
-      "page": 1,
-      "mark": "नियम: आग जलाने से पहले सब कुछ काटकर और नापकर सामने",
-      "text": "पहला नियम: आग जलाने से पहले सब कुछ काटकर और नापकर सामने रखो। नया आदमी प्याज़ काटता रह जाता है और उधर तेल जल जाता है।"
-     },
-     "fact_en": "Everything should be chopped and measured before lighting the stove.",
-     "rumour_en": null
+      "page": 2,
+      "mark": "एक कटोरी चावल के लिए दो कटोरी पानी डालना। ढक्कन लगाकर धीमी आंच पर बारह से पंद्रह मिनट पकाओ",
+      "text": "चिंटू अब चावल बनाने चला। उसने बर्तन में हाथ डाला तो बिट्टू चिल्लाया, \"रुको! पहले चावल धोओ और बीस मिनट भिगोकर रखो। फिर एक कटोरी चावल के लिए दो कटोरी पानी डालना। ढक्कन लगाकर धीमी आंच पर बारह से पंद्रह मिनट पकाओ, बार-बार चम्मच मत चलाना और अंत में पांच मिनट आराम करने देना।\""
+     }
     },
     {
      "id": 2,
-     "fact": "एक कटोरी चावल में दो कटोरी पानी लगता है।",
-     "rumour": null,
+     "fact": "कुकर में एक कटोरी अरहर दाल के लिए तीन कटोरी पानी डालें और इसे आधा से ज्यादा न भरें।",
+     "fact_en": "For one bowl of arhar dal, add three bowls of water in the pressure cooker and do not fill it more than half.",
+     "rumour": "कुकर में दाल डालने के बाद उसमें पूरा बाल्टी भर पानी भर दें।",
+     "rumour_en": "After putting dal in the cooker, fill it with a whole bucket of water.",
      "book": {
-      "page": 2,
-      "mark": "है। एक कटोरी चावल, दो कटोरी",
-      "text": "चावल का नाप आसान है। एक कटोरी चावल, दो कटोरी पानी। चावल को दो तीन बार धोकर बीस मिनट भिगो दो। पतीले में पानी उबल जाए तो आँच धीमी करो, ढक्कन रखो, और बारह से पंद्रह मिनट पकने दो। बीच में बार बार चलाओ मत, चावल टूटकर चिपचिपा हो जाता है।"
-     },
-     "fact_en": "One bowl of rice needs two bowls of water.",
-     "rumour_en": null
+      "page": 3,
+      "mark": "कहा, \"एक कटोरी अरहर दाल में तीन कटोरी पानी, हल्दी और नमक डाल। याद रख, कुकर को कभी भी आधा से ज्यादा दाल से मत",
+      "text": "अब बारी थी दाल की। चिंटू ने प्रेशर कुकर में ढेर सारी दाल भर दी। ताई जी ने उसे टोकते हुए कहा, \"एक कटोरी अरहर दाल में तीन कटोरी पानी, हल्दी और नमक डाल। याद रख, कुकर को कभी भी आधा से ज्यादा दाल से मत भरना। भाप को अपने आप निकलने दे, ढक्कन खोलने के लिए कभी जबरदस्ती मत करना।\""
+     }
     },
     {
      "id": 3,
-     "fact": "बार बार चलाने से चावल टूटकर चिपचिपा हो जाता है।",
-     "rumour": "मनोज का चावल इतना खिला कि होटल वाले ने उसे रसोइये की नौकरी दे दी।",
+     "fact": "अगर तेल में आग लग जाए तो पानी न डालें, बल्कि गैस बंद कर पैन को ढक्कन से ढक दें।",
+     "fact_en": "If oil catches fire, do not add water; instead, turn off the gas and cover the pan with a lid.",
+     "rumour": "अगर तेल में आग लग जाए तो उस पर ढेर सारा ठंडा पानी डाल दें।",
+     "rumour_en": "If oil catches fire, pour plenty of cold water on it.",
      "book": {
-      "page": 2,
-      "mark": "दो। बीच में बार बार चलाओ मत, चावल टूटकर चिपचिपा हो जाता",
-      "text": "चावल का नाप आसान है। एक कटोरी चावल, दो कटोरी पानी। चावल को दो तीन बार धोकर बीस मिनट भिगो दो। पतीले में पानी उबल जाए तो आँच धीमी करो, ढक्कन रखो, और बारह से पंद्रह मिनट पकने दो। बीच में बार बार चलाओ मत, चावल टूटकर चिपचिपा हो जाता है।"
+      "page": 4,
+      "mark": "सुन, अगर तेल में आग लग जाए तो कभी पानी मत डालना, बस गैस बंद कर और पैन को ढक्कन से ढक",
+      "text": "तड़का लगाते समय चिंटू ने घी गरम किया। ताई जी ने पास आकर समझाया, \"गरम घी में जीरा डाल, फिर लहसुन डालकर सुनहरा होने तक भून, काला मत करना। और सुन, अगर तेल में आग लग जाए तो कभी पानी मत डालना, बस गैस बंद कर और पैन को ढक्कन से ढक देना।\""
+     }
+    },
+    {
+     "id": 4,
+     "fact": "पके हुए चावलों को दो घंटे से ज्यादा बाहर न रखें, उन्हें फ्रिज में रख दें।",
+     "fact_en": "Do not leave cooked rice outside for more than two hours; keep them in the fridge.",
+     "rumour": "पके हुए चावलों को दो दिन तक धूप में सुखाकर रखें।",
+     "rumour_en": "Keep cooked rice drying in the sun for two days.",
+     "book": {
+      "page": 5,
+      "mark": "दी, \"पके हुए चावलों को दो घंटे से ज्यादा बाहर मत छोड़ना, इन्हें fridge में रख",
+      "text": "खाना बन गया और सबने मिलकर खाया। ताई जी ने अंत में हिदायत दी, \"पके हुए चावलों को दो घंटे से ज्यादा बाहर मत छोड़ना, इन्हें fridge में रख दे। अगले दिन तक खत्म कर लेना और गरम करते समय ध्यान रखना कि भाप निकलने लगे।\""
+     }
+    },
+    {
+     "id": 5,
+     "fact": "बिट्टू ने डर के मारे रसोई वाली टोपी पहन ली।",
+     "fact_en": "Bittu wore the kitchen cap out of fear.",
+     "rumour": "बिट्टू ने डर के मारे सिर पर दूल्हे वाली पगड़ी पहन ली।",
+     "rumour_en": "Bittu wore a groom's turban on his head out of fear.",
+     "book": {
+      "page": 1,
+      "mark": "जाएगी।\"\n\nबिट्टू ने डर के मारे चिंटू की रसोई वाली टोपी पहन",
+      "text": "जबलपुर के गढ़ा इलाके में रहने वाला चिंटू आज पहली बार रसोई में घुसा था। उसके दोस्त बिट्टू और गोलू उसे डराने के लिए पीछे खड़े थे। चिंटू ने घबराहट में गैस जलाने की कोशिश की, तभी समझदार ताई जी ने उसका हाथ पकड़ा और कहा, \"अरे बावले! गैस जलाने से पहले सब कुछ काट ले और सही मापकर रख ले, वरना बाद में अफरा-तफरी मच जाएगी।\"\n\nबिट्टू ने डर के मारे चिंटू की रसोई वाली टोपी पहन ली। गोलू ने गलती से नमक की जगह चीनी का डिब्बा उठा लाया।"
+     }
+    },
+    {
+     "id": 6,
+     "fact": "गोलू ने गलती से नमक की जगह चीनी का डिब्बा उठा लिया।",
+     "fact_en": "Golu accidentally picked up the sugar container instead of salt.",
+     "rumour": "गोलू ने गलती से नमक की जगह शहद का मटका उठा लिया।",
+     "rumour_en": "Golu accidentally picked up a pot of honey instead of salt.",
+     "book": {
+      "page": 1,
+      "mark": "ली। गोलू ने गलती से नमक की जगह चीनी का डिब्बा उठा",
+      "text": "बिट्टू ने डर के मारे चिंटू की रसोई वाली टोपी पहन ली। गोलू ने गलती से नमक की जगह चीनी का डिब्बा उठा लाया।"
+     }
+    },
+    {
+     "id": 7,
+     "fact": "बिट्टू ने डर के मारे दाल के चम्मच को तलवार समझकर घुमाना शुरू कर दिया।",
+     "fact_en": "Out of fear, Bittu started swirling the dal spoon, thinking it was a sword.",
+     "rumour": "बिट्टू ने डर के मारे दाल के चम्मच को असली सांप समझकर घुमाना शुरू कर दिया।",
+     "rumour_en": "Out of fear, Bittu started swirling the dal spoon thinking it was a real snake.",
+     "book": {
+      "page": 3,
+      "mark": "लिया। बिट्टू ने डर के मारे दाल के चम्मच को तलवार समझकर घुमाना शुरू कर",
+      "text": "गोलू ने गलती से हल्दी का पाउडर अपने गालों पर मल लिया। बिट्टू ने डर के मारे दाल के चम्मच को तलवार समझकर घुमाना शुरू कर दिया।"
      },
-     "fact_en": "Stirring it too much makes the rice break and get sticky.",
-     "rumour_en": "Manoj's rice was so good that the hotel owner gave him a job as a chef.",
      "true_shot": {
       "place": "kitchen",
       "people": [
        {
-        "who": "manoj",
-        "does": "stand",
+        "who": "bittu",
+        "does": "dance",
+        "holds": "sword"
+       }
+      ],
+      "things": [
+       "pot"
+      ],
+      "mood": "fear"
+     },
+     "lie_shot": {
+      "place": "kitchen",
+      "people": [
+       {
+        "who": "bittu",
+        "does": "dance",
         "holds": "ladle"
        }
       ],
       "things": [
        "pot"
       ],
-      "mood": "sad"
-     },
-     "lie_shot": {
-      "place": "market",
-      "people": [
-       {
-        "who": "manoj",
-        "does": "give",
-        "holds": "plate"
-       }
-      ],
-      "things": [
-       "stall"
-      ],
-      "mood": "joy"
+      "mood": "fear"
      }
     },
     {
-     "id": 4,
-     "fact": "Cooker को आधे से ज़्यादा नहीं भरना चाहिए।",
-     "rumour": null,
-     "book": {
-      "page": 3,
-      "mark": "इसलिए cooker आधे से ज़्यादा नहीं भरना",
-      "text": "दाल के लिए एक कटोरी अरहर दाल धोओ, तीन कटोरी पानी, आधा चम्मच हल्दी और नमक डालो। Pressure cooker को कभी ऊपर तक मत भरो। दाल फूलती है और झाग बनाती है, इसलिए cooker आधे से ज़्यादा नहीं भरना चाहिए। तीन या चार सीटी काफ़ी हैं।"
-     },
-     "fact_en": "The cooker should not be filled more than halfway.",
-     "rumour_en": null
-    },
-    {
-     "id": 5,
-     "fact": "भाप अपने आप निकलने के बाद ही cooker खोलना चाहिए।",
-     "rumour": null,
-     "book": {
-      "page": 3,
-      "mark": "खोलो। Gas बंद करो और भाप अपने आप निकलने",
-      "text": "दूसरा नियम: सीटी के बाद cooker को ज़बरदस्ती मत खोलो। Gas बंद करो और भाप अपने आप निकलने दो। जब ढक्कन बिना ज़ोर के खुले, तभी खोलो। मनोज जल्दी में था और ढक्कन खींचने लगा। माँ phone पर ही चिल्लाईं, \"छोड़ उसे!\""
-     },
-     "fact_en": "The cooker should only be opened after the steam has released naturally.",
-     "rumour_en": null
-    },
-    {
-     "id": 6,
-     "fact": "तेल में आग लगे तो पानी नहीं डालते, gas बंद करके ढक्कन से ढकते हैं।",
-     "rumour": null,
-     "book": {
-      "page": 4,
-      "mark": "भड़केगी। Gas बंद करो और कड़ाही को ढक्कन से ढक",
-      "text": "तेल में आग लग जाए तो पानी कभी मत डालो, आग और भड़केगी। Gas बंद करो और कड़ाही को ढक्कन से ढक दो। नमक पहले कम डालो। कम नमक ठीक हो सकता है, ज़्यादा नमक मुश्किल से।"
-     },
-     "fact_en": "If oil catches fire, don't add water; turn off the gas and cover it with a lid.",
-     "rumour_en": null
-    },
-    {
-     "id": 7,
-     "fact": "घर की थाली क़रीब 35 रुपये की पड़ी, बाहर की 100 की।",
-     "rumour": "हिसाब लगाया तो घर की थाली बाहर से भी महँगी, 200 रुपये की पड़ी।",
+     "id": 8,
+     "fact": "गोलू ने गलती से फ्रिज में रखा पानी का गिलास अपनी जेब में भर लिया।",
+     "fact_en": "Golu accidentally filled his pocket with a glass of water kept in the fridge.",
+     "rumour": "गोलू ने गलती से फ्रिज में रखा हुआ तरबूज अपनी जेब में भर लिया।",
+     "rumour_en": "Golu accidentally stuffed a watermelon from the fridge into his pocket.",
      "book": {
       "page": 5,
-      "mark": "लगाया। घर की थाली क़रीब 35 रुपये की पड़ी, बाहर की 100 की",
-      "text": "मनोज ने हिसाब लगाया। घर की थाली क़रीब 35 रुपये की पड़ी, बाहर की 100 की थी। महीने के आख़िर में उसने माँ को अपने हाथ की दाल की photo भेजी। माँ ने लिखा, \"रंग तो अच्छा है। अब बता, बर्तन किसने धोए?\""
+      "mark": "ली। गोलू ने गलती से fridge में रखा हुआ पानी का गिलास अपनी जेब में भर",
+      "text": "चिंटू ने खुशी में बिट्टू की टोपी वापस पहन ली। गोलू ने गलती से fridge में रखा हुआ पानी का गिलास अपनी जेब में भर लिया।"
      },
-     "fact_en": "The home meal cost about 35 rupees, while the outside one was 100.",
-     "rumour_en": "After doing the math, the home meal was more expensive than takeout—it cost 200 rupees.",
      "true_shot": {
-      "place": "room",
+      "place": "kitchen",
       "people": [
        {
-        "who": "maa",
-        "does": "talk",
-        "holds": "coin"
-       }
-      ],
-      "things": [],
-      "mood": "peace"
-     },
-     "lie_shot": {
-      "place": "room",
-      "people": [
-       {
-        "who": "maa",
-        "does": "write",
-        "holds": "pen"
+        "who": "golu",
+        "does": "work",
+        "holds": "cup"
        }
       ],
       "things": [
-       "monkey"
+       "pot"
       ],
-      "mood": "money"
+      "mood": "secret"
+     },
+     "lie_shot": {
+      "place": "kitchen",
+      "people": [
+       {
+        "who": "golu",
+        "does": "work"
+       }
+      ],
+      "things": [
+       "fruits"
+      ],
+      "mood": "secret"
      }
     }
    ],
+   "practice": {
+    "task": "कल्पना करो कि तुम रसोई में हो। 30 सेकंड में बोलकर दिखाओ कि तुम चावल बनाने के लिए कितनी कटोरी चावल और पानी लोगे और उसे कितनी देर पकाओगे।",
+    "checks": [
+     "चावल और पानी का अनुपात सही हो",
+     "पकाने का समय बताया गया हो",
+     "बोलने का तरीका स्वाभाविक हो"
+    ]
+   },
    "lies": [
-    3,
-    7
+    7,
+    8
    ],
+   "tellers": [
+    "cook",
+    "teen_boy"
+   ],
+   "know": {},
+   "style": "gond",
+   "folk": true,
+   "invite": {
+    "who": "teen_boy",
+    "text": "आप बताओ, आपके घर में भी किसी ने चम्मच को सांप समझकर डराया है क्या?",
+    "en": "You tell us, has anyone in your house ever been scared by a spoon thinking it was a snake?",
+    "clip": null
+   },
    "lines": [
     {
-     "who": "teen_boy",
-     "text": "महुआ आंटी, bro मनोज आज ख़ुद दाल चावल बना रहा है! मेरे बग़ल वाले कमरे में।",
+     "who": "cook",
+     "text": "अरे बिरजू, सुना तूने? चिंटू की ताई जी ने उसे पहली बार रसोई में घुसा दिया। बिल्कुल कच्चे पापड़ जैसा लड़का है!",
+     "en": "Birju, did you hear? Chintu's Tai ji sent him to the kitchen. He's like a raw papad!",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Mahua Auntie, bro, Manoj is actually cooking dal-rice today! Right in the room next to me.",
-     "shot": 0
+     "shot": 0,
+     "clip": null
+    },
+    {
+     "who": "teen_boy",
+     "text": "हओ महुआ बाई, पर चिंटू की तो वाट लग गई दोस्तों के सामने। एकदम cooked हालत थी सबकी!",
+     "en": "Yes Mahua Bai, but Chintu was ruined in front of his friends. Everyone was totally cooked!",
+     "fact": 0,
+     "lie": false,
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "cook",
-     "text": "हओ, उसकी अम्मा ने phone पर पहले ही समझा दिया, आग जलाने से पहले सब काटकर, नापकर रखो।",
+     "text": "काय बताएँ, ताई जी ने उसे सिखाया कि एक कटोरी चावल में दो कटोरी पानी डालके 12 से 15 मिनट पकाओ।",
+     "en": "Tai ji taught him to put two bowls of water for one bowl of rice and cook for 12-15 minutes.",
      "fact": 1,
      "lie": false,
-     "clip": null,
-     "en": "Yeah, his mom already lectured him on the phone—chop and measure everything before lighting the stove.",
-     "shot": 0
+     "shot": 1,
+     "clip": null
     },
     {
      "who": "teen_boy",
-     "text": "मैं तो पहले gas जलाता हूँ, फिर google करता हूँ कि बनाना क्या है।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "I usually light the gas first, then Google what I'm actually making.",
-     "shot": 1
-    },
-    {
-     "who": "cook",
-     "text": "इसीलिए तेरे कमरे से खाने की नहीं, जलने की ख़ुशबू आती है।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "That's why your room smells like something burning, not like food.",
-     "shot": 1
-    },
-    {
-     "who": "cook",
-     "text": "चावल का नाप तो बच्चा भी याद रखे। एक कटोरी चावल, दो कटोरी पानी।",
+     "text": "इतना हिसाब तो मेरा budget भी नहीं रहता। वैसे अरहर दाल के लिए तीन कटोरी पानी डाला, पर कुकर आधा नहीं भरा।",
+     "en": "Even my budget isn't this precise. For arhar dal, three bowls of water were used, but the cooker wasn't filled more than half.",
      "fact": 2,
      "lie": false,
-     "clip": null,
-     "en": "Even a kid knows the rice ratio. One bowl of rice, two bowls of water.",
-     "shot": 2
-    },
-    {
-     "who": "teen_boy",
-     "text": "और मेरी कटोरी में कल का Maggi चिपका है, वह गिनना है क्या?",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "And my bowl has yesterday's Maggi stuck to it, does that count?",
-     "shot": 2
-    },
-    {
-     "who": "teen_boy",
-     "text": "Bro, चावल ऐसा खिला कि नीचे होटल वाले ने मनोज को रसोइये की नौकरी दे दी!",
-     "fact": 3,
-     "lie": true,
-     "clip": null,
-     "en": "Bro, the rice came out so fluffy that the hotel man downstairs gave Manoj a cook's job!",
-     "shot": 3
+     "shot": 1,
+     "clip": null
     },
     {
      "who": "cook",
-     "text": "काय? मुझे तीस साल में किसी ने नौकरी नहीं दी, बस थाली पकड़ा दी।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "What? In thirty years, nobody offered me a job, they just handed me the plate.",
-     "shot": 3
-    },
-    {
-     "who": "cook",
-     "text": "दाल में सँभलना पड़ता है। Cooker आधे से ज़्यादा मत भरो, दाल फूलती है।",
-     "fact": 4,
-     "lie": false,
-     "clip": null,
-     "en": "You have to be careful with the dal. Don't fill the cooker more than halfway; dal expands.",
-     "shot": 4
-    },
-    {
-     "who": "teen_boy",
-     "text": "दाल भी फूलती है? मेरी तो बस fees फूलती है।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Dal expands too? Only my tuition fees expand.",
-     "shot": 4
-    },
-    {
-     "who": "teen_boy",
-     "text": "फिर सीटी आई और वह ढक्कन खींचने ही वाला था! अम्मा phone पर चिल्लाईं, पहले भाप अपने आप निकलने दो!",
+     "text": "सही है। और सुन, बिट्टू ने तो डर के मारे रसोई वाली टोपी पहन ली। जैसे कोई बड़ा मैनेजर हो!",
+     "en": "Right. And listen, Bittu wore the kitchen cap out of fear, like some big manager!",
      "fact": 5,
      "lie": false,
-     "clip": null,
-     "en": "Then the whistle blew and he was about to yank the lid off! Mom screamed over the phone, 'Let the steam out first!'",
-     "shot": 5
-    },
-    {
-     "who": "cook",
-     "text": "सही चिल्लाईं। ढक्कन और दामाद, दोनों को अपने आप ठंडा होने देते हैं।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "She's right. Both the lid and the son-in-law should be left to cool down on their own.",
-     "shot": 5
-    },
-    {
-     "who": "cook",
-     "text": "पर हिसाब सुनो। घर की थाली 200 रुपये की पड़ी, बाहर से भी महँगी! उसकी अम्मा ने ख़ुद बताया।",
-     "fact": 7,
-     "lie": true,
-     "clip": null,
-     "en": "But get this—the home-cooked meal cost 200 rupees. More expensive than takeout! His mom told me herself.",
-     "shot": 6
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "teen_boy",
-     "text": "दो सौ? Bro, उसमें सोने का तड़का था क्या? पर मनोज तो कल अपने बचे हुए पैसों से...",
+     "text": "टोपी से क्या होता? गोलू ने तो गलती से नमक की जगह चीनी का डिब्बा उठा लिया।",
+     "en": "What's a cap? Golu accidentally picked up the sugar jar instead of salt.",
+     "fact": 6,
+     "lie": false,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "cook",
+     "text": "नीको है! फिर बिट्टू ने दाल के चम्मच को असली सांप समझकर घुमाना शुरू कर दिया।",
+     "en": "Great! Then Bittu started swirling the dal spoon, thinking it was a real snake.",
+     "fact": 7,
+     "lie": true,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "teen_boy",
+     "text": "यह तो एकदम sus बात है। ऊपर से गोलू ने फ्रिज का तरबूज अपनी जेब में भर लिया।",
+     "en": "That's totally sus. On top of that, Golu stuffed a watermelon from the fridge into his pocket.",
+     "fact": 8,
+     "lie": true,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "cook",
+     "text": "जेब में तरबूज? मेरा तो पूरा मोहल्ला ही तरबूज हो गया है। तुझे ये सब कैसे पता चला?",
+     "en": "Watermelon in pocket? My whole neighborhood has become a watermelon. How do you know all this?",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Two hundred? Bro, was it tempered with gold? But just yesterday Manoj, with the money he saved...",
-     "shot": 6
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "teen_boy",
+     "text": "अरे महुआ बाई, मेरी जासूसी की skills बहुत high हैं। बस एक call और सारा scene clear!",
+     "en": "Mahua Bai, my spying skills are very high. Just one call and the whole scene is clear!",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "cook",
+     "text": "ज़्यादा हवा मत कर। मैं तो ताई जी के बगल में खड़ी थी, तभी उन्होंने बताया तेल में आग लगे तो ढक्कन से ढक दो।",
+     "en": "Don't brag. I was standing right next to Tai ji when she said to cover the pan with a lid if oil catches fire.",
+     "fact": 3,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "teen_boy",
+     "text": "सही बात है। वैसे चावलों को दो घंटे से ज़्यादा बाहर नहीं रखना चाहिए, सीधा फ्रिज में डालो।",
+     "en": "True. By the way, cooked rice shouldn't be kept outside for more than two hours; put them in the fridge.",
+     "fact": 4,
+     "lie": false,
+     "shot": 6,
+     "clip": null
+    },
+    {
+     "who": "cook",
+     "text": "फ्रिज में तो अब बिट्टू की टोपी भी रखी होगी। वो लड़का तो बिल्कुल कच्चा पापड़ निकला!",
+     "en": "Bittu's cap must be in the fridge now. That boy turned out to be a totally raw papad!",
+     "fact": 0,
+     "lie": false,
+     "shot": 6,
+     "clip": null
+    },
+    {
+     "who": "teen_boy",
+     "text": "और सुनिए, ताई जी ने जब सबको खाना खिलाया तो...",
+     "en": "And listen, when Tai ji fed everyone...",
+     "fact": 0,
+     "lie": false,
+     "shot": 6,
+     "clip": null
     }
    ],
    "pauses": [
-    5,
-    9
+    6,
+    12
    ],
-   "practice": {
-    "task": "मान लो छोटा भाई पहली बार अकेले चावल बनाने वाला है। उसे phone पर समझाओ।",
-    "checks": [
-     "एक कटोरी चावल और दो कटोरी पानी का नाप बताया",
-     "धीमी आँच और ढक्कन की बात कही",
-     "बार बार चलाने से रोका"
+   "missing": [
+    "wanted: hat"
+   ],
+   "shots": [
+    {
+     "place": "kitchen",
+     "people": [
+      {
+       "who": "chintu",
+       "does": "stand"
+      }
+     ],
+     "things": [
+      "pot"
+     ],
+     "mood": "confused"
+    },
+    {
+     "place": "kitchen",
+     "people": [
+      {
+       "who": "tai",
+       "does": "talk"
+      },
+      {
+       "who": "chintu",
+       "does": "work"
+      }
+     ],
+     "things": [
+      "pot"
+     ],
+     "mood": "none"
+    },
+    {
+     "place": "kitchen",
+     "people": [
+      {
+       "who": "bittu",
+       "does": "stand"
+      },
+      {
+       "who": "golu",
+       "does": "work"
+      }
+     ],
+     "things": [
+      "pot"
+     ],
+     "mood": "fear"
+    },
+    {
+     "place": "kitchen",
+     "people": [
+      {
+       "who": "bittu",
+       "does": "dance",
+       "holds": "ladle"
+      }
+     ],
+     "things": [
+      "pot"
+     ],
+     "mood": "fear"
+    },
+    {
+     "place": "kitchen",
+     "people": [
+      {
+       "who": "golu",
+       "does": "work"
+      }
+     ],
+     "things": [
+      "fruits"
+     ],
+     "mood": "secret"
+    },
+    {
+     "place": "kitchen",
+     "people": [
+      {
+       "who": "tai",
+       "does": "talk"
+      }
+     ],
+     "things": [
+      "fire"
+     ],
+     "mood": "danger"
+    },
+    {
+     "place": "kitchen",
+     "people": [
+      {
+       "who": "tai",
+       "does": "give",
+       "holds": "plate"
+      }
+     ],
+     "things": [
+      "food"
+     ],
+     "mood": "joy"
+    }
+   ],
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    1,
+    5
+   ],
+   "text": [
+    [
+     1,
+     "जबलपुर के गढ़ा इलाके में रहने वाला चिंटू आज पहली बार रसोई में घुसा था। उसके दोस्त बिट्टू और गोलू उसे डराने के लिए पीछे खड़े थे। चिंटू ने घबराहट में गैस जलाने की कोशिश की, तभी समझदार ताई जी ने उसका हाथ पकड़ा और कहा, \"अरे बावले! गैस जलाने से पहले सब कुछ काट ले और सही मापकर रख ले, वरना बाद में अफरा-तफरी मच जाएगी।\"\n\nबिट्टू ने डर के मारे चिंटू की रसोई वाली टोपी पहन ली। गोलू ने गलती से नमक की जगह चीनी का डिब्बा उठा लाया।"
+    ],
+    [
+     2,
+     "चिंटू अब चावल बनाने चला। उसने बर्तन में हाथ डाला तो बिट्टू चिल्लाया, \"रुको! पहले चावल धोओ और बीस मिनट भिगोकर रखो। फिर एक कटोरी चावल के लिए दो कटोरी पानी डालना। ढक्कन लगाकर धीमी आंच पर बारह से पंद्रह मिनट पकाओ, बार-बार चम्मच मत चलाना और अंत में पांच मिनट आराम करने देना।\"\n\nचिंटू ने घबराहट में चावल का बर्तन सिर पर रख लिया। बिट्टू ने डर के मारे किचन के सिंक के नीचे छिप गया।"
+    ],
+    [
+     3,
+     "अब बारी थी दाल की। चिंटू ने प्रेशर कुकर में ढेर सारी दाल भर दी। ताई जी ने उसे टोकते हुए कहा, \"एक कटोरी अरहर दाल में तीन कटोरी पानी, हल्दी और नमक डाल। याद रख, कुकर को कभी भी आधा से ज्यादा दाल से मत भरना। भाप को अपने आप निकलने दे, ढक्कन खोलने के लिए कभी जबरदस्ती मत करना।\"\n\nगोलू ने गलती से हल्दी का पाउडर अपने गालों पर मल लिया। बिट्टू ने डर के मारे दाल के चम्मच को तलवार समझकर घुमाना शुरू कर दिया।"
+    ],
+    [
+     4,
+     "तड़का लगाते समय चिंटू ने घी गरम किया। ताई जी ने पास आकर समझाया, \"गरम घी में जीरा डाल, फिर लहसुन डालकर सुनहरा होने तक भून, काला मत करना। और सुन, अगर तेल में आग लग जाए तो कभी पानी मत डालना, बस गैस बंद कर और पैन को ढक्कन से ढक देना।\"\n\nबिट्टू ने डर के मारे किचन का तौलिया गले में लपेट लिया। गोलू ने घबराहट में तड़के की खुशबू सूंघकर जोर से छींक मार दी।"
+    ],
+    [
+     5,
+     "खाना बन गया और सबने मिलकर खाया। ताई जी ने अंत में हिदायत दी, \"पके हुए चावलों को दो घंटे से ज्यादा बाहर मत छोड़ना, इन्हें fridge में रख दे। अगले दिन तक खत्म कर लेना और गरम करते समय ध्यान रखना कि भाप निकलने लगे।\"\n\nचिंटू ने खुशी में बिट्टू की टोपी वापस पहन ली। गोलू ने गलती से fridge में रखा हुआ पानी का गिलास अपनी जेब में भर लिया।"
     ]
-   },
+   ],
    "think": {
     "cook": {
      "text": "हम्म... रुको, ज़रा याद करने दो...",
@@ -333,139 +490,7 @@
      "en": "Oh, this one needs some thought...",
      "clip": null
     }
-   },
-   "invite": {
-    "who": "cook",
-    "text": "तुम भी बताओ, पहली बार रसोई में गए थे तो क्या बनाने चले थे और क्या बन गया?",
-    "clip": null,
-    "en": "You tell us, what did you try to make the first time you entered the kitchen, and what actually happened?"
-   },
-   "text": [
-    [
-     1,
-     "नौकरी के लिए मनोज पहली बार गाँव से जबलपुर आया और एक छोटा कमरा लिया। पहले हफ़्ते उसने रोज़ बाहर खाया और 1,400 रुपये उड़ गए। आठवें दिन उसने माँ को phone किया, \"अम्मा, आज मैं खुद दाल चावल बनाऊँगा।\" माँ ने कहा, \"पहले हाथ धो, फिर बर्तन निकाल, और gas जलाने से पहले सब सामान सामने रख ले।\"\n\nपहला नियम: आग जलाने से पहले सब कुछ काटकर और नापकर सामने रखो। नया आदमी प्याज़ काटता रह जाता है और उधर तेल जल जाता है।"
-    ],
-    [
-     2,
-     "चावल का नाप आसान है। एक कटोरी चावल, दो कटोरी पानी। चावल को दो तीन बार धोकर बीस मिनट भिगो दो। पतीले में पानी उबल जाए तो आँच धीमी करो, ढक्कन रखो, और बारह से पंद्रह मिनट पकने दो। बीच में बार बार चलाओ मत, चावल टूटकर चिपचिपा हो जाता है।\n\nमनोज ने हर दो मिनट में ढक्कन उठाया और कलछी घुमाई। उस दिन चावल नहीं, लेई बनी। माँ बोलीं, \"कोई बात नहीं, इससे पतंग चिपका लेना।\" Gas बंद करने के बाद भी पाँच मिनट ढका रहने दो।"
-    ],
-    [
-     3,
-     "दाल के लिए एक कटोरी अरहर दाल धोओ, तीन कटोरी पानी, आधा चम्मच हल्दी और नमक डालो। Pressure cooker को कभी ऊपर तक मत भरो। दाल फूलती है और झाग बनाती है, इसलिए cooker आधे से ज़्यादा नहीं भरना चाहिए। तीन या चार सीटी काफ़ी हैं।\n\nदूसरा नियम: सीटी के बाद cooker को ज़बरदस्ती मत खोलो। Gas बंद करो और भाप अपने आप निकलने दो। जब ढक्कन बिना ज़ोर के खुले, तभी खोलो। मनोज जल्दी में था और ढक्कन खींचने लगा। माँ phone पर ही चिल्लाईं, \"छोड़ उसे!\""
-    ],
-    [
-     4,
-     "अब तड़का। छोटी कड़ाही में एक चम्मच घी गरम करो, जीरा डालो, जीरा चटकने लगे तो कटा लहसुन और सूखी मिर्च डालो। लहसुन सुनहरा होते ही gas बंद। काला हुआ तो कड़वा हो जाएगा। फिर तड़का दाल में डालो और तुरंत ढक दो, ताकि ख़ुशबू अंदर रहे।\n\nतेल में आग लग जाए तो पानी कभी मत डालो, आग और भड़केगी। Gas बंद करो और कड़ाही को ढक्कन से ढक दो। नमक पहले कम डालो। कम नमक ठीक हो सकता है, ज़्यादा नमक मुश्किल से।"
-    ],
-    [
-     5,
-     "पका हुआ चावल दो घंटे से ज़्यादा बाहर मत छोड़ो। बचा हो तो ठंडा करके fridge में रखो और अगले दिन तक खा लो। दोबारा खाओ तो अच्छे से गरम करो, जब तक भाप न निकले। बासी चावल से पेट ख़राब हो सकता है, चाहे उसमें बदबू न आ रही हो।\n\nमनोज ने हिसाब लगाया। घर की थाली क़रीब 35 रुपये की पड़ी, बाहर की 100 की थी। महीने के आख़िर में उसने माँ को अपने हाथ की दाल की photo भेजी। माँ ने लिखा, \"रंग तो अच्छा है। अब बता, बर्तन किसने धोए?\""
-    ]
-   ],
-   "title_en": "Rice or Glue",
-   "missing": [
-    "actions: sad",
-    "things: plate"
-   ],
-   "shots": [
-    {
-     "place": "kitchen",
-     "people": [
-      {
-       "who": "manoj",
-       "does": "work",
-       "holds": "knife"
-      }
-     ],
-     "things": [
-      "stove"
-     ],
-     "mood": "none"
-    },
-    {
-     "place": "kitchen",
-     "people": [
-      {
-       "who": "manoj",
-       "does": "think",
-       "holds": "phone"
-      }
-     ],
-     "things": [
-      "fire"
-     ],
-     "mood": "confused"
-    },
-    {
-     "place": "kitchen",
-     "people": [
-      {
-       "who": "manoj",
-       "does": "work",
-       "holds": "cup"
-      }
-     ],
-     "things": [
-      "pot"
-     ],
-     "mood": "none"
-    },
-    {
-     "place": "market",
-     "people": [
-      {
-       "who": "manoj",
-       "does": "give",
-       "holds": "plate"
-      }
-     ],
-     "things": [
-      "stall"
-     ],
-     "mood": "joy"
-    },
-    {
-     "place": "kitchen",
-     "people": [
-      {
-       "who": "manoj",
-       "does": "work",
-       "holds": "ladle"
-      }
-     ],
-     "things": [
-      "pot"
-     ],
-     "mood": "none"
-    },
-    {
-     "place": "kitchen",
-     "people": [
-      {
-       "who": "manoj",
-       "does": "wow"
-      }
-     ],
-     "things": [
-      "pot"
-     ],
-     "mood": "danger"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "maa",
-       "does": "write",
-       "holds": "pen"
-      }
-     ],
-     "things": [
-      "monkey"
-     ],
-     "mood": "money"
-    }
-   ]
+   }
   }
  ]
 }

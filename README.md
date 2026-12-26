@@ -18,10 +18,10 @@ Built for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackath
 | --- | --- |
 | Website (`index.html`, `app.js`, `app.css`) | Playable, with 23 books on the shelf: 11 stories by 11 authors and 12 skill books, each in 11 languages. *Nirmala*, *EMI ka sach* and *UPI ka sach* are fully recorded in Hindi. The other 20 get their voices when somebody first listens, and show captions until then |
 | Server (`server.py`, `talk.py`): spoken and typed talk, your own book, skill practice | Built. The recorded gossip opens each lane; once you speak, both neighbours answer you live and carry on from what you said. Go quiet and the recorded gossip continues. One exchange costs about 0.45 credits |
-| Director (`director.py`): turns a short book into gossip scenes | Made the *EMI ka sach* lane live with Gemma 4. We then corrected one truth card, one line and the practice by hand |
+| Director (`director.py`): turns a short book into gossip scenes | Gemma 4 wrote the gossip of every book on the shelf. In a skill book a lie is only ever about something silly that somebody did, never about a rule |
 | Your own PDF (`pdf.js`) and the crew that plans its lanes | Built. It shows which pages were read, and proof on a picture of the real page |
 | Everyday skill: a photo of a bill, a rent agreement or a notice becomes a lane | Built, and tried with the real AI on a sample electricity bill |
-| Art library (`library/`, `library.html`): 34 people, 20 actions, 30 places, 60 things, 30 held items and 20 moods in 5 styles | Drawn. Each person has a persona and a Sarvam voice picked by name, not listened to yet |
+| Art library (`library/`, `library.html`): 34 people, 20 actions, 30 places, 60 things, 30 held items and 20 moods in 6 styles | Drawn. Each person has a persona and a Sarvam voice picked by name, not listened to yet |
 | Spending (`purse.py`) | No limit on the total. Every call reserves its worst cost first, and one day or one book cannot pass its own safety limit. Past the day's limit, live talk rests until tomorrow and saved books keep playing |
 
 The first scene covers pages 10–15 of *Nirmala*. We corrected two facts and chose the pauses by hand. The director is meant to make that automatic for any book.
@@ -95,7 +95,7 @@ uv run --env-file .env add_book.py emi-ka-sach --by "Kitaab Society"
 
 ## Credits
 
-- *EMI ka sach* is a short chapter written for this project with AI help. It teaches general money sense and is not financial advice.
+- The twelve skill books were written for this project by Gemma 4, on Sarvam's API, from a short list of rules that we gave it: *EMI ka sach*, *UPI ka sach*, *The truth about GenZ slang*, *The truth about the electricity bill*, *The truth about fake jobs*, *How to beat a stain*, *Cooking for the first time*, *The truth about medicine labels*, *Getting ready for an interview*, *The truth about bargaining*, *When someone gets hurt*, *Your rights as a buyer*. They teach everyday sense and are not medical, legal or financial advice.
 - *Nirmala* is by Premchand. The text comes from [Hindi Wikisource](https://hi.wikisource.org/wiki/निर्मला), which marks it as public domain in India.
 - Ten more stories, each by a different author and painted in an art from one region. The pages come from Hindi, Bengali and Telugu Wikisource. All ten authors died more than 60 years ago, which is the usual term in India:
 
@@ -113,8 +113,7 @@ uv run --env-file .env add_book.py emi-ka-sach --by "Kitaab Society"
 | [Diddubatu: The Reform](https://te.wikisource.org/wiki/దిద్దుబాటు) | Gurajada Apparao (1915) | Cheriyal |
 
 - *Kabuliwala* (Bengali) and *Diddubatu* (Telugu) were turned into Hindi by Sarvam, and we then checked them against the original page by page. The original text sits beside each book as `original_bn.txt` and `original_te.txt`, and the site says so on the page.
-- Ten more skill books were written for this project with AI help: *The truth about GenZ slang*, *The truth about the electricity bill*, *The truth about fake jobs*, *How to beat a stain*, *Cooking for the first time*, *The truth about medicine labels*, *Getting ready for an interview*, *The truth about bargaining*, *When someone gets hurt*, *Your rights as a buyer*. They teach everyday sense and are not medical, legal or financial advice.
-- For these 20 books the gossip lines were written with Claude, not by the director. Gemma 4, on Sarvam's API, wrote the English, staged the pictures and translated every book into the other languages (`story_<language>.json` beside each book). Plain code checked that every quote is really on its page.
+- The gossip and its lies were written by Gemma 4, and every book was translated by Sarvam 105B Conversations, with Gemma 4 as backup (`story_<language>.json` beside each book). Plain code checked that every quote is really on its page. The code and the prompts were written with the help of Claude.
 - The art is drawn in code. It is inspired by living traditions and does not copy any real painting. Thank you to the artist communities who keep them alive. The site credits the style of every lane and links to these sources:
 
 | In the site | Tradition | Read more |
@@ -142,6 +141,10 @@ Each art has a page of its own (`#/kala/gond`, for example) with where it comes 
 Every art has its own 34 people (`folk` in `library/catalog.js`): Khiroda thakuma in Kalighat, Venkat Rao garu in Cheriyal, Phulwati bai in Gond, Janki maiya in Madhubani, Mirza sahab in the court style, Bhopa baba in Phad. The shelf books and all new lanes use these names and a light touch of how that place talks. In Hindi, Kalighat and Cheriyal also get Bengali and Telugu voices, so the accent is real. Sarvam has no voices for Mithila, the Gond villages or Awadh, so there the words carry it. Books made before this keep their old names, because their voices already say them. Names in the other scripts are spelled from the Hindi by code, except Bengali names in Kalighat and Telugu names in Cheriyal, which are written by hand.
 
 A new book asks one thing first: which language the mohalla should speak. It is made only in that language, and a friend reading in another one gets a button to hear it in its own.
+
+## Nothing false stays with you
+
+Leave a lane before its diary and a small note tells you which lines were lies. A day after a lane, a neighbour asks: "Remember what Baba said?" You say true, lie, or don't remember. What you got right comes back after 3 days and then 7, what you forgot comes back the next day. It is kept on your phone only and makes no AI call.
 
 ## Thirty doors, thirty surprises
 

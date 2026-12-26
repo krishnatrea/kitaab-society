@@ -30,7 +30,7 @@ MAX_LANES = 40  # in one book, however often its owner adds the next pages
 OPEN = re.compile(r"(index\.html|(app|pdf)\.js|app\.css|library\.html|stage\.html|art-map\.html|library/[a-z]+\.js|library/icon/(icon\.svg|icon-\d{2,3}\.png|site\.json)|books/shelf\.json|lang/[a-z]{2}\.json|books/[a-z0-9-]+/[a-z0-9_]+\.(json|js|mp3)|made/[A-Za-z0-9_-]{16}/(story(_[a-z]{2})?\.json|[a-z0-9_]+\.mp3))")
 TYPES = {".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json; charset=utf-8", ".mp3": "audio/mpeg", ".svg": "image/svg+xml", ".png": "image/png"}
 SOUNDS = {"audio/webm": "webm", "audio/mp4": "mp4", "audio/ogg": "ogg", "audio/wav": "wav"}
-STEPS = {"producer": "गलियाँ बाँटी जा रही हैं", "witness": "गवाह बोली परख रहा है", "done": "गली तैयार", "left": "यह गली नहीं बनी", "read": "किताब पढ़ी जा रही है", "verify": "हर बात का सबूत ढूँढा जा रहा है", "write": "गपशप लिखी जा रही है", "listen": "झूठ और सच की आख़िरी जाँच", "stage": "तस्वीरें बन रही हैं", "translate": "दूसरी भाषा में लिखा जा रहा है"}
+STEPS = {"producer": "गलियाँ बाँटी जा रही हैं", "witness": "गवाह बोली परख रहा है", "done": "गली तैयार", "left": "यह गली नहीं बनी", "read": "किताब पढ़ी जा रही है", "verify": "हर बात का सबूत ढूँढा जा रहा है", "tales": "हर बात का सबूत ढूँढा जा रहा है", "write": "गपशप लिखी जा रही है", "listen": "झूठ और सच की आख़िरी जाँच", "stage": "तस्वीरें बन रही हैं", "translate": "दूसरी भाषा में लिखा जा रहा है"}
 
 
 class No(Exception):

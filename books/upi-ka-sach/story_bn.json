@@ -1,205 +1,200 @@
 {
- "title": "UPI-এর আসল কথা",
+ "title": "UPI का सच",
  "kind": "skill",
  "unit": "page",
+ "title_en": "The truth about UPI",
+ "by": "Kitaab Society",
  "scenes": [
   {
-   "title": "PIN-এর গলি",
-   "title_en": "The PIN lane",
-   "about": "সুনিতা তার পুরনো সোফা online বিক্রি করছে আর একটা ঠগ তাকে ফাঁসাতে চাইছে। ছেলে আমন তাকে থামায়। প্রতিবেশী বর্মা জি-র কাছেও এক নকল ব্যাংকওয়ালার ফোন আসে।",
+   "title": "চন্দ্রকলা আর মিথিলেশ বাবা, শুনছেন?",
+   "title_en": "Khanna Ji and the Scammers",
+   "about": "এক অচেনা লোক খন্না জিকে ব্যাঙ্ক অফিসার সেজে ঠকানোর চেষ্টা করছিল, কিন্তু শর্মা জি তাঁকে ডিজিটাল ফ্রড থেকে বাঁচালেন, শেষে খন্না জি-র কুকুরটা ওঁর ফোনটাই চিবিয়ে দিল।",
    "cast": {
-    "sunita": {
-     "name": "সুনিতা",
-     "kaun": "अमन की माँ",
-     "look": "woman",
+    "khanna": {
+     "name": "খন্না জি",
+     "kaun": "शांति नगर कॉलोनी के निवासी",
+     "look": "old_man",
      "colour": 0
     },
-    "aman": {
-     "name": "আমন",
-     "kaun": "सुनीता का बेटा",
-     "look": "teen_boy",
-     "colour": 1
-    },
-    "verma": {
-     "name": "বর্মা জি",
-     "kaun": "सुनीता के पड़ोसी",
+    "sharma": {
+     "name": "শর্মা জি",
+     "kaun": "खन्ना जी के पड़ोसी",
      "look": "old_man",
-     "colour": 2
+     "colour": 1
     }
    },
    "facts": [
     {
      "id": 1,
-     "fact": "টাকা পাওয়ার জন্য UPI PIN বসানোর বা QR কোড স্ক্যান করার কোনো দরকার হয় না।",
+     "fact": "টাকা পাওয়ার জন্য UPI PIN দেওয়া বা QR code scan করার কোনো দরকার হয় না।",
      "fact_en": "There is no need to enter a UPI PIN or scan a QR code to receive money.",
-     "rumour": "টাকা অ্যাকাউন্টে আনানোর জন্য QR কোড স্ক্যান করে PIN বসাতে হয়।",
-     "rumour_en": "To get money into the account, one must scan a QR code and enter the PIN.",
+     "rumour": "টাকা পাওয়ার জন্য আপনাকে নিজের ফোন বন্ধ করে দেওয়ালে আটকে রাখতে হবে।",
+     "rumour_en": "To receive money, you have to turn off your phone and stick it on the wall.",
      "book": {
       "page": 1,
-      "mark": "है। पैसे पाने के लिए न PIN डालना पड़ता है, न QR code scan करना पड़ता",
-      "text": "यही पहला नियम है: UPI PIN सिर्फ़ पैसे भेजने या अपना balance देखने के लिए होता है। पैसे पाने के लिए न PIN डालना पड़ता है, न QR code scan करना पड़ता है। जो कहे कि पैसे लेने के लिए PIN डालो, वह असल में तुम्हारे खाते से पैसे निकाल रहा है।"
+      "mark": "कि पैसे पाने के लिए कभी भी UPI PIN डालने की या किसी QR code को स्कैन करने की ज़रूरत नहीं",
+      "text": "पास खड़े शर्मा जी ने तुरंत टोका, 'खन्ना जी, रुकिए! याद रखिए कि पैसे पाने के लिए कभी भी UPI PIN डालने की या किसी QR code को स्कैन करने की ज़रूरत नहीं होती।' खन्ना जी घबराकर पीछे हटे और उनका फोन सीधे पानी की बाल्टी में जा गिरा। इसी बीच खन्ना जी का कुत्ता 'शेरू' मिस्त्री के औजारों के डिब्बे में छिप गया।"
      }
     },
     {
      "id": 2,
-     "fact": "টাকা এসেছে কি না, সেটা শুধু ব্যাংক অ্যাপ বা পাসবুক দিয়ে চেক করুন।",
-     "fact_en": "Confirm whether money has arrived only through the bank app or passbook.",
-     "rumour": "সামনের মানুষ যে স্ক্রিনশট পাঠিয়েছে, সেটাই টাকা আসার পাক্কা প্রমাণ।",
-     "rumour_en": "A screenshot sent by the other person is solid proof that money has arrived.",
+     "fact": "টাকা আসার confirmation-এর জন্য শুধু ব্যাঙ্ক অ্যাপ বা পাসবই-এর ওপর ভরসা করুন।",
+     "fact_en": "Trust only the bank app or passbook to confirm the receipt of money.",
+     "rumour": "টাকা আসার confirmation-এর জন্য স্ক্রিনশটের প্রিন্ট বের করে রোদে শুকোতে হবে।",
+     "rumour_en": "To confirm the receipt of money, you must print the screenshot and dry it in the sun.",
      "book": {
       "page": 2,
-      "mark": "पैसा आया या नहीं, यह सिर्फ़ अपने bank की app या passbook बताती है",
-      "text": "अमन ने कहा, \"Screenshot और message कोई भी बना सकता है। अपने bank की app खोलकर balance देखो।\" Balance में एक रुपया भी नहीं बढ़ा था। दूसरा नियम: पैसा आया या नहीं, यह सिर्फ़ अपने bank की app या passbook बताती है, सामने वाले का screenshot नहीं। और अगर सच में किसी का पैसा गलती से आ जाए, तो खुद वापस मत भेजो, अपने bank को बताओ।"
+      "mark": "screenshot पर भरोसा मत कीजिए, सिर्फ अपना bank app या पासबुक ही बता सकती है",
+      "text": "खन्ना जी का फोन सूखते ही उस अनजान आदमी ने एक screenshot भेजा और कहा कि देखिए, पैसे आपके पास आ गए हैं। खन्ना जी खुश हो गए और पैसे वापस भेजने की सोचने लगे। तभी शर्मा जी ने उनका हाथ पकड़ा और कहा, 'screenshot पर भरोसा मत कीजिए, सिर्फ अपना bank app या पासबुक ही बता सकती है कि पैसे आए हैं या नहीं।'"
      }
     },
     {
      "id": 3,
-     "fact": "ভুল করে আসা টাকা নিজে ফেরত পাঠানোর বদলে ব্যাংককে জানান।",
-     "fact_en": "Instead of sending back money received by mistake yourself, inform the bank.",
-     "rumour": "যদি কারোর টাকা ভুল করে চলে আসে, তবে সেটা সঙ্গে সঙ্গে নিজেই ফেরত পাঠিয়ে দেওয়া উচিত।",
-     "rumour_en": "If someone's money arrives by mistake, it should be sent back immediately by yourself.",
+     "fact": "ব্যাঙ্ক কখনও ফোনে PIN, OTP বা পাসওয়ার্ড চায় না।",
+     "fact_en": "Banks never ask for PIN, OTP, or passwords over the phone.",
+     "rumour": "ব্যাঙ্ক অফিসার ফোনে আপনার প্রিয় সিনেমার নাম জিজ্ঞেস করলেই টাকা আসে।",
+     "rumour_en": "Bank officials ask for your favorite movie name over the phone for money to arrive.",
      "book": {
-      "page": 2,
-      "mark": "और अगर सच में किसी का पैसा गलती से आ जाए, तो खुद वापस मत भेजो, अपने bank को",
-      "text": "अमन ने कहा, \"Screenshot और message कोई भी बना सकता है। अपने bank की app खोलकर balance देखो।\" Balance में एक रुपया भी नहीं बढ़ा था। दूसरा नियम: पैसा आया या नहीं, यह सिर्फ़ अपने bank की app या passbook बताती है, सामने वाले का screenshot नहीं। और अगर सच में किसी का पैसा गलती से आ जाए, तो खुद वापस मत भेजो, अपने bank को बताओ।"
-     },
-     "lie_shot": {
-      "place": "yard",
-      "people": [
-       {
-        "who": "verma",
-        "does": "give",
-        "holds": "money"
-       }
-      ],
-      "things": [],
-      "mood": "lucky"
-     },
-     "true_shot": {
-      "place": "bank",
-      "people": [
-       {
-        "who": "verma",
-        "does": "talk",
-        "holds": "phone"
-       }
-      ],
-      "things": [
-       "table"
-      ],
-      "mood": "peace"
+      "page": 3,
+      "mark": "कि कोई भी bank फोन पर कभी भी PIN, OTP या password नहीं",
+      "text": "शर्मा जी ने उन्हें याद दिलाया कि कोई भी bank फोन पर कभी भी PIN, OTP या password नहीं मांगता। खन्ना जी इतने सकपका गए कि उन्होंने गलती से मिस्त्री की गंदी वर्कशॉप वाली ड्रेस पहन ली। मिस्त्री यह देखकर अपनी हंसी नहीं रोक पाया और ज़ोर से ठहाका मारकर हँस पड़ा।"
      }
     },
     {
      "id": 4,
-     "fact": "ব্যাংক অফিসার ফোনে কখনোই PIN, OTP বা পাসওয়ার্ড চান না।",
-     "fact_en": "Bank officials never ask for PIN, OTP, or password over the phone.",
-     "rumour": "KYC আপডেট করার জন্য ব্যাংক অফিসার ফোনে OTP চাইতে পারেন।",
-     "rumour_en": "Bank officials may ask for OTP over the phone to update KYC.",
+     "fact": "ফ্রড হলে সঙ্গে সঙ্গে 1930-তে কল করুন বা cybercrime.gov.in-এ অভিযোগ করুন।",
+     "fact_en": "In case of fraud, immediately call 1930 or report on cybercrime.gov.in.",
+     "rumour": "ফ্রড হলে সঙ্গে সঙ্গে 1930 বার জোরে চিৎকার করতে হবে।",
+     "rumour_en": "In case of fraud, one should scream loudly 1930 times.",
      "book": {
-      "page": 3,
-      "mark": "करो। Bank वाले phone पर PIN, OTP या password नहीं",
-      "text": "तीसरा नियम: phone पर किसी अनजान के कहने से कोई app मत डालो और screen share मत करो। Bank वाले phone पर PIN, OTP या password नहीं माँगते। शक हो तो phone काटो, और अपने card के पीछे छपे number पर खुद phone करो। Search में मिला number भी नकली हो सकता है।"
+      "page": 5,
+      "mark": "अगर फ्रॉड हो जाए, तो तुरंत 1930 पर कॉल करें या cybercrime.gov.in पर लिखें",
+      "text": "अंत में शर्मा जी ने सिखाया, 'अगली बार PIN डालने से पहले स्क्रीन पर नाम ज़रूर पढ़ें और बड़ी रकम भेजने से पहले पहले 1 रुपया भेजकर चेक करें।' उन्होंने बताया कि अगर फ्रॉड हो जाए, तो तुरंत 1930 पर कॉल करें या cybercrime.gov.in पर लिखें और bank को सूचित करें। खन्ना जी ने मिस्त्री को सही तरीके से पैसे भेज दिए।"
      }
     },
     {
      "id": 5,
-     "fact": "ভারতের আইনে ডিজিটাল অ্যারেস্ট বলে কিছু নেই।",
-     "fact_en": "There is no such thing as digital arrest in Indian law.",
-     "rumour": "পুলিশ ভিডিও কলের মাধ্যমে কাউকে ডিজিটাল অ্যারেস্ট করতে পারে।",
-     "rumour_en": "Police can digitally arrest someone via video call.",
+     "fact": "খন্না জি ভুল করে একটা সিঙাড়া টুথপেস্ট দিয়ে খেয়ে ফেলেছিলেন।",
+     "fact_en": "Khanna Ji accidentally ate a samosa with toothpaste.",
+     "rumour": "খন্না জি ভুল করে একটা সিঙাড়া সাবান দিয়ে খেয়ে ফেলেছিলেন।",
+     "rumour_en": "Khanna Ji accidentally ate a samosa with a bar of soap.",
      "book": {
-      "page": 4,
-      "mark": "कि भारत के कानून में digital arrest जैसी कोई चीज़ नहीं",
-      "text": "ठग हमेशा जल्दी मचाता है: \"अभी करो, वरना खाता बंद,\" \"अभी करो, वरना पुलिस आ जाएगी।\" कोई video call पर वर्दी पहनकर कहे कि तुम digital arrest में हो, तो जान लो कि भारत के कानून में digital arrest जैसी कोई चीज़ नहीं है। पुलिस video call पर गिरफ़्तार नहीं करती और न ही छोड़ने के पैसे माँगती है।"
+      "page": 2,
+      "mark": "एक समोसा खिलाया, जिसे खन्ना जी ने चटनी के साथ नहीं, बल्कि गलती से टूथपेस्ट के साथ खा",
+      "text": "शर्मा जी ने आगे समझाया, 'और अगर सच में गलती से पैसे आ भी गए हों, तो खुद वापस मत भेजिए, सीधा bank को बताइए।' खन्ना जी की घबराहट देख शर्मा जी ने उन्हें शांत करने के लिए एक समोसा खिलाया, जिसे खन्ना जी ने चटनी के साथ नहीं, बल्कि गलती से टूथपेस्ट के साथ खा लिया।"
+     },
+     "true_shot": {
+      "place": "kitchen",
+      "people": [
+       {
+        "who": "khanna",
+        "does": "eat"
+       }
+      ],
+      "things": [],
+      "mood": "none"
+     },
+     "lie_shot": {
+      "place": "kitchen",
+      "people": [
+       {
+        "who": "khanna",
+        "does": "eat"
+       }
+      ],
+      "things": [],
+      "mood": "none"
      }
     },
     {
      "id": 6,
-     "fact": "বড় অংকের টাকা পাঠানোর আগে ১ টাকা পাঠিয়ে চেক করে নেওয়া নিরাপদ।",
-     "fact_en": "It is safe to send 1 rupee first to verify before sending a large amount.",
-     "rumour": "বড় অংকের টাকা পাঠাতে হলে, পুরো টাকা একবারে সরাসরি পাঠানোই সবচেয়ে সঠিক উপায়।",
-     "rumour_en": "For a big amount, the best way is to send all of it in one go.",
+     "fact": "আতঙ্কে খন্না জি একজন মিস্ত্রির নোংরা ওয়ার্কশপের পোশাক পরে ফেলেছিলেন।",
+     "fact_en": "In panic, Khanna Ji wore the mechanic's dirty workshop dress.",
+     "rumour": "আতঙ্কে খন্না জি মিস্ত্রির একটা ছেঁড়া বান্দি পরেন।",
+     "rumour_en": "In panic, Khanna Ji wore the mechanic's torn undershirt.",
      "book": {
-      "page": 5,
-      "mark": "पहली बार किसी को बड़ी रकम भेजनी हो, तो पहले 1 रुपया भेजकर पूछ लो",
-      "text": "पैसा भेजते समय भी एक आदत डालो। Number या QR डालने के बाद screen पर नाम आता है। PIN डालने से पहले वह नाम पढ़ो और दुकानदार से पूछ लो। नाम अलग हो तो रुक जाओ। पहली बार किसी को बड़ी रकम भेजनी हो, तो पहले 1 रुपया भेजकर पूछ लो कि मिला या नहीं।"
-     },
-     "lie_shot": {
-      "place": "bank",
-      "people": [
-       {
-        "who": "verma",
-        "does": "give",
-        "holds": "money"
-       }
-      ],
-      "things": [
-       "safe"
-      ],
-      "mood": "proud"
+      "page": 3,
+      "mark": "कि उन्होंने गलती से मिस्त्री की गंदी वर्कशॉप वाली ड्रेस पहन",
+      "text": "शर्मा जी ने उन्हें याद दिलाया कि कोई भी bank फोन पर कभी भी PIN, OTP या password नहीं मांगता। खन्ना जी इतने सकपका गए कि उन्होंने गलती से मिस्त्री की गंदी वर्कशॉप वाली ड्रेस पहन ली। मिस्त्री यह देखकर अपनी हंसी नहीं रोक पाया और ज़ोर से ठहाका मारकर हँस पड़ा।"
+     }
+    },
+    {
+     "id": 7,
+     "fact": "ভয়ে খন্না জি শর্মা জি-র চশমা নিজের নাকে পরিয়ে নিয়েছিলেন।",
+     "fact_en": "Out of fear, Khanna Ji wore Sharma Ji's glasses on his nose.",
+     "rumour": "ভয়ে খন্না জি শর্মা জি-র পুরোনো টুপি নিজের পায়ে পরিয়ে নিয়েছিলেন।",
+     "rumour_en": "Out of fear, Khanna Ji wore Sharma Ji's old hat on his foot.",
+     "book": {
+      "page": 4,
+      "mark": "उन्होंने शर्मा जी का चश्मा अपनी नाक पर पहन लिया",
+      "text": "शर्मा जी ने सलाह दी, 'जब भी डर लगे और कोई जल्दबाजी कराए, तो दस मिनट रुकिए और अपने परिवार से बात कीजिए।' खन्ना जी का डर कम हुआ तो उन्होंने राहत की सांस ली, लेकिन डर के मारे उन्होंने शर्मा जी का चश्मा अपनी नाक पर पहन लिया, जिससे उन्हें सब कुछ धुंधला दिखने लगा।"
      },
      "true_shot": {
       "place": "room",
       "people": [
        {
-        "who": "aman",
-        "does": "talk",
-        "holds": "phone"
-       },
-       {
-        "who": "verma",
-        "does": "think",
-        "holds": "phone"
+        "who": "khanna",
+        "does": "stand"
        }
       ],
-      "things": [
-       "table"
+      "things": [],
+      "mood": "fear"
+     },
+     "lie_shot": {
+      "place": "room",
+      "people": [
+       {
+        "who": "khanna",
+        "does": "stand"
+       }
       ],
-      "mood": "idea"
+      "things": [],
+      "mood": "fear"
      }
     },
     {
-     "id": 7,
-     "fact": "সাইবার প্রতারণা হলে সঙ্গে সঙ্গে ১৯৩০-এ ফোন করুন বা cybercrime.gov.in-এ অভিযোগ জানান।",
-     "fact_en": "In case of cyber fraud, immediately call 1930 or complain at cybercrime.gov.in.",
-     "rumour": "ঠকানো হলে লজ্জার কারণে চুপ থাকা উচিত এবং ব্যাংককে জানানো উচিত নয়।",
-     "rumour_en": "One should remain silent out of shame and not inform the bank if fraud occurs.",
+     "id": 8,
+     "fact": "শেরূ কুকুরটা খন্না জি-র ফোনটা চিবোতে শুরু করে।",
+     "fact_en": "Sheru the dog started chewing Khanna Ji's phone.",
+     "rumour": "শেরূ কুকুরটা খন্না জি-র ফোনটাকে বালিশের মতো ব্যবহার করে ঘুমিয়ে পড়ে।",
+     "rumour_en": "Sheru the dog used Khanna Ji's phone as a pillow and fell asleep.",
      "book": {
       "page": 5,
-      "mark": "तुरंत 1930 पर phone करो, या cybercrime.gov.in पर शिकायत लिखो",
-      "text": "और अगर ठगी हो ही जाए, तो शर्म में चुप मत बैठो। तुरंत 1930 पर phone करो, या cybercrime.gov.in पर शिकायत लिखो, और अपने bank को बताओ। जितनी जल्दी बताओगे, पैसा रोकने का मौक़ा उतना ज़्यादा है, क्योंकि ठग पैसा जल्दी जल्दी दूसरे खातों में घुमा देता है। शिकायत का number और लेनदेन का number सँभालकर रखो।"
+      "mark": "शेरू कुत्ता, जो अब तक औजारों के डिब्बे में था, बाहर निकला और खन्ना जी के उसी फोन को चबाने लगा",
+      "text": "सब कुछ ठीक हो गया और खन्ना जी ने राहत की सांस ली। तभी शेरू कुत्ता, जो अब तक औजारों के डिब्बे में था, बाहर निकला और खन्ना जी के उसी फोन को चबाने लगा जो पहले बाल्टी में गिरा था। खन्ना जी चिल्लाए, 'अरे! इस बार तो बिना PIN के ही पैसे कट गए!'"
      }
     }
    ],
    "practice": {
-    "task": "ভাবুন যে আপনাকে ৬,০০০ টাকার একটা সোফা বিক্রি করতে হবে আর ক্রেতা আপনাকে টাকা পাঠানোর জন্য QR কোড স্ক্যান করে PIN বসাতে বলছে। ৩০ সেকেন্ডের মধ্যে বলে দেখান যে আপনি তাকে কীভাবে মানা করবেন আর কী যুক্তি দেবেন।",
+    "task": "ভাবো তো, কেউ অচেনা লোক ফোন করে টাকা পাঠানোর জন্য QR code scan করতে বলছে। 30 সেকেন্ডের মধ্যে বলো তুমি কীভাবে না করবে আর কোন নিয়মটা বলবে।",
     "checks": [
-     "PIN না বসানোর কথা বলেছে",
-     "টাকা পাওয়ার নিয়ম জানিয়েছে",
-     "স্পষ্ট করে মানা করেছে"
+     "QR code scan করতে মানা করলাম",
+     "PIN না দেওয়ার কথা বললাম",
+     "কথাগুলো পরিষ্কার আর আত্মবিশ্বাসী ছিল"
     ]
    },
    "lies": [
-    3,
-    6
+    5,
+    7
    ],
    "tellers": [
     "teen_girl",
     "old_man"
    ],
    "know": {},
+   "style": "madhubani",
+   "folk": true,
    "invite": {
     "who": "old_man",
-    "text": "আরে আপনিও শুনুন! আপনার সাথেও কি কখনো এমন কোনো অদ্ভুত ফোন এসেছে?",
-    "en": "Hey, you listen too! Have you ever received such a strange phone call?",
+    "text": "আরে তোমরাও শোনো! তোমাদের সাথেও কি কখনও এমন অদ্ভুত ঘটনা ঘটেছে?",
+    "en": "You listen too! Has any such weird incident ever happened with you?",
     "clip": null
    },
    "lines": [
     {
      "who": "teen_girl",
-     "text": "মিথিলেশ বাবা, শুনলেন? সুনিতা আন্টি নিজের পুরনো সোফা online বিক্রি করছিলেন, আর মাঝখানে এক ঠগ ঢুকে পড়ল!",
-     "en": "Mishra dada, did you hear? Sunita aunty was selling her old sofa online, and a crook turned up!",
+     "text": "মিথিলেষ্ বাবা, শুনলেন? খন্না জি-র তো পুরো system কেঁপে গেল, শর্মা জি ওকে স্ক্যাম থেকে বাঁচালেন!",
+     "en": "Baba, did you hear? Khanna ji almost got scammed, but Sharma ji saved him!",
      "fact": 0,
      "lie": false,
      "shot": 0,
@@ -207,8 +202,8 @@
     },
     {
      "who": "old_man",
-     "text": "সোফায় ঠগ? আমাদের আমলে তো শুধু ছারপোকা বেরোত।",
-     "en": "A crook in the sofa? In our day it was only bedbugs.",
+     "text": "হৌ, শুনেছি। কিন্তু খন্না জি-র মাথা তো আগে থেকেই slow। আমাদের জমানেতে এমন হতো না।",
+     "en": "Yes, I heard. But Khanna ji is slow anyway. It wasn't like this in our time.",
      "fact": 0,
      "lie": false,
      "shot": 0,
@@ -216,107 +211,107 @@
     },
     {
      "who": "teen_girl",
-     "text": "সে একটা QR code পাঠাল, বলল PIN দিন, টাকা চলে আসবে। আমন ওকে থামিয়ে দিল! টাকা পাওয়ার জন্য তো PIN লাগেই না।",
-     "en": "He sent a QR code and said enter your PIN to get the money. Aman stopped her! You never need a PIN to receive money.",
-     "fact": 1,
+     "text": "আরে বাবা, ও তো একদম delulu হয়ে গেছিল। ব্যাঙ্ক কখনও ফোনে PIN বা OTP চায় না।",
+     "en": "Baba, he was totally delusional. Banks never ask for PIN or OTP over the phone.",
+     "fact": 3,
      "lie": false,
      "shot": 1,
      "clip": null
     },
     {
      "who": "old_man",
-     "text": "সাবাশ আমন! PIN তো আমি আমার বাড়ির বউকেও বলি না। যদিও ও জানে।",
-     "en": "Well done Aman! I don't even tell my wife my PIN. She knows it anyway.",
-     "fact": 0,
-     "lie": false,
-     "shot": 1,
-     "clip": null
-    },
-    {
-     "who": "teen_girl",
-     "text": "তারপর ঠগটা একটা নকল screenshot পাঠাল। আমন বলল, টাকা এল কি এল না, সেটা ব্যাংক app বলবে, screenshot নয়। একদম Main character energy!",
-     "en": "Then the crook sent a fake screenshot. Aman said the bank's app tells you if money came, not a screenshot. Main character energy!",
+     "text": "তাই তো বলি, টাকা আসার confirmation-এর জন্য শুধু ব্যাঙ্ক অ্যাপ বা পাসবই-এর ওপর ভরসা করা উচিত।",
+     "en": "That's why I say, trust only the bank app or passbook to confirm money arrivals.",
      "fact": 2,
      "lie": false,
      "shot": 1,
      "clip": null
     },
     {
-     "who": "old_man",
-     "text": "Main character? ওই যে বানিয়ানা দোকানের ছেলেটা, সেই তো?",
-     "en": "Main character? Isn't he the boy from the grocer's shop?",
-     "fact": 0,
-     "lie": false,
-     "shot": 1,
-     "clip": null
-    },
-    {
      "who": "teen_girl",
-     "text": "বাবা, মানে হিরো! আপনিও না!",
-     "en": "Dada, it means hero! Honestly.",
-     "fact": 0,
-     "lie": false,
-     "shot": 1,
-     "clip": null
-    },
-    {
-     "who": "old_man",
-     "text": "একটা কথা আমার থেকে শেখো। কারোর টাকা ভুল করে চলে এলে, সেটা সঙ্গে সঙ্গে নিজেই ফেরত পাঠিয়ে দেওয়া উচিত।",
-     "en": "Learn this from me. If someone's money reaches you by mistake, send it back yourself at once.",
-     "fact": 3,
-     "lie": true,
-     "shot": 2,
-     "clip": null
-    },
-    {
-     "who": "teen_girl",
-     "text": "বাহ বাবা, কী সততা! আমার ২০০ টাকা তো গত দিওয়ালির থেকে আপনার কাছেই আছে।",
-     "en": "Wow dada, so honest! You have had my 200 rupees since last Diwali.",
-     "fact": 0,
-     "lie": false,
-     "shot": 2,
-     "clip": null
-    },
-    {
-     "who": "old_man",
-     "text": "আরে ওসব ছাড়ো! বর্মা জি-র কাছে এক নকল ব্যাংকওয়ালার ফোন এসেছিল। আসল ব্যাংকওয়ালা তো PIN বা OTP চায়ই না।",
-     "en": "Oh, leave that! Verma ji got a call from a fake bank man. Real bank people never ask for a PIN or OTP.",
-     "fact": 4,
-     "lie": false,
-     "shot": 3,
-     "clip": null
-    },
-    {
-     "who": "teen_girl",
-     "text": "আর digital arrest? আমন বলছে, আইনে এমন কোনো ব্যাপারই নেই।",
-     "en": "And digital arrest? Aman says there is no such thing in the law.",
+     "text": "কিন্তু বাবা, আসল মজা তো তখনই হলো যখন খন্না জি ভুল করে একটা সিঙাড়া সাবান দিয়ে খেয়ে ফেললেন!",
+     "en": "But the real fun was when Khanna ji accidentally ate a samosa with a soap bar!",
      "fact": 5,
+     "lie": true,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "old_man",
+     "text": "খুব ভালো! এবার ভেতর থেকে পরিষ্কার থাকবে। আমার বউও মাঝে মাঝে নুনের বদলে চিনি দিয়ে দেয়।",
+     "en": "Great! Now he'll be clean from inside. My wife also puts sugar instead of salt sometimes.",
+     "fact": 0,
+     "lie": false,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "teen_girl",
+     "text": "বাবা, আপনি এসব কী করে জানেন? চুপিচুপি জানালা দিয়ে উঁকি মারছিলেন নাকি?",
+     "en": "Baba, how do you know all this? Were you spying from the window?",
+     "fact": 0,
+     "lie": false,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "old_man",
+     "text": "আরে, আমি তো পাড়ার antenna! শুনেছি ভয়ে খন্না জি শর্মা জি-র পুরোনো টুপিটা পায়ে পরিয়ে নিয়েছিল।",
+     "en": "I'm the neighborhood's antenna! I heard he wore Sharma ji's old hat on his foot out of fear.",
+     "fact": 7,
+     "lie": true,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "teen_girl",
+     "text": "What?! এটা তো খুব বড় red flag। ফ্যাশনের নামে মানুষ যা খুশি করছে।",
+     "en": "What?! That's a huge red flag. People are doing anything in the name of fashion.",
+     "fact": 0,
      "lie": false,
      "shot": 3,
      "clip": null
     },
     {
      "who": "old_man",
-     "text": "ঠিক কথা। আর বড় অংকের টাকা পাঠাতে হলে, পুরো টাকা একবারে সরাসরি পাঠানোই সবচেয়ে সঠিক উপায়।",
-     "en": "Quite right. And for a big amount, the best way is to send all of it straight away in one go.",
-     "fact": 6,
-     "lie": true,
+     "text": "ফ্যাশন নয়, এটা আতঙ্ক। বৈসে টাকা পাওয়ার জন্য UPI PIN দেওয়া বা QR code scan করার কোনো দরকার হয় না।",
+     "en": "Not fashion, it's panic. By the way, you don't need to enter UPI PIN or scan QR to receive money.",
+     "fact": 1,
+     "lie": false,
      "shot": 4,
      "clip": null
     },
     {
      "who": "teen_girl",
-     "text": "বাবা, ঠকানো হলে সঙ্গে সঙ্গে ১৯৩০-এ ফোন করবেন। নম্বরটা এখনই save করে নিন!",
-     "en": "Dada, if you ever get cheated, call 1930 at once. Save the number right now!",
-     "fact": 7,
+     "text": "একদম ঠিক কথা। বৈসে শর্মা জি-র বউ আমাকে বলেছিল, ও সব দেখছিল।",
+     "en": "True. Anyway, Sharma ji's wife told me; she was watching everything.",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "old_man",
+     "text": "আর শেষে তো ওঁর শেরূ কুকুরটা ওঁর ফোনটাই চিবিয়ে খেয়ে নিল!",
+     "en": "And in the end, their dog Sheru chewed up his phone!",
+     "fact": 8,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "teen_girl",
+     "text": "OMG! মানে এখন ফোনে সাবান দেওয়া সিঙাড়াও অর্ডার করা যাবে না।",
+     "en": "OMG! That means he can't even order that soap-samosa via phone now.",
+     "fact": 0,
      "lie": false,
      "shot": 5,
      "clip": null
     },
     {
      "who": "old_man",
-     "text": "করে নিয়েছি। ছারপোকার নামে save করেছি। এবার শুনুন, ওই সোফার ভেতর থেকে যা বেরোল...",
-     "en": "Done. I saved it under Bedbug. Now listen, what came out of that sofa...",
+     "text": "আর শোনো, শর্মা জি বলছিল যে...",
+     "en": "And listen, Sharma ji was saying that...",
      "fact": 0,
      "lie": false,
      "shot": 5,
@@ -324,65 +319,30 @@
     }
    ],
    "pauses": [
-    6,
-    10
+    7,
+    12
    ],
-   "missing": [],
+   "missing": [
+    "things: phone",
+    "things: plate",
+    "wanted: OTP",
+    "wanted: QR",
+    "wanted: glasses",
+    "wanted: hat",
+    "wanted: soap",
+    "wanted: toothpaste"
+   ],
    "shots": [
     {
      "place": "room",
      "people": [
       {
-       "who": "sunita",
-       "does": "sit"
+       "who": "khanna",
+       "does": "think"
       }
      ],
      "things": [
-      "bed"
-     ],
-     "mood": "lucky"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "aman",
-       "does": "talk"
-      },
-      {
-       "who": "sunita",
-       "does": "work",
-       "holds": "phone"
-      }
-     ],
-     "things": [
-      "table"
-     ],
-     "mood": "danger"
-    },
-    {
-     "place": "yard",
-     "people": [
-      {
-       "who": "verma",
-       "does": "give",
-       "holds": "money"
-      }
-     ],
-     "things": [],
-     "mood": "lucky"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "verma",
-       "does": "work",
-       "holds": "phone"
-      }
-     ],
-     "things": [
-      "table"
+      "clock"
      ],
      "mood": "confused"
     },
@@ -390,35 +350,61 @@
      "place": "bank",
      "people": [
       {
-       "who": "verma",
-       "does": "give",
-       "holds": "money"
+       "who": "khanna",
+       "does": "wow",
+       "holds": "phone"
       }
      ],
      "things": [
-      "safe"
+      "books"
      ],
-     "mood": "proud"
+     "mood": "danger"
+    },
+    {
+     "place": "kitchen",
+     "people": [
+      {
+       "who": "khanna",
+       "does": "eat"
+      }
+     ],
+     "things": [],
+     "mood": "none"
     },
     {
      "place": "room",
      "people": [
       {
-       "who": "aman",
-       "does": "talk",
-       "holds": "phone"
-      },
-      {
-       "who": "verma",
-       "does": "work",
-       "holds": "phone"
+       "who": "khanna",
+       "does": "stand"
       }
      ],
      "things": [],
+     "mood": "fear"
+    },
+    {
+     "place": "bank",
+     "people": [
+      {
+       "who": "sharma",
+       "does": "talk",
+       "holds": "phone"
+      }
+     ],
+     "things": [
+      "monkey"
+     ],
      "mood": "idea"
+    },
+    {
+     "place": "room",
+     "people": [],
+     "things": [
+      "dog"
+     ],
+     "mood": "none"
     }
    ],
-   "style": "madhubani",
    "mohalla": "",
    "mohalla_en": "",
    "pages": [
@@ -428,41 +414,38 @@
    "text": [
     [
      1,
-     "सुनीता ने पुराना सोफ़ा बेचने के लिए online डाला था, 6,000 रुपये में। दस मिनट में phone आया। सामने वाला बोला, \"मैडम, सोफ़ा पसंद है। मोल भाव नहीं करूँगा, पूरे 6,000 अभी भेजता हूँ। बस एक QR code भेज रहा हूँ, उसे scan करके अपना PIN डाल दीजिए, पैसे आपके खाते में आ जाएँगे।\" सुनीता खुश हो गई। उसका बेटा अमन पास बैठा था। उसने phone पर हाथ रख दिया और कहा, \"माँ, रुको। पैसे लेने के लिए PIN कभी नहीं लगता।\"\n\nयही पहला नियम है: UPI PIN सिर्फ़ पैसे भेजने या अपना balance देखने के लिए होता है। पैसे पाने के लिए न PIN डालना पड़ता है, न QR code scan करना पड़ता है। जो कहे कि पैसे लेने के लिए PIN डालो, वह असल में तुम्हारे खाते से पैसे निकाल रहा है।"
+     "शांति नगर की कॉलोनी में खन्ना जी अपनी पुरानी स्कूटर ठीक कराने के लिए मिस्त्री को पैसे भेजने वाले थे। तभी उनके फोन पर एक अनजान कॉल आया जिसने कहा कि वह बैंक से बोल रहा है और गलती से खन्ना जी के खाते में पैसे भेज दिए हैं, बस एक QR code स्कैन कर लीजिए और PIN डालिए ताकि पैसे वापस मिल सकें।\n\nपास खड़े शर्मा जी ने तुरंत टोका, 'खन्ना जी, रुकिए! याद रखिए कि पैसे पाने के लिए कभी भी UPI PIN डालने की या किसी QR code को स्कैन करने की ज़रूरत नहीं होती।' खन्ना जी घबराकर पीछे हटे और उनका फोन सीधे पानी की बाल्टी में जा गिरा। इसी बीच खन्ना जी का कुत्ता 'शेरू' मिस्त्री के औजारों के डिब्बे में छिप गया।"
     ],
     [
      2,
-     "सामने वाला माना नहीं। दो मिनट बाद उसने एक screenshot भेजा और बोला, \"देखिए, मैंने गलती से 16,000 भेज दिए। 10,000 वापस कर दीजिए।\" Message भी आया, जिसमें लिखा था कि 16,000 रुपये जमा हो गए। सुनीता घबरा गई कि किसी का पैसा रखना ठीक नहीं।\n\nअमन ने कहा, \"Screenshot और message कोई भी बना सकता है। अपने bank की app खोलकर balance देखो।\" Balance में एक रुपया भी नहीं बढ़ा था। दूसरा नियम: पैसा आया या नहीं, यह सिर्फ़ अपने bank की app या passbook बताती है, सामने वाले का screenshot नहीं। और अगर सच में किसी का पैसा गलती से आ जाए, तो खुद वापस मत भेजो, अपने bank को बताओ।"
+     "खन्ना जी का फोन सूखते ही उस अनजान आदमी ने एक screenshot भेजा और कहा कि देखिए, पैसे आपके पास आ गए हैं। खन्ना जी खुश हो गए और पैसे वापस भेजने की सोचने लगे। तभी शर्मा जी ने उनका हाथ पकड़ा और कहा, 'screenshot पर भरोसा मत कीजिए, सिर्फ अपना bank app या पासबुक ही बता सकती है कि पैसे आए हैं या नहीं।'\n\nशर्मा जी ने आगे समझाया, 'और अगर सच में गलती से पैसे आ भी गए हों, तो खुद वापस मत भेजिए, सीधा bank को बताइए।' खन्ना जी की घबराहट देख शर्मा जी ने उन्हें शांत करने के लिए एक समोसा खिलाया, जिसे खन्ना जी ने चटनी के साथ नहीं, बल्कि गलती से टूथपेस्ट के साथ खा लिया।"
     ],
     [
      3,
-     "अगले दिन पड़ोस के वर्मा जी के साथ और बड़ी बात हुई। किसी ने bank वाला बनकर phone किया, \"आपका KYC ख़त्म हो गया है, आज रात खाता बंद हो जाएगा। मदद के लिए यह app डाल लीजिए।\" वह app screen share करने वाली थी। Screen share चालू हो तो सामने वाला तुम्हारा OTP और PIN अपनी screen पर देख सकता है।\n\nतीसरा नियम: phone पर किसी अनजान के कहने से कोई app मत डालो और screen share मत करो। Bank वाले phone पर PIN, OTP या password नहीं माँगते। शक हो तो phone काटो, और अपने card के पीछे छपे number पर खुद phone करो। Search में मिला number भी नकली हो सकता है।"
+     "तभी खन्ना जी के फोन पर एक मैसेज आया कि उनकी KYC अधूरी है। कॉल करने वाले ने कहा कि एक app डाउनलोड करें और अपनी स्क्रीन शेयर करें ताकि वह मदद कर सके। खन्ना जी बस app इंस्टॉल करने ही वाले थे कि शर्मा जी चिल्लाए, 'पागल हो गए क्या? किसी के कहने पर कोई app मत डालिए और न ही स्क्रीन शेयर कीजिए।'\n\nशर्मा जी ने उन्हें याद दिलाया कि कोई भी bank फोन पर कभी भी PIN, OTP या password नहीं मांगता। खन्ना जी इतने सकपका गए कि उन्होंने गलती से मिस्त्री की गंदी वर्कशॉप वाली ड्रेस पहन ली। मिस्त्री यह देखकर अपनी हंसी नहीं रोक पाया और ज़ोर से ठहाका मारकर हँस पड़ा।"
     ],
     [
      4,
-     "ठग हमेशा जल्दी मचाता है: \"अभी करो, वरना खाता बंद,\" \"अभी करो, वरना पुलिस आ जाएगी।\" कोई video call पर वर्दी पहनकर कहे कि तुम digital arrest में हो, तो जान लो कि भारत के कानून में digital arrest जैसी कोई चीज़ नहीं है। पुलिस video call पर गिरफ़्तार नहीं करती और न ही छोड़ने के पैसे माँगती है।\n\nचौथा नियम: जहाँ डर और जल्दी दोनों साथ हों, वहाँ दस मिनट रुको और घर के किसी आदमी से बात करो। असली bank और असली पुलिस दस मिनट रुक सकते हैं, ठग नहीं रुक सकता।"
+     "अब कॉल करने वाले ने डरा दिया कि खन्ना जी के नाम पर गैरकानूनी काम हुए हैं और उन्हें 'digital arrest' कर लिया गया है। खन्ना जी पसीने-पसीने हो गए और रोने लगे। शर्मा जी ने उन्हें कंधे से पकड़कर बिठाया और कहा, 'खन्ना जी, भारतीय कानून में 'digital arrest' जैसा कुछ नहीं होता, यह सब झूठ है।'\n\nशर्मा जी ने सलाह दी, 'जब भी डर लगे और कोई जल्दबाजी कराए, तो दस मिनट रुकिए और अपने परिवार से बात कीजिए।' खन्ना जी का डर कम हुआ तो उन्होंने राहत की सांस ली, लेकिन डर के मारे उन्होंने शर्मा जी का चश्मा अपनी नाक पर पहन लिया, जिससे उन्हें सब कुछ धुंधला दिखने लगा।"
     ],
     [
      5,
-     "पैसा भेजते समय भी एक आदत डालो। Number या QR डालने के बाद screen पर नाम आता है। PIN डालने से पहले वह नाम पढ़ो और दुकानदार से पूछ लो। नाम अलग हो तो रुक जाओ। पहली बार किसी को बड़ी रकम भेजनी हो, तो पहले 1 रुपया भेजकर पूछ लो कि मिला या नहीं।\n\nऔर अगर ठगी हो ही जाए, तो शर्म में चुप मत बैठो। तुरंत 1930 पर phone करो, या cybercrime.gov.in पर शिकायत लिखो, और अपने bank को बताओ। जितनी जल्दी बताओगे, पैसा रोकने का मौक़ा उतना ज़्यादा है, क्योंकि ठग पैसा जल्दी जल्दी दूसरे खातों में घुमा देता है। शिकायत का number और लेनदेन का number सँभालकर रखो।"
+     "अंत में शर्मा जी ने सिखाया, 'अगली बार PIN डालने से पहले स्क्रीन पर नाम ज़रूर पढ़ें और बड़ी रकम भेजने से पहले पहले 1 रुपया भेजकर चेक करें।' उन्होंने बताया कि अगर फ्रॉड हो जाए, तो तुरंत 1930 पर कॉल करें या cybercrime.gov.in पर लिखें और bank को सूचित करें। खन्ना जी ने मिस्त्री को सही तरीके से पैसे भेज दिए।\n\nसब कुछ ठीक हो गया और खन्ना जी ने राहत की सांस ली। तभी शेरू कुत्ता, जो अब तक औजारों के डिब्बे में था, बाहर निकला और खन्ना जी के उसी फोन को चबाने लगा जो पहले बाल्टी में गिरा था। खन्ना जी चिल्लाए, 'अरे! इस बार तो बिना PIN के ही पैसे कट गए!'"
     ]
    ],
    "think": {
     "teen_girl": {
-     "text": "হুম... দাঁড়ান, একটু মনে করতে দিন...",
+     "text": "হুম... দাঁড়াও, একটু মনে করতে দাও...",
      "en": "Hmm... wait, let me remember...",
      "clip": null
     },
     "old_man": {
-     "text": "হুম... দাঁড়ান, একটু মনে করতে দিন...",
+     "text": "হুম... দাঁড়াও, একটু মনে করতে দাও...",
      "en": "Hmm... wait, let me remember...",
      "clip": null
     }
-   },
-   "folk": true
+   }
   }
  ],
- "title_en": "The truth about UPI",
- "by": "Kitaab Society",
  "lang": "bn"
 }

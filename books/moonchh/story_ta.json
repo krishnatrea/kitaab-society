@@ -7,341 +7,423 @@
  "link": "https://hi.wikisource.org/wiki/रक्षा_बंधन/२३—मूंछें",
  "scenes": [
   {
-   "title": "மீசையோட மானம்!",
-   "about": "டாகுர் விஷ்வநாத் சிங்குக்கு அவரோட மீசை உயிரை விட முக்கியம். பையன் ஜகந்நாத் college-ல இருந்து மீசையை ஷேவ் பண்ணிட்டு வந்தா, வீடே பூமிகம்பம் ஆகுது. அப்புறம் ஒரு நாள் அந்த ஷீஷாம் மரத்து கிட்ட ஒரு பெரிய சண்டை நடக்குது.",
+   "title": "ஹஜ்ஜாம் நப்பூ, மிர்ஜா ஸாஹப், மியூசிக்கே வேணாம், மவூச் மானம் போச்சு!",
+   "title_en": "The Honor of Moustaches",
+   "about": "தக்கூர் விஸ்வநாத் சிங் அவரோட பையன் ஜெகன்னாத் சிங் மவூச் மொட்டையடிச்சதால ரொம்ப கடுப்பாகிட்டாரு. அப்புறம் ஹனுமான் சிங் தக்கூர் விஸ்வநாத் சிங்கோட மவூச்ச கிண்டல் பண்ணி சவால் விட்டுட்டாரு. அவமானப்பட்டு தக்கூர் விஸ்வநாத் சிங் அவரே தன் மவூச்ச மொட்டையடிச்சிட்டாரு.",
+   "cast": {
+    "vsn": {
+     "name": "தக்கூர் விஸ்வநாத் சிங்",
+     "kaun": "जगन्नाथ सिंह के पिता और जमींदार",
+     "look": "old_man",
+     "colour": 0
+    },
+    "jgs": {
+     "name": "ஜெகன்னாத் சிங்",
+     "kaun": "ठाकुर विश्वनाथ सिंह का पुत्र",
+     "look": "teen_boy",
+     "colour": 1
+    },
+    "hns": {
+     "name": "ஹனுமான் சிங்",
+     "kaun": "एक अन्य जमींदार",
+     "look": "man",
+     "colour": 2
+    },
+    "kst": {
+     "name": "காஷ்ட்கார்",
+     "kaun": "ठाकुर विश्वनाथ सिंह का किसान",
+     "look": "farmer",
+     "colour": 3
+    },
+    "prm": {
+     "name": "பிரமுகர்",
+     "kaun": "ठाकुर विश्वनाथ सिंह का साथी",
+     "look": "man",
+     "colour": 0
+    },
+    "vrd": {
+     "name": "வயசான ஜென்டில்மேன்",
+     "kaun": "गाँव के एक बुजुर्ग",
+     "look": "old_man",
+     "colour": 1
+    }
+   },
+   "facts": [
+    {
+     "id": 1,
+     "fact": "ஜெகன்னாத் சிங் அவனோட கையாலயே தன் மவூச்ச மொட்டையடிச்சிட்டான்.",
+     "fact_en": "Jagannath Singh shaved off his own moustache.",
+     "rumour": "ஜெகன்னாத் சிங் சிட்டிக்கு போய் ஒரு ஹஜ்ஜாம் கிட்ட மவூச்ச மொட்டையடிச்சான்.",
+     "rumour_en": "Jagannath Singh went to the city and got his moustache shaved by a barber.",
+     "book": {
+      "page": 185,
+      "mark": "मुड़ाई नहीं हैं, अपने हाथ से मूंँड़ी हैं।",
+      "text": "जगन्नाथ बोला---\"मुड़ाई नहीं हैं, अपने हाथ से मूंँड़ी हैं।\" इतना सुनते ही ठाकुर साहब का हार्टफेल होने लगा। अपना चित्त संँभालने का प्रयत्न करते हुए उन्होंने कहा---\"मेरे जीते जी! अरे नालायक मुझे जिन्दा ही मारे डाल रहा है। तू इतना भी नहीं जानता कि जब तक माँ-बाप जिन्दा बैठे रहते हैं तब तक मूँछें नहीं मुँड़ाई जातीं? यही तुम्हारी पढ़ाई-लिखाई है?"
+     }
+    },
+    {
+     "id": 2,
+     "fact": "பெற்றோர் உயிரோட இருக்கும்போது மவூச் மொட்டையடிக்க கூடாதுன்னு தக்கூர் விஸ்வநாத் சிங் நினைச்சாரு.",
+     "fact_en": "Thakur Vishwanath Singh believed that one should not shave their moustache while parents are alive.",
+     "rumour": "மவூச் மொட்டையடிச்சதுக்கு தக்கூர் விஸ்வநாத் சிங் பையனை வீட்டை விட்டே துரத்திருவேன்னு மிரட்டினாரு.",
+     "rumour_en": "Thakur Vishwanath Singh threatened to kick him out of the house for shaving his moustache.",
+     "book": {
+      "page": 185,
+      "mark": "जब तक माँ-बाप जिन्दा बैठे रहते हैं तब तक मूँछें नहीं मुँड़ाई जातीं",
+      "text": "जगन्नाथ बोला---\"मुड़ाई नहीं हैं, अपने हाथ से मूंँड़ी हैं।\" इतना सुनते ही ठाकुर साहब का हार्टफेल होने लगा। अपना चित्त संँभालने का प्रयत्न करते हुए उन्होंने कहा---\"मेरे जीते जी! अरे नालायक मुझे जिन्दा ही मारे डाल रहा है। तू इतना भी नहीं जानता कि जब तक माँ-बाप जिन्दा बैठे रहते हैं तब तक मूँछें नहीं मुँड़ाई जातीं? यही तुम्हारी पढ़ाई-लिखाई है?"
+     },
+     "true_shot": {
+      "place": "room",
+      "people": [
+       {
+        "who": "vsn",
+        "does": "talk"
+       }
+      ],
+      "things": [],
+      "mood": "proud"
+     },
+     "lie_shot": {
+      "place": "room",
+      "people": [
+       {
+        "who": "vsn",
+        "does": "argue"
+       },
+       {
+        "who": "jgs",
+        "does": "stand"
+       }
+      ],
+      "things": [],
+      "mood": "fight"
+     }
+    },
+    {
+     "id": 3,
+     "fact": "காலேஜ் ஃப்ரெண்ட்ஸ் பிரஷர், புது உஸ்த்ரெ மேல ஆசை, இதனால ஜெகன்னாத் சிங் மவூச்ச மொட்டையடிச்சான்.",
+     "fact_en": "Jagannath Singh shaved his moustache due to peer pressure from college friends and the temptation of a new razor.",
+     "rumour": "சிட்டி கல்ச்சர் ஃபாலோ பண்ண ஜெகன்னாத் சிங் மவூச்ச மொட்டையடிச்சான்.",
+     "rumour_en": "Jagannath Singh shaved his moustache to adopt city civilization.",
+     "book": {
+      "page": 186,
+      "mark": "कालेज के हमारे साथी चिढ़ाते थे। एक दिन बाजार गये तो हमारे एक साथी ने उस्तरा लिया",
+      "text": "जगन्नाथ बोला---\"कालेज के हमारे साथी चिढ़ाते थे। एक दिन बाजार गये तो हमारे एक साथी ने उस्तरा लिया---छोटे से खूबसूरत वक्स में चमचमाता हुआ देख कर जी ललचा उठा। मैंने भी एक सेट ले लिया। जब खरीद लिया तो उसका व्यवहार भी आवश्यक हो गया।\""
+     }
+    },
+    {
+     "id": 4,
+     "fact": "ஹனுமான் சிங் தக்கூர் விஸ்வநாத் சிங்கோட மவூச்ச ஸ்க்விர்ரல் டெயில் மாதிரி இருக்குன்னு சொன்னான்.",
+     "fact_en": "Hanuman Singh compared Thakur Vishwanath Singh's moustache to a squirrel's tail.",
+     "rumour": "ஹனுமான் சிங் தக்கூர் விஸ்வநாத் சிங்கோட மவூச்ச ஃபோர்ஸா பிடுங்கிட்டாரு.",
+     "rumour_en": "Hanuman Singh forcibly plucked out Thakur Vishwanath Singh's moustache.",
+     "book": {
+      "page": 187,
+      "mark": "नहीं तो ये गिलहरी की पूंछ जैसी मूँछें उखड़वा ली जायगी",
+      "text": "\"अरे जाओ ठाकुर ! बहुत बलफो नहीं, नहीं तो ये गिलहरी की पूंछ जैसी मूँछें उखड़वा ली जायगी । मेरा नाम है हनुमानसिंह !\""
+     },
+     "true_shot": {
+      "place": "yard",
+      "people": [
+       {
+        "who": "hns",
+        "does": "talk"
+       },
+       {
+        "who": "vsn",
+        "does": "stand"
+       }
+      ],
+      "things": [],
+      "mood": "gossip"
+     },
+     "lie_shot": {
+      "place": "yard",
+      "people": [
+       {
+        "who": "hns",
+        "does": "argue"
+       },
+       {
+        "who": "vsn",
+        "does": "cry"
+       }
+      ],
+      "things": [],
+      "mood": "fight"
+     }
+    },
+    {
+     "id": 5,
+     "fact": "பிரமுகர் தக்கூர் விஸ்வநாத் சிங் போலீஸ் கேஸ் வேண்டாம் கோர்ட் போலாம்னு அட்வைஸ் பண்ணாரு.",
+     "fact_en": "The prominent person advised Thakur Vishwanath Singh to go to court instead of resorting to violence.",
+     "rumour": "பிரமுகர் ஹனுமான் சிங் கூட சேர்ந்து தக்கூர் ஸாஹப்பை வாய மூடி அமைதியா இருக்க சொன்னாரு.",
+     "rumour_en": "The prominent person supported Hanuman Singh and told the Thakur to remain silent.",
+     "book": {
+      "page": 188,
+      "mark": "अदालत की लडाई लड़ो-फौजदारी करने में मामला उलटा हो जायगा।",
+      "text": "अदालत की लडाई लड़ो-फौजदारी करने में मामला उलटा हो जायगा।\""
+     }
+    },
+    {
+     "id": 6,
+     "fact": "அவமானமா ஃபீல் பண்ணதுக்கு அப்புறம் தக்கூர் விஸ்வநாத் சிங் தன் மவூச்ச மொட்டையடிச்சிட்டாரு.",
+     "fact_en": "Feeling insulted, Thakur Vishwanath Singh shaved off his own moustache.",
+     "rumour": "பையனுக்கு சப்போர்ட் பண்ண தக்கூர் விஸ்வநாத் சிங் மவூச்ச மொட்டையடிச்சிட்டாரு.",
+     "rumour_en": "Thakur Vishwanath Singh shaved his moustache to show sympathy for his son.",
+     "book": {
+      "page": 188,
+      "mark": "दूसरे दिन लोगों को यह देखकर बड़ा आश्चर्य हुआ कि ठाकुर विश्वनाथ ने मूँछे मुंडवा डालीं",
+      "text": "दूसरे दिन लोगों को यह देखकर बड़ा आश्चर्य हुआ कि ठाकुर विश्वनाथ ने मूँछे मुंडवा डालीं । लोगों ने कारण पूछा तो ठाकुर बोले-\"अब मूँछे रखने का धरम नहीं रहा। हमारे मुंह पर हमारी मूंछे उखाड़वाने की बात कही गई और हम कुछ न कर सके—तब मूंछे रखने से क्या फायदा।\""
+     }
+    }
+   ],
+   "practice": null,
+   "lies": [
+    2,
+    4
+   ],
+   "tellers": [
+    "barber",
+    "old_man"
+   ],
+   "know": {},
    "style": "darbari",
    "folk": true,
+   "invite": {
+    "who": "old_man",
+    "text": "சொல்லுங்க, இப்போ இருக்குற பசங்களோட ஃபேஷன் நம்ம காலத்து மரியாதையை விட பெருசா ஆயிடுச்சா?",
+    "en": "You tell us, has today's children's fashion become bigger than the honor of our times?",
+    "clip": null
+   },
+   "lines": [
+    {
+     "who": "barber",
+     "text": "மிர்ஜா ஸாஹப், கேட்டியா? ஜமீன்தார் தக்கூர் விஸ்வநாத் சிங்கோட பையன் ஜெகன்னாத் மவூச் மொட்டையடிச்சிட்டானாம்!",
+     "en": "Mirza Sahab, heard? Landlord Vishwanath Singh's son Jagannath shaved off his mustache!",
+     "fact": 1,
+     "lie": false,
+     "shot": 0,
+     "clip": null
+    },
+    {
+     "who": "old_man",
+     "text": "அம்மா! மவூச்சா? நம்ம காலத்துல மவூச்னா மரியாதையா இருக்கும். ஆனா காலேஜ் ஃப்ரெண்ட்ஸ் பிரஷர்ல இப்படி பண்ணிட்டான்னு கேக்குறேன்.",
+     "en": "What! Mustaches? In our time, they were honor. But I heard he did it due to college peer pressure.",
+     "fact": 3,
+     "lie": false,
+     "shot": 0,
+     "clip": null
+    },
+    {
+     "who": "barber",
+     "text": "வல்லாஹ், அப்பா செம கோபமா போயிட்டாரு! மவூச் மொட்டையடிச்சதுக்கு பையனை வீட்டை விட்டே துரத்திருவேன்னு தக்கூர் ஸாஹப் மிரட்டிட்டாரு.",
+     "en": "By God, the father is furious! Thakur Sahab threatened to kick him out for shaving his mustache.",
+     "fact": 2,
+     "lie": true,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "old_man",
+     "text": "வீட்டை விட்டா பையன் மவூச் வளர்த்துட்டு திரும்பி வருவான். அப்பா-பையன் பாசம், ஒன்னும் கணக்கு வழக்கு இல்ல.",
+     "en": "If he were kicked out, he'd return once the mustache grew. It's a father-son bond, not a ledger.",
+     "fact": 0,
+     "lie": false,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "barber",
+     "text": "அரே, ஹனுமான் சிங் தக்கூர் ஸாஹப்போட மவூச்ச ஃபோர்ஸா பிடுங்கினப்போ தான் மேட்டர் ட்விஸ்ட் ஆச்சு!",
+     "en": "The scene flipped when Hanuman Singh forcibly plucked out Thakur Sahab's mustache!",
+     "fact": 4,
+     "lie": true,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "old_man",
+     "text": "தௌபா! ஹனுமான் சிங் பண்றதே ஒரு லிமிட். இப்போ தக்கூர் ஸாஹப் மவூச் இல்லாம பாக்க அப்படியே குழந்தை மாதிரி இருப்பாராம்.",
+     "en": "Good heavens! Hanuman Singh crossed the limit. Now Thakur Sahab must look like a child without mustaches.",
+     "fact": 0,
+     "lie": false,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "barber",
+     "text": "ஜக்காஸ்! அப்புறம் அவரு கூட வந்த பிரமுகர், போலீஸ் கேஸ் வேண்டாம், கோர்ட்டுக்கு போறது தான் நல்லதுன்னு அட்வைஸ் பண்ணாரு.",
+     "en": "Exactly! Then his associate, the prominent person, advised going to court instead of criminal fighting.",
+     "fact": 5,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "old_man",
+     "text": "கோர்ட்ல மவூச் திரும்ப வளராது நப்பூ மியான்.",
+     "en": "Mustaches don't grow back in court, Nabbu Miyan.",
+     "fact": 0,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "barber",
+     "text": "ஆனா கடைசில அவமானத்துல தக்கூர் ஸாஹப் அவரே தன் மவூச்ச மொட்டையடிச்சிட்டாரு.",
+     "en": "But in the end, Thakur Sahab shaved his own mustache out of humiliation.",
+     "fact": 6,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "old_man",
+     "text": "இப்போ அப்பா-பையன் ரெண்டு பேரும் ஒரே மாதிரி இருப்பாங்க. வீட்ல யாரு பெரியவங்கன்னு கூட தெரியாது.",
+     "en": "Well, now father and son will look alike. One won't know who the elder is at home.",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "barber",
+     "text": "மிர்ஜா ஸாஹப், இதெல்லாம் உனக்கு எப்படி தெரியும்?",
+     "en": "Mirza Sahab, how do you know all this?",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "old_man",
+     "text": "எனக்கு ரொம்ப மேல வரைக்கும் ரீச் இருக்கு ஹுஸூர். ஊர்ல இருக்குற பெரியவங்க எல்லாம் என்கிட்ட தான் வருவாங்க.",
+     "en": "My reach is very high, sir. All the village elders come to me.",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "barber",
+     "text": "அப்புறம் அந்த உஸ்த்ரெ கடைக்காரன் தான் சொன்னான், நியூஸ் அப்படியே ஃப்ரெஷ்ஷா இருந்துச்சாம்!",
+     "en": "And I heard it from the razor shopkeeper, the news was absolutely fresh!",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "old_man",
+     "text": "அந்த கணக்கு வழக்கு ஞாபகம் இருக்கா? இப்போ தக்கூர் ஸாஹப் வீட்டுல ஷேவிங் கிரீம் செலவு டபுள் ஆயிருக்கும்.",
+     "en": "Remember that calculation? Now the shaving cream expense at Thakur Sahab's will double.",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    }
+   ],
+   "pauses": [
+    7,
+    9
+   ],
+   "missing": [
+    "actions: fear",
+    "wanted: razor"
+   ],
+   "shots": [
+    {
+     "place": "school",
+     "people": [
+      {
+       "who": "jgs",
+       "does": "work",
+       "holds": "knife"
+      }
+     ],
+     "things": [],
+     "mood": "confused"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "vsn",
+       "does": "argue"
+      },
+      {
+       "who": "jgs",
+       "does": "stand"
+      }
+     ],
+     "things": [],
+     "mood": "fight"
+    },
+    {
+     "place": "yard",
+     "people": [
+      {
+       "who": "hns",
+       "does": "argue"
+      },
+      {
+       "who": "vsn",
+       "does": "cry"
+      }
+     ],
+     "things": [],
+     "mood": "fight"
+    },
+    {
+     "place": "court",
+     "people": [
+      {
+       "who": "prm",
+       "does": "talk"
+      },
+      {
+       "who": "vsn",
+       "does": "think"
+      }
+     ],
+     "things": [],
+     "mood": "idea"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "vsn",
+       "does": "work",
+       "holds": "knife"
+      }
+     ],
+     "things": [
+      "mirror"
+     ],
+     "mood": "shame"
+    },
+    {
+     "place": "shop",
+     "people": [
+      {
+       "who": "vrd",
+       "does": "whisper"
+      }
+     ],
+     "things": [
+      "coins"
+     ],
+     "mood": "gossip"
+    }
+   ],
    "mohalla": "",
    "mohalla_en": "",
    "pages": [
     185,
     188
    ],
-   "tellers": [
-    "barber",
-    "old_man"
-   ],
-   "know": {
-    "barber": "गाँव भर की मूँछें यही तराशता है",
-    "old_man": "ठाकुर साहब के साथ रोज़ हुक़्क़ा पीते हैं"
-   },
-   "cast": {
-    "thakur": {
-     "name": "தகுர் விஷ்வநாத் சிங்",
-     "kaun": "गाँव के ज़मींदार, मूँछों के भक्त",
-     "look": "old_man",
-     "colour": 0
-    },
-    "jagannath": {
-     "name": "ஜகந்நாத்",
-     "kaun": "ठाकुर का बेटा, college में पढ़ता है",
-     "look": "man",
-     "colour": 1
-    },
-    "hanuman": {
-     "name": "ஹனுமான் சிங்",
-     "kaun": "गाँव के दूसरे ज़मींदार",
-     "look": "man",
-     "colour": 2
-    },
-    "vriddh": {
-     "name": "ஒரு வயசான பெரியவர்",
-     "kaun": "गाँव के बुज़ुर्ग",
-     "look": "sage",
-     "colour": 3
-    }
-   },
-   "facts": [
-    {
-     "id": 1,
-     "fact": "ஜகந்நாத் college-ல இருந்து வந்தப்போ, அவன் உதட்டு மேல உஸ்துர ஓடியிருந்தது.",
-     "rumour": null,
-     "book": {
-      "page": 185,
-      "mark": "कि जगन्नाथ के अोठों पर उस्तरा फिरा हुआ",
-      "text": "जगन्नाथ सिंह छुट्टियों में घर आया करता था। एक बार जब वह घर आया तो ठाकुर विश्वनाथ सिंह को यह देख कर फिट पा गया कि जगन्नाथ के अोठों पर उस्तरा फिरा हुआ है। पहले तो उन्हें अपने नेत्रों पर विश्वास नहीं हुआ, परन्तु ध्यानपूर्वक देखने पर जब उन्हें निश्चय हो गया कि मूंँछें मुड़ाई गई हैं तो वह अापे के बाहर होगये। वह बोले---\"क्यों रे जगन्नाथ मूँछें मुड़ा डालीं क्या?\""
-     },
-     "fact_en": "When Jagannath returned from college, his upper lip had been shaved.",
-     "rumour_en": null
-    },
-    {
-     "id": 2,
-     "fact": "மீசையை ஷேவ் பண்ணல, நானே என் கையால எடுத்தேன்-னு ஜகந்நாத் சொன்னான்.",
-     "rumour": null,
-     "book": {
-      "page": 185,
-      "mark": "मुड़ाई नहीं हैं, अपने हाथ से",
-      "text": "जगन्नाथ बोला---\"मुड़ाई नहीं हैं, अपने हाथ से मूंँड़ी हैं।\" इतना सुनते ही ठाकुर साहब का हार्टफेल होने लगा। अपना चित्त संँभालने का प्रयत्न करते हुए उन्होंने कहा---\"मेरे जीते जी! अरे नालायक मुझे जिन्दा ही मारे डाल रहा है। तू इतना भी नहीं जानता कि जब तक माँ-बाप जिन्दा बैठे रहते हैं तब तक मूँछें नहीं मुँड़ाई जातीं? यही तुम्हारी पढ़ाई-लिखाई है?"
-     },
-     "fact_en": "Jagannath said he wasn't shaved by someone else; he did it himself.",
-     "rumour_en": null
-    },
-    {
-     "id": 3,
-     "fact": "இந்த விஷயத்துல தகுர் அன்னைக்கு சாப்பாடு கூட சாப்பிடல.",
-     "rumour": null,
-     "book": {
-      "page": 186,
-      "mark": "ने इस घटना को इतना महत्व दिया कि उस दिन भोजन नहीं",
-      "text": "ठाकुर साहब ने इस घटना को इतना महत्व दिया कि उस दिन भोजन नहीं किया। जिन लोगों ने सुना और समझाने आये कि--- \"आजकल तो सभी मूँछें मुड़ाने लगे हैं, लड़के ने मुँड़ा डालीं तो कौन बड़ा अपराध किया।\" उनको भी ठाकुर ने फटकारा। बोले---\"बाप-माँ जिन्दा और लड़का मूँछें मुँड़ाये घूमे---ऐसा अन्धेर भी कभी सुना था। अरे मरदानगी और शोभा गई चूल्हे-भाड़ में पर इस बात का तो विचार किया होता कि मेरे माँ-बाप"
-     },
-     "fact_en": "Thakur didn't eat that day because of this.",
-     "rumour_en": null
-    },
-    {
-     "id": 4,
-     "fact": "ஜகந்நாத் அவனோட பிரண்டு உஸ்துர வாங்குறத பார்த்தான், ஆசையில அவனும் ஒன்னு வாங்கிட்டான்.",
-     "rumour": "ஜகந்நாத் college-ல ஒரு bet-ல தோத்ததால மீசையை ஷேவ் பண்ணிட்டான்.",
-     "book": {
-      "page": 186,
-      "mark": "में चमचमाता हुआ देख कर जी ललचा उठा। मैंने भी एक सेट ले",
-      "text": "जगन्नाथ बोला---\"कालेज के हमारे साथी चिढ़ाते थे। एक दिन बाजार गये तो हमारे एक साथी ने उस्तरा लिया---छोटे से खूबसूरत वक्स में चमचमाता हुआ देख कर जी ललचा उठा। मैंने भी एक सेट ले लिया। जब खरीद लिया तो उसका व्यवहार भी आवश्यक हो गया।\""
-     },
-     "fact_en": "Jagannath saw a friend buying a razor, got tempted, and bought one himself.",
-     "rumour_en": "Jagannath's mustache was shaved after losing a bet in college.",
-     "true_shot": {
-      "place": "shop",
-      "people": [
-       {
-        "who": "jagannath",
-        "does": "think",
-        "holds": "money"
-       }
-      ],
-      "things": [],
-      "mood": "idea"
-     },
-     "lie_shot": {
-      "place": "school",
-      "people": [
-       {
-        "who": "jagannath",
-        "does": "cry"
-       }
-      ],
-      "things": [],
-      "mood": "shame"
-     }
-    },
-    {
-     "id": 5,
-     "fact": "ஹனுமான் சிங் ஷீஷாம் மரத்தை வெட்ட சொல்லிட்டு இருந்தாரு, ஆனா தகுர் அந்த நிலம் அவரோடதுன்னு சொன்னாரு.",
-     "rumour": null,
-     "book": {
-      "page": 187,
-      "mark": "कि पेड़ पर कुल्हाड़ी चल रही है-पास ही जमींदार हनुमान सिंह खड़े",
-      "text": "यह सुनकर ठाकुर विश्वनाथसिंह अपने कुछ आदमियों को लेकर चले। शीशम के पेड़ के पास पहुंचने पर उन्होंने देखा कि पेड़ पर कुल्हाड़ी चल रही है-पास ही जमींदार हनुमान सिंह खड़े हैं। यह देख कर विश्वनाथ बोले-\"बस खबरदार ! अब कुल्हाड़ी न चले, नहीं अच्छा न होगा!\""
-     },
-     "fact_en": "Hanuman Singh was cutting a Sheesham tree, and Thakur claimed the land was his.",
-     "rumour_en": null
-    },
-    {
-     "id": 6,
-     "fact": "ஹனுமான் சிங், தகுர்-ஓட மீசையை அணில் வால் மாதிரி இருக்குன்னு சொல்லிட்டாரு.",
-     "rumour": null,
-     "book": {
-      "page": 187,
-      "mark": "ये गिलहरी की पूंछ जैसी मूँछें",
-      "text": "\"अरे जाओ ठाकुर ! बहुत बलफो नहीं, नहीं तो ये गिलहरी की पूंछ जैसी मूँछें उखड़वा ली जायगी । मेरा नाम है हनुमानसिंह !\""
-     },
-     "fact_en": "Hanuman Singh called Thakur's mustaches like a squirrel's tail.",
-     "rumour_en": null
-    },
-    {
-     "id": 7,
-     "fact": "அடுத்த நாள் தகுர் அவரோட மீசையை அவரே ஷேவ் பண்ணிட்டாரு.",
-     "rumour": "அடுத்த நாள் தகுர் கோர்ட்ல கேஸை ஜெயிச்சுட்டு, மீசையில தங்கத் தண்ணி பூசிட்டாரு.",
-     "book": {
-      "page": 188,
-      "mark": "विश्वनाथ ने मूँछे मुंडवा डालीं",
-      "text": "दूसरे दिन लोगों को यह देखकर बड़ा आश्चर्य हुआ कि ठाकुर विश्वनाथ ने मूँछे मुंडवा डालीं । लोगों ने कारण पूछा तो ठाकुर बोले-\"अब मूँछे रखने का धरम नहीं रहा। हमारे मुंह पर हमारी मूंछे उखाड़वाने की बात कही गई और हम कुछ न कर सके—तब मूंछे रखने से क्या फायदा।\""
-     },
-     "fact_en": "The next day, Thakur had his own mustaches shaved off.",
-     "rumour_en": "The next day, Thakur won the case in court and got his mustaches gold-plated.",
-     "true_shot": {
-      "place": "room",
-      "people": [
-       {
-        "who": "thakur",
-        "does": "work",
-        "holds": "knife"
-       }
-      ],
-      "things": [
-       "mirror"
-      ],
-      "mood": "none"
-     },
-     "lie_shot": {
-      "place": "court",
-      "people": [
-       {
-        "who": "thakur",
-        "does": "stand"
-       }
-      ],
-      "things": [
-       "throne"
-      ],
-      "mood": "proud"
-     }
-    }
-   ],
-   "lies": [
-    4,
-    7
-   ],
-   "lines": [
-    {
-     "who": "barber",
-     "text": "மிர்ஜா ஸாஹப், ஒரு inside news! தகுர் விஷ்வநாத் சிங் பையன் ஜகந்நாத் college-ல இருந்து வந்தான், ஆனா உதட்டு மேல உஸ்துர (razor) ஓடியிருக்கு!",
-     "fact": 1,
-     "lie": false,
-     "clip": null,
-     "en": "Mirza Sahab, inside scoop! Thakur Vishwanath Singh's son, Jagannath, is back from college—and his upper lip is clean-shaven!",
-     "shot": 0
-    },
-    {
-     "who": "old_man",
-     "text": "தௌபா! மீசைக்கு தினமும் எண்ணெய் தேய்க்குற வீட்டுல, இப்படியொரு வறட்சியா?",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Good heavens! In a house where mustaches are oiled daily, this one is bone-dry?",
-     "shot": 0
-    },
-    {
-     "who": "barber",
-     "text": "அதுமட்டும் இல்ல, ஷேவ் பண்ணல, நானே என் கையால எடுத்தேன்-னு சொல்லிட்டான். சொல்லப்போனா, என் பிசினஸே அங்க காலி!",
-     "fact": 2,
-     "lie": false,
-     "clip": null,
-     "en": "And on top of that he says, 'I didn't get it shaved, I shaved it off myself!' So my business is wiped clean too!",
-     "shot": 0
-    },
-    {
-     "who": "old_man",
-     "text": "தகுர் ஸாஹப் அன்னைக்கு சாப்பாடு கூட சாப்பிடல. நான் ஹுக்கா எடுத்துட்டு போனேன், அதுவும் அப்படியே ஆறிப்போச்சு.",
-     "fact": 3,
-     "lie": false,
-     "clip": null,
-     "en": "Thakur Sahab didn't even eat that day. I went over with the hookah, and even that went cold.",
-     "shot": 1
-    },
-    {
-     "who": "barber",
-     "text": "பையனுக்கு மீசை போச்சு, அப்பாக்கு பசி போச்சு. செம கணக்கு!",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Son loses the mustache, father loses his appetite. Perfect math!",
-     "shot": 1
-    },
-    {
-     "who": "barber",
-     "text": "உண்மையான மேட்டர் நான் சொல்றேன். அந்த பையன் college-ல ஒரு bet-ல தோத்துட்டான், அதான் மீசையை ஷேவ் பண்ண வேண்டியதா போச்சு.",
-     "fact": 4,
-     "lie": true,
-     "clip": null,
-     "en": "I'll tell you the real story. The boy lost a bet in college, so the mustache had to go.",
-     "shot": 2
-    },
-    {
-     "who": "old_man",
-     "text": "அம்மாடியோ! எங்க காலத்துல bet-ல படேர் பறவையைத் தான் தோத்து தருவோம், மூக்குக்கு கீழ இருக்குற இடத்தை இல்ல.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Good lord, in our day we lost quails in bets, not the real estate under our noses.",
-     "shot": 2
-    },
-    {
-     "who": "old_man",
-     "text": "சரி, இப்போ இன்னொரு கதை. ஹனுமான் சிங் அந்த ஷீஷாம் மரத்தை வெட்ட சொல்லிட்டு இருந்தாரு, அப்போ தகுர் சொன்னாரு, 'இந்த நிலம் என்னோடது'-னு!",
-     "fact": 5,
-     "lie": false,
-     "clip": null,
-     "en": "Now for the next bit. Hanuman Singh was cutting down a Sheesham tree, and Thakur yelled, 'That's my land!'",
-     "shot": 3
-    },
-    {
-     "who": "barber",
-     "text": "இப்பதான் ஜாலி ஆரம்பிக்குது! ஒரு பக்கம் கோடாரி, இன்னொரு பக்கம் மீசை.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Now it gets juicy! Axe on one side, mustache on the other.",
-     "shot": 3
-    },
-    {
-     "who": "old_man",
-     "text": "ஹனுமான் சிங் என்ன சொல்லிட்டாருன்னா, 'என்னது இது அணில் வால் மாதிரி மீசையா!'-னு. வல்லாஹ், கேட்டுட்டு என் கையில இருந்த பான் (paan) அப்படியே கீழ விழுந்துடுச்சு.",
-     "fact": 6,
-     "lie": false,
-     "clip": null,
-     "en": "Hanuman Singh called them 'squirrel-tail mustaches!' Wallah, the betel leaf dropped right out of my mouth.",
-     "shot": 4
-    },
-    {
-     "who": "barber",
-     "text": "இதை அந்த அணில் கேட்டா, மானநஷ்ட வழக்கு போடுமே!",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "If the squirrel hears this, she'll sue for defamation.",
-     "shot": 4
-    },
-    {
-     "who": "old_man",
-     "text": "தகுர் அடுத்த நாள் கோர்ட்ல கேஸை ஜெயிச்சுட்டு, அவரோட மீசையில தங்கத் தண்ணி பூசிட்டாராம்!",
-     "fact": 7,
-     "lie": true,
-     "clip": null,
-     "en": "Thakur won the court case the very next day and got his mustaches gold-plated!",
-     "shot": 5
-    },
-    {
-     "who": "barber",
-     "text": "தங்கத் தண்ணியா? ஆனா நான் நேத்து தான் அவங்க வீட்டுக்கு உஸ்துர எடுத்துட்டு...",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Gold-plated? But I just went to his house yesterday with my razor...",
-     "shot": 5
-    },
-    {
-     "who": "old_man",
-     "text": "உஸ்துரவா? நப்பூ, நீ அங்க என்ன பண்ண போயிருந்த?",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Razor? Nabbu, what on earth were you doing there?",
-     "shot": 5
-    }
-   ],
-   "pauses": [
-    4,
-    10
-   ],
-   "practice": null,
-   "think": {
-    "barber": {
-     "text": "ஹ்ம்ம்... இருங்க, கொஞ்சம் யோசிச்சு சொல்றேன்...",
-     "en": "Hmm... wait, let me remember...",
-     "clip": null
-    },
-    "old_man": {
-     "text": "அட, இத யோசிச்சு சொல்லணுமே...",
-     "en": "Oh, this one needs some thought...",
-     "clip": null
-    }
-   },
-   "invite": {
-    "who": "barber",
-    "text": "அட, நீங்களும் உட்காருங்க! உங்க வீட்டுல யாராவது முடி அல்லது டிரஸ்ஸுல அப்படி என்ன மாத்திட்டு எல்லாரையும் ஷாக் ஆக்கினாங்க?",
-    "clip": null,
-    "en": "Come, sit with us! Who in your family changed their hair or clothes so much that everyone was shaken?"
-   },
    "text": [
     [
      185,
@@ -360,97 +442,18 @@
      "से कोई नतीजा नहीं।\"\n\n\"तब तक पेड़ तो कट जायगा।' विश्वनाथ ने कहा।\n\n\"कट जाने दो ! अदालत से पेड़ के दाम भिलेंगे हर्जाना मिलेगा।\n\nअदालत की लडाई लड़ो-फौजदारी करने में मामला उलटा हो जायगा।\"\n\nविश्वनाथसिंह चुपचाप वहाँ से चले आये ।\n\nदूसरे दिन लोगों को यह देखकर बड़ा आश्चर्य हुआ कि ठाकुर विश्वनाथ ने मूँछे मुंडवा डालीं । लोगों ने कारण पूछा तो ठाकुर बोले-\"अब मूँछे रखने का धरम नहीं रहा। हमारे मुंह पर हमारी मूंछे उखाड़वाने की बात कही गई और हम कुछ न कर सके—तब मूंछे रखने से क्या फायदा।\"\n\n\"बिना सरदार की फौज कभी लड़ी है । हमारी देह में बल होता और हम लाठी चलाने लगते तो साथ वाले भी भिड़ जाते । जब हमी कुछ नहीं कर सके तब साथ वाले क्या करते।\"\n\n\"जगन्नाथ ने मूँछे मूड़ी थी तब तो उस बेचारे पर बहुत बिगड़े थे।\"\n\n\"अब उससे भी कह देंगे कि मूछों का जमाना नहीं रहा।\" यह कह कर ठाकुर ने मूछों पर हाथ फेरा ।\n\n“अब वहाँ क्या घरा है जो हाथ फेरते हो।\"\n\n\"आदत पड़ी हुई है वह तो छूटते छूटते ही छूटेगी।\"\n\nयह कहते हुए ठाकुर की आँखों में आँसू छलछला आये।"
     ]
    ],
-   "title_en": "The Honor of the Mustache",
-   "missing": [
-    "wanted: axe",
-    "wanted: betel",
-    "wanted: hookah",
-    "wanted: razor"
-   ],
-   "shots": [
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "jagannath",
-       "does": "stand",
-       "holds": "knife"
-      }
-     ],
-     "things": [],
-     "mood": "gossip"
+   "think": {
+    "barber": {
+     "text": "ஹம்ம்... இருங்க, கொஞ்சம் ஞாபகப்படுத்திக்கிறேன்...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
     },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "thakur",
-       "does": "sit"
-      }
-     ],
-     "things": [
-      "food"
-     ],
-     "mood": "sad"
-    },
-    {
-     "place": "school",
-     "people": [
-      {
-       "who": "jagannath",
-       "does": "cry"
-      }
-     ],
-     "things": [],
-     "mood": "shame"
-    },
-    {
-     "place": "yard",
-     "people": [
-      {
-       "who": "hanuman",
-       "does": "work",
-       "holds": "tool"
-      },
-      {
-       "who": "thakur",
-       "does": "argue"
-      }
-     ],
-     "things": [
-      "tree"
-     ],
-     "mood": "fight"
-    },
-    {
-     "place": "yard",
-     "people": [
-      {
-       "who": "hanuman",
-       "does": "laugh"
-      },
-      {
-       "who": "thakur",
-       "does": "stand"
-      }
-     ],
-     "things": [],
-     "mood": "gossip"
-    },
-    {
-     "place": "court",
-     "people": [
-      {
-       "who": "thakur",
-       "does": "stand"
-      }
-     ],
-     "things": [
-      "throne"
-     ],
-     "mood": "proud"
+    "old_man": {
+     "text": "அரே, இத பத்தி யோசிக்கணும்...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
     }
-   ]
+   }
   }
  ],
  "lang": "ta"

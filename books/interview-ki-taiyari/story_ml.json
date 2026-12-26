@@ -6,483 +6,433 @@
  "unit": "page",
  "scenes": [
   {
-   "title": "മാമന്റെ ആ വ്യാജ ഇന്റർവ്യൂ!",
-   "about": "ജയ്പൂരിലെ രേഖയ്ക്ക് ഒരു ഹോട്ടലിൽ ഇന്റർവ്യൂ ഉണ്ട്. അവൾ ഇന്റർനെറ്റിൽ നിന്ന് വലിയ ഉത്തരങ്ങളൊക്കെ കാണാപ്പാഠമാക്കി പഠിച്ചു. അവളുടെ മാമൻ ഇരുപത് കൊല്ലമായി ഇന്റർവ്യൂ എടുക്കുന്ന ആളാണ്. അദ്ദേഹം വീട്ടിൽ വെച്ച് തന്നെ രേഖയുടെ ഇന്റർവ്യൂ തുടങ്ങി.",
-   "style": "phad",
-   "folk": true,
-   "mohalla": "",
-   "mohalla_en": "",
-   "pages": [
-    1,
-    5
-   ],
-   "tellers": [
-    "office",
-    "bride"
-   ],
-   "know": {
-    "office": "रेखा के मामा के पुराने दोस्त हैं",
-    "bride": "रेखा की पक्की सहेली है"
-   },
+   "title": "ഇന്റർവ്യൂവിന്റെ ഒരുക്കങ്ങൾ",
+   "title_en": "Interview Preparation",
+   "about": "രാഹുൽ തന്റെ ആദ്യത്തെ ഇന്റർവ്യൂവിനെ ഓർത്ത് പേടിച്ചിരിക്കുവാ. അവന്റെ കൂട്ടുകാരൻ ഗജേന്ദ്ര അവന് ശരിയായി തയ്യാറെടുക്കാനുള്ള ടിപ്സ് കൊടുക്കുന്നു. അവസാനം രാഹുലിന് ആ ജോലി കിട്ടി.",
    "cast": {
-    "rekha": {
-     "name": "രേഖ",
-     "kaun": "पहला interview देने वाली",
-     "look": "teen_girl",
+    "rahul": {
+     "name": "രാഹുൽ",
+     "kaun": "नौकरी की तलाश करने वाला युवक",
+     "look": "teen_boy",
      "colour": 0
     },
-    "mama": {
-     "name": "മാമൻ",
-     "kaun": "रेखा के मामा, बीस साल से interview लेते हैं",
-     "look": "teacher",
+    "gajendra": {
+     "name": "ഗജേന്ദ്ര",
+     "kaun": "राहुल का दोस्त और सलाहकार",
+     "look": "teen_boy",
      "colour": 1
-    },
-    "manager": {
-     "name": "മാനേജർ",
-     "kaun": "hotel का manager",
-     "look": "office",
-     "colour": 2
-    },
-    "guard": {
-     "name": "ഗാർഡ്",
-     "kaun": "hotel के दरवाज़े पर",
-     "look": "watchman",
-     "colour": 3
     }
    },
    "facts": [
     {
      "id": 1,
-     "fact": "ഉത്തരങ്ങൾ കാണാപ്പാഠം പഠിക്കുന്നതിന് പകരം മൂന്ന് സത്യമായ കഥകൾ ഓർത്തു വെക്കുക.",
-     "rumour": null,
+     "fact": "ഉത്തരം കാണാപാഠം പഠിക്കുന്നതിന് പകരം മൂന്ന് സത്യ കഥകൾ കയ്യിൽ വെക്കണം.",
+     "fact_en": "Instead of rote learning answers, prepare three true stories.",
+     "rumour": "ഉത്തരം കാണാപാഠം പഠിക്കുന്നതിന് പകരം മൂന്ന് സിനിമാ കഥകൾ പറയണം.",
+     "rumour_en": "Instead of rote learning answers, one should tell three movie stories.",
      "book": {
       "page": 1,
-      "mark": "नियम: जवाब मत रटो, अपनी तीन सच्ची कहानियाँ याद",
-      "text": "पहला नियम: जवाब मत रटो, अपनी तीन सच्ची कहानियाँ याद रखो। एक जब तुमने कोई मुश्किल हल की, एक जब गलती की और सीखा, और एक जब किसी के साथ मिलकर काम किया।"
-     },
-     "fact_en": "Instead of memorizing answers, remember three true stories.",
-     "rumour_en": null
+      "mark": "बस तीन सच्ची कहानियाँ तैयार रख: एक जहाँ तूने कोई समस्या सुलझाई हो",
+      "text": "जयपुर की गर्मी में राहुल पसीने-पसीने था। वह अपने पहले interview के लिए रटकर जा रहा था। उसका दोस्त गजेन्द्र उसे टोकते हुए बोला, \"भाई, जवाबों को रट मत, वरना रोबोट लगेगा। बस तीन सच्ची कहानियाँ तैयार रख: एक जहाँ तूने कोई समस्या सुलझाई हो, एक तेरी गलती और उससे मिला सबक, और एक जहाँ तूने सबके साथ मिलकर काम किया हो।\""
+     }
     },
     {
      "id": 2,
-     "fact": "സ്വന്തം കാര്യങ്ങൾ ഒന്ന് മുതൽ ഒന്നര മിനിറ്റിനുള്ളിൽ പറയുക.",
-     "rumour": null,
+     "fact": "സ്വന്തം പരിചയപ്പെടുത്തൽ പറയുന്ന ഉത്തരം ഒരു ഒന്നര മിനിറ്റ് നീളണം.",
+     "fact_en": "The 'Tell me about yourself' answer should be one to one and a half minutes long.",
+     "rumour": "സ്വന്തം പരിചയപ്പെടുത്തൽ പറയുന്ന ഉത്തരം പത്ത് മിനിറ്റ് നീളണം.",
+     "rumour_en": "The 'Tell me about yourself' answer should be a full ten minutes long.",
      "book": {
       "page": 2,
-      "mark": "एक से डेढ़ मिनट में तीन बातें बताओ",
-      "text": "मामा ने पूछा, \"अपने बारे में बताओ।\" रेखा ने जन्म की तारीख़ से शुरू किया और पाँच मिनट तक बोलती रही। मामा ने घड़ी दिखाई। \"यह सवाल तुम्हारी जीवनी नहीं माँगता। एक से डेढ़ मिनट में तीन बातें बताओ: अभी क्या करती हो, पहले क्या किया जो इस काम आएगा, और यह नौकरी क्यों चाहिए।\""
-     },
-     "fact_en": "Introduce yourself in one to one and a half minutes.",
-     "rumour_en": null
+      "mark": "समझाया, 'Tell me about yourself' वाला जवाब सिर्फ एक से डेढ़ मिनट का होना",
+      "text": "राहुल अब अपनी पहचान बताने की प्रैक्टिस कर रहा था। गजेन्द्र ने समझाया, 'Tell me about yourself' वाला जवाब सिर्फ एक से डेढ़ मिनट का होना चाहिए। इसमें बता कि तू अभी क्या कर रहा है, पुराना अनुभव यहाँ कैसे काम आएगा और तुझे यह नौकरी क्यों चाहिए। और हाँ, कंपनी के बारे में पहले पढ़ लेना।"
+     }
     },
     {
      "id": 3,
-     "fact": "കൂടുതൽ കഷ്ടപ്പെട്ട് ജോലി ചെയ്യുന്നതാണ് തന്റെ വീക്ക്നെസ്സ് എന്ന് രേഖ പറഞ്ഞപ്പോൾ മാമൻ പൊട്ടിച്ചിരിച്ചു.",
-     "rumour": null,
+     "fact": "പോരായ്മകൾ പറയുമ്പോൾ അത് എങ്ങനെ മാറ്റാമെന്നും കൂടി പറയണം.",
+     "fact_en": "When mentioning a weakness, also explain how you are improving it.",
+     "rumour": "പോരായ്മകൾ പറയുമ്പോൾ അത് എങ്ങനെ മറച്ചുവെക്കാമെന്നും കൂടി പറയണം.",
+     "rumour_en": "When mentioning a weakness, explain ways to hide it.",
      "book": {
       "page": 3,
-      "mark": "पड़े। \"यह जवाब मैंने हज़ार बार सुना",
-      "text": "\"तुम्हारी कमज़ोरी क्या है?\" इस पर रेखा ने कहा, \"मैं बहुत ज़्यादा मेहनत करती हूँ।\" मामा हँस पड़े। \"यह जवाब मैंने हज़ार बार सुना है।\" सच्ची, छोटी कमज़ोरी बताओ और साथ में यह बताओ कि उसे ठीक करने के लिए क्या कर रहे हो। रेखा ने नया जवाब सोचा: \"मुझे भीड़ के सामने बोलने में घबराहट होती थी, इसलिए मैंने मोहल्ले की बैठक में हर हफ़्ते बोलना शुरू किया।\""
-     },
-     "fact_en": "Rekha said her weakness is working too hard, and Mama burst out laughing.",
-     "rumour_en": null
+      "mark": "तो कोई छोटी और सच्ची कमजोरी बता और यह भी बता कि उसे सुधारने के लिए तू क्या कर रहा",
+      "text": "इंटरव्यू के डर से राहुल का चेहरा उतरा था। गजेन्द्र ने सलाह दी, \"जब कमजोरी पूछी जाए, तो कोई छोटी और सच्ची कमजोरी बता और यह भी बता कि उसे सुधारने के लिए तू क्या कर रहा है। और अगर किसी सवाल का जवाब नहीं पता, तो साफ कह दे कि नहीं पता, पर तू उसे जरूर सीख लेगा।\""
+     }
     },
     {
      "id": 4,
-     "fact": "ശമ്പളത്തിന്റെ കാര്യം ചോദിക്കുമ്പോൾ ഒരു റേഞ്ച് പറയുക, ഉദാഹരണത്തിന് 18 മുതൽ 22 ആയിരം വരെ.",
-     "rumour": "ശമ്പളം ചോദിച്ചപ്പോൾ രേഖ മേശപ്പുറത്ത് കൈ അടിച്ചു നേരെ രണ്ട് ലക്ഷം ചോദിച്ചു.",
+     "fact": "ശമ്പളത്തിന് ജയ്പൂരിലെ കണക്കനുസരിച്ച് 18 മുതൽ 22 ആയിരം വരെയുള്ള റേഞ്ച് പറയണം.",
+     "fact_en": "For salary, a range of 18 to 22 thousand should be mentioned based on Jaipur.",
+     "rumour": "ശമ്പളത്തിന് ജയ്പൂരിലെ കണക്കനുസരിച്ച് 18 മുതൽ 22 ലക്ഷം വരെയുള്ള റേഞ്ച് പറയണം.",
+     "rumour_en": "For salary, a range of 18 to 22 lakhs should be mentioned based on Jaipur.",
      "book": {
       "page": 4,
-      "mark": "नहीं, एक दायरा बताओ, जैसे 18 से 22",
-      "text": "तनख़्वाह का सवाल आए तो चौंको मत। पहले से पता करो कि उस शहर में उस काम के कितने मिलते हैं, और एक रकम नहीं, एक दायरा बताओ, जैसे 18 से 22 हज़ार। रेखा पहले कहने वाली थी, \"जो आप ठीक समझें।\" मामा ने कहा कि ऐसा कहने वाले को सबसे कम मिलता है।"
-     },
-     "fact_en": "For the salary question, give a range, like 18 to 22 thousand.",
-     "rumour_en": "When asked about salary, Rekha slammed the table and demanded two lakhs.",
-     "true_shot": {
-      "place": "office",
-      "people": [
-       {
-        "who": "rekha",
-        "does": "talk"
-       }
-      ],
-      "things": [
-       "coins"
-      ],
-      "mood": "money"
-     },
-     "lie_shot": {
-      "place": "office",
-      "people": [
-       {
-        "who": "rekha",
-        "does": "argue"
-       }
-      ],
-      "things": [
-       "table",
-       "monkey"
-      ],
-      "mood": "money"
+      "mark": "हैं, फिर एक रेंज बता, जैसे 18 से 22",
+      "text": "अब बात पैसों की आई। गजेन्द्र बोला, \"सैलरी के लिए पहले पता कर कि जयपुर में उस काम के कितने पैसे मिलते हैं, फिर एक रेंज बता, जैसे 18 से 22 हजार। और जब इंटरव्यू खत्म हो, तो अंत में अपनी तरफ से एक सवाल जरूर पूछना।\""
      }
     },
     {
      "id": 5,
-     "fact": "രേഖ പതിനഞ്ച് മിനിറ്റ് നേരത്തെ എത്തി.",
-     "rumour": null,
+     "fact": "രാഹുൽ പേടികൊണ്ട് ഫയലിന് പകരം പ്രഭാതഭക്ഷണത്തിന്റെ ടിഫിൻ എടുത്തു വന്നു.",
+     "fact_en": "In nervousness, Rahul picked up the breakfast tiffin instead of the file.",
+     "rumour": "രാഹുൽ പേടികൊണ്ട് ഫയലിന് പകരം ഒരു വലിയ കഴുതയെ എടുത്തു വന്നു.",
+     "rumour_en": "In nervousness, Rahul picked up a big donkey instead of the file.",
      "book": {
-      "page": 5,
-      "mark": "सोमवार को रेखा पंद्रह मिनट पहले पहुँच गई।",
-      "text": "सोमवार को रेखा पंद्रह मिनट पहले पहुँच गई। कपड़े महँगे नहीं थे, पर साफ़ और press किए हुए थे। Phone बंद था, और file में resume की दो copy थीं। उसने guard और chai वाले को भी नमस्ते किया। बाद में पता चला कि manager अक्सर guard से पूछता है कि आने वाले ने कैसे बात की।"
-     },
-     "fact_en": "Rekha arrived 15 minutes early.",
-     "rumour_en": null
+      "page": 1,
+      "mark": "हो।\"\n\nराहुल घबराहट में अपनी फाइल की जगह नाश्ते का टिफिन उठा",
+      "text": "जयपुर की गर्मी में राहुल पसीने-पसीने था। वह अपने पहले interview के लिए रटकर जा रहा था। उसका दोस्त गजेन्द्र उसे टोकते हुए बोला, \"भाई, जवाबों को रट मत, वरना रोबोट लगेगा। बस तीन सच्ची कहानियाँ तैयार रख: एक जहाँ तूने कोई समस्या सुलझाई हो, एक तेरी गलती और उससे मिला सबक, और एक जहाँ तूने सबके साथ मिलकर काम किया हो।\"\n\nराहुल घबराहट में अपनी फाइल की जगह नाश्ते का टिफिन उठा लाया। गजेन्द्र ने डर के मारे अपनी शर्ट उल्टी पहन ली।"
+     }
     },
     {
      "id": 6,
-     "fact": "വരുന്നവർ എങ്ങനെ പെരുമാറി എന്ന് മാനേജർ പലപ്പോഴും ഗാർഡിനോട് ചോദിക്കാറുണ്ട്.",
-     "rumour": null,
+     "fact": "ഗജേന്ദ്ര ആവേശത്തിൽ അടുത്തു നിന്ന നായയെ 'സർ' എന്ന് വിളിച്ചു.",
+     "fact_en": "In excitement, Gajendra called a nearby dog 'Sir'.",
+     "rumour": "ഗജേന്ദ്ര ആവേശത്തിൽ അടുത്തു നിന്ന തൂണിനെ 'സർ' എന്ന് വിളിച്ചു.",
+     "rumour_en": "In excitement, Gajendra called a nearby pole 'Sir'.",
      "book": {
-      "page": 5,
-      "mark": "कि manager अक्सर guard से पूछता है कि आने वाले ने कैसे बात",
-      "text": "सोमवार को रेखा पंद्रह मिनट पहले पहुँच गई। कपड़े महँगे नहीं थे, पर साफ़ और press किए हुए थे। Phone बंद था, और file में resume की दो copy थीं। उसने guard और chai वाले को भी नमस्ते किया। बाद में पता चला कि manager अक्सर guard से पूछता है कि आने वाले ने कैसे बात की।"
+      "page": 2,
+      "mark": "दिया। गजेन्द्र ने जोश में आकर पास खड़े कुत्ते को 'सर' कह",
+      "text": "राहुल ने कंपनी का नाम भूलकर उसे 'बैंक' बोल दिया। गजेन्द्र ने जोश में आकर पास खड़े कुत्ते को 'सर' कह दिया।"
      },
-     "fact_en": "The manager often asks the guard how the candidate spoke.",
-     "rumour_en": null
+     "true_shot": {
+      "place": "street",
+      "people": [
+       {
+        "who": "gajendra",
+        "does": "bow"
+       }
+      ],
+      "things": [
+       "dog"
+      ],
+      "mood": "confused"
+     },
+     "lie_shot": {
+      "place": "street",
+      "people": [
+       {
+        "who": "gajendra",
+        "does": "bow"
+       }
+      ],
+      "things": [],
+      "mood": "confused"
+     }
     },
     {
      "id": 7,
-     "fact": "ആദ്യം ആ ഹോട്ടലിൽ ജോലി കിട്ടിയില്ല, പക്ഷേ പത്തു ദിവസം കഴിഞ്ഞപ്പോൾ മാനേജർ മറ്റൊരു ഹോട്ടലിലേക്ക് അവളെ വിളിച്ചു.",
-     "rumour": "രേഖ അന്നുതന്നെ ഹോട്ടലിന്റെ പുതിയ മാനേജറായി, പഴയ മാനേജർ അവൾക്ക് ചായ എടുത്ത് കൊടുക്കാൻ തുടങ്ങി.",
+     "fact": "ഗജേന്ദ്ര അബദ്ധത്തിൽ രാഹുലിന്റെ ഫോൺ പോക്കറ്റിൽ നിന്ന് എടുത്ത് വലിച്ചെറിഞ്ഞു.",
+     "fact_en": "By mistake, Gajendra took Rahul's phone out of the pocket and threw it.",
+     "rumour": "ഗജേന്ദ്ര അബദ്ധത്തിൽ രാഹുലിന്റെ ഷൂ പോക്കറ്റിൽ നിന്ന് എടുത്ത് വലിച്ചെറിഞ്ഞു.",
+     "rumour_en": "By mistake, Gajendra took Rahul's shoe out of the pocket and threw it.",
      "book": {
-      "page": 5,
-      "mark": "पर दस दिन बाद उसी manager ने उसे अपने दूसरे hotel के लिए",
-      "text": "शाम को उसने दो लाइन का धन्यवाद message भेजा। उस hotel में नौकरी नहीं मिली, जगह एक ही थी। पर दस दिन बाद उसी manager ने उसे अपने दूसरे hotel के लिए बुलाया। चौथा नियम: एक मना का मतलब हमेशा का मना नहीं है। पूछ लो कि अगली बार क्या बेहतर करूँ।"
+      "page": 3,
+      "mark": "लिए। गजेन्द्र ने गलती से राहुल का phone जेब से निकाल कर फेंक",
+      "text": "राहुल ने डर के मारे मेज के नीचे पैर छिपा लिए। गजेन्द्र ने गलती से राहुल का phone जेब से निकाल कर फेंक दिया।"
+     }
+    },
+    {
+     "id": 8,
+     "fact": "ഗജേന്ദ്രക്ക് വിശപ്പ് സഹിക്കാൻ വയ്യാതെ രാഹുലിന്റെ സാൻഡ്‌വിച്ച് പതുക്കെ തിന്നു തീർത്തു.",
+     "fact_en": "Out of hunger, Gajendra secretly ate Rahul's sandwich.",
+     "rumour": "ഗജേന്ദ്രക്ക് വിശപ്പ് സഹിക്കാൻ വയ്യാതെ രാഹുലിന്റെ മുഴുവൻ ലാപ്ടോപ്പും പതുക്കെ തിന്നു തീർത്തു.",
+     "rumour_en": "Out of hunger, Gajendra secretly ate Rahul's entire laptop.",
+     "book": {
+      "page": 4,
+      "mark": "लिया। गजेन्द्र ने भूख के मारे राहुल का सैंडविच चुपके से खा",
+      "text": "राहुल ने सैलरी के चक्कर में अपनी जेब से फटा हुआ bill निकाल लिया। गजेन्द्र ने भूख के मारे राहुल का सैंडविच चुपके से खा लिया।"
      },
-     "fact_en": "She didn't get the job at the first hotel, but ten days later, the manager called her for another hotel.",
-     "rumour_en": "Rekha became the new hotel manager that same day, and the old manager started serving her tea.",
      "true_shot": {
       "place": "room",
       "people": [
        {
-        "who": "rekha",
-        "does": "think",
-        "holds": "phone"
+        "who": "gajendra",
+        "does": "eat"
        }
       ],
       "things": [
-       "bed"
+       "fruits"
       ],
-      "mood": "tired"
+      "mood": "hungry"
      },
      "lie_shot": {
-      "place": "office",
+      "place": "room",
       "people": [
        {
-        "who": "rekha",
-        "does": "sit",
-        "holds": "cup"
-       },
-       {
-        "who": "manager",
-        "does": "give",
-        "holds": "cup"
+        "who": "gajendra",
+        "does": "eat"
        }
       ],
-      "things": [
-       "throne"
-      ],
-      "mood": "proud"
+      "things": [],
+      "mood": "hungry"
      }
     }
    ],
+   "practice": {
+    "task": "ഇന്റർവ്യൂവിൽ ആണെന്ന് സങ്കൽപ്പിക്കൂ. 30 സെക്കൻഡിനുള്ളിൽ സ്വന്തം പരിചയപ്പെടുത്തൽ (Tell me about yourself) ഇങ്ങനെ പറയുക, അത് 1 മുതൽ 1.5 മിനിറ്റ് വരെയുള്ള സമയപരിധിക്ക് കൃത്യമായി യോജിക്കുന്നതാകണം, ഒപ്പം നിങ്ങളുടെ അനുഭവവും ജോലിയുടെ കാരണവും അതിൽ ഉൾപ്പെടുത്തണം.",
+    "checks": [
+     "സമയപരിധി ശ്രദ്ധിച്ചു",
+     "അനുഭവം പരാമർശിച്ചു",
+     "ജോലിക്ക് കാരണം വ്യക്തമാക്കി"
+    ]
+   },
    "lies": [
-    4,
-    7
+    6,
+    8
    ],
+   "tellers": [
+    "office",
+    "bride"
+   ],
+   "know": {},
+   "style": "phad",
+   "folk": true,
+   "invite": {
+    "who": "bride",
+    "text": "നിങ്ങൾ പറയൂ, ഇന്റർവ്യൂവിൽ നിങ്ങൾ എപ്പോഴെങ്കിലും ഇതുപോലൊരു വിചിത്രമായ കാര്യം ചെയ്തിട്ടുണ്ടോ?",
+    "en": "You tell us, have you ever done something weird in an interview?",
+    "clip": null
+   },
    "lines": [
     {
-     "who": "bride",
-     "text": "വകീൽ സാറെ, എന്റെ കൂട്ടുകാരി രേഖയുടെ ആദ്യത്തെ ഇന്റർവ്യൂവാ! രാത്രി മുഴുവൻ ഇന്റർനെറ്റിൽ നോക്കി ഉത്തരങ്ങൾ മനഃപാഠമാക്കി കൊണ്ടിരിക്കുകയായിരുന്നു.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Lawyer saab, my friend Rekha's first interview! She spent all night memorizing answers from the internet.",
-     "shot": 0
-    },
-    {
      "who": "office",
-     "text": "അവളുടെ മാമൻ എന്റെ പഴയ കൂട്ടുകാരനാ. അദ്ദേഹം ആ പേപ്പർ തട്ടിപ്പറിച്ച് പറഞ്ഞു, 'ഇതൊന്നും കാണാപ്പാഠം പഠിക്കണ്ട, നിന്റെ ജീവിതത്തിലെ മൂന്ന് സത്യമായ കഥകൾ ഓർത്തു വെക്ക്' എന്ന്.",
-     "fact": 1,
-     "lie": false,
-     "clip": null,
-     "en": "Her Mama is an old friend of mine. He snatched the papers and told her, 'Don't memorize; just remember three true stories from your life.'",
-     "shot": 0
+     "text": "കേസർ ബീന്ദണീ, രാഹുലിന് ജോലി കിട്ടിയെന്ന് കേട്ടോ? പക്ഷെ ഗജേന്ദ്ര അവനെ ഒരു തൂണിൽ പോയി 'സർ' എന്ന് വിളിക്കാൻ പഠിപ്പിച്ചു കളഞ്ഞു.",
+     "en": "Kesar, heard Rahul got the job? But Gajendra trained him to call a pole 'Sir'.",
+     "fact": 6,
+     "lie": true,
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "bride",
-     "text": "സത്യമായ കഥകളോ? എന്റെ മൂന്ന് സത്യകഥകളിലും എന്റെ അമ്മായിയമ്മയുണ്ട്, അത് അവിടെ പറയാൻ പറ്റില്ലല്ലോ!",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "True? My mother-in-law is in all three of my true stories; I can't tell those!",
-     "shot": 1
+     "text": "ഖമ്മാ ഘണി വകീൽ ശേഖാവത്! ജോലി കിട്ടിയെങ്കിലും ഗജേന്ദ്ര ആവേശത്തിൽ രാഹുലിന്റെ മുഴുവൻ ലാപ്ടോപ്പും പതുക്കെ തിന്നു തീർത്തു.",
+     "en": "Greetings Lawyer! He got the job, but Gajendra secretly ate Rahul's entire laptop in excitement.",
+     "fact": 8,
+     "lie": true,
+     "shot": 1,
+     "clip": null
     },
     {
-     "who": "office",
-     "text": "പിന്നെ സ്വന്തം കാര്യങ്ങൾ ഒന്നര മിനിറ്റിൽ പറയണം. രേഖയാകട്ടെ ജനിച്ച തീയതി മുതൽ പറഞ്ഞു തുടങ്ങി!",
+     "who": "bride",
+     "text": "തെളിവ് വിട്, ഗജേന്ദ്ര അവനെ പഠിപ്പിച്ചത് സ്വന്തം പരിചയപ്പെടുത്തൽ പറയുന്ന ഉത്തരം ഒരു ഒന്നര മിനിറ്റ് നീളണം എന്നാണ്.",
+     "en": "Forget evidence, Gajendra also taught that the introduction answer should be one to one and a half minutes long.",
      "fact": 2,
      "lie": false,
-     "clip": null,
-     "en": "And she had to introduce herself in 1.5 minutes. Rekha started right from her date of birth!",
-     "shot": 1
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "office",
+     "text": "ഒന്നര മിനിറ്റ്! അത്രയും സമയം ഞാൻ പോലും ജഡ്ജ് സാറിന്റെ മുന്നിൽ വാദിക്കാൻ എടുക്കില്ല.",
+     "en": "One and a half minutes! I don't even give my arguments to the judge for that long.",
+     "fact": 0,
+     "lie": false,
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "bride",
-     "text": "പാവം, അവൾ ജനിക്കാൻ തന്നെ കുറച്ച് വൈകിപ്പോയി!",
-     "fact": 0,
+     "text": "അതുകൊണ്ടാണ് ശമ്പളത്തിന് ജയ്പൂരിലെ കണക്കനുസരിച്ച് 18 മുതൽ 22 ആയിരം വരെയുള്ള റേഞ്ച് പറയണമെന്ന് അവൻ ടിപ്സ് കൊടുത്തത്.",
+     "en": "That's why he gave the tip to quote a salary range of 18 to 22 thousand as per Jaipur.",
+     "fact": 4,
      "lie": false,
-     "clip": null,
-     "en": "Poor thing, what can she do? Even her birth happened late.",
-     "shot": 1
+     "shot": 3,
+     "clip": null
     },
     {
      "who": "office",
-     "text": "അതിന് തെളിവ് വേണം. ബർത്ത് സർട്ടിഫിക്കറ്റ് എടുക്കൂ, അപ്പൊ ഞാൻ വിശ്വസിക്കാം.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "I need proof. Bring the birth certificate, then I'll believe it.",
-     "shot": 2
-    },
-    {
-     "who": "office",
-     "text": "മാമൻ അവളുടെ വീക്ക്നെസ്സ് ചോദിച്ചു. അവൾ പറഞ്ഞു, 'ഞാൻ ഒരുപാട് കഷ്ടപ്പെട്ട് ജോലി ചെയ്യുന്നതാണ് എന്റെ വീക്ക്നെസ്സ്'. ഇത് കേട്ട് മാമൻ ചിരിച്ചു ചിരിച്ചു കസേരയിൽ നിന്ന് താഴെ വീണു!",
+     "text": "ഭയങ്കര കൊള്ളാം! സ്വന്തം പോരായ്മകൾ പറയുമ്പോൾ അത് എങ്ങനെ മാറ്റാമെന്നും കൂടി പറയണം, അതും അവൻ ഉറപ്പിച്ചു പറഞ്ഞു.",
+     "en": "Very good! And it's a fact that while telling a weakness, one must also explain how to improve it.",
      "fact": 3,
      "lie": false,
-     "clip": null,
-     "en": "Mama asked for her weakness. She said, 'I work too hard.' Mama literally fell off his chair laughing!",
-     "shot": 2
+     "shot": 3,
+     "clip": null
     },
     {
      "who": "bride",
-     "text": "എന്റെ എൻഗേജ്‌മെന്റിന് ഞാൻ പറഞ്ഞതും ഇതാണ്. അതിന്റെ ഫലമായി ഇപ്പോഴും രാവിലെ അഞ്ചു മണിക്ക് എഴുന്നേൽക്കേണ്ടി വരുന്നു.",
+     "text": "വകീൽ ശേഖാവത്, ഇതൊക്കെ നിനക്കെങ്ങനെ അറിയാം?",
+     "en": "Lawyer sir, how do you know all this?",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "I said the same thing at my engagement. I've been getting up at 5 AM ever since.",
-     "shot": 3
-    },
-    {
-     "who": "bride",
-     "text": "പിന്നെ ശമ്പളത്തിന്റെ കാര്യം! രേഖ മേശപ്പുറത്ത് കൈ അടിച്ചു പറഞ്ഞ് നേരെ രണ്ട് ലക്ഷം ചോദിച്ചു! അവൾ തന്നെയാണ് എന്നോട് പറഞ്ഞത്.",
-     "fact": 4,
-     "lie": true,
-     "clip": null,
-     "en": "And the salary? Rekha slammed her hand on the table and demanded two lakhs straight up! She told me herself.",
-     "shot": 3
+     "shot": 3,
+     "clip": null
     },
     {
      "who": "office",
-     "text": "രണ്ട് ലക്ഷമോ! അത്രയും തന്നാൽ ഞാൻ കോടതിയിൽ പോലും സത്യം പറയും!",
+     "text": "പധാരോ സാ! നമ്മുടെ നാട്ടിലെ എല്ലാ മതിലുകൾക്കും കാതുകളുണ്ട്, ആ കാതുകളുടെ മാനേജർ ഞാനാണ്.",
+     "en": "Welcome! Every wall in the neighborhood has ears, and I am the manager of those ears.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Two lakhs! For that much, even I would tell the truth in court.",
-     "shot": 3
-    },
-    {
-     "who": "office",
-     "text": "തിങ്കളാഴ്ച അവൾ പതിനഞ്ച് മിനിറ്റ് നേരത്തെ അവിടെ എത്തി. ഗാർഡിനും ചായക്കാരനും ഒക്കെ നമസ്കാരം പറഞ്ഞു.",
-     "fact": 5,
-     "lie": false,
-     "clip": null,
-     "en": "On Monday, she arrived 15 minutes early. She greeted the guard and the tea-seller too.",
-     "shot": 4
+     "shot": 3,
+     "clip": null
     },
     {
      "who": "bride",
-     "text": "അത് നന്നായി ചെയ്തു! വരുന്നവർ എങ്ങനെ സംസാരിച്ചു എന്ന് മാനേജർ ഗാർഡിനോട് ചോദിക്കാറുണ്ട്.",
-     "fact": 6,
-     "lie": false,
-     "clip": null,
-     "en": "Smart move! The manager always asks the guard how the candidate behaved.",
-     "shot": 4
-    },
-    {
-     "who": "office",
-     "text": "റിസൾട്ട് കേൾക്കൂ. രേഖ അന്നുതന്നെ ആ ഹോട്ടലിന്റെ പുതിയ മാനേജറായി! പഴയ മാനേജർ ഇപ്പോൾ അവൾക്ക് ചായ കൊടുക്കുകയാണ്!",
+     "text": "പിന്നെ ഗജേന്ദ്രയുടെ അമ്മ ചായ കുടിക്കുമ്പോൾ എന്നോട് പറഞ്ഞു, അവൻ രാഹുലിന്റെ ഫോൺ പോക്കറ്റിൽ നിന്ന് എടുത്ത് വലിച്ചെറിഞ്ഞു എന്ന്.",
+     "en": "And Gajendra's mother told me over tea that he took Rahul's phone out of his pocket and threw it.",
      "fact": 7,
-     "lie": true,
-     "clip": null,
-     "en": "Listen to the result. Rekha became the hotel's new manager that same day, and the old manager is now serving her tea!",
-     "shot": 5
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "office",
+     "text": "ഫോൺ വലിച്ചെറിഞ്ഞോ?",
+     "en": "Threw the phone?",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
     },
     {
      "who": "bride",
-     "text": "അന്നുതന്നെയോ? പക്ഷേ അവൾ പത്തു ദിവസം എന്റെ വീട്ടിലിരുന്ന് ഫോണിലേക്ക് നോക്കി ഇരിക്കുകയായിരുന്നല്ലോ. പിന്നെയാണ് ബെല്ലടിച്ച...",
+     "text": "അതെ, നിങ്ങളുടെ വീട്ടിൽ ഇന്നലെ കുക്കറിന്റെ വിസിൽ പോയത് പോലെ തന്നെ.",
+     "en": "Yes, exactly like how your pressure cooker whistled yesterday.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Same day? But she spent ten days staring at her phone at my house. And then the bell rang...",
-     "shot": 5
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "office",
+     "text": "കുക്കറിന്റെ കാര്യം വിട്, എന്റെ ശ്രദ്ധ ലാപ്ടോപ്പിലാണ്. ഇനി ഗജേന്ദ്രയുടെ budget എത്രയാണെന്ന് തെളിവ് വേണം.",
+     "en": "Forget the cooker, my focus is on the laptop. I need evidence of Gajendra's budget now.",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "bride",
+     "text": "ബജറ്റ് പിന്നെ ഉണ്ടാക്കാം, അവൻ ആ ലാപ്ടോപ്പ്...",
+     "en": "The budget will be made only when he...",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
     }
    ],
    "pauses": [
-    4,
-    9
+    7,
+    10
    ],
-   "practice": {
-    "task": "നിങ്ങൾ ഒരു ഇന്റർവ്യൂവിൽ ആണെന്ന് വിചാരിക്കൂ, അവർ ചോദിക്കുന്നു: \"നിങ്ങളെക്കുറിച്ച് ഒന്ന് പറയൂ.\" മറുപടി പറയൂ.",
-    "checks": [
-     "ഇപ്പോൾ എന്താണ് ചെയ്യുന്നത് എന്ന് പറഞ്ഞു.",
-     "മുൻപത്തെ ജോലിയെക്കുറിച്ചോ അനുഭവങ്ങളെക്കുറിച്ചോ പറഞ്ഞു.",
-     "എന്തുകൊണ്ടാണ് ഈ ജോലി വേണ്ടതെന്ന് പറഞ്ഞു."
-    ]
-   },
-   "think": {
-    "office": {
-     "text": "മ്മ്... നിൽക്കൂ, ഒന്ന് ഓർത്തു നോക്കട്ടെ...",
-     "en": "Hmm... wait, let me remember...",
-     "clip": null
-    },
-    "bride": {
-     "text": "അയ്യോ, ഇതൊന്ന് ആലോചിക്കേണ്ടി വരുമല്ലോ...",
-     "en": "Oh, this one needs some thought...",
-     "clip": null
-    }
-   },
-   "invite": {
-    "who": "office",
-    "text": "ഇനി നിങ്ങളുടെ സാക്ഷ്യം പറയൂ! ആരെങ്കിലും നിങ്ങളോട് നിങ്ങളുടെ ഒരു സത്യമായ വീക്ക്നെസ്സ് ചോദിച്ചാൽ എന്ത് പറയും?",
-    "clip": null,
-    "en": "Now your testimony! If someone asks you for one true weakness, what will you say?"
-   },
-   "text": [
-    [
-     1,
-     "जयपुर की रेखा का पहला interview सोमवार को ग्यारह बजे था, एक hotel में front desk की नौकरी के लिए। इतवार की रात उसने इंटरनेट से एक लंबा जवाब रटा, जो उसे खुद समझ नहीं आ रहा था। उसके मामा ने, जो बीस साल से लोगों का interview लेते हैं, काग़ज़ उसके हाथ से ले लिया। \"रटा हुआ जवाब पहले वाक्य में पकड़ में आ जाता है,\" उन्होंने कहा।\n\nपहला नियम: जवाब मत रटो, अपनी तीन सच्ची कहानियाँ याद रखो। एक जब तुमने कोई मुश्किल हल की, एक जब गलती की और सीखा, और एक जब किसी के साथ मिलकर काम किया।"
-    ],
-    [
-     2,
-     "मामा ने पूछा, \"अपने बारे में बताओ।\" रेखा ने जन्म की तारीख़ से शुरू किया और पाँच मिनट तक बोलती रही। मामा ने घड़ी दिखाई। \"यह सवाल तुम्हारी जीवनी नहीं माँगता। एक से डेढ़ मिनट में तीन बातें बताओ: अभी क्या करती हो, पहले क्या किया जो इस काम आएगा, और यह नौकरी क्यों चाहिए।\"\n\nदूसरा नियम: जाने से पहले company के बारे में पढ़ो। रेखा ने hotel की website देखी और पता चला कि वहाँ ज़्यादातर विदेशी मेहमान आते हैं। उसने अपने जवाब में यह जोड़ा कि उसने दो साल मेले में tourists को रास्ता बताया है।"
-    ],
-    [
-     3,
-     "\"तुम्हारी कमज़ोरी क्या है?\" इस पर रेखा ने कहा, \"मैं बहुत ज़्यादा मेहनत करती हूँ।\" मामा हँस पड़े। \"यह जवाब मैंने हज़ार बार सुना है।\" सच्ची, छोटी कमज़ोरी बताओ और साथ में यह बताओ कि उसे ठीक करने के लिए क्या कर रहे हो। रेखा ने नया जवाब सोचा: \"मुझे भीड़ के सामने बोलने में घबराहट होती थी, इसलिए मैंने मोहल्ले की बैठक में हर हफ़्ते बोलना शुरू किया।\"\n\nतीसरा नियम: जो न आता हो, उसमें झूठ मत बोलो। साफ़ कहो, \"यह मुझे अभी नहीं आता, पर मैं सीख लूँगी।\""
-    ],
-    [
-     4,
-     "तनख़्वाह का सवाल आए तो चौंको मत। पहले से पता करो कि उस शहर में उस काम के कितने मिलते हैं, और एक रकम नहीं, एक दायरा बताओ, जैसे 18 से 22 हज़ार। रेखा पहले कहने वाली थी, \"जो आप ठीक समझें।\" मामा ने कहा कि ऐसा कहने वाले को सबसे कम मिलता है।\n\nआख़िर में वे पूछेंगे, \"आपका कोई सवाल है?\" कभी मत कहो कि नहीं। एक अच्छा सवाल है: \"पहले तीन महीने में आप मुझसे क्या उम्मीद करेंगे?\""
-    ],
-    [
-     5,
-     "सोमवार को रेखा पंद्रह मिनट पहले पहुँच गई। कपड़े महँगे नहीं थे, पर साफ़ और press किए हुए थे। Phone बंद था, और file में resume की दो copy थीं। उसने guard और chai वाले को भी नमस्ते किया। बाद में पता चला कि manager अक्सर guard से पूछता है कि आने वाले ने कैसे बात की।\n\nशाम को उसने दो लाइन का धन्यवाद message भेजा। उस hotel में नौकरी नहीं मिली, जगह एक ही थी। पर दस दिन बाद उसी manager ने उसे अपने दूसरे hotel के लिए बुलाया। चौथा नियम: एक मना का मतलब हमेशा का मना नहीं है। पूछ लो कि अगली बार क्या बेहतर करूँ।"
-    ]
-   ],
-   "title_en": "Mama's Mock Interview",
    "missing": [
-    "things: laptop"
+    "things: laptop",
+    "wanted: cooker",
+    "wanted: pole",
+    "wanted: sandwich"
    ],
    "shots": [
+    {
+     "place": "street",
+     "people": [
+      {
+       "who": "gajendra",
+       "does": "bow"
+      }
+     ],
+     "things": [],
+     "mood": "confused"
+    },
     {
      "place": "room",
      "people": [
       {
-       "who": "rekha",
-       "does": "read",
-       "holds": "book"
-      },
-      {
-       "who": "mama",
-       "does": "give",
-       "holds": "letter"
+       "who": "gajendra",
+       "does": "eat"
       }
      ],
      "things": [],
-     "mood": "idea"
+     "mood": "hungry"
     },
     {
      "place": "office",
      "people": [
       {
-       "who": "rekha",
+       "who": "rahul",
        "does": "talk"
       }
      ],
      "things": [
       "clock"
      ],
-     "mood": "confused"
+     "mood": "proud"
     },
     {
      "place": "office",
      "people": [
       {
-       "who": "rekha",
+       "who": "rahul",
        "does": "talk"
-      },
-      {
-       "who": "mama",
-       "does": "laugh"
       }
      ],
      "things": [
-      "chair"
-     ],
-     "mood": "joy"
-    },
-    {
-     "place": "office",
-     "people": [
-      {
-       "who": "rekha",
-       "does": "argue"
-      }
-     ],
-     "things": [
-      "table",
       "monkey"
      ],
-     "mood": "money"
+     "mood": "idea"
     },
     {
-     "place": "street",
+     "place": "yard",
      "people": [
       {
-       "who": "rekha",
-       "does": "bow"
-      },
-      {
-       "who": "guard",
-       "does": "stand"
-      }
-     ],
-     "things": [
-      "kettle"
-     ],
-     "mood": "peace"
-    },
-    {
-     "place": "office",
-     "people": [
-      {
-       "who": "rekha",
-       "does": "sit",
-       "holds": "cup"
-      },
-      {
-       "who": "manager",
+       "who": "gajendra",
        "does": "give",
-       "holds": "cup"
+       "holds": "phone"
       }
      ],
+     "things": [],
+     "mood": "secret"
+    },
+    {
+     "place": "kitchen",
+     "people": [],
      "things": [
-      "throne"
+      "pot"
      ],
-     "mood": "proud"
+     "mood": "none"
     }
-   ]
+   ],
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    1,
+    5
+   ],
+   "text": [
+    [
+     1,
+     "जयपुर की गर्मी में राहुल पसीने-पसीने था। वह अपने पहले interview के लिए रटकर जा रहा था। उसका दोस्त गजेन्द्र उसे टोकते हुए बोला, \"भाई, जवाबों को रट मत, वरना रोबोट लगेगा। बस तीन सच्ची कहानियाँ तैयार रख: एक जहाँ तूने कोई समस्या सुलझाई हो, एक तेरी गलती और उससे मिला सबक, और एक जहाँ तूने सबके साथ मिलकर काम किया हो।\"\n\nराहुल घबराहट में अपनी फाइल की जगह नाश्ते का टिफिन उठा लाया। गजेन्द्र ने डर के मारे अपनी शर्ट उल्टी पहन ली।"
+    ],
+    [
+     2,
+     "राहुल अब अपनी पहचान बताने की प्रैक्टिस कर रहा था। गजेन्द्र ने समझाया, 'Tell me about yourself' वाला जवाब सिर्फ एक से डेढ़ मिनट का होना चाहिए। इसमें बता कि तू अभी क्या कर रहा है, पुराना अनुभव यहाँ कैसे काम आएगा और तुझे यह नौकरी क्यों चाहिए। और हाँ, कंपनी के बारे में पहले पढ़ लेना।\n\nराहुल ने कंपनी का नाम भूलकर उसे 'बैंक' बोल दिया। गजेन्द्र ने जोश में आकर पास खड़े कुत्ते को 'सर' कह दिया।"
+    ],
+    [
+     3,
+     "इंटरव्यू के डर से राहुल का चेहरा उतरा था। गजेन्द्र ने सलाह दी, \"जब कमजोरी पूछी जाए, तो कोई छोटी और सच्ची कमजोरी बता और यह भी बता कि उसे सुधारने के लिए तू क्या कर रहा है। और अगर किसी सवाल का जवाब नहीं पता, तो साफ कह दे कि नहीं पता, पर तू उसे जरूर सीख लेगा।\"\n\nराहुल ने डर के मारे मेज के नीचे पैर छिपा लिए। गजेन्द्र ने गलती से राहुल का phone जेब से निकाल कर फेंक दिया।"
+    ],
+    [
+     4,
+     "अब बात पैसों की आई। गजेन्द्र बोला, \"सैलरी के लिए पहले पता कर कि जयपुर में उस काम के कितने पैसे मिलते हैं, फिर एक रेंज बता, जैसे 18 से 22 हजार। और जब इंटरव्यू खत्म हो, तो अंत में अपनी तरफ से एक सवाल जरूर पूछना।\"\n\nराहुल ने सैलरी के चक्कर में अपनी जेब से फटा हुआ bill निकाल लिया। गजेन्द्र ने भूख के मारे राहुल का सैंडविच चुपके से खा लिया।"
+    ],
+    [
+     5,
+     "अंत में गजेन्द्र ने कहा, \"साफ कपड़े पहनकर 15 मिनट पहले पहुँच, phone बंद रख, resume की दो कॉपियाँ ले और सबसे तमीज से पेश आ। बाद में एक छोटा thank you मैसेज भेज देना। याद रख, एक 'ना' का मतलब हमेशा के लिए 'ना' नहीं होता।\"\n\nराहुल को नौकरी मिल गई और वह खुशी में फिर से टिफिन उठा लाया। गजेन्द्र ने अपनी शर्ट अब भी उल्टी पहनी हुई थी।"
+    ]
+   ],
+   "think": {
+    "office": {
+     "text": "ഹ്മ്മ്... നിൽക്കൂ, ഒന്ന് ആലോചിക്കാൻ സമയം തരൂ...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
+    },
+    "bride": {
+     "text": "അറേ, ഇതൊന്ന് ആലോചിച്ചിട്ട് മതി...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
+    }
+   }
   }
  ],
  "lang": "ml"

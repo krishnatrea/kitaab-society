@@ -8,163 +8,101 @@
  "from": "bn",
  "scenes": [
   {
-   "title": "An elephant in the bag!",
-   "about": "So, in a little lane in Kolkata, there's this five-year-old girl Mini—honestly, she doesn't shut up for a second! She becomes best buds with this tall Kabuliwala named Rehmat. But Mini's mother? She absolutely hated this friendship.",
-   "style": "kalighat",
-   "folk": true,
-   "mohalla": "",
-   "mohalla_en": "",
-   "pages": [
-    184,
-    194
-   ],
-   "tellers": [
-    "old_woman",
-    "man"
-   ],
-   "know": {
-    "old_woman": "सामने वाली खिड़की से गली का सब दिखता है",
-    "man": "मिनी के पिता के साथ रोज़ अख़बार पढ़ते हैं"
-   },
+   "title": "Mini and the Cabuliwala",
+   "title_en": "Mini and the Kabuliwala",
+   "about": "A little girl named Mini and a dry fruit seller named Rahamat form a very strange friendship. Rahamat goes to jail because of a fight and returns years later on the day of Mini's wedding. In the end, Mini's father gives him money to send him to his own daughter.",
    "cast": {
     "mini": {
      "name": "Mini",
-     "kaun": "पाँच साल की बातूनी बच्ची",
+     "kaun": "लेखक की बेटी",
      "look": "girl",
      "colour": 0
     },
-    "rahmat": {
-     "name": "Rehmat",
-     "kaun": "काबुल से आया मेवे वाला",
-     "look": "merchant",
+    "father": {
+     "name": "The writer",
+     "kaun": "मिनी के पिता",
+     "look": "man",
      "colour": 1
     },
-    "baba": {
-     "name": "Mini's Baba",
-     "kaun": "लेखक, मिनी के पिता",
-     "look": "man",
+    "mother": {
+     "name": "Mini's mother",
+     "kaun": "लेखक की पत्नी",
+     "look": "woman",
      "colour": 2
     },
-    "maa": {
-     "name": "Mini's Maa",
-     "kaun": "हर बात से डरने वाली",
-     "look": "woman",
+    "rahmat": {
+     "name": "Rahamat",
+     "kaun": "काबुली मेवावाला",
+     "look": "merchant",
      "colour": 3
     }
    },
    "facts": [
     {
      "id": 1,
-     "fact": "Khiroda thakuma: Mini was convinced that the Kabuliwala had a few live children hidden in his bag.",
-     "rumour": null,
+     "fact": "There was a running joke between Mini and Rahamat that there was an elephant in Rahamat's bag.",
+     "fact_en": "Mini and Rahmat had a joke that there was an elephant in Rahmat's bag.",
+     "rumour": "Rahamat actually used to hide a small elephant inside his bag.",
+     "rumour_en": "Rahmat actually kept a small elephant hidden in his bag.",
      "book": {
-      "page": 185,
-      "mark": "कि उस झोले के भीतर खोजने पर उसके जैसे दो-चार जीवित मानव बच्चे मिल सकते",
-      "text": "लेकिन, मिनी की चीख सुनकर जैसे ही काबुलीवाला मुस्कुराकर मुड़ा और हमारे घर की ओर आने लगा, वैसे ही वह हाँफते हुए घर के अंदर भाग गई, उसका अब कोई निशान नहीं दिख रहा था। उसके मन में एक अंधविश्वास जैसा था कि उस झोले के भीतर खोजने पर उसके जैसे दो-चार जीवित मानव बच्चे मिल सकते हैं।"
-     },
-     "fact_en": "Mini feared the Kabuliwala had a few live children in his bag.",
-     "rumour_en": null
+      "page": 187,
+      "mark": "रहमत बिना ज़रूरत का एक चंद्रबिंदु जोड़कर हँसते हुए उत्तर देता, \"हाँथी।",
+      "text": "रहमत बिना ज़रूरत का एक चंद्रबिंदु जोड़कर हँसते हुए उत्तर देता, \"हाँथी।\""
+     }
     },
     {
      "id": 2,
-     "fact": "Ghosh babu: Rehmat used to tell her there was an elephant in there, and they both used to laugh their heads off.",
-     "rumour": null,
+     "fact": "Mini's mother was scared that Rahamat would kidnap the kids and run away.",
+     "fact_en": "Mini's mother feared that Rahmat kidnaps children.",
+     "rumour": "Mini's mother hatched a plot to get Rahamat caught by the police.",
+     "rumour_en": "Mini's mother conspired to get Rahmat arrested by the police.",
      "book": {
-      "page": 187,
-      "mark": "अर्थात् उसकी झोली के भीतर एक हाथी है",
-      "text": "अर्थात् उसकी झोली के भीतर एक हाथी है, यही उसके परिहास का सूक्ष्म अर्थ था। बहुत अधिक सूक्ष्म था, यह नहीं कहा जा सकता, फिर भी इस परिहास में दोनों ही काफी कौतुक अनुभव करते थे— और शरद ऋतु की सुबह में एक वयस्क और एक नाबालिग बच्चे की सरल हँसी देखकर मुझे भी अच्छा लगता था।"
-     },
-     "fact_en": "Rehmat used to say there was an elephant in the bag, and they both laughed a lot.",
-     "rumour_en": null
+      "page": 188,
+      "mark": "एक विशाल काबुली के लिए एक छोटे बच्चे को चुराकर ले जाना क्या बिल्कुल असंभव है",
+      "text": "रहमत काबुलीवाले के बारे में वह पूरी तरह निश्चिंत नहीं थीं। उस पर विशेष नजर रखने के लिए उन्होंने मुझसे बार-बार अनुरोध किया था। जब मैंने उनके संदेह को हँसकर टालने की कोशिश की, तो उन्होंने क्रमवार मुझसे कुछ सवाल किए, \"क्या कभी किसी का बच्चा चोरी नहीं होता? क्या काबुल देश में दास-व्यापार प्रचलित नहीं है? एक विशाल काबुली के लिए एक छोटे बच्चे को चुराकर ले जाना क्या बिल्कुल असंभव है?\""
+     }
     },
     {
      "id": 3,
-     "fact": "Khiroda thakuma: Mini's mother kept worrying if children ever get kidnapped these days.",
-     "rumour": null,
+     "fact": "Rahamat stabbed a person with a knife for not returning borrowed money.",
+     "fact_en": "Rahmat stabbed a man who refused to return a loan.",
+     "rumour": "Rahamat attacked a neighbour for no reason at all.",
+     "rumour_en": "Rahmat attacked a neighbor without any reason.",
      "book": {
-      "page": 188,
-      "mark": "क्या कभी किसी का बच्चा चोरी नहीं होता",
-      "text": "रहमत काबुलीवाले के बारे में वह पूरी तरह निश्चिंत नहीं थीं। उस पर विशेष नजर रखने के लिए उन्होंने मुझसे बार-बार अनुरोध किया था। जब मैंने उनके संदेह को हँसकर टालने की कोशिश की, तो उन्होंने क्रमवार मुझसे कुछ सवाल किए, \"क्या कभी किसी का बच्चा चोरी नहीं होता? क्या काबुल देश में दास-व्यापार प्रचलित नहीं है? एक विशाल काबुली के लिए एक छोटे बच्चे को चुराकर ले जाना क्या बिल्कुल असंभव है?\""
-     },
-     "fact_en": "Mini's mother used to ask if children ever get stolen.",
-     "rumour_en": null
+      "page": 189,
+      "mark": "झूठ बोलकर उसने उस कर्ज से इनकार कर दिया और इसी बात पर बहस करते-करते रहमत ने उसे चाकू मार दिया।",
+      "text": "कुछ उससे और कुछ रहमत से सुनकर पता चला कि हमारे पड़ोस का एक व्यक्ति रामपुरी चादर के लिए रहमत से कुछ उधार लिया था— झूठ बोलकर उसने उस कर्ज से इनकार कर दिया और इसी बात पर बहस करते-करते रहमत ने उसे चाकू मार दिया।"
+     }
     },
     {
      "id": 4,
-     "fact": "Ghosh babu: Some man refused to pay for a bedsheet, and in the fight, Rehmat stabbed him.",
-     "rumour": "Khiroda thakuma: That's why Rehmat was caught—for stealing a bedsheet from someone's home.",
+     "fact": "Rahamat had to stay in jail for a few years for the crime of causing serious injury.",
+     "fact_en": "Rahmat had to spend some years in prison for causing serious injury.",
+     "rumour": "Rahamat was sentenced to life imprisonment and has come back after escaping.",
+     "rumour_en": "Rahmat was sentenced to life imprisonment and has escaped.",
      "book": {
-      "page": 189,
-      "mark": "रामपुरी चादर के लिए रहमत से कुछ उधार लिया था",
-      "text": "कुछ उससे और कुछ रहमत से सुनकर पता चला कि हमारे पड़ोस का एक व्यक्ति रामपुरी चादर के लिए रहमत से कुछ उधार लिया था— झूठ बोलकर उसने उस कर्ज से इनकार कर दिया और इसी बात पर बहस करते-करते रहमत ने उसे चाकू मार दिया।"
-     },
-     "fact_en": "A man refused to pay for a bedsheet, and in the fight, Rehmat stabbed him.",
-     "rumour_en": "Rehmat was arrested because he stole a bedsheet from someone's house.",
-     "true_shot": {
-      "place": "street",
-      "people": [
-       {
-        "who": "rahmat",
-        "does": "argue",
-        "holds": "knife"
-       }
-      ],
-      "things": [],
-      "mood": "fight"
-     },
-     "lie_shot": {
-      "place": "street",
-      "people": [
-       {
-        "who": "rahmat",
-        "does": "walk"
-       }
-      ],
-      "things": [],
-      "mood": "sad"
+      "page": 190,
+      "mark": "गंभीर चोट पहुँचाने के अपराध में रहमत को कुछ वर्षों का कारावास हुआ।",
+      "text": "गंभीर चोट पहुँचाने के अपराध में रहमत को कुछ वर्षों का कारावास हुआ।"
      }
     },
     {
      "id": 5,
-     "fact": "Ghosh babu: Even with his hands tied, Rehmat joked with Mini that he was heading to his in-laws.",
-     "rumour": null,
-     "book": {
-      "page": 190,
-      "mark": "जाओगे?”\n\nरहमत हँसकर बोला, “वहीं जा रहा",
-      "text": "रहमत का चेहरा पल भर में उत्सुकता भरी मुस्कान से खिल उठा। उसके कंधे पर आज झोला नहीं था, इसलिए झोले के बारे में उनकी आदत के अनुसार चर्चा नहीं हो सकी। मिनी ने सीधे उससे पूछा, “तुम ससुराल जाओगे?”\n\nरहमत हँसकर बोला, “वहीं जा रहा हूँ।”"
-     },
-     "fact_en": "Even with his hands tied, Rehmat smiled at Mini and said he was going to his in-laws.",
-     "rumour_en": null
-    },
-    {
-     "id": 6,
-     "fact": "Khiroda thakuma: After all these years, Rehmat returned exactly on the day of Mini's wedding.",
-     "rumour": null,
-     "book": {
-      "page": 191,
-      "mark": "है। आज मेरी मिनी का विवाह",
-      "text": "मेरे कमरे में आज रात खत्म होते ही शहनाई बज रही है। वह बाँसुरी जैसे मेरे सीने की पसलियों के बीच से रो-रोकर बज रही है। करुण भैरवी रागिनी में वह मेरे आसन्न विछोह के दर्द को शरद की धूप के साथ समस्त विश्व-जगत में व्याप्त कर रही है। आज मेरी मिनी का विवाह है।"
-     },
-     "fact_en": "Rehmat returned years later on the day of Mini's wedding.",
-     "rumour_en": null
-    },
-    {
-     "id": 7,
-     "fact": "Ghosh babu: Rehmat had a paper with him—a little handprint of his own daughter on it.",
-     "rumour": "Khiroda thakuma: Rehmat had kept Mini's Baba's old debt paper tucked close to his heart.",
+     "fact": "Rahamat used to keep a handprint of his daughter on a piece of paper and keep it with him.",
+     "fact_en": "Rahmat kept a paper with the imprint of his daughter's hand with him.",
+     "rumour": "Rahamat had a very expensive picture of his daughter.",
+     "rumour_en": "Rahmat had an expensive photograph of his daughter.",
      "book": {
       "page": 192,
-      "mark": "दिया।\n\nदेखा कि कागज पर एक छोटे हाथ की छाप",
-      "text": "ऐसा कहकर उसने अपने बड़े ढीले कुर्ते के भीतर हाथ डालकर सीने के पास कहीं से एक टुकड़ा गंदा कागज निकाला। बहुत सावधानी से तह खोलकर दोनों हाथों से मेरी मेज पर फैला दिया।\n\nदेखा कि कागज पर एक छोटे हाथ की छाप है। फोटोग्राफ नहीं, तेल चित्र नहीं, हाथ में थोड़ी कालिख लगाकर कागज पर उसका निशान ले लिया गया है। बेटी की इस स्मृति-चिह्न को सीने से लगाकर रहमत हर साल कोलकाता की सड़कों पर मेवे बेचने आता है—मानो उस कोमल"
+      "mark": "कागज पर एक छोटे हाथ की छाप है।",
+      "text": "देखा कि कागज पर एक छोटे हाथ की छाप है। फोटोग्राफ नहीं, तेल चित्र नहीं, हाथ में थोड़ी कालिख लगाकर कागज पर उसका निशान ले लिया गया है। बेटी की इस स्मृति-चिह्न को सीने से लगाकर रहमत हर साल कोलकाता की सड़कों पर मेवे बेचने आता है—मानो उस कोमल"
      },
-     "fact_en": "Rehmat had a piece of paper with the tiny handprint of his own daughter.",
-     "rumour_en": "Rehmat had hidden the writer's old debt note close to his chest.",
      "true_shot": {
-      "place": "room",
+      "place": "jail",
       "people": [
        {
         "who": "rahmat",
-        "does": "think",
+        "does": "read",
         "holds": "letter"
        }
       ],
@@ -172,179 +110,324 @@
       "mood": "love"
      },
      "lie_shot": {
-      "place": "room",
+      "place": "jail",
       "people": [
        {
-        "who": "baba",
-        "does": "cry",
-        "holds": "letter"
-       },
-       {
         "who": "rahmat",
-        "does": "give",
+        "does": "read",
         "holds": "letter"
        }
       ],
       "things": [],
+      "mood": "love"
+     }
+    },
+    {
+     "id": 6,
+     "fact": "On the day of Mini's wedding, Rahamat came to meet her, but Mini had changed by then.",
+     "fact_en": "Rahmat came to meet Mini on her wedding day, but Mini had changed.",
+     "rumour": "Mini recognized Rahamat the moment she saw him and joked around with him a lot.",
+     "rumour_en": "Mini recognized Rahmat immediately and joked with him a lot.",
+     "book": {
+      "page": 193,
+      "mark": "मिनी अब ससुराल का अर्थ समझती है, अब वह पहले की तरह उत्तर नहीं दे पाई",
+      "text": "मिनी अब ससुराल का अर्थ समझती है, अब वह पहले की तरह उत्तर नहीं दे पाई—रहमत का प्रश्न सुनकर शर्म से लाल होकर उसने मुँह फेर लिया। काबुलीवाले से मिनी की जिस दिन पहली मुलाकात हुई थी, मुझे उस दिन की बात याद आई। मन कुछ व्यथित हो उठा।"
+     },
+     "true_shot": {
+      "place": "room",
+      "people": [
+       {
+        "who": "mini",
+        "does": "stand"
+       },
+       {
+        "who": "rahmat",
+        "does": "stand"
+       }
+      ],
+      "things": [],
       "mood": "sad"
+     },
+     "lie_shot": {
+      "place": "street",
+      "people": [
+       {
+        "who": "mini",
+        "does": "laugh"
+       },
+       {
+        "who": "rahmat",
+        "does": "talk"
+       }
+      ],
+      "things": [],
+      "mood": "joy"
+     }
+    },
+    {
+     "id": 7,
+     "fact": "The writer cut down his wedding expenses and gave the money to Rahamat so he could go to his own daughter.",
+     "fact_en": "The author gave money to Rahmat by cutting wedding expenses so he could go to his daughter.",
+     "rumour": "The writer gave Rahamat money to clear his old pending dues.",
+     "rumour_en": "The author gave money to Rahmat to settle his old debts.",
+     "book": {
+      "page": 193,
+      "mark": "रहमत, तुम अपने देश अपनी बेटी के पास लौट जाओ",
+      "text": "मैंने एक नोट लेकर उसे दिया। कहा, \"रहमत, तुम अपने देश अपनी बेटी के पास लौट जाओ; तुम्हारे मिलन के सुख से मेरी मिनी का कल्याण हो।\""
      }
     }
    ],
+   "practice": null,
    "lies": [
-    4,
-    7
+    5,
+    6
    ],
+   "tellers": [
+    "old_woman",
+    "man"
+   ],
+   "know": {},
+   "style": "kalighat",
+   "folk": true,
+   "invite": {
+    "who": "man",
+    "text": "Hey, you listen too! Is there anyone in your house who helps without taking money?",
+    "en": "Hey, you listen too! Is there anyone in your house who helps without expecting money?",
+    "clip": null
+   },
    "lines": [
     {
-     "who": "man",
-     "text": "Khiroda thakuma: Ghosh babu, did you hear? The writer babu's daughter, Mini, ran away terrified of that Kabuliwala! She actually thought he had two or four live children stuffed in his bag!",
-     "fact": 1,
-     "lie": false,
-     "clip": null,
-     "en": "Thakuma, the writer's daughter Mini ran away terrified of the Kabuliwala! She thought he had a few live kids in his bag.",
-     "shot": 0
-    },
-    {
      "who": "old_woman",
-     "text": "Ghosh babu: My goodness! I only carry betel leaf and medicine in my bag, and even then, kids are scared of me more than her!",
+     "text": "Oh Ghosh babu, did you hear? That friendship between Mini and the dry fruit seller Rahamat was so weird.",
+     "en": "Hey Ghosh Babu, heard? Mini and that nut-seller Rehmat had a strange friendship.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "I only carry betel leaf and medicine in my bag, yet kids are more scared of me than of him.",
-     "shot": 0
+     "shot": 0,
+     "clip": null
     },
     {
-     "who": "old_woman",
-     "text": "Khiroda thakuma: But then, the two of them became friends. Mini asks, 'What's in the bag?' and Rehmat says, 'An elephant!'",
+     "who": "man",
+     "text": "Not a friendship, it was tension! Mini's mother used to be scared that Rahamat would kidnap the kids and run away.",
+     "en": "Not friendship, it was tension! Mini's mother feared Rehmat kidnaps children.",
      "fact": 2,
      "lie": false,
-     "clip": null,
-     "en": "Then they became friends. Mini asks, 'What's in the bag?' Rehmat says, 'An elephant!'",
-     "shot": 1
+     "shot": 0,
+     "clip": null
     },
     {
-     "who": "man",
-     "text": "Ghosh babu: An elephant? Are baba, in one bag! Imagine how much he must be saving on travel fare!",
-     "fact": 0,
+     "who": "old_woman",
+     "text": "Who was kidnapping? Rahamat was just tempting Mini with the idea of an elephant inside his bag.",
+     "en": "Who was stealing? Rehmat just teased Mini that there was an elephant in his bag.",
+     "fact": 1,
      "lie": false,
-     "clip": null,
-     "en": "An elephant? Good lord, in one bag! Imagine how much he saves on travel fare.",
-     "shot": 1
+     "shot": 1,
+     "clip": null
     },
     {
      "who": "man",
-     "text": "Khiroda thakuma: But Mini's mother was terrified. She asks the Baba, 'Doesn't anyone ever get their children stolen?'",
+     "text": "An elephant? Oh god, how much budget would that need! By the way, Rahamat had also stabbed someone with a knife.",
+     "en": "Elephant? My god, imagine the budget for an elephant! By the way, Rehmat stabbed someone too.",
      "fact": 3,
      "lie": false,
-     "clip": null,
-     "en": "But Mini's mom is paranoid. She asks the writer, 'Doesn't anyone ever get their kids stolen?'",
-     "shot": 2
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "old_woman",
-     "text": "Ghosh babu: That woman is scared of a cockroach! At least the Kabuliwala greets her with a salaam.",
+     "text": "Not a knife, he must have just been waving his hand around.",
+     "en": "Not a knife, he must have just been waving his hand.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "She's scared of cockroaches! At least the Kabuliwala greets her politely.",
-     "shot": 2
-    },
-    {
-     "who": "old_woman",
-     "text": "Khiroda thakuma: I was sitting right there at the window when the police dragged Rehmat away, all tied up.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "I was right there at the window when the police dragged Rehmat away in handcuffs.",
-     "shot": 3
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "man",
-     "text": "Ghosh babu: Oh Maa! I heard it from the Baba and the newspaper—apparently, he stole a bedsheet from someone's house.",
+     "text": "Not a hand, he went straight to jail! He stayed inside for many years for the crime of causing serious injury.",
+     "en": "Not waving, he went straight to jail! Spent years inside for causing serious injury.",
      "fact": 4,
-     "lie": true,
-     "clip": null,
-     "en": "Oh my! I heard from the writer and the papers that he stole a bedsheet from someone's house.",
-     "shot": 3
+     "lie": false,
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "old_woman",
-     "text": "Khiroda thakuma: And get this—his hands were tied, but he still smiled at Mini and said, 'I'm just going to my in-laws' house!'",
+     "text": "What did he do in jail? I heard he kept a very expensive picture of his own daughter with him.",
+     "en": "What did he do in jail? I heard he kept a very expensive photo of his daughter.",
      "fact": 5,
-     "lie": false,
-     "clip": null,
-     "en": "And with his hands tied, he still smiled at Mini and said, 'I'm just heading to my in-laws!'",
-     "shot": 4
-    },
-    {
-     "who": "man",
-     "text": "Ghosh babu: Terrible! I never smiled that much when I was going to my in-laws.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Superb! I've never laughed that much on the way to my own in-laws.",
-     "shot": 4
-    },
-    {
-     "who": "old_woman",
-     "text": "Khiroda thakuma: He came back after years, and on what day? Mini's wedding day! The shehnai was already playing.",
-     "fact": 6,
-     "lie": false,
-     "clip": null,
-     "en": "He returned after years, and on what day? Mini's wedding! The shehnai was already playing.",
-     "shot": 5
-    },
-    {
-     "who": "man",
-     "text": "Ghosh babu: Crashing a wedding without an invite... now that's a talent my brother-in-law also has.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Crashing a wedding without an invite—my brother-in-law has that same 'talent'.",
-     "shot": 5
-    },
-    {
-     "who": "old_woman",
-     "text": "Khiroda thakuma: But listen, he had a piece of paper hidden inside his kurta, right near his chest. It was an old debt from the Baba!",
-     "fact": 7,
      "lie": true,
-     "clip": null,
-     "en": "But listen, he had a paper hidden in his kurta near his chest. An old debt from the writer!",
-     "shot": 6
+     "shot": 3,
+     "clip": null
     },
     {
      "who": "man",
-     "text": "Ghosh babu: A debt paper? But the Baba started crying the moment he saw it. I also cry when I see my bills, but not like that...",
+     "text": "An expensive picture! Oh god, today people manage with free filters. Such a useless expense!",
+     "en": "Expensive photo! These days people use free filters. Waste of money!",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "A debt note? But the writer burst into tears seeing it. I cry when I see my bills, but not like that...",
-     "shot": 6
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "old_woman",
+     "text": "Where did you get to know all this from?",
+     "en": "Where did you learn all this?",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "man",
+     "text": "My ears are very sharp, hey! I have the whole account of the neighbourhood.",
+     "en": "My ears are very sharp! I have the full account of the neighborhood.",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "old_woman",
+     "text": "I heard it myself from Mini's father. When Rahamat returned, Mini recognized him the moment she saw him.",
+     "en": "I heard it from Mini's father. When Rehmat returned, Mini recognized him instantly.",
+     "fact": 6,
+     "lie": true,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "man",
+     "text": "Recognized him? Terrible! Even after growing into such a big girl, she still remembered him.",
+     "en": "Recognized him? Amazing! She grew up but still remembered.",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "old_woman",
+     "text": "And listen, the writer cut down the expenses of his daughter's wedding and gave the money to Rahamat.",
+     "en": "And listen, the author cut down his daughter's wedding expenses to give Rehmat money.",
+     "fact": 7,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "man",
+     "text": "Cut the wedding budget? Oh mother! That's a huge risk, if the wife finds out then...",
+     "en": "Cut the wedding budget? Oh my! That's a huge risk, if the wife finds out...",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
     }
    ],
    "pauses": [
     5,
-    9
+    10
    ],
-   "practice": null,
-   "think": {
-    "old_woman": {
-     "text": "Ghosh babu: Hmm... wait, let me think for a second...",
-     "en": "Hmm... wait, let me remember...",
-     "clip": null
+   "missing": [
+    "places: mandap",
+    "wanted: elephant",
+    "wanted: handprint",
+    "wanted: photograph"
+   ],
+   "shots": [
+    {
+     "place": "street",
+     "people": [
+      {
+       "who": "mother",
+       "does": "think"
+      },
+      {
+       "who": "rahmat",
+       "does": "walk",
+       "holds": "bag"
+      }
+     ],
+     "things": [],
+     "mood": "fear"
     },
-    "man": {
-     "text": "Ghosh babu: Arre, I'll really have to think about this one...",
-     "en": "Oh, this one needs some thought...",
-     "clip": null
+    {
+     "place": "market",
+     "people": [
+      {
+       "who": "rahmat",
+       "does": "talk",
+       "holds": "bag"
+      },
+      {
+       "who": "mini",
+       "does": "wow"
+      }
+     ],
+     "things": [],
+     "mood": "joy"
+    },
+    {
+     "place": "jail",
+     "people": [
+      {
+       "who": "rahmat",
+       "does": "sit",
+       "holds": "knife"
+      }
+     ],
+     "things": [],
+     "mood": "fight"
+    },
+    {
+     "place": "jail",
+     "people": [
+      {
+       "who": "rahmat",
+       "does": "read",
+       "holds": "letter"
+      }
+     ],
+     "things": [],
+     "mood": "love"
+    },
+    {
+     "place": "street",
+     "people": [
+      {
+       "who": "mini",
+       "does": "laugh"
+      },
+      {
+       "who": "rahmat",
+       "does": "talk"
+      }
+     ],
+     "things": [],
+     "mood": "joy"
+    },
+    {
+     "place": "office",
+     "people": [
+      {
+       "who": "father",
+       "does": "give",
+       "holds": "money"
+      },
+      {
+       "who": "rahmat",
+       "does": "bow"
+      }
+     ],
+     "things": [],
+     "mood": "money"
     }
-   },
-   "invite": {
-    "who": "old_woman",
-    "text": "Khiroda thakuma: Ki re, you say something too! Tell me, who was that stranger you were scared of as a kid, who actually turned out to be a good person?",
-    "clip": null,
-    "en": "Hey, you say something too! Which stranger did you fear as a kid who turned out to be nice?"
-   },
+   ],
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    184,
+    194
+   ],
    "text": [
     [
      184,
@@ -391,121 +474,18 @@
      "इस पैसे को दान करने के कारण हिसाब से उत्सव-समारोह के एक-दो अंगों को हटाना पड़ा। जैसा मैंने सोचा था, वैसा बिजली की रोशनी नहीं जला सका, बैंड-बाजा भी नहीं आया, अंतःपुर में महिलाएँ बहुत असंतोष व्यक्त करने लगीं, लेकिन मंगल-ज्योति में मेरा शुभ उत्सव उज्ज्वल हो उठा।"
     ]
    ],
-   "title_en": "Elephant in the Bag",
-   "missing": [
-    "things: rope"
-   ],
-   "shots": [
-    {
-     "place": "street",
-     "people": [
-      {
-       "who": "mini",
-       "does": "run"
-      },
-      {
-       "who": "rahmat",
-       "does": "stand",
-       "holds": "bag"
-      }
-     ],
-     "things": [],
-     "mood": "fear"
+   "think": {
+    "old_woman": {
+     "text": "Hmm... wait, let me remember for a second...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
     },
-    {
-     "place": "street",
-     "people": [
-      {
-       "who": "mini",
-       "does": "laugh"
-      },
-      {
-       "who": "rahmat",
-       "does": "talk",
-       "holds": "bag"
-      }
-     ],
-     "things": [
-      "elephant"
-     ],
-     "mood": "joy"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "maa",
-       "does": "argue"
-      },
-      {
-       "who": "baba",
-       "does": "talk"
-      }
-     ],
-     "things": [],
-     "mood": "question"
-    },
-    {
-     "place": "street",
-     "people": [
-      {
-       "who": "rahmat",
-       "does": "walk"
-      }
-     ],
-     "things": [],
-     "mood": "sad"
-    },
-    {
-     "place": "street",
-     "people": [
-      {
-       "who": "rahmat",
-       "does": "laugh"
-      },
-      {
-       "who": "mini",
-       "does": "wow"
-      }
-     ],
-     "things": [],
-     "mood": "joy"
-    },
-    {
-     "place": "yard",
-     "people": [
-      {
-       "who": "rahmat",
-       "does": "stand"
-      },
-      {
-       "who": "mini",
-       "does": "dance"
-      }
-     ],
-     "things": [
-      "mandap"
-     ],
-     "mood": "joy"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "baba",
-       "does": "cry",
-       "holds": "letter"
-      },
-      {
-       "who": "rahmat",
-       "does": "give",
-       "holds": "letter"
-      }
-     ],
-     "things": [],
-     "mood": "sad"
+    "man": {
+     "text": "Oh, we will have to think about this...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
     }
-   ]
+   }
   }
  ],
  "lang": "en"

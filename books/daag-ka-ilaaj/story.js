@@ -7,326 +7,457 @@ window.STORY = {
  "unit": "page",
  "scenes": [
   {
-   "title": "साड़ी और माछेर झोल",
-   "about": "पूजा के दिन सोमा ने माँ की सफ़ेद सूती साड़ी पहनी, और उस पर हल्दी वाला झोल गिर गया। सोमा घबराकर गरम पानी उठाती है। मौसी हर दाग का अलग स्वभाव जानती हैं।",
-   "style": "kalighat",
-   "folk": true,
-   "mohalla": "",
-   "mohalla_en": "",
-   "pages": [
-    1,
-    5
-   ],
-   "tellers": [
-    "maid",
-    "tailor"
-   ],
-   "know": {
-    "maid": "सोमा के घर काम करती है, सब सामने हुआ",
-    "tailor": "सोमा की माँ की साड़ी का fall इन्हीं ने लगाया था"
-   },
+   "title": "दाग और धमाके",
+   "title_en": "Stains and Chaos",
+   "about": "सुमित अपने सफेद कुर्ते को दागों से बचाने की कोशिश करता है। उसकी बहन रिमझिम उसे दाग हटाने के सही तरीके सिखाती है। अंत में कुर्ता तो चमक जाता है, पर बबुआ फिर से गड़बड़ कर देता है।",
    "cast": {
-    "soma": {
-     "name": "सोमा",
-     "kaun": "जिसकी साड़ी पर झोल गिरा",
-     "look": "teen_girl",
+    "sumit": {
+     "name": "सुमित",
+     "kaun": "रिमझिम का छोटा भाई",
+     "look": "teen_boy",
      "colour": 0
     },
-    "mausi": {
-     "name": "मौसी",
-     "kaun": "सोमा की मौसी",
-     "look": "woman",
+    "rimjhim": {
+     "name": "रिमझिम",
+     "kaun": "सुमित की बड़ी बहन",
+     "look": "teen_girl",
      "colour": 1
     },
-    "bhai": {
-     "name": "सोमा का भाई",
-     "kaun": "मदद करने चला आया",
-     "look": "teen_boy",
+    "babua": {
+     "name": "बबुआ",
+     "kaun": "सुमित का पड़ोसी",
+     "look": "boy",
      "colour": 2
+    },
+    "mr_chatterjee": {
+     "name": "मिस्टर चटर्जी",
+     "kaun": "सुमित के पिता",
+     "look": "old_man",
+     "colour": 3
     }
    },
    "facts": [
     {
      "id": 1,
-     "fact": "दाग को साफ़ कपड़े से दबाकर सोखना चाहिए, रगड़ना नहीं।",
-     "rumour": null,
+     "fact": "खून, दूध और अंडे के दागों के लिए सिर्फ ठंडा पानी इस्तेमाल करना चाहिए।",
+     "fact_en": "Only cold water should be used for blood, milk, and egg stains.",
+     "rumour": "खून, दूध और अंडे के दागों के लिए उबलता हुआ गरम पानी चाहिए।",
+     "rumour_en": "Boiling hot water is needed for blood, milk, and egg stains.",
      "book": {
-      "page": 1,
-      "mark": "नियम: दाग लगते ही उसे साफ़ कपड़े से दबाकर सोखो, रगड़ो",
-      "text": "पहला नियम: दाग लगते ही उसे साफ़ कपड़े से दबाकर सोखो, रगड़ो मत। बाहर से अंदर की तरफ़ दबाओ, ताकि दाग फैले नहीं। दाग जितना ताज़ा, उतना आसान।"
-     },
-     "fact_en": "Stains should be blotted with a clean cloth, not rubbed.",
-     "rumour_en": null
+      "page": 2,
+      "mark": "खून, दूध और अंडे के दागों के लिए सिर्फ ठंडा पानी चाहिए",
+      "text": "चाशनी तो हट गई, लेकिन तभी सुमित के हाथ से अंडा और दूध वाली मिठाई गिरी। सुमित गरम पानी लाने भागा, पर रिमझिम ने उसे रोका, \"पागल हो? खून, दूध और अंडे के दागों के लिए सिर्फ ठंडा पानी चाहिए, गरम पानी से तो ये पक्के हो जाते हैं। और अगर तेल या घी गिर जाए, तो पंद्रह मिनट तक टैलकम पाउडर या बेसन डालो, फिर डिश सोप से धो लो।\""
+     }
     },
     {
      "id": 2,
-     "fact": "ख़ून, दूध और अंडे के दाग पर ठंडा पानी डालते हैं।",
-     "rumour": null,
+     "fact": "तेल या घी के दाग पर पंद्रह मिनट तक टैलकम पाउडर या बेसन डालकर फिर डिश सोप से धोना चाहिए।",
+     "fact_en": "For oil or ghee stains, apply talcum powder or gram flour for fifteen minutes, then wash with dish soap.",
+     "rumour": "तेल या घी के दाग पर पंद्रह मिनट तक शहद लगाकर धोना चाहिए।",
+     "rumour_en": "For oil or ghee stains, apply honey for fifteen minutes and then wash.",
      "book": {
       "page": 2,
-      "mark": "है। ख़ून, दूध और अंडे के दाग पर हमेशा ठंडा पानी",
-      "text": "मौसी ने समझाया कि हर दाग का स्वभाव अलग होता है। ख़ून, दूध और अंडे के दाग पर हमेशा ठंडा पानी डालो। गरम पानी से ये पक जाते हैं और कपड़े से चिपक जाते हैं, जैसे अंडा पकने पर सख़्त हो जाता है।"
-     },
-     "fact_en": "Use cold water for blood, milk, and egg stains.",
-     "rumour_en": null
+      "mark": "तेल या घी गिर जाए, तो पंद्रह मिनट तक टैलकम पाउडर या बेसन डालो",
+      "text": "चाशनी तो हट गई, लेकिन तभी सुमित के हाथ से अंडा और दूध वाली मिठाई गिरी। सुमित गरम पानी लाने भागा, पर रिमझिम ने उसे रोका, \"पागल हो? खून, दूध और अंडे के दागों के लिए सिर्फ ठंडा पानी चाहिए, गरम पानी से तो ये पक्के हो जाते हैं। और अगर तेल या घी गिर जाए, तो पंद्रह मिनट तक टैलकम पाउडर या बेसन डालो, फिर डिश सोप से धो लो।\""
+     }
     },
     {
      "id": 3,
-     "fact": "तेल के दाग पर पहले बेसन या talcum powder डालकर पंद्रह मिनट छोड़ते हैं।",
-     "rumour": null,
+     "fact": "ब्लीच को कभी भी सिरके, एसिड या किसी अन्य क्लीनर के साथ नहीं मिलाना चाहिए क्योंकि इससे जहरीली गैस बनती है।",
+     "fact_en": "Bleach should never be mixed with vinegar, acid, or any other cleaner as it creates toxic gas.",
+     "rumour": "ब्लीच को सिरके और परफ्यूम के साथ मिलाकर लगाने से खुशबू आती है।",
+     "rumour_en": "Mixing bleach with vinegar and perfume creates a nice fragrance.",
      "book": {
-      "page": 2,
-      "mark": "उस पर पहले सूखा talcum powder या बेसन डालो और पंद्रह मिनट छोड़ दो",
-      "text": "तेल और घी का दाग पानी से नहीं जाता। उस पर पहले सूखा talcum powder या बेसन डालो और पंद्रह मिनट छोड़ दो, वह तेल सोख लेगा। फिर झाड़कर बर्तन धोने वाला साबुन हल्के हाथ से लगाओ, क्योंकि वह चिकनाई काटने के लिए ही बना है।"
-     },
-     "fact_en": "For oil stains, apply gram flour or talcum powder and leave it for fifteen minutes.",
-     "rumour_en": null
+      "page": 4,
+      "mark": "ब्लीच को कभी भी एसिड, सिरके या किसी और क्लीनर के साथ मत मिलाना",
+      "text": "रिमझिम ने सोचा कि दाग पूरी तरह हटाने के लिए ब्लीच का इस्तेमाल करे। तभी सुमित ने सिरका (vinegar) उठा लिया। रिमझिम ने झट से उसका हाथ पकड़ा, \"खबरदार! ब्लीच को कभी भी एसिड, सिरके या किसी और क्लीनर के साथ मत मिलाना, इससे जहरीली गैस बनती है। और याद रखना, रंगीन कपड़ों पर ब्लीच बिल्कुल नहीं चलता।\""
+     }
     },
     {
      "id": 4,
-     "fact": "हल्दी साबुन से लाल होती है, पर धुलकर वह रंग उतर जाता है।",
-     "rumour": "साबुन लगाते ही साड़ी हमेशा के लिए लाल हो गई, और सोमा ने उसे लाल साड़ी कहकर पहन लिया।",
+     "fact": "दाग पूरी तरह निकलने से पहले कपड़े पर प्रेस नहीं करनी चाहिए क्योंकि गर्मी दाग को पक्का कर देती है।",
+     "fact_en": "Do not iron clothes until the stain is completely gone, as heat sets the stain.",
+     "rumour": "दाग को पक्का करने के लिए उसे तुरंत गरम प्रेस से दबाना चाहिए।",
+     "rumour_en": "To fix a stain, it should be pressed immediately with a hot iron.",
      "book": {
-      "page": 3,
-      "mark": "है, साबुन से मिलते ही लाल होती है। धुलकर यह रंग उतर जाता",
-      "text": "हल्दी सबसे ज़िद्दी है। साबुन लगाते ही वह लाल हो जाती है। सोमा डर गई कि साड़ी ख़राब हो गई। मौसी हँसीं, \"यह तो हल्दी की आदत है, साबुन से मिलते ही लाल होती है। धुलकर यह रंग उतर जाता है।\" फिर उन्होंने साड़ी धोकर धूप में सुखाई। हल्दी का रंग धूप में हल्का पड़ता है। दो बार धोने और सुखाने के बाद दाग दिखना बंद हो गया।"
+      "page": 5,
+      "mark": "जब तक दाग पूरी तरह निकल न जाए, प्रेस मत करना",
+      "text": "अब कुर्ता सूख रहा था। रिमझिम ने आखिरी चेतावनी दी, \"पहले एक छिपे हुए कोने पर चेक कर लो कि कपड़ा खराब तो नहीं हो रहा। सिल्क और ऊन के लिए ड्राई क्लीनर की ज़रूरत होती है। और सुनो, जब तक दाग पूरी तरह निकल न जाए, प्रेस मत करना, क्योंकि गर्मी दाग को पक्का कर देती है।\""
+     }
+    },
+    {
+     "id": 5,
+     "fact": "बबुआ ने रिमझिम का हैंडबैग लेकर उसकी लिपस्टिक अपने चेहरे पर लगा ली।",
+     "fact_en": "Babua took Rimjhim's handbag and applied her lipstick on his face.",
+     "rumour": "बबुआ ने रिमझिम का हैंडबैग लेकर उसमें से एक बड़ा सा तरबूज निकाल लिया।",
+     "rumour_en": "Babua took Rimjhim's handbag and pulled out a huge watermelon from it.",
+     "book": {
+      "page": 2,
+      "mark": "लो।\"\n\nबबुआ ने रिमझिम का हैंडबैग खोलकर सारी लिपस्टिक चेहरे पर लगा",
+      "text": "चाशनी तो हट गई, लेकिन तभी सुमित के हाथ से अंडा और दूध वाली मिठाई गिरी। सुमित गरम पानी लाने भागा, पर रिमझिम ने उसे रोका, \"पागल हो? खून, दूध और अंडे के दागों के लिए सिर्फ ठंडा पानी चाहिए, गरम पानी से तो ये पक्के हो जाते हैं। और अगर तेल या घी गिर जाए, तो पंद्रह मिनट तक टैलकम पाउडर या बेसन डालो, फिर डिश सोप से धो लो।\"\n\nबबुआ ने रिमझिम का हैंडबैग खोलकर सारी लिपस्टिक चेहरे पर लगा ली। सुमित ने गलती से बेसन का डिब्बा अपने सिर पर उड़ेल लिया।"
      },
-     "fact_en": "Turmeric turns red with soap, but the color fades after washing.",
-     "rumour_en": "The moment soap was applied, the saree turned permanently red, so Soma just wore it as a red saree.",
      "true_shot": {
-      "place": "kitchen",
+      "place": "room",
       "people": [
        {
-        "who": "mausi",
-        "does": "work"
+        "who": "babua",
+        "does": "work",
+        "holds": "bag"
        }
       ],
-      "things": [
-       "pot"
-      ],
+      "things": [],
       "mood": "none"
      },
      "lie_shot": {
       "place": "room",
       "people": [
        {
-        "who": "soma",
-        "does": "dance"
+        "who": "babua",
+        "does": "give",
+        "holds": "bag"
        }
       ],
-      "things": [],
+      "things": [
+       "fruits"
+      ],
       "mood": "joy"
      }
     },
     {
-     "id": 5,
-     "fact": "हल्दी का रंग धूप में हल्का पड़ता है।",
-     "rumour": null,
+     "id": 6,
+     "fact": "मिस्टर चटर्जी ने गलती से सुमित का फोन खाने की थाली में गिरा दिया।",
+     "fact_en": "Mr. Chatterjee accidentally dropped Sumit's phone into the food plate.",
+     "rumour": "मिस्टर चटर्जी ने हड़बड़ी में सुमित का फोन पड़ोसी की बिल्ली को खिला दिया।",
+     "rumour_en": "In a hurry, Mr. Chatterjee fed Sumit's phone to the neighbor's cat.",
      "book": {
       "page": 3,
-      "mark": "सुखाई। हल्दी का रंग धूप में हल्का पड़ता",
-      "text": "हल्दी सबसे ज़िद्दी है। साबुन लगाते ही वह लाल हो जाती है। सोमा डर गई कि साड़ी ख़राब हो गई। मौसी हँसीं, \"यह तो हल्दी की आदत है, साबुन से मिलते ही लाल होती है। धुलकर यह रंग उतर जाता है।\" फिर उन्होंने साड़ी धोकर धूप में सुखाई। हल्दी का रंग धूप में हल्का पड़ता है। दो बार धोने और सुखाने के बाद दाग दिखना बंद हो गया।"
-     },
-     "fact_en": "Turmeric stains fade in the sunlight.",
-     "rumour_en": null
-    },
-    {
-     "id": 6,
-     "fact": "Bleach को acid या सिरके के साथ मिलाने से ज़हरीली गैस निकलती है।",
-     "rumour": null,
-     "book": {
-      "page": 4,
-      "mark": "उससे ज़हरीली गैस निकलती है",
-      "text": "अगली सुबह सोमा के भाई ने मदद करनी चाही। उसने bleach और toilet साफ़ करने वाला acid एक ही बाल्टी में डालने के लिए उठाया। मौसी ने बोतल छीन ली। Bleach को acid, सिरके या किसी और cleaner के साथ कभी मत मिलाओ। उससे ज़हरीली गैस निकलती है, जो साँस के लिए ख़तरनाक है।"
-     },
-     "fact_en": "Mixing bleach with acid or vinegar releases toxic gas.",
-     "rumour_en": null
+      "mark": "पड़ता।\"\n\nमिस्टर चटर्जी ने हड़बड़ी में सुमित का फोन खाने की थाली में डुबो",
+      "text": "तभी सुमित के पिता, मिस्टर चटर्जी, हल्दी वाला खाना लेकर आए और एक बूंद कुर्ते पर गिरी। सुमित रोने लगा, पर रिमझिम हंसी, \"अरे, हल्दी साबुन से लाल हो जाती है और फिर वह लाल रंग धुल जाता है। इसे धूप में सुखाओगे तो भी रंग उड़ जाएगा। वैसे, अगर चाय गिरती तो तुरंत ठंडे पानी से धोकर फिर साबुन लगाना पड़ता।\"\n\nमिस्टर चटर्जी ने हड़बड़ी में सुमित का फोन खाने की थाली में डुबो दिया। बबुआ अब लिपस्टिक लगाकर घर के सोफे के पीछे छिप गया।"
+     }
     },
     {
      "id": 7,
-     "fact": "दाग पूरा जाए बिना कपड़े पर press नहीं करना चाहिए।",
-     "rumour": "मौसी ने आख़िर में गरम press से दाग को भाप बनाकर उड़ा दिया।",
+     "fact": "सुमित ने गलती से बेसन का डिब्बा अपने सिर पर गिरा लिया।",
+     "fact_en": "Sumit accidentally poured a container of gram flour over his head.",
+     "rumour": "सुमित ने गलती से बेसन के डिब्बे को अपनी टोपी बनाकर पहन लिया।",
+     "rumour_en": "Sumit accidentally wore the gram flour container as a hat.",
      "book": {
-      "page": 5,
-      "mark": "नियम: दाग पूरा जाए बिना कपड़े पर press मत",
-      "text": "आख़िरी नियम: दाग पूरा जाए बिना कपड़े पर press मत करो। गरमी से बचा हुआ दाग पक्का हो जाता है। शाम को सोमा वही साड़ी पहनकर पंडाल गई। इस बार उसने झोल से पहले गले में एक बड़ा रूमाल बाँध लिया।"
+      "page": 2,
+      "mark": "ली। सुमित ने गलती से बेसन का डिब्बा अपने सिर पर उड़ेल",
+      "text": "बबुआ ने रिमझिम का हैंडबैग खोलकर सारी लिपस्टिक चेहरे पर लगा ली। सुमित ने गलती से बेसन का डिब्बा अपने सिर पर उड़ेल लिया।"
      },
-     "fact_en": "Never iron a garment until the stain is completely gone.",
-     "rumour_en": "In the end, Mausi used a hot iron to steam the stain away.",
      "true_shot": {
       "place": "room",
       "people": [
        {
-        "who": "mausi",
-        "does": "think"
-       }
-      ],
-      "things": [],
-      "mood": "question"
-     },
-     "lie_shot": {
-      "place": "kitchen",
-      "people": [
-       {
-        "who": "mausi",
-        "does": "work"
-       },
-       {
-        "who": "soma",
+        "who": "sumit",
         "does": "wow"
        }
       ],
       "things": [
-       "table"
+       "pot"
       ],
-      "mood": "joy"
+      "mood": "confused"
+     },
+     "lie_shot": {
+      "place": "room",
+      "people": [
+       {
+        "who": "sumit",
+        "does": "stand"
+       }
+      ],
+      "things": [
+       "pot"
+      ],
+      "mood": "none"
      }
     }
    ],
+   "practice": {
+    "task": "कल्पना करो कि तुम्हारे सफेद कुर्ते पर घी गिर गया है। तुम 30 सेकंड में अभिनय करके दिखाओ कि तुम उस पर बेसन डाल रहे हो और घड़ी देखकर 15 मिनट का इंतजार कर रहे हो।",
+    "checks": [
+     "बेसन डालने का अभिनय किया",
+     "15 मिनट का समय बताया",
+     "सफेद कुर्ते का जिक्र किया"
+    ]
+   },
    "lies": [
-    4,
+    5,
     7
    ],
+   "tellers": [
+    "maid",
+    "tailor"
+   ],
+   "know": {},
+   "style": "kalighat",
+   "folk": true,
+   "invite": {
+    "who": "tailor",
+    "text": "आप बताइये, आपके घर में जब कोई चीज़ गिरती है, तो पहले साफ़ करते हैं या फोटो खींचते हैं?",
+    "en": "You tell me, when something falls at your home, do you clean it first or take a photo?",
+    "clip": null
+   },
    "lines": [
     {
      "who": "maid",
-     "text": "ओ माँ! सोमा ने अपनी माँ की सफ़ेद साड़ी पहनी, और दस मिनट में उस पर माछेर झोल!",
+     "text": "ओ माँ, चटर्जी बाबू के घर का हाल देखिये! सुमित और रिमझिम का बस कुर्ते के दागों को लेकर महाभारत छिड़ा था।",
+     "en": "Oh my, look at the state of Chatterjee's house! Sumit and Rimjhim had a whole war over kurta stains.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Oh my god! Soma wore her mom's white saree, and within ten minutes, fish curry all over it!",
-     "shot": 0
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "tailor",
-     "text": "दस मिनट? उस साड़ी का fall लगाने में मुझे तीन घंटे लगे थे। मछली ने मेरी मेहनत खा ली।",
+     "text": "आरे बाबा, कपड़ों की बात है तो ज़रा नाप-तौल कर बोलिये।",
+     "en": "Oh man, if it's about clothes, speak with a bit of measure.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Ten minutes? It took me three hours just to get the fall on that saree. The fish literally ate my hard work.",
-     "shot": 0
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "maid",
-     "text": "वह तो रगड़ने चली थी। मौसी ने हाथ पकड़ा, दाग को दबाकर सोखो, रगड़ो मत!",
-     "fact": 1,
-     "lie": false,
-     "clip": null,
-     "en": "She was about to scrub it. Mausi grabbed her hand: 'Blot the stain, don't rub it!'",
-     "shot": 1
-    },
-    {
-     "who": "tailor",
-     "text": "सही बात। दाग और रिश्तेदार, जितना रगड़ो उतना फैलते हैं।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "True. Stains and relatives are the same—the more you rub them, the more they spread.",
-     "shot": 1
-    },
-    {
-     "who": "maid",
-     "text": "मौसी हर दाग का स्वभाव जानती हैं। ख़ून, दूध और अंडे पर हमेशा ठंडा पानी।",
-     "fact": 2,
-     "lie": false,
-     "clip": null,
-     "en": "Mausi knows the nature of every stain. Cold water for blood, milk, and eggs.",
-     "shot": 2
-    },
-    {
-     "who": "tailor",
-     "text": "मेरी बीवी भी यही करती है। मैं गरम होता हूँ, वह ठंडा पानी डाल देती है।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "My wife does the same. Whenever I get heated, she pours cold water on me.",
-     "shot": 2
-    },
-    {
-     "who": "maid",
-     "text": "फिर साबुन लगाया, और साड़ी हमेशा के लिए लाल! सोमा ने उसे लाल साड़ी कहकर ही पहन लिया।",
-     "fact": 4,
-     "lie": true,
-     "clip": null,
-     "en": "Then they applied soap, and the saree turned red forever! Soma just called it a 'red saree' and wore it.",
-     "shot": 3
-    },
-    {
-     "who": "tailor",
-     "text": "दारुण! बिना रंगरेज़ के रंगाई। मेरा आधा मोहल्ला बेरोज़गार हो जाएगा।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Superb! Dyeing without a dyer. Half my neighborhood is going to be unemployed.",
-     "shot": 3
-    },
-    {
-     "who": "tailor",
-     "text": "तेल का दाग हो तो मैं बेसन डालकर पंद्रह मिनट छोड़ देता हूँ। वह तेल पी जाता है।",
-     "fact": 3,
-     "lie": false,
-     "clip": null,
-     "en": "For oil stains, I put gram flour on it for fifteen minutes. It drinks up the oil.",
-     "shot": 4
-    },
-    {
-     "who": "maid",
-     "text": "और फिर उसी बेसन के पकौड़े? सच बताओ रहीम भाई!",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "And then you make pakoras out of that same flour? Tell the truth, Rahim Bhai!",
-     "shot": 4
-    },
-    {
-     "who": "maid",
-     "text": "फिर भाई आया, bleach और acid एक ही बाल्टी में डालने! मौसी चिल्लाईं, ज़हरीली गैस निकलेगी!",
+     "text": "पूछते क्या! मिस्टर चटर्जी ने तो हद कर दी, सुमित का फोन सीधे खाने की थाली में गिरा दिया!",
+     "en": "Ask them! Mr. Chatterjee crossed the limit, he dropped Sumit's phone straight into the food plate!",
      "fact": 6,
      "lie": false,
-     "clip": null,
-     "en": "Then the brother arrived, trying to put bleach and acid in the same bucket! Mausi screamed, 'It'll release toxic gas!'",
-     "shot": 5
+     "shot": 1,
+     "clip": null
     },
     {
      "who": "tailor",
-     "text": "आरे बाबा! दाग के साथ धोने वाला भी साफ़ हो जाता।",
+     "text": "वाह! दाल में बजट का तड़का लग गया। जनाब, ये तो महँगा मज़ाक हो गया!",
+     "en": "Wow! A budget tempering in the lentils. Sir, this is an expensive joke!",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Good lord! Along with the stain, the washer would've been washed away too.",
-     "shot": 5
-    },
-    {
-     "who": "tailor",
-     "text": "और आख़िर में मौसी ने गरम press रखी, दाग भाप बनकर उड़ गया। ऐसी सफ़ाई मैंने नहीं देखी।",
-     "fact": 7,
-     "lie": true,
-     "clip": null,
-     "en": "Finally, Mausi used a hot iron, and the stain vanished as steam. I've never seen such a cleanup.",
-     "shot": 7
+     "shot": 1,
+     "clip": null
     },
     {
      "who": "maid",
-     "text": "उड़ गया? पर शाम को पंडाल में सोमा गले में बड़ा सा रूमाल बाँधे...",
+     "text": "हँसी मत आइये। रिमझिम चिल्ला रही थी कि खून, दूध और अंडे के दाग सिर्फ ठंडे पानी से हटते हैं।",
+     "en": "Don't laugh. Rimjhim was shouting that blood, milk, and egg stains only come off with cold water.",
+     "fact": 1,
+     "lie": false,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "tailor",
+     "text": "ठंडा पानी? मेरी शायरी गरम है, पर सलाह ठंडी। दाग निकलने से पहले प्रेस कभी नहीं करनी चाहिए।",
+     "en": "Cold water? My poetry is hot, but my advice is cold. Never press clothes before stains are gone.",
+     "fact": 4,
+     "lie": false,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "maid",
+     "text": "सही कहा। मैंने ही तो रिमझिम को समझाया था कि ब्लीच को सिरके या एसिड के साथ कभी नहीं मिलाना चाहिए।",
+     "en": "Rightly said. I was the one who explained to Rimjhim never to mix bleach with vinegar or acid.",
+     "fact": 3,
+     "lie": false,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "tailor",
+     "text": "आप इतना सब जानती हैं, कैसे?",
+     "en": "How do you know so much?",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Vanished? Then why was Soma wearing a giant scarf around her neck at the pandal this evening...",
-     "shot": 6
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "maid",
+     "text": "दीवारों के भी कान होते हैं, और उन दीवारों पर झाड़ू मेरी होती है!",
+     "en": "Walls have ears, and I'm the one sweeping those walls!",
+     "fact": 0,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "tailor",
+     "text": "दारुण! वैसे सुमित भी कमाल है, उसने बेसन के डिब्बे को अपनी टोपी बनाकर पहन लिया।",
+     "en": "Amazing! By the way, Sumit is something else, he wore a gram flour container as a hat.",
+     "fact": 7,
+     "lie": true,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "maid",
+     "text": "टोपी तो ठीक थी, पर बबुआ ने रिमझिम का हैंडबैग लेकर उसमें से एक बड़ा सा तरबूज निकाल लिया।",
+     "en": "The hat was fine, but Babua took Rimjhim's handbag and pulled out a huge watermelon from it.",
+     "fact": 5,
+     "lie": true,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "tailor",
+     "text": "बैग था या बाज़ार? जनाब, मेरी दुकान की थैली में तो सुई भी मुश्किल से आती है!",
+     "en": "Was it a bag or a market? Sir, even a needle barely fits in my shop bag!",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "maid",
+     "text": "वैसे याद है, चटर्जी बाबू का फोन थाली में गिरा था?",
+     "en": "By the way, remember Mr. Chatterjee's phone falling in the plate?",
+     "fact": 0,
+     "lie": false,
+     "shot": 6,
+     "clip": null
+    },
+    {
+     "who": "tailor",
+     "text": "हाँ, पर अब सुना है कि फोन तो बच गया, पर...",
+     "en": "Yes, but now I hear the phone survived, but...",
+     "fact": 0,
+     "lie": false,
+     "shot": 6,
+     "clip": null
     }
    ],
    "pauses": [
-    5,
-    9
+    8,
+    10
    ],
-   "practice": {
-    "task": "मान लो दोस्त की सफ़ेद shirt पर अभी अभी हल्दी वाली दाल गिरी है, और वह उसे रगड़ने वाला है। उसे बताओ कि क्या करे।",
-    "checks": [
-     "रगड़ने से रोका और दबाकर सोखने को कहा",
-     "धोकर धूप में सुखाने की बात कही",
-     "दाग जाने से पहले press न करने को कहा, या चीज़ें मिलाने से रोका"
+   "missing": [
+    "things: plate",
+    "wanted: bleach",
+    "wanted: hat",
+    "wanted: lipstick",
+    "wanted: stains",
+    "wanted: watermelon"
+   ],
+   "shots": [
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "sumit",
+       "does": "argue"
+      },
+      {
+       "who": "rimjhim",
+       "does": "argue"
+      }
+     ],
+     "things": [],
+     "mood": "fight"
+    },
+    {
+     "place": "kitchen",
+     "people": [
+      {
+       "who": "mr_chatterjee",
+       "does": "give",
+       "holds": "phone"
+      }
+     ],
+     "things": [],
+     "mood": "money"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "rimjhim",
+       "does": "talk"
+      }
+     ],
+     "things": [],
+     "mood": "idea"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "mr_chatterjee",
+       "does": "work",
+       "holds": "broom"
+      }
+     ],
+     "things": [],
+     "mood": "secret"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "sumit",
+       "does": "stand"
+      }
+     ],
+     "things": [
+      "pot"
+     ],
+     "mood": "none"
+    },
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "babua",
+       "does": "give",
+       "holds": "bag"
+      }
+     ],
+     "things": [
+      "fruits"
+     ],
+     "mood": "joy"
+    },
+    {
+     "place": "kitchen",
+     "people": [
+      {
+       "who": "mr_chatterjee",
+       "does": "think",
+       "holds": "phone"
+      }
+     ],
+     "things": [],
+     "mood": "question"
+    }
+   ],
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    1,
+    5
+   ],
+   "text": [
+    [
+     1,
+     "कोलकाता की दुर्गा पूजा थी और सुमित अपनी नई सफेद कुर्ते में हीरो लग रहा था। तभी अचानक पड़ोस के बबुआ ने उस पर रसगुल्ले की चाशनी गिरा दी। सुमित घबराकर उसे रगड़ने लगा, तभी उसकी बड़ी बहन रिमझिम चिल्लाई, \"रुको! रगड़ना मत, वरना दाग फैल जाएगा। बस एक साफ़ कपड़े से बाहर से अंदर की तरफ हल्का दबाव डालकर सोख लो।\"\n\nसुमित के डर से बबुआ ने रिमझिम का महंगा हैंडबैग उठा लिया। वहीं सुमित की माँ ने हड़बड़ी में अपनी साड़ी का पल्लू कुर्ते पर लपेट लिया।"
+    ],
+    [
+     2,
+     "चाशनी तो हट गई, लेकिन तभी सुमित के हाथ से अंडा और दूध वाली मिठाई गिरी। सुमित गरम पानी लाने भागा, पर रिमझिम ने उसे रोका, \"पागल हो? खून, दूध और अंडे के दागों के लिए सिर्फ ठंडा पानी चाहिए, गरम पानी से तो ये पक्के हो जाते हैं। और अगर तेल या घी गिर जाए, तो पंद्रह मिनट तक टैलकम पाउडर या बेसन डालो, फिर डिश सोप से धो लो।\"\n\nबबुआ ने रिमझिम का हैंडबैग खोलकर सारी लिपस्टिक चेहरे पर लगा ली। सुमित ने गलती से बेसन का डिब्बा अपने सिर पर उड़ेल लिया।"
+    ],
+    [
+     3,
+     "तभी सुमित के पिता, मिस्टर चटर्जी, हल्दी वाला खाना लेकर आए और एक बूंद कुर्ते पर गिरी। सुमित रोने लगा, पर रिमझिम हंसी, \"अरे, हल्दी साबुन से लाल हो जाती है और फिर वह लाल रंग धुल जाता है। इसे धूप में सुखाओगे तो भी रंग उड़ जाएगा। वैसे, अगर चाय गिरती तो तुरंत ठंडे पानी से धोकर फिर साबुन लगाना पड़ता।\"\n\nमिस्टर चटर्जी ने हड़बड़ी में सुमित का फोन खाने की थाली में डुबो दिया। बबुआ अब लिपस्टिक लगाकर घर के सोफे के पीछे छिप गया।"
+    ],
+    [
+     4,
+     "रिमझिम ने सोचा कि दाग पूरी तरह हटाने के लिए ब्लीच का इस्तेमाल करे। तभी सुमित ने सिरका (vinegar) उठा लिया। रिमझिम ने झट से उसका हाथ पकड़ा, \"खबरदार! ब्लीच को कभी भी एसिड, सिरके या किसी और क्लीनर के साथ मत मिलाना, इससे जहरीली गैस बनती है। और याद रखना, रंगीन कपड़ों पर ब्लीच बिल्कुल नहीं चलता।\"\n\nबबुआ ने सोफे के पीछे से निकलकर मिस्टर चटर्जी का चश्मा पहन लिया। सुमित ने डर के मारे सिरके की बोतल फ्रिज में रख दी।"
+    ],
+    [
+     5,
+     "अब कुर्ता सूख रहा था। रिमझिम ने आखिरी चेतावनी दी, \"पहले एक छिपे हुए कोने पर चेक कर लो कि कपड़ा खराब तो नहीं हो रहा। सिल्क और ऊन के लिए ड्राई क्लीनर की ज़रूरत होती है। और सुनो, जब तक दाग पूरी तरह निकल न जाए, प्रेस मत करना, क्योंकि गर्मी दाग को पक्का कर देती है।\"\n\nकुर्ता चमक गया और सुमित फिर से हीरो बन गया। तभी बबुआ ने वही साफ़ कपड़ा उठाया और सुमित के चेहरे पर रसगुल्ला मल दिया।"
     ]
-   },
+   ],
    "think": {
     "maid": {
      "text": "हम्म... रुको, ज़रा याद करने दो...",
@@ -338,154 +469,7 @@ window.STORY = {
      "en": "Oh, this one needs some thought...",
      "clip": null
     }
-   },
-   "invite": {
-    "who": "maid",
-    "text": "तुम भी बताओ, कौन सा दाग था जो छिपाने के चक्कर में और बड़ा हो गया?",
-    "clip": null,
-    "en": "You tell me—which stain was it that grew even bigger while trying to hide it?"
-   },
-   "text": [
-    [
-     1,
-     "पूजा के दिन सोमा ने पहली बार अपनी माँ की सफ़ेद सूती साड़ी पहनी, और दस मिनट में उस पर माछेर झोल गिर गया। हल्दी का पीला दाग देखकर सोमा दौड़ी और उस पर गरम पानी डालकर ज़ोर ज़ोर से रगड़ने लगी। उसकी मौसी ने हाथ पकड़ लिया। \"रुक! रगड़ने से दाग अंदर बैठ जाता है और फैलता है।\"\n\nपहला नियम: दाग लगते ही उसे साफ़ कपड़े से दबाकर सोखो, रगड़ो मत। बाहर से अंदर की तरफ़ दबाओ, ताकि दाग फैले नहीं। दाग जितना ताज़ा, उतना आसान।"
-    ],
-    [
-     2,
-     "मौसी ने समझाया कि हर दाग का स्वभाव अलग होता है। ख़ून, दूध और अंडे के दाग पर हमेशा ठंडा पानी डालो। गरम पानी से ये पक जाते हैं और कपड़े से चिपक जाते हैं, जैसे अंडा पकने पर सख़्त हो जाता है।\n\nतेल और घी का दाग पानी से नहीं जाता। उस पर पहले सूखा talcum powder या बेसन डालो और पंद्रह मिनट छोड़ दो, वह तेल सोख लेगा। फिर झाड़कर बर्तन धोने वाला साबुन हल्के हाथ से लगाओ, क्योंकि वह चिकनाई काटने के लिए ही बना है।"
-    ],
-    [
-     3,
-     "हल्दी सबसे ज़िद्दी है। साबुन लगाते ही वह लाल हो जाती है। सोमा डर गई कि साड़ी ख़राब हो गई। मौसी हँसीं, \"यह तो हल्दी की आदत है, साबुन से मिलते ही लाल होती है। धुलकर यह रंग उतर जाता है।\" फिर उन्होंने साड़ी धोकर धूप में सुखाई। हल्दी का रंग धूप में हल्का पड़ता है। दो बार धोने और सुखाने के बाद दाग दिखना बंद हो गया।\n\nचाय के दाग पर तुरंत ठंडा पानी बहाओ, फिर साबुन लगाओ। देर हो गई हो तो थोड़ा सिरका मिले पानी में भिगो दो।"
-    ],
-    [
-     4,
-     "अगली सुबह सोमा के भाई ने मदद करनी चाही। उसने bleach और toilet साफ़ करने वाला acid एक ही बाल्टी में डालने के लिए उठाया। मौसी ने बोतल छीन ली। Bleach को acid, सिरके या किसी और cleaner के साथ कभी मत मिलाओ। उससे ज़हरीली गैस निकलती है, जो साँस के लिए ख़तरनाक है।\n\nदूसरा नियम: एक समय में एक ही चीज़ लगाओ, और दूसरी लगाने से पहले कपड़ा पानी से धो लो। रंगीन कपड़े पर bleach मत लगाओ, उसका अपना रंग भी उड़ जाएगा।"
-    ],
-    [
-     5,
-     "कोई भी नई चीज़ लगाने से पहले कपड़े के अंदर वाले कोने पर, जो दिखता नहीं, थोड़ा सा लगाकर देख लो। रेशम और ऊन नाज़ुक होते हैं। उनके लिए label पढ़ो, और महँगी साड़ी हो तो dry clean वाले को दो और बता दो कि दाग किस चीज़ का है।\n\nआख़िरी नियम: दाग पूरा जाए बिना कपड़े पर press मत करो। गरमी से बचा हुआ दाग पक्का हो जाता है। शाम को सोमा वही साड़ी पहनकर पंडाल गई। इस बार उसने झोल से पहले गले में एक बड़ा रूमाल बाँध लिया।"
-    ]
-   ],
-   "title_en": "The Saree and the Fish Curry",
-   "missing": [
-    "things: plate",
-    "wanted: besan",
-    "wanted: bleach",
-    "wanted: iron",
-    "wanted: saree",
-    "wanted: soap"
-   ],
-   "shots": [
-    {
-     "place": "kitchen",
-     "people": [
-      {
-       "who": "soma",
-       "does": "wow"
-      }
-     ],
-     "things": [],
-     "mood": "fight"
-    },
-    {
-     "place": "kitchen",
-     "people": [
-      {
-       "who": "mausi",
-       "does": "talk"
-      },
-      {
-       "who": "soma",
-       "does": "think"
-      }
-     ],
-     "things": [],
-     "mood": "idea"
-    },
-    {
-     "place": "kitchen",
-     "people": [
-      {
-       "who": "mausi",
-       "does": "work",
-       "holds": "cup"
-      }
-     ],
-     "things": [
-      "pot"
-     ],
-     "mood": "peace"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "soma",
-       "does": "dance"
-      }
-     ],
-     "things": [],
-     "mood": "joy"
-    },
-    {
-     "place": "kitchen",
-     "people": [
-      {
-       "who": "mausi",
-       "does": "work"
-      }
-     ],
-     "things": [],
-     "mood": "none"
-    },
-    {
-     "place": "kitchen",
-     "people": [
-      {
-       "who": "bhai",
-       "does": "work",
-       "holds": "bottle"
-      },
-      {
-       "who": "mausi",
-       "does": "argue"
-      }
-     ],
-     "things": [
-      "pot"
-     ],
-     "mood": "danger"
-    },
-    {
-     "place": "festival",
-     "people": [
-      {
-       "who": "soma",
-       "does": "stand"
-      }
-     ],
-     "things": [],
-     "mood": "shame"
-    },
-    {
-     "place": "kitchen",
-     "people": [
-      {
-       "who": "mausi",
-       "does": "work"
-      },
-      {
-       "who": "soma",
-       "does": "wow"
-      }
-     ],
-     "things": [
-      "table"
-     ],
-     "mood": "joy"
-    }
-   ]
+   }
   }
  ]
 };

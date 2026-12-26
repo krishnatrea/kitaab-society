@@ -1,192 +1,216 @@
 {
- "title": "EMI-யின் உண்மை",
+ "title": "EMI का सच",
  "kind": "skill",
  "unit": "page",
+ "title_en": "The truth about EMI",
+ "by": "Kitaab Society",
  "scenes": [
   {
-   "title": "EMI கணக்கு",
-   "title_en": "The Math of EMI",
-   "about": "மீனா தன் தம்பி ரவிக்கு EMI, loan-களில் ஒளிந்திருக்கும் செலவுகளைப் புரிய வைக்கிறாள்.",
+   "title": "பப்புவும் கிஸ்தி கதையும்",
+   "title_en": "Bablu and the EMI Game",
+   "about": "பப்பு புது phone வாங்கணும்னு ஆசைப்பட்டு கிஸ்தி வலையில மாட்டிக்கிட்டான். அவனோட ஃப்ரெண்ட் சமன் அவனுக்கு வட்டி மற்றும் மறைமுக செலவுகள் பத்தி புரிய வச்சாரு. கடைசியில பப்பு முழு பணத்தையும் கட்டி கடனில இருந்து தப்பிச்சிட்டான்.",
    "cast": {
-    "ravi": {
-     "name": "ரவி",
-     "look": "man",
+    "bablu": {
+     "name": "பப்பு",
+     "kaun": "फोन खरीदने वाला ग्राहक",
+     "look": "teen_boy",
      "colour": 0
     },
-    "meena": {
-     "name": "மீனா",
-     "look": "woman",
+    "chaman": {
+     "name": "சமன்",
+     "kaun": "बबलू का समझदार दोस्त",
+     "look": "teen_boy",
      "colour": 1
+    },
+    "salesman": {
+     "name": "சேல்ஸ்மேன்",
+     "kaun": "दुकान का कर्मचारी",
+     "look": "merchant",
+     "colour": 2
     }
    },
    "facts": [
     {
      "id": 1,
-     "fact": "EMI-யின் மொத்தச் செலவுக்கு, தவணையை மாதங்களால் பெருக்கி எல்லா fees-ஐயும் கூட்டுங்கள்.",
-     "fact_en": "To calculate the total cost of EMI, multiply the installment by the number of months and add all fees.",
-     "rumour": "சின்னத் தவணை என்றால் பொருள் மலிவாகக் கிடைக்கிறது.",
-     "rumour_en": "A small installment means the item is becoming cheaper.",
+     "fact": "கிஸ்தி மூலமா கட்டுற மொத்த காசுக்கும் நேர் காசுக்கும் ஒப்பிட்டு பார்க்கணும், ஏன்னா அதுல ஃபீஸ் மற்றும் வட்டி சேர்ந்திருக்கும்.",
+     "fact_en": "Compare the total EMI payment with the cash price as it includes fees and interest.",
+     "rumour": "கிஸ்தியில பொருள் வாங்கினா நேர் காசை விட பணம் மிச்சமாகும்.",
+     "rumour_en": "Buying items on EMI saves money compared to the cash price.",
      "book": {
-      "page": 2,
-      "mark": "है: किस्त को महीनों से गुणा करो, सारी fees जोड़ो, और फिर उसे नकद कीमत से",
-      "text": "यही पहला नियम है: किस्त को महीनों से गुणा करो, सारी fees जोड़ो, और फिर उसे नकद कीमत से मिलाओ। छोटी किस्त सस्ती चीज़ की निशानी नहीं है। अक्सर किस्त छोटी इसलिए होती है क्योंकि महीने ज़्यादा होते हैं, और महीने ज़्यादा हों तो कुल ब्याज भी ज़्यादा जाता है।"
+      "page": 1,
+      "mark": "फीस। कुल 22,700 देने पड़ेंगे, जबकि नकद दाम सिर्फ 20,000",
+      "text": "बबलू दुकान में नया phone देख रहा था। सेल्समैन ने कहा, 'सिर्फ 1,850 की किस्त!' बबलू खुश था, पर उसके दोस्त चमन ने कैलकुलेटर निकाला। चमन बोला, 'भाई, हिसाब देख। 1,850 को 12 महीनों से गुणा कर तो 22,200 हुए, और ऊपर से 500 की फीस। कुल 22,700 देने पड़ेंगे, जबकि नकद दाम सिर्फ 20,000 है।'"
      }
     },
     {
      "id": 2,
-     "fact": "No Cost EMI-யில் வட்டி பெரும்பாலும் விலைக்குள்ளேயே ஒளிந்திருக்கும், அல்லது ரொக்கத் தள்ளுபடி போய்விடும்.",
-     "fact_en": "In No Cost EMI, interest is often hidden in the price or the cash discount is lost.",
-     "rumour": "No Cost EMI எடுத்தால் கூடுதல் பணமோ வட்டியோ கட்ட வேண்டாம்.",
-     "rumour_en": "Taking No Cost EMI means no extra money or interest has to be paid.",
+     "fact": "No Cost EMI-ல அடிக்கடி வட்டி விலையிலயே மறைஞ்சிருக்கும் அல்லது நேர் காசுக்கான டிஸ்கவுண்ட் கிடைக்காது.",
+     "fact_en": "In No Cost EMI, interest is often hidden in the price or cash discounts are not provided.",
+     "rumour": "No Cost EMI-ல பேங்க் உங்களுக்கு இலவசமா கடன் கொடுக்குது.",
+     "rumour_en": "In No Cost EMI, the bank lends you money for free.",
+     "book": {
+      "page": 2,
+      "mark": "ब्याज कीमत के अंदर ही छिपा होता है, या फिर तुम्हें वो डिस्काउंट नहीं मिलता",
+      "text": "बबलू अब 'No Cost EMI' वाले ऑफर की तरफ बढ़ा। चमन ने उसे रोका और कान में फुसफुसाया, 'इस No Cost के चक्कर में मत पड़। अक्सर ब्याज कीमत के अंदर ही छिपा होता है, या फिर तुम्हें वो डिस्काउंट नहीं मिलता जो नकद देने पर मिलता। हमेशा पहले कैश प्राइस पूछो, तभी असली खेल समझ आएगा।'"
+     }
+    },
+    {
+     "id": 3,
+     "fact": "ஃபிளாட் ரேட்டுக்கு பதிலா எப்பவும் APR-அ பாக்கணும், ஏன்னா 10 பெர்சென்ட் ஃபிளாட்னா நிஜத்துல 18 பெர்சென்ட் வரும்.",
+     "fact_en": "Always check the APR instead of the flat rate because 10% flat actually amounts to about 18%.",
+     "rumour": "ஃபிளாட் ரேட் மற்றும் APR ரெண்டுக்கும் ஒரே அர்த்தம் தான்.",
+     "rumour_en": "Flat rate and APR mean the same thing.",
      "book": {
       "page": 3,
-      "mark": "No Cost EMI में ब्याज अक्सर गायब नहीं होता, वह कीमत में छुपा होता है",
-      "text": "\"पर board पर तो No Cost लिखा है,\" रवि ने कहा। दुकानदार मुस्कुराया। मीना ने पूछा, \"नकद दूँ तो कितने का दोगे?\" दुकानदार बोला, \"नकद में 18,500 लगा दूँगा।\" बस, राज़ खुल गया। No Cost EMI में ब्याज अक्सर गायब नहीं होता, वह कीमत में छुपा होता है या नकद वाली छूट हाथ से निकल जाती है। इसके अलावा processing fee और ब्याज पर GST भी लग सकता है। इसलिए No Cost EMI लेने से पहले हमेशा नकद कीमत पूछो।"
+      "mark": "है। 12 महीने का 10 परसेंट फ्लैट असल में साल का करीब 18 परसेंट पड़ता",
+      "text": "दुकानदार ने अब बबलू को 12 महीने के लोन पर '10 परसेंट फ्लैट' ब्याज का लालच दिया। चमन ने सिर पीट लिया और बोला, 'ये फ्लैट रेट का धोखा है। 12 महीने का 10 परसेंट फ्लैट असल में साल का करीब 18 परसेंट पड़ता है। फ्लैट रेट नहीं, APR देखो। Key Facts Statement में असली APR लिखा होता है।'"
+     }
+    },
+    {
+     "id": 4,
+     "fact": "credit card-ல வெறும் minimum due கட்டுனா, மீதி இருக்கிற தொகைக்கு வருஷத்துக்கு 40 பெர்சென்ட் வரைக்கும் வட்டி போடலாம்.",
+     "fact_en": "Paying only the minimum due on a credit card can lead to interest up to 40% per year on the remaining amount.",
+     "rumour": "minimum due கட்டுனா credit card முழு பில்லும் அழிஞ்சிடும்.",
+     "rumour_en": "Paying the minimum due clears the entire credit card bill.",
+     "book": {
+      "page": 5,
+      "mark": "नहीं! मिनिमम ड्यू भरने पर बाकी रकम पर भारी ब्याज लगता है, जो साल का करीब 40 परसेंट तक हो सकता",
+      "text": "बबलू ने सोचा क्रेडिट कार्ड से सिर्फ 'मिनिमम ड्यू' भर दे। चमन चिल्लाया, 'बिल्कुल नहीं! मिनिमम ड्यू भरने पर बाकी रकम पर भारी ब्याज लगता है, जो साल का करीब 40 परसेंट तक हो सकता है। हमेशा पूरा bill भरो, वरना कर्ज के जाल में फंस जाओगे।' बबलू ने पूरा भुगतान किया और चैन की सांस ली।"
+     }
+    },
+    {
+     "id": 5,
+     "fact": "பப்பு செம மூட்ல கடைல இருந்த அலங்கார செடியை தூக்கிட்டு வந்துட்டான்.",
+     "fact_en": "In excitement, Bablu picked up a decorative pot from the shop.",
+     "rumour": "பப்பு செம மூட்ல கடைக்கு போய் ஒரு உயிருள்ள யானையை தூக்கிட்டு வந்துட்டான்.",
+     "rumour_en": "In excitement, Bablu picked up a live elephant from the shop.",
+     "book": {
+      "page": 1,
+      "mark": "है।'\n\nबबलू ने जोश में आकर दुकान का सजावटी गमला उठा",
+      "text": "बबलू दुकान में नया phone देख रहा था। सेल्समैन ने कहा, 'सिर्फ 1,850 की किस्त!' बबलू खुश था, पर उसके दोस्त चमन ने कैलकुलेटर निकाला। चमन बोला, 'भाई, हिसाब देख। 1,850 को 12 महीनों से गुणा कर तो 22,200 हुए, और ऊपर से 500 की फीस। कुल 22,700 देने पड़ेंगे, जबकि नकद दाम सिर्फ 20,000 है।'\n\nबबलू ने जोश में आकर दुकान का सजावटी गमला उठा लिया। चमन ने डर के मारे अपनी चप्पलें उतारकर टेबल के नीचे छिपा दीं।"
      },
      "true_shot": {
       "place": "shop",
       "people": [
        {
-        "who": "meena",
-        "does": "whisper",
-        "holds": "money"
+        "who": "bablu",
+        "does": "give"
        }
       ],
       "things": [
-       "scale"
+       "plant"
       ],
-      "mood": "secret"
+      "mood": "none"
      },
      "lie_shot": {
-      "place": "room",
+      "place": "shop",
       "people": [
        {
-        "who": "meena",
-        "does": "talk",
-        "holds": "book"
-       },
-       {
-        "who": "ravi",
-        "does": "sit",
-        "holds": "cup"
+        "who": "bablu",
+        "does": "wow"
        }
       ],
       "things": [
-       "table"
+       "elephant"
       ],
-      "mood": "idea"
-     }
-    },
-    {
-     "id": 3,
-     "fact": "12 மாத loan-ல் 10 percent flat என்பது உண்மையில் வருடத்துக்குச் சுமார் 18 percent வட்டிக்குச் சமம். ஒப்பிட APR கேளுங்கள்.",
-     "fact_en": "On a 12-month loan, 10 percent flat really works out to about 18 percent a year. To compare loans, ask for the APR.",
-     "rumour": "10 percent flat வட்டி என்றால் வருடத்தின் உண்மையான செலவு 10 percent மட்டுமே.",
-     "rumour_en": "A 10 percent flat interest means the actual annual cost is only 10 percent.",
-     "book": {
-      "page": 4,
-      "mark": "में 10 percent flat असल में करीब 18 percent सालाना ब्याज के बराबर बैठता",
-      "text": "दुकानदार ने एक और रास्ता बताया: \"Loan ले लो, सिर्फ़ 10 percent flat ब्याज।\" मीना फिर रुकी। Flat ब्याज पूरे साल शुरू की पूरी रकम पर लगता है, जबकि तुम हर महीने उधार चुकाते जा रहे हो। इसलिए 12 महीने के loan में 10 percent flat असल में करीब 18 percent सालाना ब्याज के बराबर बैठता है। दो loan की तुलना करनी हो तो flat rate नहीं, APR पूछो। APR में ब्याज और ज़रूरी fees दोनों जुड़कर साल का असली खर्च दिखता है। Bank या loan company से Key Facts Statement माँगो, उसमें APR लिखा होता है।"
-     },
-     "true_shot": {
-      "place": "bank",
-      "people": [
-       {
-        "who": "meena",
-        "does": "talk",
-        "holds": "scroll"
-       }
-      ],
-      "things": [
-       "table"
-      ],
-      "mood": "idea"
-     },
-     "lie_shot": {
-      "place": "room",
-      "people": [
-       {
-        "who": "meena",
-        "does": "stand",
-        "holds": "pen"
-       }
-      ],
-      "things": [
-       "board"
-      ],
-      "mood": "proud"
-     }
-    },
-    {
-     "id": 4,
-     "fact": "APR வட்டியையும் கட்டாய fees-ஐயும் சேர்த்து வருடத்தின் உண்மையான செலவைக் காட்டும்.",
-     "fact_en": "APR shows the actual annual cost by combining both interest and necessary fees.",
-     "rumour": "APR என்பது வட்டி விகிதம் மட்டும், அதில் fees சேராது.",
-     "rumour_en": "APR is only the interest rate and does not include fees.",
-     "book": {
-      "page": 4,
-      "mark": "पूछो। APR में ब्याज और ज़रूरी fees दोनों जुड़कर साल का असली खर्च दिखता",
-      "text": "दुकानदार ने एक और रास्ता बताया: \"Loan ले लो, सिर्फ़ 10 percent flat ब्याज।\" मीना फिर रुकी। Flat ब्याज पूरे साल शुरू की पूरी रकम पर लगता है, जबकि तुम हर महीने उधार चुकाते जा रहे हो। इसलिए 12 महीने के loan में 10 percent flat असल में करीब 18 percent सालाना ब्याज के बराबर बैठता है। दो loan की तुलना करनी हो तो flat rate नहीं, APR पूछो। APR में ब्याज और ज़रूरी fees दोनों जुड़कर साल का असली खर्च दिखता है। Bank या loan company से Key Facts Statement माँगो, उसमें APR लिखा होता है।"
-     }
-    },
-    {
-     "id": 5,
-     "fact": "தவணை தவறினால் late fee விழும், credit score இறங்கும்.",
-     "fact_en": "Missing an installment leads to late fees and a drop in credit score.",
-     "rumour": "ஒன்றிரண்டு தவணை தவறினால் வங்கியிலோ credit score-லோ எந்தப் பாதிப்பும் இல்லை.",
-     "rumour_en": "Missing one or two installments has no effect on the bank or credit score.",
-     "book": {
-      "page": 5,
-      "mark": "थी। पहले late fee लगी, फिर उसका credit score गिर",
-      "text": "रवि ने पूछा, \"और अगर एक किस्त छूट जाए तो?\" मीना ने बताया कि पिछले साल उसके दफ़्तर के सुरेश की एक किस्त छूट गई थी। पहले late fee लगी, फिर उसका credit score गिर गया। Credit score वह नंबर है जिसे देखकर bank तय करता है कि तुम्हें उधार देना है या नहीं। कुछ महीने बाद सुरेश को bike का loan महँगे ब्याज पर मिला।"
+      "mood": "joy"
      }
     },
     {
      "id": 6,
-     "fact": "Credit card-ல் minimum due மட்டும் கட்டினால் மீதிப் பணத்துக்கு அதிக வட்டி விழும்.",
-     "fact_en": "Paying only the minimum due on a credit card leads to heavy interest on the remaining amount.",
-     "rumour": "Credit card-ன் minimum due கட்டுவது முழு bill கட்டியதற்குச் சமம்.",
-     "rumour_en": "Paying the minimum due on a credit card is equivalent to paying the full bill.",
+     "fact": "சமன் பயத்துல தன்னோட செருப்ப கழட்டி டேபிளுக்கு அடியில ஒளிச்சு வச்சிட்டான்.",
+     "fact_en": "Out of fear, Chaman took off his slippers and hid them under the table.",
+     "rumour": "சமன் பயத்துல தன்னோட செருப்ப கழட்டி சேல்ஸ்மேன் தலையில வச்சிட்டான்.",
+     "rumour_en": "Out of fear, Chaman took off his slippers and placed them on the salesman's head.",
      "book": {
-      "page": 5,
-      "mark": "सिर्फ़ minimum due भरने से late fee तो बच जाती है, पर बाकी रकम पर भारी ब्याज चलता रहता है",
-      "text": "Credit card पर भी यही जाल है। Bill में \"minimum due\" लिखा होता है। सिर्फ़ minimum due भरने से late fee तो बच जाती है, पर बाकी रकम पर भारी ब्याज चलता रहता है, जो अक्सर साल का 40 percent तक पहुँच जाता है। इसलिए credit card का पूरा bill भरो, सिर्फ़ minimum नहीं।"
+      "page": 1,
+      "mark": "लिया। चमन ने डर के मारे अपनी चप्पलें उतारकर टेबल के नीचे छिपा",
+      "text": "बबलू ने जोश में आकर दुकान का सजावटी गमला उठा लिया। चमन ने डर के मारे अपनी चप्पलें उतारकर टेबल के नीचे छिपा दीं।"
+     },
+     "true_shot": {
+      "place": "shop",
+      "people": [
+       {
+        "who": "chaman",
+        "does": "think"
+       }
+      ],
+      "things": [
+       "table"
+      ],
+      "mood": "fear"
+     },
+     "lie_shot": {
+      "place": "shop",
+      "people": [
+       {
+        "who": "chaman",
+        "does": "argue"
+       },
+       {
+        "who": "salesman",
+        "does": "bow"
+       }
+      ],
+      "things": [],
+      "mood": "fight"
      }
     },
     {
      "id": 7,
-     "fact": "EMI எடுக்கும் முன் மொத்தச் செலவு, ரொக்க விலை, முன்கூட்டியே அடைக்கும் charges ஆகியவற்றைக் கேட்க வேண்டும்.",
-     "fact_en": "Before taking an EMI, one should ask about the total cost, cash price, and prepayment charges.",
-     "rumour": "கடைக்காரர் board-ல் எழுதிய தவணைத் தொகைதான் இறுதியான முழு விலை.",
-     "rumour_en": "The installment amount written on the board by the shopkeeper is the final and total price.",
+     "fact": "பப்பு தப்பா சேல்ஸ்மேனோட விலையுயர்ந்த டை-யை பிடிச்சிட்டான்.",
+     "fact_en": "Bablu accidentally grabbed the salesman's expensive tie.",
+     "rumour": "பப்பு தப்பா சேல்ஸ்மேனோட நீளமான வாலை பிடிச்சிட்டான்.",
+     "rumour_en": "Bablu accidentally grabbed the salesman's long tail.",
      "book": {
-      "page": 6,
-      "mark": "सब किस्तें और fees जोड़कर मैं कुल कितना दूँगा? दूसरा: आज नकद दूँ तो कीमत कितनी है",
-      "text": "मीना ने रवि को तीन सवाल सिखाए, जो हर EMI से पहले दुकानदार या bank से पूछने हैं। पहला: सब किस्तें और fees जोड़कर मैं कुल कितना दूँगा? दूसरा: आज नकद दूँ तो कीमत कितनी है? तीसरा: किस्त छूट गई या पैसा पहले चुकाना हो, तो कितना charge लगेगा?"
+      "page": 2,
+      "mark": "आएगा।'\n\nबबलू ने गलती से सेल्समैन की महंगी टाई पकड़",
+      "text": "बबलू अब 'No Cost EMI' वाले ऑफर की तरफ बढ़ा। चमन ने उसे रोका और कान में फुसफुसाया, 'इस No Cost के चक्कर में मत पड़। अक्सर ब्याज कीमत के अंदर ही छिपा होता है, या फिर तुम्हें वो डिस्काउंट नहीं मिलता जो नकद देने पर मिलता। हमेशा पहले कैश प्राइस पूछो, तभी असली खेल समझ आएगा।'\n\nबबलू ने गलती से सेल्समैन की महंगी टाई पकड़ ली। चमन ने घबराहट में पास रखा एक डेमो phone चबाने की कोशिश की।"
+     }
+    },
+    {
+     "id": 8,
+     "fact": "சமன் பதட்டத்துல பக்கத்துல இருந்த ஒரு டெமோ phone-அ மென்னு சாப்பிட ட்ரை பண்ணான்.",
+     "fact_en": "In panic, Chaman tried to chew a nearby demo phone.",
+     "rumour": "சமன் பதட்டத்துல பக்கத்துல இருந்த ஒரு பழைய ஷூவை மென்னு சாப்பிட ட்ரை பண்ணான்.",
+     "rumour_en": "In panic, Chaman tried to chew an old shoe kept nearby.",
+     "book": {
+      "page": 2,
+      "mark": "ली। चमन ने घबराहट में पास रखा एक डेमो phone चबाने की कोशिश",
+      "text": "बबलू ने गलती से सेल्समैन की महंगी टाई पकड़ ली। चमन ने घबराहट में पास रखा एक डेमो phone चबाने की कोशिश की।"
      }
     }
    ],
    "practice": {
-    "task": "நீங்கள் கடையில் இருப்பதாக நினைத்துக்கொள்ளுங்கள். Phone ரொக்கமாக 10,000 ரூபாய். EMI மாதம் 1,000 ரூபாய், 12 மாதம், மேலும் 200 ரூபாய் processing fee. 30 நொடியில் கடைக்காரரிடம் புத்தகத்தில் உள்ள மூன்று கேள்விகளைக் கேளுங்கள், மொத்தம் எவ்வளவு கட்ட வேண்டும் என்று சொல்லுங்கள்.",
+    "task": "இமேஜின் பண்ணிக்கோங்க, ஒரு கடையில 20,000 ரூபாய்க்கு போன், ஆனா 1,850 ரூபாய்க்கு 12 கிஸ்தி மற்றும் 500 ஃபீஸ்ல தர்றாங்க. 30 செகண்ட்ல பேசி கணக்கு போடுங்க, இது நேர் காசை விட எவ்வளவு விலை அதிகம்னு.",
     "checks": [
-     "மூன்று கேள்விகளும் கேட்டீர்கள்",
-     "மொத்தத் தொகையைச் சரியாகக் கூட்டினீர்கள்",
-     "ரொக்கத்துடன் வித்தியாசம் சொன்னீர்கள்"
+     "மொத்த கிஸ்தி தொகையை சரியா சொல்லுங்க",
+     "ஃபீஸ் சேர்க்க மறந்துடாதீங்க",
+     "நேர் காசுக்கும் வித்தியாசம் என்னனு சொல்லுங்க"
     ]
    },
    "lies": [
-    2,
-    3
+    5,
+    6
    ],
    "tellers": [
     "barber",
     "tea_seller"
    ],
+   "know": {},
+   "style": "kalighat",
+   "folk": true,
+   "invite": {
+    "who": "tea_seller",
+    "text": "நீங்க சொல்லுங்க, நீங்களும் எப்பவாவது கிஸ்தி வலையில விழுந்து ஏதாவது கனமான பொருளை தூக்கிட்டீங்களா?",
+    "en": "You tell us, have you ever picked up something heavy while trapped in installments?",
+    "clip": null
+   },
    "lines": [
     {
      "who": "barber",
-     "text": "போம்போல், கேட்டியா? ரவி வீட்ல புயல் அடிச்சிருக்கு. அவன் அக்கா மீனா அவன் கண்ணைத் திறந்துட்டா.",
-     "en": "Chhotu, heard? Storm at Ravi's place. His sister Meena opened his eyes.",
+     "text": "ஏய் போம்போல் சாயவாலா, கேட்டியா? அந்த பப்பு புது phone வாங்க போனான், ஆனா சமன் அவனை காப்பாத்திட்டான்.",
+     "en": "Hey Bhombol, heard? Bablu went to buy a phone, but Chaman saved him.",
      "fact": 0,
      "lie": false,
      "shot": 0,
@@ -194,8 +218,8 @@
     },
     {
      "who": "tea_seller",
-     "text": "இப்ப என்ன ஆச்சு? மறுபடியும் புது phone வாங்கிட்டானா?",
-     "en": "Now what? Did he buy another new phone?",
+     "text": "அடப்பாவி, அவன் கிஸ்தி கணக்குல மாட்டி தவிக்கிறான். டீ குடிச்சிட்டு வர்றேன்?",
+     "en": "Oh boy, he was getting trapped in installments. Want tea?",
      "fact": 0,
      "lie": false,
      "shot": 0,
@@ -203,277 +227,250 @@
     },
     {
      "who": "barber",
-     "text": "அதேதான்! தவணை வலையில மாட்டிக்கிட்டான். மீனா முழு கணக்கையும் புரிய வெச்சுட்டா.",
-     "en": "Exactly! Trapped in installments. Meena explained the whole math to him.",
-     "fact": 0,
-     "lie": false,
-     "shot": 1,
-     "clip": null
-    },
-    {
-     "who": "tea_seller",
-     "text": "டீ குடி, tension குறையும். அது சரி, அந்தக் கணக்கு என்ன?",
-     "en": "Have tea, tension will fade. By the way, what was the math?",
-     "fact": 0,
-     "lie": false,
-     "shot": 1,
-     "clip": null
-    },
-    {
-     "who": "barber",
-     "text": "No Cost EMI எடுத்தா கூடுதல் பணமோ வட்டியோ கட்டவே வேண்டாம்னு சொன்னா.",
-     "en": "She said in No Cost EMI, you don't pay any extra money or interest.",
-     "fact": 2,
-     "lie": true,
-     "shot": 1,
-     "clip": null
-    },
-    {
-     "who": "tea_seller",
-     "text": "இது மேஜிக்!",
-     "en": "That's magic!",
-     "fact": 0,
-     "lie": false,
-     "shot": 2,
-     "clip": null
-    },
-    {
-     "who": "barber",
-     "text": "மேஜிக் இல்ல, மூளை! 10 percent flat வட்டின்னா வருஷத்துக்கு உண்மையான செலவு 10 percent மட்டும்தான், அது மாதிரி.",
-     "en": "Not magic, brains! Like 10% flat interest means the actual annual cost is just 10%.",
-     "fact": 3,
-     "lie": true,
-     "shot": 2,
-     "clip": null
-    },
-    {
-     "who": "tea_seller",
-     "text": "Credit card-ல minimum due மட்டும் கட்டினா மீதிப் பணத்துக்கு பயங்கர வட்டி விழும்னு கூட ரவிக்குத் தெரியாது.",
-     "en": "Ravi didn't even know paying only minimum due on credit cards leads to heavy interest on the rest.",
-     "fact": 6,
-     "lie": false,
-     "shot": 3,
-     "clip": null
-    },
-    {
-     "who": "barber",
-     "text": "பாவம்! என் கத்திரி மாதிரி அவன் budget கட் ஆயிடுச்சு.",
-     "en": "Poor guy! His budget was cut like my scissors.",
-     "fact": 0,
-     "lie": false,
-     "shot": 3,
-     "clip": null
-    },
-    {
-     "who": "tea_seller",
-     "text": "இப்ப உஷாரா இருக்கான். தவணை தவறினா late fee விழும், credit score இறங்கும்னு சொல்றான்.",
-     "en": "Now he's alert. Says missing an installment leads to late fees and a drop in credit score.",
+     "text": "டீ அப்புறம் குடி! முதல்ல இத கேளு, பப்பு செம மூட்ல கடைக்கு போய் ஒரு உயிருள்ள யானையை தூக்கிட்டு வந்துட்டான்.",
+     "en": "Tea later! First hear this, Bablu in excitement picked up a live elephant from the shop.",
      "fact": 5,
+     "lie": true,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "tea_seller",
+     "text": "அடேங்கப்பா, ரொம்ப மோசம்! ஆனா அந்த யானையை எங்க வைப்பான்? வீட்ல இடம் இருக்கா?",
+     "en": "Oh wow, amazing! But where will he keep the elephant? Is there space at home?",
+     "fact": 0,
      "lie": false,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "barber",
+     "text": "அது இருக்கட்டும், சமன் அவனுக்கு புரிய வச்சாரு, கிஸ்தி மூலமா கட்டுற மொத்த காசுக்கும் நேர் காசுக்கும் நிறைய வித்தியாசம் இருக்குன்னு.",
+     "en": "That's fine, but Chaman explained the huge difference between total EMI and cash price.",
+     "fact": 1,
+     "lie": false,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "tea_seller",
+     "text": "நம்ம ஊரு கணக்கு தான். No Cost EMI-ல கூட வட்டி விலையிலயே மறைஞ்சிருக்கும்.",
+     "en": "True. Even in No Cost EMI, interest is often hidden in the price.",
+     "fact": 2,
+     "lie": false,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "barber",
+     "text": "ஆமா! சமன் சொன்னாரு, 10 பெர்சென்ட் ஃபிளாட் ரேட்னா நிஜத்துல 18 பெர்சென்ட் வரும்னு.",
+     "en": "Exactly! And Chaman said a 10% flat rate actually works out to 18%.",
+     "fact": 3,
+     "lie": false,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "tea_seller",
+     "text": "ஏய், நீ எப்போ கணக்கு போட கத்துக்கிட்டியா? ரொம்ப பலோ!",
+     "en": "Hey! Since when did you learn accounting? Absolutely great!",
+     "fact": 0,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "barber",
+     "text": "அடேய், நான் கடையில வெளிய நின்னுகிட்டு இருந்தேன், எல்லாத்தையும் கேட்டேன். சீன் ஃபுல்லா க்ளியரா இருக்கு!",
+     "en": "Dude, I was standing outside the shop, heard everything. The scene is totally clear!",
+     "fact": 0,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "tea_seller",
+     "text": "சமனோட மேனேஜர் என்கிட்ட சொன்னாரு, பயத்துல அவன் தன்னோட செருப்ப எடுத்து சேல்ஸ்மேன் தலையில வச்சிட்டான்னு.",
+     "en": "The manager told me Chaman, out of fear, placed his slippers on the salesman's head.",
+     "fact": 6,
+     "lie": true,
      "shot": 4,
      "clip": null
     },
     {
      "who": "barber",
-     "text": "சரிதான். Loan வாங்கியே ஆகணும்னா APR கேளு. அதுல வட்டியும் கட்டாய fees-ம் சேர்ந்து வருஷ உண்மைச் செலவு தெரியும்.",
-     "en": "Right. And if you must take a loan, ask for the APR. It adds interest and required fees to show the real yearly cost.",
+     "text": "செருப்ப தலையில வச்சாங்களா? வாய அடைக்க செம ஜகாஸ் ஐடியா!",
+     "en": "Slippers on the head? Now that's a great way to silence someone!",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "tea_seller",
+     "text": "ஆனா credit card-ல வெறும் minimum due மட்டும் கட்டுனா கூட, 40 பெர்சென்ட் வரைக்கும் வட்டி போட வாய்ப்பிருக்கு.",
+     "en": "But paying only the minimum due on a credit card can incur up to 40% interest.",
      "fact": 4,
      "lie": false,
      "shot": 5,
      "clip": null
     },
     {
-     "who": "tea_seller",
-     "text": "பையன் கத்துக்கிட்டான். இப்ப கணக்கு கேக்கறான்.",
-     "en": "The boy learned. Now he asks for calculations.",
+     "who": "barber",
+     "text": "அதனால தான் சொல்றேன், யானை வளர்க்கிறதுக்கு செலவு கம்மி, credit card யூஸ் பண்றதுக்கு இல்ல.",
+     "en": "That's why I say, raising an elephant is cheaper than a credit card.",
      "fact": 0,
      "lie": false,
      "shot": 5,
      "clip": null
     },
     {
-     "who": "barber",
-     "text": "ஆமா, போன மாசம் நீ என்கிட்ட வாங்கின 500 கடன், அதோட வட்டி...",
-     "en": "By the way, those 500 you borrowed from me last month, the interest...",
-     "fact": 0,
-     "lie": false,
-     "shot": 6,
-     "clip": null
-    },
-    {
      "who": "tea_seller",
-     "text": "ஐயோ! அது No Cost EMI தானே?",
-     "en": "Wait! That was a No Cost EMI, right?",
+     "text": "ஆனா இப்போ அந்த யானை எங்க இருக்கு...",
+     "en": "But where is that elephant now...",
      "fact": 0,
      "lie": false,
-     "shot": 6,
+     "shot": 5,
      "clip": null
     }
    ],
    "pauses": [
-    5,
+    3,
     10
    ],
    "missing": [
     "actions: explain",
-    "things: laptop"
+    "wanted: credit_card",
+    "wanted: slippers"
    ],
    "shots": [
     {
-     "place": "room",
+     "place": "shop",
      "people": [
       {
-       "who": "ravi",
-       "does": "wow",
+       "who": "bablu",
+       "does": "think",
        "holds": "phone"
-      }
-     ],
-     "things": [],
-     "mood": "gossip"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "meena",
-       "does": "talk",
-       "holds": "book"
       },
       {
-       "who": "ravi",
-       "does": "sit",
-       "holds": "cup"
-      }
-     ],
-     "things": [
-      "table"
-     ],
-     "mood": "idea"
-    },
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "meena",
-       "does": "stand",
-       "holds": "pen"
-      }
-     ],
-     "things": [
-      "board"
-     ],
-     "mood": "proud"
-    },
-    {
-     "place": "office",
-     "people": [
-      {
-       "who": "ravi",
-       "does": "cry",
-       "holds": "money"
-      }
-     ],
-     "things": [
-      "table"
-     ],
-     "mood": "sad"
-    },
-    {
-     "place": "bank",
-     "people": [
-      {
-       "who": "ravi",
-       "does": "think",
-       "holds": "letter"
-      }
-     ],
-     "things": [
-      "clock"
-     ],
-     "mood": "fear"
-    },
-    {
-     "place": "office",
-     "people": [
-      {
-       "who": "meena",
-       "does": "work",
-       "holds": "pen"
+       "who": "chaman",
+       "does": "talk"
       }
      ],
      "things": [],
      "mood": "money"
     },
     {
-     "place": "room",
+     "place": "shop",
      "people": [
       {
-       "who": "meena",
-       "does": "argue",
-       "holds": "coin"
+       "who": "bablu",
+       "does": "wow"
+      }
+     ],
+     "things": [
+      "elephant"
+     ],
+     "mood": "joy"
+    },
+    {
+     "place": "shop",
+     "people": [
+      {
+       "who": "chaman",
+       "does": "stand"
       },
       {
-       "who": "ravi",
-       "does": "laugh"
+       "who": "salesman",
+       "does": "stand"
+      }
+     ],
+     "things": [
+      "board"
+     ],
+     "mood": "money"
+    },
+    {
+     "place": "street",
+     "people": [
+      {
+       "who": "chaman",
+       "does": "stand"
+      }
+     ],
+     "things": [],
+     "mood": "proud"
+    },
+    {
+     "place": "shop",
+     "people": [
+      {
+       "who": "chaman",
+       "does": "argue"
+      },
+      {
+       "who": "salesman",
+       "does": "bow"
       }
      ],
      "things": [],
      "mood": "fight"
+    },
+    {
+     "place": "bank",
+     "people": [
+      {
+       "who": "bablu",
+       "does": "cry"
+      }
+     ],
+     "things": [
+      "monkey"
+     ],
+     "mood": "fear"
     }
    ],
-   "style": "kalighat",
+   "mohalla": "",
+   "mohalla_en": "",
    "pages": [
     1,
-    6
+    5
    ],
    "text": [
     [
      1,
-     "रवि को नया phone चाहिए था। दुकान पर बड़ा सा board लगा था: \"No Cost EMI, सिर्फ़ 1,850 रुपये महीना!\" Phone की कीमत 20,000 रुपये थी। रवि ने सोचा, 1,850 तो कुछ भी नहीं, इतना तो मैं हर महीने बाहर खाने पर उड़ा देता हूँ। वह तुरंत हाँ करने वाला था। तभी उसकी बहन मीना ने हाथ रोका और कहा, \"एक मिनट। महीने की किस्त मत देखो, पूरा जोड़ देखो।\"\n\nEMI का मतलब है हर महीने की बराबर किस्त। हर किस्त में दो चीज़ें छुपी होती हैं: थोड़ा सा उधार का असली पैसा, और थोड़ा सा ब्याज। शुरू की किस्तों में ब्याज का हिस्सा ज़्यादा होता है और बाद की किस्तों में कम, क्योंकि बचा हुआ उधार घटता जाता है।"
+     "बबलू दुकान में नया phone देख रहा था। सेल्समैन ने कहा, 'सिर्फ 1,850 की किस्त!' बबलू खुश था, पर उसके दोस्त चमन ने कैलकुलेटर निकाला। चमन बोला, 'भाई, हिसाब देख। 1,850 को 12 महीनों से गुणा कर तो 22,200 हुए, और ऊपर से 500 की फीस। कुल 22,700 देने पड़ेंगे, जबकि नकद दाम सिर्फ 20,000 है।'\n\nबबलू ने जोश में आकर दुकान का सजावटी गमला उठा लिया। चमन ने डर के मारे अपनी चप्पलें उतारकर टेबल के नीचे छिपा दीं।"
     ],
     [
      2,
-     "मीना ने दुकान के bill के पीछे ही हिसाब लगाया। 1,850 रुपये की 12 किस्तें, यानी 22,200 रुपये। ऊपर से 500 रुपये की processing fee। कुल 22,700 रुपये। जो phone 20,000 का था, वह रवि को 2,700 रुपये महँगा पड़ रहा था।\n\nयही पहला नियम है: किस्त को महीनों से गुणा करो, सारी fees जोड़ो, और फिर उसे नकद कीमत से मिलाओ। छोटी किस्त सस्ती चीज़ की निशानी नहीं है। अक्सर किस्त छोटी इसलिए होती है क्योंकि महीने ज़्यादा होते हैं, और महीने ज़्यादा हों तो कुल ब्याज भी ज़्यादा जाता है।"
+     "बबलू अब 'No Cost EMI' वाले ऑफर की तरफ बढ़ा। चमन ने उसे रोका और कान में फुसफुसाया, 'इस No Cost के चक्कर में मत पड़। अक्सर ब्याज कीमत के अंदर ही छिपा होता है, या फिर तुम्हें वो डिस्काउंट नहीं मिलता जो नकद देने पर मिलता। हमेशा पहले कैश प्राइस पूछो, तभी असली खेल समझ आएगा।'\n\nबबलू ने गलती से सेल्समैन की महंगी टाई पकड़ ली। चमन ने घबराहट में पास रखा एक डेमो phone चबाने की कोशिश की।"
     ],
     [
      3,
-     "\"पर board पर तो No Cost लिखा है,\" रवि ने कहा। दुकानदार मुस्कुराया। मीना ने पूछा, \"नकद दूँ तो कितने का दोगे?\" दुकानदार बोला, \"नकद में 18,500 लगा दूँगा।\" बस, राज़ खुल गया। No Cost EMI में ब्याज अक्सर गायब नहीं होता, वह कीमत में छुपा होता है या नकद वाली छूट हाथ से निकल जाती है। इसके अलावा processing fee और ब्याज पर GST भी लग सकता है। इसलिए No Cost EMI लेने से पहले हमेशा नकद कीमत पूछो।"
+     "दुकानदार ने अब बबलू को 12 महीने के लोन पर '10 परसेंट फ्लैट' ब्याज का लालच दिया। चमन ने सिर पीट लिया और बोला, 'ये फ्लैट रेट का धोखा है। 12 महीने का 10 परसेंट फ्लैट असल में साल का करीब 18 परसेंट पड़ता है। फ्लैट रेट नहीं, APR देखो। Key Facts Statement में असली APR लिखा होता है।'\n\nबबलू ने दुकान का शोरूम वाला पर्दा ओढ़ लिया। चमन ने डर के मारे सेल्समैन को 'अंकल' की जगह 'अम्मा' बोल दिया।"
     ],
     [
      4,
-     "दुकानदार ने एक और रास्ता बताया: \"Loan ले लो, सिर्फ़ 10 percent flat ब्याज।\" मीना फिर रुकी। Flat ब्याज पूरे साल शुरू की पूरी रकम पर लगता है, जबकि तुम हर महीने उधार चुकाते जा रहे हो। इसलिए 12 महीने के loan में 10 percent flat असल में करीब 18 percent सालाना ब्याज के बराबर बैठता है। दो loan की तुलना करनी हो तो flat rate नहीं, APR पूछो। APR में ब्याज और ज़रूरी fees दोनों जुड़कर साल का असली खर्च दिखता है। Bank या loan company से Key Facts Statement माँगो, उसमें APR लिखा होता है।"
+     "बबलू ने आखिरकार लोन ले लिया, पर अगले महीने किस्त देना भूल गया। वो परेशान होकर चमन के पास आया। चमन ने समझाया, 'अब देख, एक भी किस्त छूटी तो भारी लेट फीस लगेगी और तेरा क्रेडिट स्कोर भी गिर जाएगा। बैंक की नजर में तेरी साख खराब हो जाएगी, फिर आगे लोन मिलना मुश्किल होगा।'\n\nबबलू ने सदमे में अपनी टी-शर्ट उल्टी पहन ली। चमन ने उसके सिर पर गलती से ठंडा पानी गिरा दिया।"
     ],
     [
      5,
-     "रवि ने पूछा, \"और अगर एक किस्त छूट जाए तो?\" मीना ने बताया कि पिछले साल उसके दफ़्तर के सुरेश की एक किस्त छूट गई थी। पहले late fee लगी, फिर उसका credit score गिर गया। Credit score वह नंबर है जिसे देखकर bank तय करता है कि तुम्हें उधार देना है या नहीं। कुछ महीने बाद सुरेश को bike का loan महँगे ब्याज पर मिला।\n\nCredit card पर भी यही जाल है। Bill में \"minimum due\" लिखा होता है। सिर्फ़ minimum due भरने से late fee तो बच जाती है, पर बाकी रकम पर भारी ब्याज चलता रहता है, जो अक्सर साल का 40 percent तक पहुँच जाता है। इसलिए credit card का पूरा bill भरो, सिर्फ़ minimum नहीं।"
-    ],
-    [
-     6,
-     "मीना ने रवि को तीन सवाल सिखाए, जो हर EMI से पहले दुकानदार या bank से पूछने हैं। पहला: सब किस्तें और fees जोड़कर मैं कुल कितना दूँगा? दूसरा: आज नकद दूँ तो कीमत कितनी है? तीसरा: किस्त छूट गई या पैसा पहले चुकाना हो, तो कितना charge लगेगा?\n\nEMI बुरी चीज़ नहीं है। काम की चीज़ हो, ब्याज समझ में आता हो और किस्त जेब में आराम से आती हो, तो EMI मदद करती है। रवि ने तीनों सवाल पूछे, हिसाब लगाया, और फिर phone उसी दिन नहीं खरीदा। उसने तीन महीने पैसे जोड़े और नकद 18,500 में वही phone ले लिया। बचे हुए पैसों से उसने मीना को समोसे खिलाए, नकद में।"
+     "बबलू ने सोचा क्रेडिट कार्ड से सिर्फ 'मिनिमम ड्यू' भर दे। चमन चिल्लाया, 'बिल्कुल नहीं! मिनिमम ड्यू भरने पर बाकी रकम पर भारी ब्याज लगता है, जो साल का करीब 40 परसेंट तक हो सकता है। हमेशा पूरा bill भरो, वरना कर्ज के जाल में फंस जाओगे।' बबलू ने पूरा भुगतान किया और चैन की सांस ली।\n\nबबलू ने खुशी में वही सजावटी गमला दोबारा उठा लिया। चमन ने अपनी छिपी हुई चप्पलें अब सेल्समैन के पैरों में रख दीं।"
     ]
    ],
    "think": {
     "barber": {
-     "text": "ம்ம்... இருங்க, கொஞ்சம் யோசிக்க விடுங்க...",
+     "text": "ஹ்ம்ம்... இருங்க, கொஞ்சம் ஞாபகம் பண்ணி சொல்றேன்...",
      "en": "Hmm... wait, let me remember...",
      "clip": null
     },
     "tea_seller": {
-     "text": "ம்ம்... இருங்க, கொஞ்சம் யோசிக்க விடுங்க...",
+     "text": "ஹ்ம்ம்... இருங்க, கொஞ்சம் ஞாபகம் பண்ணி சொல்றேன்...",
      "en": "Hmm... wait, let me remember...",
      "clip": null
     }
-   },
-   "invite": {
-    "who": "barber",
-    "text": "அட, இப்படி அமைதியா என்ன கேக்கறீங்க? இங்க வாங்க, சொல்லுங்க! உங்க வீட்ல யாராவது EMI-ல ஏதாவது வாங்கியிருக்காங்களா?",
-    "en": "Why just listen quietly? Come here, tell us! Has anyone at your home bought something on EMI?",
-    "clip": null
-   },
-   "folk": true
+   }
   }
  ],
- "title_en": "The truth about EMI",
- "by": "Kitaab Society",
  "lang": "ta"
 }

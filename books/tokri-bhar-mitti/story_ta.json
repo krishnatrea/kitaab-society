@@ -7,373 +7,341 @@
  "link": "https://hi.wikisource.org/wiki/माधवराव_सप्रे_की_कहानियाँ",
  "scenes": [
   {
-   "title": "கூடை பாரம்",
-   "about": "ஒரு ஜமீந்தாருக்கு அவரோட பங்களா முற்றத்தை பெருக்கணுமாம், ஆனா நடுவுல ஒரு விதவை பொண்டாட்டியோட குடிசை வருது. கோர்ட் வழக்கா போட்டு அந்த குடிசையை பிடுங்கிட்டாங்க. அப்புறம் ஒரு நாள் அந்தப் பொம்பளை கையில ஒரு காலிக் கூடையோட அங்க வர்றா.",
-   "style": "gond",
-   "folk": true,
-   "mohalla": "",
-   "mohalla_en": "",
-   "pages": [
-    71,
-    72
-   ],
-   "tellers": [
-    "farmer",
-    "old_woman"
-   ],
-   "know": {
-    "farmer": "उसी महल की मरम्मत में मिट्टी ढोने गए थे",
-    "old_woman": "उस विधवा के साथ बरसों कुएँ पर पानी भरा है"
-   },
+   "title": "மண் கூடை",
+   "title_en": "The Basket of Soil",
+   "about": "ஒரு ஜமீன்தார் ஒரு விதவை பொண்ணோட குடிசையை சட்டப்படி அடிபறிச்சுக்கிட்டார்.",
    "cast": {
-    "zamindar": {
-     "name": "ஜமீந்தார் சாப்",
-     "kaun": "महल के मालिक",
-     "look": "king",
+    "jamindar": {
+     "name": "ஜமீன்தார் சாப்",
+     "kaun": "महल का मालिक और विधवा का पड़ोसी",
+     "look": "man",
      "colour": 0
     },
     "vidhwa": {
      "name": "விதவை",
-     "kaun": "झोंपड़ी में बरसों से रहने वाली",
+     "kaun": "एक गरीब अनाथ महिला",
      "look": "old_woman",
      "colour": 1
     },
     "poti": {
      "name": "பேத்தி",
-     "kaun": "विधवा की पाँच बरस की पोती",
+     "kaun": "विधवा की पोती",
      "look": "girl",
      "colour": 2
     },
     "vakeel": {
      "name": "வக்கீல்",
-     "kaun": "ज़मींदार के वकील",
+     "kaun": "जमीनदार के कानूनी सलाहकार",
      "look": "office",
      "colour": 3
+    },
+    "naukar": {
+     "name": "வேலைக்காரன்",
+     "kaun": "जमीनदार के सेवक",
+     "look": "worker",
+     "colour": 0
     }
    },
    "facts": [
     {
      "id": 1,
-     "fact": "ஜமீந்தார் அவரோட பங்களா முற்றத்தை அந்த விதவை பொம்பளையோட குடிசை வரைக்கும் பெருக்க நினைச்சாரு.",
-     "rumour": null,
+     "fact": "ஜமீன்தார் சாப் அவரோட அரண்மனை இடத்தை விரிவுபடுத்த அந்த விதவை குடிசை தேவைப்பட்டுச்சு.",
+     "fact_en": "The landlord wanted the widow's hut to expand the courtyard of his palace.",
+     "rumour": "ஜமீன்தார் சாப் அந்த விதவையை மிரட்டி அவளோட குடிசையை காலி பண்ணிட்டாரு.",
+     "rumour_en": "The landlord forced the widow to vacate her hut by threatening her.",
      "book": {
       "page": 71,
       "mark": "थी। जमीनदार साहब को अपने महल का हाता उस झोंपड़ी तक बढ़ाने की इच्छा",
       "text": "किसी श्रीमान जमीनदार के महल के पास एक गरीब अनाथ विधवा की झोंपड़ी थी। जमीनदार साहब को अपने महल का हाता उस झोंपड़ी तक बढ़ाने की इच्छा हुई। विधवा से बहुतेरा कहा कि अपनी झोंपड़ी हटा ले, पर वह तो कई जमाने से वहीं बसी थी। उसका प्रिय पति और एकलौता पुत्र भी उसी झोपड़ी में मर गया था। पतोहू भी एक पाँच बरस की कन्या को छोड़कर चल बसी थी। अब यही उसकी पोती इस वृद्धापकाल में एक मात्र आधार थी। जब कभी उसे अपनी पूर्वस्थिति की याद आ जाती, तो मारे दुःख के फूट-फूट कर रोने"
      },
-     "fact_en": "The Landlord wanted to expand his palace courtyard to where the widow's hut stood.",
-     "rumour_en": null
+     "true_shot": {
+      "place": "court",
+      "people": [
+       {
+        "who": "jamindar",
+        "does": "think",
+        "holds": "scroll"
+       }
+      ],
+      "things": [
+       "board"
+      ],
+      "mood": "idea"
+     },
+     "lie_shot": {
+      "place": "village",
+      "people": [
+       {
+        "who": "jamindar",
+        "does": "argue"
+       },
+       {
+        "who": "vidhwa",
+        "does": "cry"
+       }
+      ],
+      "things": [],
+      "mood": "fight"
+     }
     },
     {
      "id": 2,
-     "fact": "ஜமீந்தார் வக்கீல்களுக்கு காசு கொடுத்து, கோர்ட் வழியா அந்த குடிசையை பிடுங்கிட்டாரு.",
-     "rumour": null,
+     "fact": "ஜமீன்தார் வக்கீல்கள் மூலமா கோர்ட்ல குடிசையை அபகரிச்சாரு.",
+     "fact_en": "The landlord took possession of the hut through the court using lawyers.",
+     "rumour": "ஜமீன்தார் வக்கீல்களுக்கு லஞ்சம் கொடுத்து அந்த விதவையோட பேப்பர் எல்லாத்தையும் எரிச்சுட்டாரு.",
+     "rumour_en": "The landlord bribed the lawyers to burn all the widow's documents.",
      "book": {
       "page": 71,
       "mark": "वकीलों की थैली गरम कर उन्होंने अदालत से उस झोंपड़ी पर अपना कब्जा कर लिया",
       "text": "याद आ जाती, तो मारे दुःख के फूट-फूट कर रोने लगती थी, और जब से उसने अपने श्रीमान पड़ोसी की इच्छा का हाल सुना, तब से तो वह मृतप्राय हो गई थी। उस झोंपड़ी में उसका ऐसा कुछ मन लग गया था कि बिना मरे वहाँ से वह निकलना ही नहीं चाहती थी। श्रीमान के सब प्रयत्न निष्फल हुए, तब वे अपनी जमीनदारी चाल चलने लगे। बाल की खाल निकालने वाले वकीलों की थैली गरम कर उन्होंने अदालत से उस झोंपड़ी पर अपना कब्जा कर लिया और विधवा को वहाँ से निकाल दिया। बिचारी अनाथ तो थी ही। पाँड़ा-पड़ोस में कहीं जाकर रहने लगी। एक दिन श्रीमान उस झोंपड़ी के आस-पास टहल रहे थे और लोगों को काम बतला रहे थे कि इतने में वह विधवा हाथ में एक टोकरी लेकर वहाँ पहुँची। श्रीमान ने उसको देखते ही अपने नौकरों से कहा कि उसे यहाँ से हटा दो। पर वह गिड़गिड़ा कर बोली कि \"महाराज!"
      },
-     "fact_en": "The Landlord bribed the lawyers and seized the hut through the court.",
-     "rumour_en": null
+     "true_shot": {
+      "place": "court",
+      "people": [
+       {
+        "who": "vakeel",
+        "does": "give",
+        "holds": "scroll"
+       }
+      ],
+      "things": [
+       "table"
+      ],
+      "mood": "proud"
+     },
+     "lie_shot": {
+      "place": "office",
+      "people": [
+       {
+        "who": "jamindar",
+        "does": "give",
+        "holds": "money"
+       },
+       {
+        "who": "vakeel",
+        "does": "work",
+        "holds": "letter"
+       }
+      ],
+      "things": [
+       "fire"
+      ],
+      "mood": "betrayal"
+     }
     },
     {
      "id": 3,
-     "fact": "குடிசையை இழந்ததுக்கு அப்புறம், அவளோட பேத்தி சாப்பாட்டையே நிறுத்திட்டா.",
-     "rumour": null,
+     "fact": "வீட்டை விட்டதுக்கு அப்புறம் அந்த விதவையின் பேத்தி சாப்பாடே சாப்பிடாம இருந்தா.",
+     "fact_en": "The widow's granddaughter stopped eating and drinking after losing her home.",
+     "rumour": "பேத்தி ரொம்ப உடம்பு சரியில்லாம நடந்து கூட போக முடியாத அளவுக்கு ஆயிட்டா.",
+     "rumour_en": "The granddaughter became so ill that she was unable to walk.",
      "book": {
       "page": 71,
       "mark": "है, तब से पोती ने खाना-पीना छोड़ दिया",
       "text": "थे कि इतने में वह विधवा हाथ में एक टोकरी लेकर वहाँ पहुँची। श्रीमान ने उसको देखते ही अपने नौकरों से कहा कि उसे यहाँ से हटा दो। पर वह गिड़गिड़ा कर बोली कि \"महाराज! अब तो झोंपड़ी तुम्हारी ही हो गई है। मैं उसे लेने नहीं आई हूँ। महाराज छिमा करें तो एक विनती है।\" जमीनदार साहब के सिर हिलाने पर उसने कहा कि \"जबसे यह झोंपड़ी छूटी है, तब से पोती ने खाना-पीना छोड़ दिया है। मैंने बहुत कुछ समझाया, पर एक नहीं मानती। कहा करती है कि अपने घर चल, वहीं रोटी खाऊँगी।"
-     },
-     "fact_en": "After losing the hut, the granddaughter stopped eating and drinking.",
-     "rumour_en": null
+     }
     },
     {
      "id": 4,
-     "fact": "அந்த மண்ணுல அடுப்பு செஞ்சா, பேத்தி ஏதாவது சாப்பிடுவான்னு அந்தப் பொம்பளை நினைச்சா.",
-     "rumour": "அந்த மண்ணுக்குள்ள புதைஞ்சு இருக்குற வெள்ளி காசுகளை எடுக்கத்தான் அந்தப் பொம்பளை வந்தா.",
+     "fact": "பேத்திக்காக அடுப்பு கட்டணும்னு சொல்லி அந்த விதவை குடிசையில இருந்து ஒரு கூடை மண் கேட்டா.",
+     "fact_en": "The widow asked for a basket of soil from the hut on the pretext of making a stove for her granddaughter.",
+     "rumour": "குடிசையை திரும்ப வாங்கிக்க ஜமீன்தார்கிட்ட பேரம் பேச அந்த விதவை வந்தா.",
+     "rumour_en": "The widow came to make a deal with the landlord to get her hut back.",
      "book": {
       "page": 72,
-      "mark": "से एक टोकरी भर मिट्टी लेकर उसी का चूल्हा बनाकर रोटी",
+      "mark": "इस झोंपड़ी में से एक टोकरी भर मिट्टी लेकर उसी का चूल्हा बनाकर",
       "text": "अब मैंने सोचा है कि इस झोंपड़ी में से एक टोकरी भर मिट्टी लेकर उसी का चूल्हा बनाकर रोटी पकाऊँगी। इससे भरोसा है कि वह रोटी खाने लगेगी। महाराज कृपा करके आज्ञा दीजिये तो इस टोकरी में मिट्टी ले जाऊँ।\" श्रीमान ने आज्ञा दे दी।"
-     },
-     "fact_en": "The widow wanted to use that soil to build a stove so her granddaughter could eat.",
-     "rumour_en": "The widow came to collect silver coins buried in that soil.",
-     "true_shot": {
-      "place": "kitchen",
-      "people": [
-       {
-        "who": "vidhwa",
-        "does": "work"
-       },
-       {
-        "who": "poti",
-        "does": "eat"
-       }
-      ],
-      "things": [
-       "stove"
-      ],
-      "mood": "love"
-     },
-     "lie_shot": {
-      "place": "yard",
-      "people": [
-       {
-        "who": "vidhwa",
-        "does": "work",
-        "holds": "basket"
-       }
-      ],
-      "things": [
-       "coins"
-      ],
-      "mood": "secret"
      }
     },
     {
      "id": 5,
-     "fact": "ஜமீந்தார் எல்லா பலத்தையும் போட்டு தூக்கப் பார்த்தாரு, ஆனா கூடை ஒரு இன்ச் கூட மேல எழும்பல.",
-     "rumour": null,
+     "fact": "ஜமீன்தார் சாப் அந்த மண் கூடையை ஒரு கை அளவு கூட தூக்க முடியல.",
+     "fact_en": "The landlord could not lift the basket of soil even by a single hand's length.",
+     "rumour": "அந்த கூடையில ஏதோ மேஜிக் இருந்துச்சு, எந்த மனுஷனாலயும் அதை தூக்க முடியாது.",
+     "rumour_en": "There was some magic in the basket that no human could lift it.",
      "book": {
       "page": 72,
       "mark": "थी, वहाँ से वह एक हाथ भर भी ऊँची न",
       "text": "नाराज हए, पर जब वह बारबार हाथ जोड़ने लगी और पैरों पर गिरने लगी तो उनके भी मन में कुछ दया आ गई। किसी नौकर से न कहकर आप ही स्वयं टोकरी उठाने को आगे बढ़े। ज्योंही टोकरी को हाथ लगाकर ऊपर उठाने लगे, त्योंही देखा कि यह काम उनकी शक्ति से बाहर है। फिर तो उन्होंने अपनी सब ताकत लगाकर टोकरी को उठाना चाहा, पर जिस स्थान में टोकरी रखी थी, वहाँ से वह एक हाथ भर भी ऊँची न हुई। तब लज्जित होकर कहने लगे कि \"नहीं, यह टोकरी हमसे न उठाई जाएगी।\""
-     },
-     "fact_en": "The Landlord used all his strength, but the basket didn't lift an inch.",
-     "rumour_en": null
+     }
     },
     {
      "id": 6,
-     "fact": "ஒரு கூடையையே தூக்க முடியல, அப்புறம் ஆயிரக்கணக்கான கூடை பாரத்தை வாழ்நாள் முழுக்க எப்படித் தாங்குவீங்கன்னு அந்தப் பொம்பளை கேட்டா.",
-     "rumour": null,
+     "fact": "ஒரு கூடை மண்ணை தூக்க முடியலன்னா, ஆயிரக்கணக்கான கூடை பாரத்தை எப்படி தூப்பீங்கன்னு அந்த விதவை ஜமீன்தாருக்கு புரிய வச்சா.",
+     "fact_en": "The widow explained to the landlord that if he couldn't lift one basket of soil, how would he bear the burden of thousands of baskets.",
+     "rumour": "அந்த மண்ணோட பாரத்தை உன்னால எப்பவும் தூக்க முடியாதுன்னு அந்த விதவை ஜமீன்தாருக்கு சாபம் கொடுத்தா.",
+     "rumour_en": "The widow cursed the landlord that he would never be able to bear the weight of this soil.",
      "book": {
       "page": 72,
-      "mark": "और इस झोंपड़ी में तो हजारों टोकरियाँ मिट्टी पड़ी",
+      "mark": "तो एक टोकरी भर मिट्टी उठाई नहीं जाती और इस झोंपड़ी में तो हजारों टोकरियाँ मिट्टी पड़ी",
       "text": "यह सुनकर विधवा ने कहा, \"महाराज,! नाराज न हों। आपसे तो एक टोकरी भर मिट्टी उठाई नहीं जाती और इस झोंपड़ी में तो हजारों टोकरियाँ मिट्टी पड़ी है। उसका भार आप जनम भर क्यों कर उठा सकेंगे! आप ही इस बात का विचार कीजिये।\""
-     },
-     "fact_en": "The widow asked how he would bear the lifelong burden of thousands of baskets if he couldn't lift one.",
-     "rumour_en": null
+     }
     },
     {
      "id": 7,
-     "fact": "ஜமீந்தார் அவகிட்ட மன்னிப்பு கேட்டு, குடிசையைத் திருப்பிக் கொடுத்தாரு.",
-     "rumour": "ஜமீந்தார் குடிசையை இடிச்சுட்டு அங்க அவரோட குதிரை லாயத்தை கட்டிட்டாரு.",
+     "fact": "ஜமீன்தார் தப்பு பண்ணிட்டேன்னு ஒத்துக்கிட்டு அந்த விதவைக்கு அவளோட குடிசையை திருப்பிக் கொடுத்துட்டாரு.",
+     "fact_en": "The landlord admitted his mistake and returned the hut to the widow.",
+     "rumour": "மக்கள் தப்பா பேசுவாங்கன்னு பயந்து ஜமீன்தார் குடிசையை திருப்பிக் கொடுத்துட்டாரு.",
+     "rumour_en": "The landlord returned the hut out of fear so that people wouldn't speak ill of him.",
      "book": {
       "page": 72,
-      "mark": "कर उन्होंने विधवा से क्षमा माँगी और उसकी झोंपड़ी वापस दे",
+      "mark": "गईं। कृतकर्म का पश्चात्ताप कर उन्होंने विधवा से क्षमा माँगी और उसकी झोंपड़ी वापस दे",
       "text": "जमीनदार साहब धन-मद से गर्वित हो अपना कर्तव्य भूल गये थे, पर विधवा के उपरोक्त वचन सुनते ही उनकी आँखें खुल गईं। कृतकर्म का पश्चात्ताप कर उन्होंने विधवा से क्षमा माँगी और उसकी झोंपड़ी वापस दे दी।"
-     },
-     "fact_en": "The Landlord apologized to the widow and returned the hut.",
-     "rumour_en": "The Landlord demolished the hut and built a stable for his horses there.",
-     "true_shot": {
-      "place": "yard",
-      "people": [
-       {
-        "who": "zamindar",
-        "does": "bow",
-        "holds": "key"
-       },
-       {
-        "who": "vidhwa",
-        "does": "stand"
-       }
-      ],
-      "things": [],
-      "mood": "peace"
-     },
-     "lie_shot": {
-      "place": "yard",
-      "people": [
-       {
-        "who": "zamindar",
-        "does": "stand"
-       }
-      ],
-      "things": [
-       "horse"
-      ],
-      "mood": "none"
      }
     }
    ],
+   "practice": null,
    "lies": [
-    4,
-    7
+    1,
+    2
    ],
+   "tellers": [
+    "farmer",
+    "old_woman"
+   ],
+   "know": {},
+   "style": "gond",
+   "folk": true,
+   "invite": {
+    "who": "old_woman",
+    "text": "சொல்லுங்க, உங்ககிட்டயும் யாராவது இப்படி தகிடுதத்தம் பண்ணிருக்காங்களா?",
+    "en": "You tell us, has anyone ever tried to be this clever with you?",
+    "clip": null
+   },
    "lines": [
     {
      "who": "farmer",
-     "text": "என்ன தாயி, கேள்விப்பட்டீங்களா? ஜமீந்தார் சாப்புக்கு அவரோட பங்களா முற்றத்தை பெருக்கணும்னு ஆசை, ஆனா நடுவுல அந்த விதவை பொம்பளையோட குடிசை குறுக்க நிக்குதாம்.",
+     "text": "புதியா தாயி, அந்த அரண்மனை ஜமீன்தார் சாப் அந்த பாவம் பட்ட விதவை குடிசையை மிரட்டி காலி பண்ணிட்டாராம்.",
+     "en": "Did you hear? That landlord from the mansion bullied that widow into vacating her hut.",
      "fact": 1,
-     "lie": false,
-     "clip": null,
-     "en": "Hey Dai, you hear? The Landlord wants to expand his courtyard, and that widow's hut is right in the way.",
-     "shot": 0
+     "lie": true,
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "old_woman",
-     "text": "இவ்வளவு பெரிய பங்களா இருந்தும், ஒரு சின்ன குடிசை கண்ணுல முள்ளா இருக்கு. வயிறு சின்னதா இருக்கலாம் பிஸாஹூ, ஆனா ஆசைக்கு அளவே இல்ல!",
+     "text": "என்னயா? குடிசையை காலி பண்ணிட்டாரா? அவரோட அரண்மனைல இடம் பத்தலன்னு நினைச்சேன்.",
+     "en": "What? Vacated the hut? I thought he ran out of space in his own mansion.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Such a big palace, and still one hut bothers him. A stomach is small, Bisahu, but eyes are not.",
-     "shot": 0
+     "shot": 0,
+     "clip": null
+    },
+    {
+     "who": "old_woman",
+     "text": "அதுமட்டுமில்ல, ஜமீன்தார் வக்கீல்களுக்கு லஞ்சம் கொடுத்து அந்த விதவையோட பேப்பர் எல்லாத்தையும் எரிச்சுட்டாரு.",
+     "en": "And listen, the landlord bribed lawyers to burn all the widow's documents.",
+     "fact": 2,
+     "lie": true,
+     "shot": 1,
+     "clip": null
     },
     {
      "who": "farmer",
-     "text": "வக்கீல்களுக்கு கைமாத்து கொடுத்து, கோர்ட் மூலமா அந்த குடிசையை ஆக்கிரமிச்சிட்டாங்க. பாவம், அவளை வெளிய துரத்திட்டாங்க.",
-     "fact": 2,
-     "lie": false,
-     "clip": null,
-     "en": "He greased the lawyers' palms and grabbed the hut through the court. Poor thing was kicked out.",
-     "shot": 1
-    },
-    {
-     "who": "old_woman",
-     "text": "ஆமா, வக்கீல் பையில காசு விழுந்தா, நீதிக் கூட வேர்த்து கொட்டும்!",
+     "text": "பேப்பரை எரிச்சுட்டானா? காய்ஞ்ச பயிர்ல தீ வச்சா எப்படி எரிமோ, அப்படித்தான். பெரிய மேனேஜர் மாதிரி சுத்துனாரு.",
+     "en": "Burned the papers? Like fire in a dry crop! Acting like such a big manager.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "True, when the lawyer's pocket gets warm, justice starts sweating.",
-     "shot": 1
+     "shot": 1,
+     "clip": null
     },
     {
      "who": "old_woman",
-     "text": "நான் அவகூட வருஷக்கணக்கா கிணத்துல தண்ணி பிடிக்கப் போவேன். குடிசையை இழந்ததுல இருந்து அவளோட பேத்தி சாப்பாட்டையே தொடல.",
+     "text": "ஹோ, என் பேரன் அவனோட மார்க்ஷீட்டை எரிச்ச மாதிரியே தான்.",
+     "en": "Yes, exactly like how my grandson burned his marksheet.",
+     "fact": 0,
+     "lie": false,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "farmer",
+     "text": "அந்த பாவம் விதவையின் பேத்தி அதிர்ச்சியில சாப்பாடே சாப்பிடாம விட்டுட்டா.",
+     "en": "The poor widow's granddaughter stopped eating and drinking out of shock.",
      "fact": 3,
      "lie": false,
-     "clip": null,
-     "en": "I've fetched water with her for years. Since she lost the hut, her granddaughter has stopped eating.",
-     "shot": 2
-    },
-    {
-     "who": "farmer",
-     "text": "ஐந்து வயசுப் புள்ளைக்கு இவ்வளவு பிடிவாதமா! என் மாட்டு வண்டி கூட இவ்வளவு அடம்பிடிக்காது.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Such stubbornness in a five-year-old! Even my bullock cart doesn't dig its heels in that much.",
-     "shot": 2
-    },
-    {
-     "who": "farmer",
-     "text": "இப்ப அடுத்தத கேளுங்க. நான் அங்க மண்ணு தூக்கிட்டு இருந்தப்ப, அவ ஒரு கூடையோட அங்க வந்தா.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Now listen to this. I was hauling soil at the palace when she showed up with a basket.",
-     "shot": 3
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "old_woman",
-     "text": "நீ மண்ணு தூக்கிட்டு இருந்தியா, இல்ல காது கொடுத்துக் கேட்டுட்டு இருந்தியா?",
+     "text": "சின்ன பொண்ணு, என்ன பண்றது. ஆனா அவளோட பாட்டி ரொம்ப கெட்டிக்காரி.",
+     "en": "She's a child, what can we say. But her grandmother turned out to be very clever.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Were you hauling soil or just eavesdropping?",
-     "shot": 3
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "farmer",
-     "text": "ரெண்டுமே தான்! அந்த மண்ணுக்குள்ள புதைஞ்சு இருக்குற வெள்ளி காசுகளை எடுக்கத்தான் அவ வந்தா, அதான் கையில கூடையை எடுத்துட்டு வந்தா.",
+     "text": "கெட்டிக்காரியா? எப்படி?",
+     "en": "Clever? How?",
+     "fact": 0,
+     "lie": false,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "old_woman",
+     "text": "பேத்திக்காக அடுப்பு கட்டணும்னு சொல்லி ஜமீன்தார்கிட்ட ஒரு கூடை மண் கேட்டா.",
+     "en": "On the pretext of building a stove for her granddaughter, she asked the landlord for a basket of soil.",
      "fact": 4,
-     "lie": true,
-     "clip": null,
-     "en": "Both! She came for the silver coins buried in that soil, that's why she brought the basket.",
-     "shot": 3
-    },
-    {
-     "who": "old_woman",
-     "text": "அடேங்கப்பா! என் அடுப்புக்கு அடியில போன வருஷத்து சாம்பல் தான் புதைஞ்சு கிடக்கு.",
-     "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Wow! All I've got buried under my stove is last year's ash.",
-     "shot": 3
+     "shot": 3,
+     "clip": null
     },
     {
      "who": "farmer",
-     "text": "அப்புறம் அவ சொன்னாளாம், இந்த கூடையை தலையில வைங்கன்னு. சாப் முழு பலத்தையும் போட்டு தூக்கப் பார்த்தாரு, ஆனா அந்த கூடை ஒரு இன்ச் கூட நகரல!",
+     "text": "அந்த மண் கூடையை ஜமீன்தார் ஒரு கை அளவு கூட தூக்க முடியலன்னு தெரிஞ்சப்போ சிரிப்பு தாங்கல.",
+     "en": "I laughed when I found out the landlord couldn't even lift that basket of soil an inch.",
      "fact": 5,
      "lie": false,
-     "clip": null,
-     "en": "Then she said, 'Put the basket on my head.' The Landlord used all his might, but the basket didn't budge an inch!",
-     "shot": 4
-    },
-    {
-     "who": "old_woman",
-     "text": "அப்போ அவ கேட்டாளாம், ஒரு சின்ன கூடையையே தூக்க முடியல, அப்புறம் அந்த குடிசையோட ஆயிரக்கணக்கான கூடை பாரத்தை உங்க வாழ்க்கையெல்லாம் எப்படித் தாங்குவீங்கன்னு!",
-     "fact": 6,
-     "lie": false,
-     "clip": null,
-     "en": "Then she asked, 'If you can't lift one basket, how will you carry the burden of thousands of baskets from my hut for a lifetime?'",
-     "shot": 4
+     "shot": 4,
+     "clip": null
     },
     {
      "who": "farmer",
-     "text": "ஆஹா தாயி, மரண அடிச்சிருக்கா! இந்த வார்த்தை வக்கீல் பீஸை விட ரொம்ப வெயிட்டா போயிருச்சு.",
+     "text": "வக்கீலோட குமாஸ்தா சிரிப்பை அடக்க முடியாம என்கிட்ட சொன்னான்.",
+     "en": "The lawyer's peon told me, he couldn't stop his laughter.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Wow, Dai, well said! That hit harder than the lawyer's fee.",
-     "shot": 4
+     "shot": 4,
+     "clip": null
     },
     {
      "who": "old_woman",
-     "text": "வெயிட்டா போனா என்ன? குடிசையை இடிச்சுட்டு அங்க அவரோட குதிரை லாயத்தை கட்டிட்டாங்க. இப்ப அந்த குதிரைங்க...",
+     "text": "என் ஃப்ரெண்ட் ஜமீன்தார் வீட்டு பாத்திரம் தேய்க்கிறவ, அவதான் என்கிட்ட சொன்னா.",
+     "en": "My friend told me, the one who scrubs dishes at the landlord's house.",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "farmer",
+     "text": "எப்படியோ கடைசில ஜமீன்தார் தப்பு பண்ணிட்டேன்னு ஒத்துக்கிட்டு குடிசையை திருப்பிக் கொடுத்துட்டாரு.",
+     "en": "Anyway, in the end, the landlord admitted his mistake and returned the hut.",
      "fact": 7,
-     "lie": true,
-     "clip": null,
-     "en": "So what if it hit hard? He tore down the hut and built a stable for his horses. And now those horses...",
-     "shot": 5
+     "lie": false,
+     "shot": 5,
+     "clip": null
     }
    ],
    "pauses": [
-    5,
+    3,
     9
    ],
-   "practice": null,
-   "think": {
-    "farmer": {
-     "text": "ஹ்ம்ம்... இருங்க, கொஞ்சம் யோசிக்க விடுங்க...",
-     "en": "Hmm... wait, let me remember...",
-     "clip": null
-    },
-    "old_woman": {
-     "text": "அட, இத யோசிச்சு சொல்லணுமே...",
-     "en": "Oh, this one needs some thought...",
-     "clip": null
-    }
-   },
-   "invite": {
-    "who": "old_woman",
-    "text": "இங்க வாங்க, சும்மா கேட்டுட்டு மட்டும் இருக்காதீங்க. சொல்லுங்க, உங்க வீட்டுல இருக்குற எந்தப் பொருளை ஒரு லட்சம் ரூபாய் கொடுத்தாலும் நீங்க தரமாட்டீங்க?",
-    "clip": null,
-    "en": "Come here, don't just listen. Tell me, what's one thing in your house you wouldn't sell even for a lakh rupees?"
-   },
-   "text": [
-    [
-     71,
-     "किसी श्रीमान जमीनदार के महल के पास एक गरीब अनाथ विधवा की झोंपड़ी थी। जमीनदार साहब को अपने महल का हाता उस झोंपड़ी तक बढ़ाने की इच्छा हुई। विधवा से बहुतेरा कहा कि अपनी झोंपड़ी हटा ले, पर वह तो कई जमाने से वहीं बसी थी। उसका प्रिय पति और एकलौता पुत्र भी उसी झोपड़ी में मर गया था। पतोहू भी एक पाँच बरस की कन्या को छोड़कर चल बसी थी। अब यही उसकी पोती इस वृद्धापकाल में एक मात्र आधार थी। जब कभी उसे अपनी पूर्वस्थिति की याद आ जाती, तो मारे दुःख के फूट-फूट कर रोने लगती थी, और जब से उसने अपने श्रीमान पड़ोसी की इच्छा का हाल सुना, तब से तो वह मृतप्राय हो गई थी। उस झोंपड़ी में उसका ऐसा कुछ मन लग गया था कि बिना मरे वहाँ से वह निकलना ही नहीं चाहती थी। श्रीमान के सब प्रयत्न निष्फल हुए, तब वे अपनी जमीनदारी चाल चलने लगे। बाल की खाल निकालने वाले वकीलों की थैली गरम कर उन्होंने अदालत से उस झोंपड़ी पर अपना कब्जा कर लिया और विधवा को वहाँ से निकाल दिया। बिचारी अनाथ तो थी ही। पाँड़ा-पड़ोस में कहीं जाकर रहने लगी। एक दिन श्रीमान उस झोंपड़ी के आस-पास टहल रहे थे और लोगों को काम बतला रहे थे कि इतने में वह विधवा हाथ में एक टोकरी लेकर वहाँ पहुँची। श्रीमान ने उसको देखते ही अपने नौकरों से कहा कि उसे यहाँ से हटा दो। पर वह गिड़गिड़ा कर बोली कि \"महाराज! अब तो झोंपड़ी तुम्हारी ही हो गई है। मैं उसे लेने नहीं आई हूँ। महाराज छिमा करें तो एक विनती है।\" जमीनदार साहब के सिर हिलाने पर उसने कहा कि \"जबसे यह झोंपड़ी छूटी है, तब से पोती ने खाना-पीना छोड़ दिया है। मैंने बहुत कुछ समझाया, पर एक नहीं मानती। कहा करती है कि अपने घर चल, वहीं रोटी खाऊँगी।"
-    ],
-    [
-     72,
-     "अब मैंने सोचा है कि इस झोंपड़ी में से एक टोकरी भर मिट्टी लेकर उसी का चूल्हा बनाकर रोटी पकाऊँगी। इससे भरोसा है कि वह रोटी खाने लगेगी। महाराज कृपा करके आज्ञा दीजिये तो इस टोकरी में मिट्टी ले जाऊँ।\" श्रीमान ने आज्ञा दे दी।\n\nविधवा झोंपड़ी के भीतर गई। वहाँ जाते ही उसे पुरानी बातों का स्मरण हुआ और आँखों से आँसू की धारा बहने लगी। अपने आंतरिक दुःख को किसी तरह सम्हाल कर उसने अपनी टोकरी मिट्टी से भर ली और हाथ से उठाकर बाहर ले आई। फिर हाथ जोड़कर श्रीमान से प्रार्थना करने लगी कि, \"महाराज कृपा करके इस टोकरी को जरा हाथ लगायें जिससे कि मैं उसे अपने सिर पर धर लूँ।\" जमीनदार साहब पहिले तो बहुत नाराज हए, पर जब वह बारबार हाथ जोड़ने लगी और पैरों पर गिरने लगी तो उनके भी मन में कुछ दया आ गई। किसी नौकर से न कहकर आप ही स्वयं टोकरी उठाने को आगे बढ़े। ज्योंही टोकरी को हाथ लगाकर ऊपर उठाने लगे, त्योंही देखा कि यह काम उनकी शक्ति से बाहर है। फिर तो उन्होंने अपनी सब ताकत लगाकर टोकरी को उठाना चाहा, पर जिस स्थान में टोकरी रखी थी, वहाँ से वह एक हाथ भर भी ऊँची न हुई। तब लज्जित होकर कहने लगे कि \"नहीं, यह टोकरी हमसे न उठाई जाएगी।\"\n\nयह सुनकर विधवा ने कहा, \"महाराज,! नाराज न हों। आपसे तो एक टोकरी भर मिट्टी उठाई नहीं जाती और इस झोंपड़ी में तो हजारों टोकरियाँ मिट्टी पड़ी है। उसका भार आप जनम भर क्यों कर उठा सकेंगे! आप ही इस बात का विचार कीजिये।\"\n\nजमीनदार साहब धन-मद से गर्वित हो अपना कर्तव्य भूल गये थे, पर विधवा के उपरोक्त वचन सुनते ही उनकी आँखें खुल गईं। कृतकर्म का पश्चात्ताप कर उन्होंने विधवा से क्षमा माँगी और उसकी झोंपड़ी वापस दे दी।"
-    ]
-   ],
-   "title_en": "The Burden of the Basket",
    "missing": [
     "wanted: hut",
-    "wanted: stable"
+    "wanted: mud"
    ],
    "shots": [
     {
-     "place": "yard",
+     "place": "village",
      "people": [
       {
-       "who": "zamindar",
-       "does": "stand"
+       "who": "jamindar",
+       "does": "argue"
       },
       {
        "who": "vidhwa",
@@ -387,23 +355,23 @@
      "place": "office",
      "people": [
       {
-       "who": "zamindar",
+       "who": "jamindar",
        "does": "give",
        "holds": "money"
       },
       {
        "who": "vakeel",
-       "does": "talk",
+       "does": "work",
        "holds": "letter"
       }
      ],
      "things": [
-      "table"
+      "fire"
      ],
-     "mood": "money"
+     "mood": "betrayal"
     },
     {
-     "place": "room",
+     "place": "village",
      "people": [
       {
        "who": "poti",
@@ -416,49 +384,82 @@
      "mood": "sad"
     },
     {
-     "place": "yard",
+     "place": "village",
      "people": [
-      {
-       "who": "vidhwa",
-       "does": "work",
-       "holds": "basket"
-      }
-     ],
-     "things": [
-      "coins"
-     ],
-     "mood": "secret"
-    },
-    {
-     "place": "yard",
-     "people": [
-      {
-       "who": "zamindar",
-       "does": "argue"
-      },
       {
        "who": "vidhwa",
        "does": "talk",
        "holds": "basket"
-      }
-     ],
-     "things": [],
-     "mood": "proud"
-    },
-    {
-     "place": "yard",
-     "people": [
+      },
       {
-       "who": "zamindar",
+       "who": "jamindar",
        "does": "stand"
       }
      ],
-     "things": [
-      "horse"
+     "things": [],
+     "mood": "secret"
+    },
+    {
+     "place": "village",
+     "people": [
+      {
+       "who": "jamindar",
+       "does": "think",
+       "holds": "basket"
+      },
+      {
+       "who": "naukar",
+       "does": "laugh"
+      }
      ],
-     "mood": "none"
+     "things": [],
+     "mood": "shame"
+    },
+    {
+     "place": "village",
+     "people": [
+      {
+       "who": "jamindar",
+       "does": "bow",
+       "holds": "key"
+      },
+      {
+       "who": "vidhwa",
+       "does": "stand"
+      }
+     ],
+     "things": [],
+     "mood": "peace"
     }
-   ]
+   ],
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    71,
+    72
+   ],
+   "text": [
+    [
+     71,
+     "किसी श्रीमान जमीनदार के महल के पास एक गरीब अनाथ विधवा की झोंपड़ी थी। जमीनदार साहब को अपने महल का हाता उस झोंपड़ी तक बढ़ाने की इच्छा हुई। विधवा से बहुतेरा कहा कि अपनी झोंपड़ी हटा ले, पर वह तो कई जमाने से वहीं बसी थी। उसका प्रिय पति और एकलौता पुत्र भी उसी झोपड़ी में मर गया था। पतोहू भी एक पाँच बरस की कन्या को छोड़कर चल बसी थी। अब यही उसकी पोती इस वृद्धापकाल में एक मात्र आधार थी। जब कभी उसे अपनी पूर्वस्थिति की याद आ जाती, तो मारे दुःख के फूट-फूट कर रोने लगती थी, और जब से उसने अपने श्रीमान पड़ोसी की इच्छा का हाल सुना, तब से तो वह मृतप्राय हो गई थी। उस झोंपड़ी में उसका ऐसा कुछ मन लग गया था कि बिना मरे वहाँ से वह निकलना ही नहीं चाहती थी। श्रीमान के सब प्रयत्न निष्फल हुए, तब वे अपनी जमीनदारी चाल चलने लगे। बाल की खाल निकालने वाले वकीलों की थैली गरम कर उन्होंने अदालत से उस झोंपड़ी पर अपना कब्जा कर लिया और विधवा को वहाँ से निकाल दिया। बिचारी अनाथ तो थी ही। पाँड़ा-पड़ोस में कहीं जाकर रहने लगी। एक दिन श्रीमान उस झोंपड़ी के आस-पास टहल रहे थे और लोगों को काम बतला रहे थे कि इतने में वह विधवा हाथ में एक टोकरी लेकर वहाँ पहुँची। श्रीमान ने उसको देखते ही अपने नौकरों से कहा कि उसे यहाँ से हटा दो। पर वह गिड़गिड़ा कर बोली कि \"महाराज! अब तो झोंपड़ी तुम्हारी ही हो गई है। मैं उसे लेने नहीं आई हूँ। महाराज छिमा करें तो एक विनती है।\" जमीनदार साहब के सिर हिलाने पर उसने कहा कि \"जबसे यह झोंपड़ी छूटी है, तब से पोती ने खाना-पीना छोड़ दिया है। मैंने बहुत कुछ समझाया, पर एक नहीं मानती। कहा करती है कि अपने घर चल, वहीं रोटी खाऊँगी।"
+    ],
+    [
+     72,
+     "अब मैंने सोचा है कि इस झोंपड़ी में से एक टोकरी भर मिट्टी लेकर उसी का चूल्हा बनाकर रोटी पकाऊँगी। इससे भरोसा है कि वह रोटी खाने लगेगी। महाराज कृपा करके आज्ञा दीजिये तो इस टोकरी में मिट्टी ले जाऊँ।\" श्रीमान ने आज्ञा दे दी।\n\nविधवा झोंपड़ी के भीतर गई। वहाँ जाते ही उसे पुरानी बातों का स्मरण हुआ और आँखों से आँसू की धारा बहने लगी। अपने आंतरिक दुःख को किसी तरह सम्हाल कर उसने अपनी टोकरी मिट्टी से भर ली और हाथ से उठाकर बाहर ले आई। फिर हाथ जोड़कर श्रीमान से प्रार्थना करने लगी कि, \"महाराज कृपा करके इस टोकरी को जरा हाथ लगायें जिससे कि मैं उसे अपने सिर पर धर लूँ।\" जमीनदार साहब पहिले तो बहुत नाराज हए, पर जब वह बारबार हाथ जोड़ने लगी और पैरों पर गिरने लगी तो उनके भी मन में कुछ दया आ गई। किसी नौकर से न कहकर आप ही स्वयं टोकरी उठाने को आगे बढ़े। ज्योंही टोकरी को हाथ लगाकर ऊपर उठाने लगे, त्योंही देखा कि यह काम उनकी शक्ति से बाहर है। फिर तो उन्होंने अपनी सब ताकत लगाकर टोकरी को उठाना चाहा, पर जिस स्थान में टोकरी रखी थी, वहाँ से वह एक हाथ भर भी ऊँची न हुई। तब लज्जित होकर कहने लगे कि \"नहीं, यह टोकरी हमसे न उठाई जाएगी।\"\n\nयह सुनकर विधवा ने कहा, \"महाराज,! नाराज न हों। आपसे तो एक टोकरी भर मिट्टी उठाई नहीं जाती और इस झोंपड़ी में तो हजारों टोकरियाँ मिट्टी पड़ी है। उसका भार आप जनम भर क्यों कर उठा सकेंगे! आप ही इस बात का विचार कीजिये।\"\n\nजमीनदार साहब धन-मद से गर्वित हो अपना कर्तव्य भूल गये थे, पर विधवा के उपरोक्त वचन सुनते ही उनकी आँखें खुल गईं। कृतकर्म का पश्चात्ताप कर उन्होंने विधवा से क्षमा माँगी और उसकी झोंपड़ी वापस दे दी।"
+    ]
+   ],
+   "think": {
+    "farmer": {
+     "text": "ஹ்ம்ம்... இருங்க, கொஞ்சம் ஞாபகம் பண்ணிக்கிறேன்...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
+    },
+    "old_woman": {
+     "text": "அடடா, இத பத்தி யோசிக்கணும்...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
+    }
+   }
   }
  ],
  "lang": "ta"

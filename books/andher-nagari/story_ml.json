@@ -7,362 +7,401 @@
  "link": "https://hi.wikisource.org/wiki/भारतेंदु-नाटकावली/८–अंधेर_नगरी_(चौथा_अंक)",
  "scenes": [
   {
-   "title": "ആ ആടിന്റെ നീതി!",
-   "about": "അന്ധേർ നഗരിയിലെ കൊട്ടാരത്തിൽ ഒരാൾ നീതി ചോദിച്ചു വന്നിട്ടുണ്ട്. പാവം, അവന്റെ ആട് ഒരു മതിലിനടിയിൽപ്പെട്ട് ചതഞ്ഞുപോയി. രാജാവ് കുറ്റക്കാരനെ തിരഞ്ഞു ഇറങ്ങി, പക്ഷേ ഓരോരുത്തരും കുറ്റം അടുത്തവന്റെ തലയിൽ കെട്ടിവെക്കുകയാണ്.",
-   "style": "darbari",
-   "folk": true,
-   "mohalla": "",
-   "mohalla_en": "",
-   "pages": [
-    655,
-    659
-   ],
-   "tellers": [
-    "minister",
-    "maid"
-   ],
-   "know": {
-    "minister": "दरबार में सबसे आगे खड़े थे",
-    "maid": "परदे के पीछे से पंखा झलते हुए सब सुना"
-   },
+   "title": "എന്താ ഈ വിചിത്രമായ ന്യായം?",
+   "title_en": "The Bizarre Justice",
+   "about": "ഒരു ആടിന്റെ മരണവുമായി ബന്ധപ്പെട്ട് രാജാവ് നീതി നടപ്പാക്കാൻ നോക്കുകയാണ്. അദ്ദേഹം ഓരോരുത്തരെയായി കുറ്റക്കാരെന്ന് വിധിച്ച് മുന്നോട്ട് പോയി. അവസാനം, ഒരു കാരണവുമില്ലാതെ കോട്വാളിന് തൂക്കുമരത്തിന്റെ ശിക്ഷ വിധിച്ചു.",
    "cast": {
     "raja": {
      "name": "രാജാവ്",
-     "kaun": "अंधेर नगरी का चौपट राजा",
+     "kaun": "राज्य का शासक",
      "look": "king",
      "colour": 0
     },
     "mantri": {
      "name": "മന്ത്രി",
-     "kaun": "राजा के मंत्री",
+     "kaun": "राजा का सलाहकार",
      "look": "minister",
      "colour": 1
     },
     "faryadi": {
      "name": "പരാതിക്കാരൻ",
-     "kaun": "जिसकी बकरी दबी",
+     "kaun": "बकरी का मालिक",
      "look": "farmer",
      "colour": 2
     },
     "kallu": {
      "name": "കല്ലു ബനിയ",
-     "kaun": "जिसकी दीवार गिरी",
+     "kaun": "वह व्यक्ति जिसकी दीवार गिरी",
      "look": "merchant",
      "colour": 3
     },
-    "bhishti": {
-     "name": "ഭിഷ്ടി",
-     "kaun": "मशक से पानी ढोने वाला",
-     "look": "worker",
+    "kotwal": {
+     "name": "കോട്വാൾ",
+     "kaun": "शहर की व्यवस्था संभालने वाला अधिकारी",
+     "look": "police",
      "colour": 0
     },
-    "kotwal": {
-     "name": "കൊതവാൾ",
-     "kaun": "नगर का कोतवाल",
-     "look": "soldier",
+    "sevak": {
+     "name": "സേവകൻ",
+     "kaun": "राजा का नौकर",
+     "look": "worker",
      "colour": 1
     }
    },
    "facts": [
     {
      "id": 1,
-     "fact": "കല്ലു ബനിയയുടെ മതില് വീണു, പരാതിക്കാരന്റെ ആട് അതിനടിയിൽ പെട്ടുപോയി.",
-     "rumour": null,
+     "fact": "രാജാവ് പാൻ കഴിക്കുന്ന കാര്യം കേട്ട് സുപൻഖയുടെ പേരാണ് എന്ന് തെറ്റിദ്ധരിച്ച് പേടിച്ചു.",
+     "fact_en": "The king mistook the offer of paan for the name Supnakha and got scared.",
+     "rumour": "രാജാവ് സുപൻഖയെ കണ്ട് ബോധം കെട്ടുപോയി.",
+     "rumour_en": "The king fainted out of fear of Supnakha.",
      "book": {
-      "page": 656,
-      "mark": "महाराज! कल्लू बनियाँ की दीवार गिर पड़ी सो मेरी बकरी उसके नीचे दब",
-      "text": "फ०––महाराज! कल्लू बनियाँ की दीवार गिर पड़ी सो मेरी बकरी उसके नीचे दब गई। दोहाई है महाराज, न्याव हो।"
+      "page": 655,
+      "mark": "पान खाइए, महाराज।\n\nराजा––(पीनक से चौंक के घबड़ाकर उठता है) क्या कहा?\n\nसुपनखा आई ए महाराज।",
+      "text": "एक सेवक––(चिल्लाकर) पान खाइए, महाराज।\n\nराजा––(पीनक से चौंक के घबड़ाकर उठता है) क्या कहा?\n\nसुपनखा आई ए महाराज। (भागता है)।"
      },
-     "fact_en": "Kallu Baniya's wall fell and the complainant's goat got crushed under it.",
-     "rumour_en": null
-    },
-    {
-     "id": 2,
-     "fact": "മതിലിനെ പിടിച്ചു കൊണ്ടുവരാൻ രാജാവ് വേലക്കാരനോട് ഉത്തരവിട്ടു.",
-     "rumour": null,
-     "book": {
-      "page": 656,
-      "mark": "से) कल्लू बनिये की दीवार को अभी पकड़",
-      "text": "राजा––(नौकर से) कल्लू बनिये की दीवार को अभी पकड़ लाओ।"
-     },
-     "fact_en": "The King ordered the servant to go arrest the wall.",
-     "rumour_en": null
-    },
-    {
-     "id": 3,
-     "fact": "മതിലിന് സഹോദരൻ ഉണ്ടാകില്ലെന്ന് മന്ത്രി പറഞ്ഞു.",
-     "rumour": "എന്നിട്ട് മന്ത്രി മതിലിന്റെ സഹോദരനെ, അതായത് തൊട്ടടുത്ത മതിലിനെ പിടിച്ചു കൊണ്ടുവന്നു.",
-     "book": {
-      "page": 656,
-      "mark": "महाराज! दीवार ईट-चूने की होती है, उसको भाई बेटा नहीं",
-      "text": "मंत्री––महाराज! दीवार ईट-चूने की होती है, उसको भाई बेटा नहीं होता।"
-     },
-     "fact_en": "The Minister pointed out that a wall's brother isn't its son.",
-     "rumour_en": "The Minister brought the wall's brother—the wall right next to it.",
-     "true_shot": {
-      "place": "court",
-      "people": [
-       {
-        "who": "mantri",
-        "does": "talk"
-       }
-      ],
-      "things": [
-       "books"
-      ],
-      "mood": "idea"
-     },
-     "lie_shot": {
-      "place": "court",
-      "people": [
-       {
-        "who": "mantri",
-        "does": "give"
-       }
-      ],
-      "things": [
-       "bricks"
-      ],
-      "mood": "confused"
-     }
-    },
-    {
-     "id": 4,
-     "fact": "ചുണ്ണാമ്പ് മോശമായി ഉണ്ടാക്കിയതാണെന്ന് പണിക്കാരൻ ചുണ്ണാമ്പ് ഇട്ടവന്റെ തലയിൽ കെട്ടി.",
-     "rumour": null,
-     "book": {
-      "page": 657,
-      "mark": "नहीं, चूनेवाले ने ऐसा बोदा चूना बनाया कि दीवार गिर",
-      "text": "कारीगर––महाराज, मेरा कुछ कसूर नहीं, चूनेवाले ने ऐसा बोदा चूना बनाया कि दीवार गिर पड़ी।"
-     },
-     "fact_en": "The mason blamed the lime-mixer for making the mortar too weak.",
-     "rumour_en": null
-    },
-    {
-     "id": 5,
-     "fact": "ഭിഷ്ടി വെള്ളം കൂടുതൽ ഒഴിച്ചതാണെന്ന് ചുണ്ണാമ്പ് ഇട്ടവൻ പറഞ്ഞു.",
-     "rumour": null,
-     "book": {
-      "page": 657,
-      "mark": "भिश्ती ने चूने में पानी ढेर दे दिया",
-      "text": "चूनेवाला––महाराज! मेरा कुछ दोष नहीं; भिश्ती ने चूने में पानी ढेर दे दिया, इसी से चूना कमजोर हो गया होगा।"
-     },
-     "fact_en": "The lime-mixer said the Bhishti put too much water in the mix.",
-     "rumour_en": null
-    },
-    {
-     "id": 6,
-     "fact": "കൊതവാളിന്റെ വാഹനത്തിന്റെ ഗമ നോക്കി നിന്നപ്പോൾ ആടിന്റെ കാര്യം ശ്രദ്ധിച്ചില്ലെന്ന് ആട്ടിടയൻ പറഞ്ഞു.",
-     "rumour": null,
-     "book": {
-      "page": 658,
-      "mark": "कोतवाल साहब की सवारी ॐ आई, सो उसके देखने में मैंने छोटी बड़ी भेड़ का खयाल नहीं किया",
-      "text": "गो गॅडेरिया––महाराज! उधर से कोतवाल साहब की सवारी ॐ आई, सो उसके देखने में मैंने छोटी बड़ी भेड़ का खयाल नहीं किया, मेरा कुछ कसूर नहीं।"
-     },
-     "fact_en": "The shepherd said he was distracted by the Kotwal's procession and ignored the sheep.",
-     "rumour_en": null
-    },
-    {
-     "id": 7,
-     "fact": "രാജാവ് കൊതവാളിന് തൂക്കുമരത്തിന്റെ വിധി കൊടുത്ത് കൊട്ടാരം വിരിച്ചു.",
-     "rumour": "ഒടുവിൽ രാജാവ് ആടിനെത്തന്നെ കുറ്റക്കാരിയാക്കി, എല്ലാവർക്കും മിഠായി കൊടുത്ത് വിട്ടു.",
-     "book": {
-      "page": 659,
-      "mark": "जाओ, कोतवाल को अभी फॉसी दो। दरबार",
-      "text": "राजा––कुछ नहीं, महाराज महाराज ले जाओ, कोतवाल को अभी फॉसी दो। दरबार बरखास्त।"
-     },
-     "fact_en": "The King ordered the Kotwal to be hanged and adjourned the court.",
-     "rumour_en": "In the end, the King blamed the goat, gave everyone sweets, and sent them away.",
      "true_shot": {
       "place": "court",
       "people": [
        {
         "who": "raja",
-        "does": "argue"
-       },
-       {
-        "who": "kotwal",
-        "does": "cry"
+        "does": "think"
        }
       ],
       "things": [],
-      "mood": "danger"
+      "mood": "confused"
      },
      "lie_shot": {
       "place": "court",
       "people": [
        {
         "who": "raja",
-        "does": "laugh",
-        "holds": "plate"
-       },
-       {
-        "who": "kotwal",
-        "does": "eat"
+        "does": "sleep"
        }
       ],
       "things": [
        "throne"
       ],
-      "mood": "joy"
+      "mood": "fear"
+     }
+    },
+    {
+     "id": 2,
+     "fact": "ഒരു പരാതിക്കാരന്റെ ആട് കല്ലു ബനിയയുടെ മതിൽ തകർന്നു വീണ് ചത്തു.",
+     "fact_en": "A complainant's goat died when Kallu Baniya's wall collapsed.",
+     "rumour": "കല്ലു ബനിയ മനപ്പൂർവ്വം ആടിനെ മതിലിന്റെ അടിയിൽ പെടുത്തുകയായിരുന്നു.",
+     "rumour_en": "Kallu Baniya intentionally crushed the goat under the wall.",
+     "book": {
+      "page": 656,
+      "mark": "कल्लू बनियाँ की दीवार गिर पड़ी सो मेरी बकरी उसके नीचे दब गई।",
+      "text": "फ०––महाराज! कल्लू बनियाँ की दीवार गिर पड़ी सो मेरी बकरी उसके नीचे दब गई। दोहाई है महाराज, न्याव हो।"
+     }
+    },
+    {
+     "id": 3,
+     "fact": "രാജാവ് മതിലിനെയും ദർബാറിലേക്ക് പിടിച്ച് കൊണ്ടുവരാൻ ഉത്തരവിട്ടു.",
+     "fact_en": "The king ordered the wall itself to be brought to the court.",
+     "rumour": "രാജാവ് മതിലിന് തൂക്കിക്കൊല്ലാൻ ഉത്തരവിട്ടു.",
+     "rumour_en": "The king ordered the wall to be hanged.",
+     "book": {
+      "page": 656,
+      "mark": "राजा––(नौकर से) कल्लू बनिये की दीवार को अभी पकड़ लाओ।",
+      "text": "राजा––(नौकर से) कल्लू बनिये की दीवार को अभी पकड़ लाओ।"
+     },
+     "true_shot": {
+      "place": "court",
+      "people": [
+       {
+        "who": "raja",
+        "does": "talk",
+        "holds": "scroll"
+       }
+      ],
+      "things": [
+       "throne"
+      ],
+      "mood": "proud"
+     },
+     "lie_shot": {
+      "place": "court",
+      "people": [
+       {
+        "who": "raja",
+        "does": "argue"
+       }
+      ],
+      "things": [
+       "throne"
+      ],
+      "mood": "fight"
+     }
+    },
+    {
+     "id": 4,
+     "fact": "ആട്ടിടയൻ പറഞ്ഞു കോട്വാളിന്റെ യാത്ര കാരണം അവന് വലിയ ചെമ്മരിയാടിനെ വിൽക്കേണ്ടി വന്നു എന്ന്.",
+     "fact_en": "The shepherd claimed that because of the Kotwal's procession, he sold a large sheep.",
+     "rumour": "കോട്വാൾ ആട്ടിടയനെ നിർബന്ധിച്ച് ചെമ്മരിയാടിനെ വിൽപ്പിച്ചു.",
+     "rumour_en": "The Kotwal forced the shepherd to sell the sheep.",
+     "book": {
+      "page": 658,
+      "mark": "कोतवाल साहब की सवारी ॐ आई, सो उसके देखने में मैंने छोटी बड़ी भेड़ का खयाल नहीं किया",
+      "text": "गो गॅडेरिया––महाराज! उधर से कोतवाल साहब की सवारी ॐ आई, सो उसके देखने में मैंने छोटी बड़ी भेड़ का खयाल नहीं किया, मेरा कुछ कसूर नहीं।"
+     }
+    },
+    {
+     "id": 5,
+     "fact": "രാജാവ് അവസാനം കോട്വാളിന് തൂക്കുമരത്തിന്റെ ശിക്ഷ വിധിച്ചു.",
+     "fact_en": "In the end, the king sentenced the Kotwal to be hanged.",
+     "rumour": "കോട്വാൾ ആടിനെ മോഷ്ടിച്ചതുകൊണ്ടാണ് അവന് തൂക്കുമരം കിട്ടിയത്.",
+     "rumour_en": "The Kotwal was hanged because he stole the goat.",
+     "book": {
+      "page": 659,
+      "mark": "कुछ नहीं, महाराज महाराज ले जाओ, कोतवाल को अभी फॉसी दो।",
+      "text": "राजा––कुछ नहीं, महाराज महाराज ले जाओ, कोतवाल को अभी फॉसी दो। दरबार बरखास्त।"
      }
     }
    ],
+   "practice": null,
    "lies": [
-    3,
-    7
+    1,
+    3
    ],
+   "tellers": [
+    "minister",
+    "maid"
+   ],
+   "know": {},
+   "style": "darbari",
+   "folk": true,
+   "invite": {
+    "who": "maid",
+    "text": "നിങ്ങൾ തന്നെ പറയൂ, നിങ്ങളുടെ അയൽപക്കത്തെ മതിൽ തകർന്നാൽ നിങ്ങൾ മതിലിനെയാണോ അതോ ഉടമയെയാണോ ശിക്ഷിക്കുക?",
+    "en": "You tell us, if your neighbor's wall falls, would you punish the wall or the owner?",
+    "clip": null
+   },
    "lines": [
     {
      "who": "minister",
-     "text": "ഹുസൂർ, വലിയൊരു ദുരന്തം! കല്ലു ബനിയയുടെ മതില് വീണ് ഒരു പാവം ആട് അതിനടിയിൽ പെട്ടുപോയി.",
-     "fact": 1,
-     "lie": false,
-     "clip": null,
-     "en": "My lady, disaster! Kallu Baniya's wall collapsed and a poor man's goat got crushed under it.",
-     "shot": 0
-    },
-    {
-     "who": "maid",
-     "text": "പാവം ആട്! പക്ഷേ കൊട്ടാരത്തിൽ വന്നത് ആരാ? ആടാണോ അതോ മതിലോ?",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Poor goat! But who showed up at court? The goat or the wall?",
-     "shot": 0
-    },
-    {
-     "who": "minister",
-     "text": "അതിന്റെ ഉടമ വന്നു. അപ്പോഴാണ് രാജാ സാഹേബ പറഞ്ഞത്, ആ മതിലിനെ ഇപ്പോഴേ പിടിച്ചു കൊണ്ടുവരൻ!",
+     "text": "അമ്മ ചമേലീ, കേട്ടോ നീ? ഒരു പരാതിക്കാരന്റെ ആട് കല്ലു ബനിയയുടെ മതിൽ തകർന്നു വീണ് ചത്തു.",
+     "en": "Chameli, heard? A complainant's goat died because Kallu Banian's wall collapsed.",
      "fact": 2,
      "lie": false,
-     "clip": null,
-     "en": "The owner came. And the King commanded, 'Bring that wall here immediately!'",
-     "shot": 1
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "maid",
-     "text": "തൗബ! മതില് നടന്നു വരുമോ അതോ പാലക്കിയിൽ വരുമോ?",
+     "text": "വള്ളാഹോ! മതിൽ തകർന്നു വീണോ? നമ്മുടെ വീടിന്റെ ഈ നനഞ്ഞ മതിൽ കഴിഞ്ഞ പത്ത് വർഷമായി അങ്ങനെ തന്നെ തൂങ്ങിക്കിടക്കുകയാ.",
+     "en": "Wow! The wall collapsed? The damp wall in my house has been hanging for ten years.",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Good grief! Does a wall walk here or arrive in a palanquin?",
-     "shot": 1
+     "shot": 0,
+     "clip": null
     },
     {
      "who": "minister",
-     "text": "മതില് വന്നില്ല, അതുകൊണ്ട് മന്ത്രി ജീ അതിന്റെ സഹോദരനെ കൊണ്ടുവന്നു. അതായത് തൊട്ടടുത്ത മതിലിനെ!",
+     "text": "അത് തന്നെയാണ് പ്രശ്നം, ഇപ്പോൾ രാജാവ് സാബ് ഇതിൽ നീതി നടപ്പാക്കുന്നുണ്ട്.",
+     "en": "That's the issue, now the King is delivering justice on this.",
+     "fact": 0,
+     "lie": false,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "maid",
+     "text": "നീതിയോ? ഹുസൂർ, രാജാവ് ആ മതിലിന് തന്നെ തൂക്കിക്കൊല്ലാൻ ഉത്തരവിട്ടിരിക്കുകയാണ്!",
+     "en": "Justice? Sir, the King ordered to hang the wall itself!",
      "fact": 3,
      "lie": true,
-     "clip": null,
-     "en": "The wall didn't show, so the Minister brought its brother—meaning, the wall next to it!",
-     "shot": 2
+     "shot": 1,
+     "clip": null
     },
     {
      "who": "maid",
-     "text": "വല്ലാഹ്! പിന്നെന്താ, മേൽക്കൂര അവരുടെ ഖാളയും വാതിൽ മരുമകനും ആയിക്കോളും!",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Good lord! At this rate, the roof is their aunt and the door is the son-in-law.",
-     "shot": 2
-    },
-    {
-     "who": "maid",
-     "text": "ഞാൻ തിരശ്ശീലയ്ക്ക് പിന്നിൽ ഫാൻ വീശുകയായിരുന്നു. പണിക്കാരൻ പറഞ്ഞു, എന്റെ തെറ്റല്ല, ചുണ്ണാമ്പ് ഇട്ടവൻ അത് മോശമായി ഉണ്ടാക്കിയതാ.",
+     "text": "സത്യമായിട്ടും! ആട്ടിടയൻ പറഞ്ഞത് കോട്വാളിന്റെ യാത്ര കാരണം അവന് വലിയ ചെമ്മരിയാടിനെ വിൽക്കേണ്ടി വന്നു എന്നാണ്.",
+     "en": "Truthfully! The shepherd said he sold his big sheep because of the Kotwal's procession.",
      "fact": 4,
      "lie": false,
-     "clip": null,
-     "en": "I was fanning from behind the curtain. The mason said, 'Not my fault, the lime-mixer made the mortar too weak.'",
-     "shot": 3
+     "shot": 2,
+     "clip": null
     },
     {
      "who": "minister",
-     "text": "ചുണ്ണാമ്പ് ഇട്ടവൻ പറഞ്ഞു, എന്റെ തെറ്റുമല്ല, ഭിഷ്ടി വെള്ളം കൂടുതൽ ഒഴിച്ചുവിട്ടു.",
+     "text": "അല്ലെടാ, ഇതെല്ലാം നിനക്കെങ്ങനെ അറിയാം?",
+     "en": "Hey, how did you find out all this?",
+     "fact": 0,
+     "lie": false,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "maid",
+     "text": "ഞാൻ അടുക്കളയിൽ ആയിരുന്നു, പക്ഷെ കാതുകൾ ജനലിലായിരുന്നു. ഞാൻ ഒന്നും പറഞ്ഞില്ല, കേട്ടു മാത്രം!",
+     "en": "I was in the kitchen, but my ears were on the windows. I said nothing, just listened!",
+     "fact": 0,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "minister",
+     "text": "ഞാൻ കൊട്ടാരത്തിലെ budget manager-ന്റെ കൂടെ ഇരിക്കുകയായിരുന്നു, എല്ലാം ചെവിയിൽ പറഞ്ഞതാണ്.",
+     "en": "Well, I was sitting with the palace budget manager, it was all whispered in my ear.",
+     "fact": 0,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "maid",
+     "text": "നിങ്ങൾക്ക് വലിയ സ്വാധീനമുണ്ടല്ലോ. പിന്നെ എന്താ സംഭവിച്ചത്?",
+     "en": "You have great reach. Then what happened?",
+     "fact": 0,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "minister",
+     "text": "സംഭവം എന്താണെന്നു വെച്ചാൽ, രാജാവ് സുപൻഖയെ കണ്ട് ബോധം കെട്ടുപോയി.",
+     "en": "What happened was that the King fainted out of fear of Supnakha.",
+     "fact": 1,
+     "lie": true,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "maid",
+     "text": "ബോധം കെട്ടോ? എന്റെ മുതലാളിയുടെ മാസാവസാനം wallet കാണുമ്പോൾ ഉള്ള പോലെ.",
+     "en": "Fainted? Like my employer does seeing his wallet at the end of the month.",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "minister",
+     "text": "ശരി, ബോധം വന്നപ്പോൾ രാജാവ് അവസാനം കോട്വാളിന് തൂക്കുമരത്തിന്റെ ശിക്ഷ വിധിച്ചു.",
+     "en": "Anyway, once awake, the King finally sentenced the Kotwal to hang.",
      "fact": 5,
      "lie": false,
-     "clip": null,
-     "en": "The lime-mixer said, 'Not mine either, the Bhishti added too much water.'",
-     "shot": 3
+     "shot": 5,
+     "clip": null
     },
     {
      "who": "maid",
-     "text": "നമ്മുടെ അടുക്കളയിലും ഇതുതന്നെയാ അവസ്ഥ. പരിപ്പ് കറി ലൂസ് ആണെങ്കിൽ കുറ്റം കിണറിന്റേതാ!",
+     "text": "തൗബ! ഇപ്പോൾ മതിലിനെ ആര് രക്ഷിക്കും, അത് തൂക്കുമരത്തിൽ നിന്ന് രക്ഷപ്പെട്ടല്ലോ?",
+     "en": "Good heavens! Now who will save the wall that escaped the hanging?",
      "fact": 0,
      "lie": false,
-     "clip": null,
-     "en": "Same thing happens in our kitchen. If the dal is too thin, it's the well's fault.",
-     "shot": 3
-    },
-    {
-     "who": "minister",
-     "text": "പിന്നെ തോൽപ്പാത്രക്കാരൻ, പിന്നെ ആട്ടിടയൻ. ആട്ടിടയൻ പറഞ്ഞു, കൊതവാളിന്റെ വാഹനത്തിന്റെ ഗമ നോക്കി നിന്നപ്പോൾ ആടിന്റെ കാര്യം ശ്രദ്ധിച്ചില്ലെന്ന്!",
-     "fact": 6,
-     "lie": false,
-     "clip": null,
-     "en": "Then it was the water-carrier, then the shepherd. The shepherd said, 'I was so busy watching the Kotwal's parade that I lost track of the sheep!'",
-     "shot": 4
-    },
-    {
-     "who": "maid",
-     "text": "കണ്ടോ! ആടിൽ തുടങ്ങി നമ്മൾ ആട്ടിടയനിൽ എത്തി. ഇനി ഒട്ടകം എപ്പോഴാ വരിക?",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Look at that! Started with a goat, ended up with sheep. When does the camel make an appearance?",
-     "shot": 4
-    },
-    {
-     "who": "minister",
-     "text": "ഞാൻ ഏറ്റവും മുന്നിലായിരുന്നു. പേടിയുണ്ടായിരുന്നു, അടുത്ത ഊഴം എന്റെ തലപ്പാവുണ്ടാകുമോ എന്ന്.",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "I was standing right at the front. I was terrified my turban would be next on the list.",
-     "shot": 4
-    },
-    {
-     "who": "maid",
-     "text": "പക്ഷേ അവസാനം എല്ലാം ശരിയായി! രാജാ സാഹേബ ആടിനെത്തന്നെയാണ് കുറ്റക്കാരിയാക്കിയത്, എല്ലാവർക്കും മിഠായി കൊടുത്ത് വിട്ടു.",
-     "fact": 7,
-     "lie": true,
-     "clip": null,
-     "en": "But a happy ending! The King found the goat guilty, fed everyone sweets, and sent them home.",
-     "shot": 5
-    },
-    {
-     "who": "minister",
-     "text": "മിഠായിയോ? അമ്മോ, അതുകൊണ്ടാണോ കൊതവാൾ സാഹിബിന്റെ മുഖം അങ്ങനെ ഇരിക്കുന്നത്...",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Sweets? Oh, that explains why the Kotwal's face looked so weird...",
-     "shot": 5
+     "shot": 5,
+     "clip": null
     }
    ],
    "pauses": [
-    5,
+    3,
     10
    ],
-   "practice": null,
-   "think": {
-    "minister": {
-     "text": "മ്മ്... നിൽക്കൂ, ഒന്ന് ഓർത്തു നോക്കട്ടെ...",
-     "en": "Hmm... wait, let me remember...",
-     "clip": null
+   "missing": [
+    "things: plate",
+    "things: rope",
+    "wanted: goat",
+    "wanted: paan",
+    "wanted: sheep",
+    "wanted: supnakha",
+    "wanted: wall"
+   ],
+   "shots": [
+    {
+     "place": "village",
+     "people": [
+      {
+       "who": "faryadi",
+       "does": "cry"
+      }
+     ],
+     "things": [
+      "bricks"
+     ],
+     "mood": "sad"
     },
-    "maid": {
-     "text": "അയ്യോ, ഇതൊന്ന് ആലോചിച്ചു നോക്കണമല്ലോ...",
-     "en": "Oh, this one needs some thought...",
-     "clip": null
+    {
+     "place": "court",
+     "people": [
+      {
+       "who": "raja",
+       "does": "argue"
+      }
+     ],
+     "things": [
+      "throne"
+     ],
+     "mood": "fight"
+    },
+    {
+     "place": "market",
+     "people": [
+      {
+       "who": "kotwal",
+       "does": "walk"
+      },
+      {
+       "who": "faryadi",
+       "does": "give",
+       "holds": "money"
+      }
+     ],
+     "things": [],
+     "mood": "money"
+    },
+    {
+     "place": "kitchen",
+     "people": [
+      {
+       "who": "sevak",
+       "does": "whisper"
+      }
+     ],
+     "things": [
+      "window"
+     ],
+     "mood": "secret"
+    },
+    {
+     "place": "court",
+     "people": [
+      {
+       "who": "raja",
+       "does": "sleep"
+      }
+     ],
+     "things": [
+      "throne"
+     ],
+     "mood": "fear"
+    },
+    {
+     "place": "court",
+     "people": [
+      {
+       "who": "raja",
+       "does": "argue"
+      },
+      {
+       "who": "kotwal",
+       "does": "bow"
+      }
+     ],
+     "things": [],
+     "mood": "danger"
     }
-   },
-   "invite": {
-    "who": "maid",
-    "text": "പറയൂ, മറ്റൊരാൾ ചെയ്ത തെറ്റിന് ചുറ്റിപ്പറ്റി കുറ്റം നിങ്ങളുടെ തലയിൽ വന്ന അനുഭവം ഉണ്ടോ?",
-    "clip": null,
-    "en": "Tell me, has it ever happened that someone else messed up, but the blame circled back to you?"
-   },
+   ],
+   "mohalla": "",
+   "mohalla_en": "",
+   "pages": [
+    655,
+    659
+   ],
    "text": [
     [
      655,
@@ -385,107 +424,18 @@
      "राजा––अच्छा, इसको निकालो, कोतवाल को अभी सरब-मुहर पकड़ लायो। (गँड़ेरिया निकाला जाता है, कोत-वाल पकड़ा आता है) क्यो बे कोतवाल! तैने सवारी ऐसी धूम से क्यों निकाली कि गॅड़ेरिए ने घबड़ाकर बड़ी भेड़ बेची, जिससे बकरी गिरकर कल्लू बनियाँ दब गया?\n\nतवाल––महाराज महाराज! मैंने तो कोई कसूर नहीं किया, मैं तो शहर के इंतजाम के वास्ते जाता था।\n\n(आप ही आप) यह तो बड़ा गजब हुआ, ऐसा न हो कि यह बेवकूफ इस बात पर सारे नगर को फूँक दे या फॉसी दे। (कोतवाल से) यह नहीं, तुमने ऐसे धूम से सवारी क्यो निकाला?\n\nराजा––हाँ हाँ, यह नहीं, तुमने ऐसे धूम से सवारी क्यों निकाला कि उसकी बकरी दबी?\n\nकोतवाल––महाराज महाराज––\n\nराजा––कुछ नहीं, महाराज महाराज ले जाओ, कोतवाल को अभी फॉसी दो। दरबार बरखास्त।\n\n(लोग एक तरफ से कोतवाल को पकडकर ले जाते हैं, दूसरी ओर से मंत्री को पकडकर राजा जाते हैं)\n\n(जवनिका गिरती है)\n\n←\n\nचौथा अंक\n\nभारतेंदु-नाटकावली  (1935)\n\nद्वारा भारतेन्दु हरिश्चंद्र छठा अंक → 153497भारतेंदु-नाटकावली1935भारतेन्दु हरिश्चंद्र"
     ]
    ],
-   "title_en": "Justice for the Goat",
-   "missing": [
-    "holds: pot",
-    "things: rope",
-    "wanted: goat",
-    "wanted: sheep"
-   ],
-   "shots": [
-    {
-     "place": "street",
-     "people": [
-      {
-       "who": "faryadi",
-       "does": "cry"
-      }
-     ],
-     "things": [
-      "bricks"
-     ],
-     "mood": "sad"
+   "think": {
+    "minister": {
+     "text": "ഹും... നിൽക്കൂ, ഒന്ന് ഓർത്തെടുക്കാൻ അനുവദിക്കൂ...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
     },
-    {
-     "place": "court",
-     "people": [
-      {
-       "who": "raja",
-       "does": "argue"
-      },
-      {
-       "who": "bhishti",
-       "does": "bow"
-      }
-     ],
-     "things": [
-      "throne"
-     ],
-     "mood": "fight"
-    },
-    {
-     "place": "court",
-     "people": [
-      {
-       "who": "mantri",
-       "does": "give"
-      }
-     ],
-     "things": [
-      "bricks"
-     ],
-     "mood": "confused"
-    },
-    {
-     "place": "workshop",
-     "people": [
-      {
-       "who": "bhishti",
-       "does": "work"
-      }
-     ],
-     "things": [
-      "bricks"
-     ],
-     "mood": "fight"
-    },
-    {
-     "place": "street",
-     "people": [
-      {
-       "who": "kotwal",
-       "does": "walk",
-       "holds": "sword"
-      },
-      {
-       "who": "faryadi",
-       "does": "wow"
-      }
-     ],
-     "things": [
-      "horse"
-     ],
-     "mood": "gossip"
-    },
-    {
-     "place": "court",
-     "people": [
-      {
-       "who": "raja",
-       "does": "laugh",
-       "holds": "plate"
-      },
-      {
-       "who": "kotwal",
-       "does": "eat"
-      }
-     ],
-     "things": [
-      "throne"
-     ],
-     "mood": "joy"
+    "maid": {
+     "text": "അല്ലെടാ, ഇതൊന്ന് ആലോചിക്കേണ്ടി വരും...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
     }
-   ]
+   }
   }
  ],
  "lang": "ml"

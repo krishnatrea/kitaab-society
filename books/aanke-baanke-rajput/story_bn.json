@@ -7,349 +7,428 @@
  "link": "https://hi.wikisource.org/wiki/कहानी_खत्म_हो_गई/आंके-बांके_राजपूत",
  "scenes": [
   {
-   "title": "বাঘের গলায় ঘণ্টা",
-   "about": "শীতের রাত, আগুনের পাশে বসে বুড়ো চারণ গল্প শোনাচ্ছে। এক বউ বেশি খেয়ে ফেলায় শ্বশুরবাড়ি থেকে ফেরত পাঠিয়ে দেওয়া হয়। সেই বউয়ের ছেলে উদ বড় হয়ে একটা বাঘের মুখে পড়ে।",
+   "title": "অদ্ভুত বউ আর বাঘ",
+   "title_en": "Strange Bride and the Tiger",
+   "about": "একটা রাজপুত পরিবার তাদের বউকে বাড়ি ফেরত পাঠিয়ে দিল কারণ সে একাই সব নাস্তা সাবাড় করে দিয়েছিল। পরে রানা ঈন্দা উগমসি তাকে আপন করে নেন, আর তার ছেলে ঊদা একটা বাঘ পুষে আনল যা অজান্তেই দুটো পরিবারের মধ্যে চরম শত্রুতা তৈরি করে দিল। এখন ঊদা নিজের জীবন বাজি রেখে ওই নিষিদ্ধ রাস্তায় যাওয়ার জেদ ধরেছে।",
+   "cast": {
+    "charan": {
+     "name": "বুড়ো চারণ",
+     "kaun": "कहानी सुनाने वाला व्यक्ति",
+     "look": "sage",
+     "colour": 0
+    },
+    "bride": {
+     "name": "কোটেচে রাজপুতের মেয়ে",
+     "kaun": "वह बहू जिसने सारा नाश्ता खा लिया",
+     "look": "bride",
+     "colour": 1
+    },
+    "inda": {
+     "name": "রানা ঈন্দা উগমসি",
+     "kaun": "कोटेचे राजपूत की बेटी का दूसरा पति",
+     "look": "king",
+     "colour": 2
+    },
+    "uda": {
+     "name": "ঊদা",
+     "kaun": "राणा ईंदा उगमसी का बेटा",
+     "look": "soldier",
+     "colour": 3
+    },
+    "sikhra": {
+     "name": "সিখরা",
+     "kaun": "ऊदा का बड़ा भाई",
+     "look": "soldier",
+     "colour": 0
+    },
+    "mala": {
+     "name": "রাও মালাজি",
+     "kaun": "महोबे के राठौर और ऊदा के संरक्षक",
+     "look": "king",
+     "colour": 1
+    }
+   },
+   "facts": [
+    {
+     "id": 1,
+     "fact": "ঠাকুররা খাবারের কথা নিয়ে বউকে তার বাবার বাড়ি ফেরত পাঠিয়ে দিল।",
+     "fact_en": "The Thakurs sent the bride back to her father over the food issue.",
+     "rumour": "বউয়ের ব্যবহারের জন্য তাকে বাড়ি থেকে বের করে দেওয়া হলো।",
+     "rumour_en": "The bride was kicked out of the house due to her bad behavior.",
+     "book": {
+      "page": 255,
+      "mark": "बहुत बहस-हुज्जत के बाद यह बात करार पाई कि इस बहू का भार हमसे न सहा जाएगा। बस, दुलहिन के पिता को पत्र लिख दिया गया",
+      "text": "घर आकर ठाकुरों की पंचायत जुड़ी। बहुत बहस-हुज्जत के बाद यह बात करार पाई कि इस बहू का भार हमसे न सहा जाएगा। बस, दुलहिन के पिता को पत्र लिख दिया गया कि तुम्हारी बेटी का निभाव हमारे यहां मुश्किल है, अपनी बेटी को ले जाओ। ठाकुर की बेटी ने भी बाप को सब हकीकत लिख दी। तब कोटेचे ठाकुर ने अपनी बेटी वापस बुला ली।"
+     }
+    },
+    {
+     "id": 2,
+     "fact": "রানা ঈন্দা উগমসি ওই পরিত্যক্ত বউকে নিজের স্ত্রী বানিয়ে নিলেন।",
+     "fact_en": "Rana Inda Ugamsi made that rejected bride his wife.",
+     "rumour": "রানা ঈন্দা উগমসি জোর করে ওই মহিলার বিয়ে করালেন।",
+     "rumour_en": "Rana Inda Ugamsi forced the woman into marriage.",
+     "book": {
+      "page": 256,
+      "mark": "उसने ईंदा उगमसी को बेटी दे दी। नई रानी के साथ ईदा मज़े में रहने लगा।",
+      "text": "खाने के बदले बहू त्याग दी, बड़ा खराब काम किया। ऐसी राजपूतानी के बच्चे तो बड़े वीर, बवंडर योद्धा हो सकते हैं। शेरों के भी कत्ले चीर डालेंगे। रावल मालाजी के यहां उस समय बहेलवे का राणा ईंदा उगमसी चाकरी करता था। उसने रावल के मंह से यह बात सुनकर आदमी भेजकर कोटेचे को कहला भेजा कि तुम अपनी बेटी मुझे दे दो। कोटेच ने स्वीकार किया। उसने ईंदा उगमसी को बेटी दे दी। नई रानी के साथ ईदा मज़े में रहने लगा। उससे कोटेचे रानी के सात बेटे हुए।"
+     }
+    },
+    {
+     "id": 3,
+     "fact": "ঊদা একটা ভয়ংকর বাঘ ধরে সেটাকে পোষ মানাল।",
+     "fact_en": "Uda caught a fierce tiger and made it a pet.",
+     "rumour": "ঊদা বাঘ পুষে পুরো শহরে আতঙ্ক ছড়িয়ে দিয়েছিল।",
+     "rumour_en": "Uda created terror in the whole city by raising a tiger.",
+     "book": {
+      "page": 256,
+      "mark": "उसने जाकर पहाड़ी को घेरकर बाघ को पकड़ लिया और बांधकर ले आया तथा रावलजी को भेंट कर दिया। रावलजीने प्रसन्न होकर बाघ उसे ही दे दिया।",
+      "text": "उन सात बेटों में एक था ऊदा। जब वह सयाना हुआ तब रावल मालाजी की चाकरी में महोबे में रहने लगा। उन दिनों एक बाघ गोपाल की पहाड़ी पर बड़ा उत्पात मचाता था। राजपूत बारी-बारी से उस पहाड़ी की चौकी पर भेजे जाते थे। एक दिन ऊदा की भी बारी आई। उसने जाकर पहाड़ी को घेरकर बाघ को पकड़ लिया और बांधकर ले आया तथा रावलजी को भेंट कर दिया। रावलजीने प्रसन्न होकर बाघ उसे ही दे दिया। उसने बाघ के गले में एक घंटी बांधकर छोड़ दिया और ऊदा ने सबसे कह दिया कि उसे कोई न मारे। जो कोई मारेगा, उससे मेरी शत्रुता होगी। बाघ स्वतंत्रता से फिरने और नुकसान करने लगा। एक बार घूमता-घूमता वह भादराजण जा निकला। वहा सिंहल राजपूतों ने उसे मार डाला। इससे ईंदों और सिघलों में बैर बंध गया। दोनों परिवारों में युद्ध हुआ। पचीस सिंघल"
+     },
+     "true_shot": {
+      "place": "forest",
+      "people": [
+       {
+        "who": "uda",
+        "does": "work",
+        "holds": "rope"
+       }
+      ],
+      "things": [
+       "tiger"
+      ],
+      "mood": "proud"
+     },
+     "lie_shot": {
+      "place": "city",
+      "people": [
+       {
+        "who": "uda",
+        "does": "stand",
+        "holds": "stick"
+       }
+      ],
+      "things": [
+       "tiger"
+      ],
+      "mood": "danger"
+     }
+    },
+    {
+     "id": 4,
+     "fact": "ঊদার পোষা বাঘটাকে সিংহল রাজপুতরা মেরে ফেলল, আর তাতেই দুটো পরিবারের মধ্যে যুদ্ধ লেগে গেল।",
+     "fact_en": "The Singhal Rajputs killed Uda's pet tiger, leading to a war between the two families.",
+     "rumour": "ঊদা বদলা নেওয়ার জন্য সিংহল রাজপুতদের পঁচিশজনকে মেরে ফেলল।",
+     "rumour_en": "Uda killed twenty-five Singhal Rajputs to take revenge.",
+     "book": {
+      "page": 256,
+      "mark": "वहा सिंहल राजपूतों ने उसे मार डाला। इससे ईंदों और सिघलों में बैर बंध गया। दोनों परिवारों में युद्ध हुआ।",
+      "text": "घेरकर बाघ को पकड़ लिया और बांधकर ले आया तथा रावलजी को भेंट कर दिया। रावलजीने प्रसन्न होकर बाघ उसे ही दे दिया। उसने बाघ के गले में एक घंटी बांधकर छोड़ दिया और ऊदा ने सबसे कह दिया कि उसे कोई न मारे। जो कोई मारेगा, उससे मेरी शत्रुता होगी। बाघ स्वतंत्रता से फिरने और नुकसान करने लगा। एक बार घूमता-घूमता वह भादराजण जा निकला। वहा सिंहल राजपूतों ने उसे मार डाला। इससे ईंदों और सिघलों में बैर बंध गया। दोनों परिवारों में युद्ध हुआ। पचीस सिंघल मारे गए। भादराजण और चौरासी का मार्ग चलना बंद हो गया। ऊदा का विवाह ईहड़ सोलंकी की बेटी से हुआ था। वह सिंघलों की चाकरी करता था। ऊदा की पत्नी भी ब्याह के बाद सात बरस तक पति के घर न आई, क्योंकि, मार्ग बन्द था। यदि किसी पक्ष का कोई व्यक्ति उस मार्ग पर चलता पाया जाता, तो दूसरे पक्षवाले उसे मार डालते।"
+     }
+    },
+    {
+     "id": 5,
+     "fact": "শত্রুতার কারণে ঊদার বউ সাত বছর ধরে স্বামীর বাড়ি আসতে পারেনি।",
+     "fact_en": "Due to the enmity, Uda's wife could not visit her husband's home for seven years.",
+     "rumour": "ঊদার বউ সাত বছর ধরে স্বামীর সাথে কথা বলেনি।",
+     "rumour_en": "Uda's wife did not speak to her husband for seven years.",
+     "book": {
+      "page": 256,
+      "mark": "ऊदा की पत्नी भी ब्याह के बाद सात बरस तक पति के घर न आई, क्योंकि, मार्ग बन्द था।",
+      "text": "स्वतंत्रता से फिरने और नुकसान करने लगा। एक बार घूमता-घूमता वह भादराजण जा निकला। वहा सिंहल राजपूतों ने उसे मार डाला। इससे ईंदों और सिघलों में बैर बंध गया। दोनों परिवारों में युद्ध हुआ। पचीस सिंघल मारे गए। भादराजण और चौरासी का मार्ग चलना बंद हो गया। ऊदा का विवाह ईहड़ सोलंकी की बेटी से हुआ था। वह सिंघलों की चाकरी करता था। ऊदा की पत्नी भी ब्याह के बाद सात बरस तक पति के घर न आई, क्योंकि, मार्ग बन्द था। यदि किसी पक्ष का कोई व्यक्ति उस मार्ग पर चलता पाया जाता, तो दूसरे पक्षवाले उसे मार डालते।"
+     }
+    },
+    {
+     "id": 6,
+     "fact": "ঊদা তার ভাইয়ের সতর্কবার্তা সত্ত্বেও ভাদরাজণে যাওয়ার সিদ্ধান্ত নিল।",
+     "fact_en": "Despite his brother's warning, Uda decided to go to Bhadrajan.",
+     "rumour": "ঊদা তার ভাইয়ের সাথে ঝগড়া করে বাড়ি ছেড়ে ভাদরাজণে পালিয়ে গেল।",
+     "rumour_en": "Uda fought with his brother and ran away to Bhadrajan.",
+     "book": {
+      "page": 257,
+      "mark": "सिखरा उसका बड़ा भाई था। उसने कहा-जहां ऐसा वैर है कि पग-पग पर आदमी मारे जाते हैं, तू वहां क्यों जाता है ?-ऊदा ने उसे कसम खिलाकर कहा कि मुझे मत रोके।",
+      "text": "सिखरा उसका बड़ा भाई था। उसने कहा-जहां ऐसा वैर है कि पग-पग पर आदमी मारे जाते हैं, तू वहां क्यों जाता है ?-ऊदा ने उसे कसम खिलाकर कहा कि मुझे मत रोके।"
+     },
+     "true_shot": {
+      "place": "street",
+      "people": [
+       {
+        "who": "sikhra",
+        "does": "talk"
+       },
+       {
+        "who": "uda",
+        "does": "walk",
+        "holds": "bag"
+       }
+      ],
+      "things": [],
+      "mood": "idea"
+     },
+     "lie_shot": {
+      "place": "street",
+      "people": [
+       {
+        "who": "uda",
+        "does": "argue",
+        "holds": "bag"
+       },
+       {
+        "who": "sikhra",
+        "does": "stand"
+       }
+      ],
+      "things": [],
+      "mood": "betrayal"
+     }
+    }
+   ],
+   "practice": null,
+   "lies": [
+    3,
+    6
+   ],
+   "tellers": [
+    "soldier",
+    "woman"
+   ],
+   "know": {},
    "style": "phad",
    "folk": true,
+   "invite": {
+    "who": "woman",
+    "text": "আরে আপনিও শুনুন! আপনার বাড়িতেও কি নাস্তা নিয়ে এমন কোনো মহাভারত happened হয়েছে?",
+    "en": "You should listen too! Has any such Mahabharata happened in your house over breakfast?",
+    "clip": null
+   },
+   "lines": [
+    {
+     "who": "soldier",
+     "text": "গুলাব বাই, মিশন শুরু করো! শুনলাম কোটেচে রাজপুতরা তাদের বউকে শুধু নাস্তা শেষ করে দেওয়ার জন্য বাড়ি থেকে বের করে দিয়েছে।",
+     "en": "Gulab Bai, start the mission! Heard the Koteche Rajputs kicked out their daughter-in-law just for finishing the breakfast.",
+     "fact": 1,
+     "lie": false,
+     "shot": 0,
+     "clip": null
+    },
+    {
+     "who": "woman",
+     "text": "খাম্মা ঘণী! আরে নাস্তা তো সামান্য ব্যাপার, পুরো বাজেটে তো হাত দেয়নি। তবে আমার কথা বিশ্বাস করুন, রানা ঈন্দা উগমসি তাকে সাথে সাথেই নিজের বউ বানিয়ে নিলেন।",
+     "en": "Greetings! It was just breakfast, not the whole budget. But believe me, Rana Inda Ugamsi immediately made her his wife.",
+     "fact": 2,
+     "lie": false,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "soldier",
+     "text": "আরে, এটা তো সেই কথা হলো যে একজন আবর্জনা ফেলল আর অন্যজন সেটাকে খজনা মনে করল। দারুণ সওদা করল মশাই!",
+     "en": "It's like one threw trash and the other thought it was treasure. Quite a deal!",
+     "fact": 0,
+     "lie": false,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "woman",
+     "text": "থাকুন থাকুন, এসব কথা ছাড়ুন! তা আপনি এসব জানলেন কী করে?",
+     "en": "Forget this! By the way, how do you know all this?",
+     "fact": 0,
+     "lie": false,
+     "shot": 1,
+     "clip": null
+    },
+    {
+     "who": "soldier",
+     "text": "আমার নেটওয়ার্ক খুব strong, খবরাখবর সরাসরি আসে। এবার শুনুন, তাদের ছেলে ঊদা একটা বাঘ পুষে পুরো শহরে তসতস লাগিয়ে দিয়েছে।",
+     "en": "My network is very strong, I get direct news. Now listen, their son Uda kept a tiger and terrorized the whole city.",
+     "fact": 3,
+     "lie": true,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "woman",
+     "text": "বাঘ! আমার তো কুকুরটাই পুরো পাড়ার ঘুম উড়িয়ে দেয়, এটা তো আবার বাঘ ছিল!",
+     "en": "A tiger! My dog alone keeps the neighborhood awake, let alone a tiger!",
+     "fact": 0,
+     "lie": false,
+     "shot": 2,
+     "clip": null
+    },
+    {
+     "who": "soldier",
+     "text": "আসল চমক তো এখনো বাকি। সিংহল রাজপুতরা ওই বাঘটাকে মেরে ফেলল আর তারপর দুটো পরিবারের মধ্যে খণ্ডযুদ্ধ শুরু হয়ে গেল।",
+     "en": "It gets crazier. The Singhal Rajputs killed that tiger, and a fierce war broke out between the two families.",
+     "fact": 4,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "woman",
+     "text": "একটা পশুর জন্য যুদ্ধ? এদের শখ তো ভারী অদ্ভুত!",
+     "en": "War for one animal? What a wonderful hobby they have.",
+     "fact": 0,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "soldier",
+     "text": "আপনি তো শুধু খোঁচাবেন, আপনি খবরটা পেলেন কোথায়?",
+     "en": "You just keep taunting, how did you get the news?",
+     "fact": 0,
+     "lie": false,
+     "shot": 3,
+     "clip": null
+    },
+    {
+     "who": "woman",
+     "text": "শুনেছি তো! পাড়ার বউদের একটা WhatsApp গ্রুপ আছে আমার। সেই সূত্রে জানলাম যে ঊদার বউ সাত বছর ধরে নিজের স্বামীর বাড়ি ফিরতে পারেনি।",
+     "en": "I heard it! I have a WhatsApp group of neighborhood women. That's how I found out Uda's wife couldn't come to her husband's house for 7 years.",
+     "fact": 5,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "soldier",
+     "text": "সাত বছর! লোকে জেলখানাতেও এতদিন থাকে না।",
+     "en": "Seven years! People don't even stay in jail that long.",
+     "fact": 0,
+     "lie": false,
+     "shot": 4,
+     "clip": null
+    },
+    {
+     "who": "woman",
+     "text": "আর শুনুন, ঊদা তার ভাই সিখরার সাথে ঝগড়া করে বাড়ি ছেড়ে ভাদরাজণে পালিয়ে গেল।",
+     "en": "And listen, Uda fought with his brother Sikhra and left home for Bhadrajan.",
+     "fact": 6,
+     "lie": true,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "soldier",
+     "text": "দেখলেন তো! আমি বলেছিলাম না, সব ওই নাস্তার কারসাজি থেকে শুরু হয়েছে।",
+     "en": "See! I told you, all this started because of that breakfast.",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    },
+    {
+     "who": "woman",
+     "text": "কিন্তু এখন ওই ঊদা এমন এক রাস্তায় যাচ্ছে যেখান থেকে...",
+     "en": "But now this Uda is going on a path from where...",
+     "fact": 0,
+     "lie": false,
+     "shot": 5,
+     "clip": null
+    }
+   ],
+   "pauses": [
+    7,
+    12
+   ],
+   "missing": [],
+   "shots": [
+    {
+     "place": "room",
+     "people": [
+      {
+       "who": "bride",
+       "does": "leave",
+       "holds": "plate"
+      }
+     ],
+     "things": [],
+     "mood": "fight"
+    },
+    {
+     "place": "court",
+     "people": [
+      {
+       "who": "inda",
+       "does": "sit",
+       "holds": "ring"
+      },
+      {
+       "who": "bride",
+       "does": "bow"
+      }
+     ],
+     "things": [
+      "throne"
+     ],
+     "mood": "love"
+    },
+    {
+     "place": "city",
+     "people": [
+      {
+       "who": "uda",
+       "does": "stand",
+       "holds": "stick"
+      }
+     ],
+     "things": [
+      "tiger"
+     ],
+     "mood": "danger"
+    },
+    {
+     "place": "field",
+     "people": [
+      {
+       "who": "uda",
+       "does": "argue",
+       "holds": "sword"
+      }
+     ],
+     "things": [
+      "tiger"
+     ],
+     "mood": "fight"
+    },
+    {
+     "place": "jail",
+     "people": [
+      {
+       "who": "bride",
+       "does": "cry",
+       "holds": "letter"
+      }
+     ],
+     "things": [
+      "clock"
+     ],
+     "mood": "sad"
+    },
+    {
+     "place": "street",
+     "people": [
+      {
+       "who": "uda",
+       "does": "argue",
+       "holds": "bag"
+      },
+      {
+       "who": "sikhra",
+       "does": "stand"
+      }
+     ],
+     "things": [],
+     "mood": "betrayal"
+    }
+   ],
    "mohalla": "",
    "mohalla_en": "",
    "pages": [
     254,
     257
    ],
-   "tellers": [
-    "soldier",
-    "woman"
-   ],
-   "know": {
-    "soldier": "अलाव के पास बैठकर चारण से सुना",
-    "woman": "दासी की मौसेरी बहन ने बताया"
-   },
-   "cast": {
-    "charan": {
-     "name": "বুড়ো চারণ",
-     "kaun": "गाँव गाँव कहानी सुनाने वाला",
-     "look": "sage",
-     "colour": 0
-    },
-    "dulhin": {
-     "name": "কোটেচে-র মেয়ে",
-     "kaun": "दुलहिन, बाद में ऊदा की माँ",
-     "look": "bride",
-     "colour": 1
-    },
-    "mala": {
-     "name": "রাওয়াল মালাজি",
-     "kaun": "राव, जिनके यहाँ ऊदा नौकरी करता है",
-     "look": "king",
-     "colour": 2
-    },
-    "uda": {
-     "name": "উদ",
-     "kaun": "कोटेचे की बेटी का बेटा",
-     "look": "soldier",
-     "colour": 3
-    },
-    "sikhra": {
-     "name": "শিখরা",
-     "kaun": "ऊदा का बड़ा भाई",
-     "look": "man",
-     "colour": 0
-    }
-   },
-   "facts": [
-    {
-     "id": 1,
-     "fact": "বউ একাই বরযাত্রীর সব নাস্তা সাবাড় করে দিয়েছে।",
-     "rumour": null,
-     "book": {
-      "page": 255,
-      "mark": "अन्नदाता, उसमें की चीज़ तो सब चट हो",
-      "text": "दासी ने हाथ बांधकर कहा-चरू क्या करोगे अन्नदाता, उसमें की चीज़ तो सब चट हो चुकी।"
-     },
-     "fact_en": "The bride polished off all the wedding snacks alone.",
-     "rumour_en": null
-    },
-    {
-     "id": 2,
-     "fact": "ঠাকুররা বউয়ের বাবাকে চিঠি লিখেছে যে মেয়েকে ফেরত নিয়ে যান।",
-     "rumour": null,
-     "book": {
-      "page": 255,
-      "mark": "कि तुम्हारी बेटी का निभाव हमारे यहां मुश्किल है, अपनी बेटी को ले",
-      "text": "घर आकर ठाकुरों की पंचायत जुड़ी। बहुत बहस-हुज्जत के बाद यह बात करार पाई कि इस बहू का भार हमसे न सहा जाएगा। बस, दुलहिन के पिता को पत्र लिख दिया गया कि तुम्हारी बेटी का निभाव हमारे यहां मुश्किल है, अपनी बेटी को ले जाओ। ठाकुर की बेटी ने भी बाप को सब हकीकत लिख दी। तब कोटेचे ठाकुर ने अपनी बेटी वापस बुला ली।"
-     },
-     "fact_en": "The Thakurs wrote to the bride's father to take his daughter back.",
-     "rumour_en": null
-    },
-    {
-     "id": 3,
-     "fact": "মালাজি বললেন যে খাবারের জন্য বউকে ত্যাগ করা খুব খারাপ কাজ, এমন মায়ের সন্তানরাই বীর হবে।",
-     "rumour": "মালাজি হুকুম দিলেন যে এখন থেকে সব বউয়ের থালা মেপে খাবার দিতে হবে।",
-     "book": {
-      "page": 256,
-      "mark": "कहा-उस राजपूत ने खाने के बदले बहू त्याग दी, बड़ा खराब काम",
-      "text": "पर, चारण ने डाढ़ी पर हाथ फेरकर कहा-कहानी सुनो! यह बात महोबे के राठौर राव मालाजी ने सुनी, तो उन्होंने कहा-उस राजपूत ने खाने के बदले बहू त्याग दी, बड़ा खराब काम किया। ऐसी राजपूतानी के बच्चे तो बड़े वीर, बवंडर योद्धा हो सकते हैं। शेरों के भी कत्ले चीर डालेंगे। रावल मालाजी के यहां उस समय बहेलवे का राणा ईंदा उगमसी चाकरी करता था। उसने रावल के मंह से यह बात सुनकर आदमी भेजकर कोटेचे को कहला भेजा कि तुम अपनी बेटी मुझे दे दो। कोटेच ने स्वीकार किया। उसने ईंदा उगमसी को बेटी दे दी। नई रानी"
-     },
-     "fact_en": "Malaji said dumping a bride over food is wrong; a mother with such an appetite will have brave children.",
-     "rumour_en": "Malaji ordered that every bride's plate be weighed before serving.",
-     "true_shot": {
-      "place": "court",
-      "people": [
-       {
-        "who": "mala",
-        "does": "talk"
-       }
-      ],
-      "things": [
-       "throne"
-      ],
-      "mood": "love"
-     },
-     "lie_shot": {
-      "place": "court",
-      "people": [
-       {
-        "who": "mala",
-        "does": "talk"
-       }
-      ],
-      "things": [
-       "scale"
-      ],
-      "mood": "money"
-     }
-    },
-    {
-     "id": 4,
-     "fact": "উদ বাঘটাকে জ্যান্ত ধরে, বেঁধে রাওয়ালজিকে গিফট করল।",
-     "rumour": null,
-     "book": {
-      "page": 256,
-      "mark": "घेरकर बाघ को पकड़ लिया और बांधकर ले आया तथा रावलजी को भेंट कर",
-      "text": "उन सात बेटों में एक था ऊदा। जब वह सयाना हुआ तब रावल मालाजी की चाकरी में महोबे में रहने लगा। उन दिनों एक बाघ गोपाल की पहाड़ी पर बड़ा उत्पात मचाता था। राजपूत बारी-बारी से उस पहाड़ी की चौकी पर भेजे जाते थे। एक दिन ऊदा की भी बारी आई। उसने जाकर पहाड़ी को घेरकर बाघ को पकड़ लिया और बांधकर ले आया तथा रावलजी को भेंट कर दिया। रावलजीने प्रसन्न होकर बाघ उसे ही दे दिया। उसने बाघ के गले में एक घंटी बांधकर छोड़ दिया और ऊदा ने सबसे कह दिया कि उसे कोई न मारे। जो कोई मारेगा, उससे मेरी शत्रुता होगी। बाघ स्वतंत्रता से फिरने और नुकसान करने लगा। एक बार घूमता-घूमता वह भादराजण जा निकला। वहा सिंहल राजपूतों ने उसे मार डाला। इससे ईंदों और सिघलों में बैर"
-     },
-     "fact_en": "Uda caught a tiger alive, tied it, and gifted it to Rawalji.",
-     "rumour_en": null
-    },
-    {
-     "id": 5,
-     "fact": "উদ বাঘের গলায় ঘণ্টা বেঁধে তাকে ছেড়ে দিল।",
-     "rumour": null,
-     "book": {
-      "page": 256,
-      "mark": "उसने बाघ के गले में एक घंटी बांधकर छोड़ दिया",
-      "text": "हुआ तब रावल मालाजी की चाकरी में महोबे में रहने लगा। उन दिनों एक बाघ गोपाल की पहाड़ी पर बड़ा उत्पात मचाता था। राजपूत बारी-बारी से उस पहाड़ी की चौकी पर भेजे जाते थे। एक दिन ऊदा की भी बारी आई। उसने जाकर पहाड़ी को घेरकर बाघ को पकड़ लिया और बांधकर ले आया तथा रावलजी को भेंट कर दिया। रावलजीने प्रसन्न होकर बाघ उसे ही दे दिया। उसने बाघ के गले में एक घंटी बांधकर छोड़ दिया और ऊदा ने सबसे कह दिया कि उसे कोई न मारे। जो कोई मारेगा, उससे मेरी शत्रुता होगी। बाघ स्वतंत्रता से फिरने और नुकसान करने लगा। एक बार घूमता-घूमता वह भादराजण जा निकला। वहा सिंहल राजपूतों ने उसे मार डाला। इससे ईंदों और सिघलों में बैर बंध गया। दोनों परिवारों में युद्ध हुआ। पचीस सिंघल मारे गए। भादराजण और चौरासी का मार्ग चलना"
-     },
-     "fact_en": "Uda tied a bell around the tiger's neck and set it free.",
-     "rumour_en": null
-    },
-    {
-     "id": 6,
-     "fact": "সিংহল রাজপুতরা বাঘটাকে মেরে ফেলল আর দুই বাড়ির মধ্যে শত্রুতা হয়ে গেল।",
-     "rumour": null,
-     "book": {
-      "page": 256,
-      "mark": "सिंहल राजपूतों ने उसे मार डाला। इससे ईंदों और सिघलों में बैर बंध",
-      "text": "घेरकर बाघ को पकड़ लिया और बांधकर ले आया तथा रावलजी को भेंट कर दिया। रावलजीने प्रसन्न होकर बाघ उसे ही दे दिया। उसने बाघ के गले में एक घंटी बांधकर छोड़ दिया और ऊदा ने सबसे कह दिया कि उसे कोई न मारे। जो कोई मारेगा, उससे मेरी शत्रुता होगी। बाघ स्वतंत्रता से फिरने और नुकसान करने लगा। एक बार घूमता-घूमता वह भादराजण जा निकला। वहा सिंहल राजपूतों ने उसे मार डाला। इससे ईंदों और सिघलों में बैर बंध गया। दोनों परिवारों में युद्ध हुआ। पचीस सिंघल मारे गए। भादराजण और चौरासी का मार्ग चलना बंद हो गया। ऊदा का विवाह ईहड़ सोलंकी की बेटी से हुआ था। वह सिंघलों की चाकरी करता था। ऊदा की पत्नी भी ब्याह के बाद सात बरस तक पति के घर न आई, क्योंकि, मार्ग बन्द था। यदि किसी पक्ष का कोई व्यक्ति उस मार्ग पर चलता पाया जाता, तो दूसरे पक्षवाले"
-     },
-     "fact_en": "The Singhal Rajputs killed the tiger, sparking a feud between the families.",
-     "rumour_en": null
-    },
-    {
-     "id": 7,
-     "fact": "রাস্তা বন্ধ থাকায় উদ-এর বউ সাত বছর শ্বশুরবাড়ি আসতে পারেনি।",
-     "rumour": "উদ-এর বউ সাত বছর এল না কারণ বাঘের ঘণ্টার আওয়াজে ওর ঘুম আসত না।",
-     "book": {
-      "page": 256,
-      "mark": "भी ब्याह के बाद सात बरस तक पति के घर न आई, क्योंकि, मार्ग बन्द",
-      "text": "फिरने और नुकसान करने लगा। एक बार घूमता-घूमता वह भादराजण जा निकला। वहा सिंहल राजपूतों ने उसे मार डाला। इससे ईंदों और सिघलों में बैर बंध गया। दोनों परिवारों में युद्ध हुआ। पचीस सिंघल मारे गए। भादराजण और चौरासी का मार्ग चलना बंद हो गया। ऊदा का विवाह ईहड़ सोलंकी की बेटी से हुआ था। वह सिंघलों की चाकरी करता था। ऊदा की पत्नी भी ब्याह के बाद सात बरस तक पति के घर न आई, क्योंकि, मार्ग बन्द था। यदि किसी पक्ष का कोई व्यक्ति उस मार्ग पर चलता पाया जाता, तो दूसरे पक्षवाले उसे मार डालते।"
-     },
-     "fact_en": "Because the road was blocked, Uda's wife couldn't visit her in-laws for seven years.",
-     "rumour_en": "Uda's wife didn't come for seven years because the tiger's bell kept her awake at night.",
-     "true_shot": {
-      "place": "street",
-      "people": [
-       {
-        "who": "dulhin",
-        "does": "stand"
-       }
-      ],
-      "things": [
-       "bricks"
-      ],
-      "mood": "sad"
-     },
-     "lie_shot": {
-      "place": "bedroom",
-      "people": [
-       {
-        "who": "dulhin",
-        "does": "cry"
-       }
-      ],
-      "things": [
-       "bed"
-      ],
-      "mood": "fear"
-     }
-    }
-   ],
-   "lies": [
-    3,
-    7
-   ],
-   "lines": [
-    {
-     "who": "woman",
-     "text": "খম্ম ঘণী দলপত জি! শুনলেন? কোটেচে-র মেয়ে একাই বরযাত্রীর সব নাস্তা সাবাড় করে দিয়েছে!",
-     "fact": 1,
-     "lie": false,
-     "clip": null,
-     "en": "Khamma Ghani Dalpat ji! Heard Koteche's daughter polished off the entire wedding snack spread by herself!",
-     "shot": 0
-    },
-    {
-     "who": "soldier",
-     "text": "সাবাশ! ফৌজে এমন খিদে পাওয়া গেলে তো সোজা পরের টুকড়িতে পাঠিয়ে দিতাম।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "Bravo! In the army, someone with that kind of appetite goes straight to the front lines.",
-     "shot": 0
-    },
-    {
-     "who": "woman",
-     "text": "কিন্তু শ্বশুরবাড়ির লোক পঞ্চায়েত বসিয়ে ওর বাবাকে চিঠি লিখে দিল—আপনার মেয়েকে ফেরত নিয়ে যান!",
-     "fact": 2,
-     "lie": false,
-     "clip": null,
-     "en": "But the in-laws called a panchayat and wrote to her father: 'Come take your daughter back!'",
-     "shot": 1
-    },
-    {
-     "who": "soldier",
-     "text": "কাই? নাস্তার জন্য পঞ্চায়েত! তাহলে খাওয়ার সময় তো যুদ্ধ লেগে যেত!",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "What? A panchayat over snacks! Imagine the war that must break out over dinner.",
-     "shot": 1
-    },
-    {
-     "who": "soldier",
-     "text": "আর রাওয়াল মালাজি তো হুকুম দিয়ে দিয়েছেন, এখন থেকে সব বউয়ের থালা মেপে খাবার পরিবেশন করতে হবে।",
-     "fact": 3,
-     "lie": true,
-     "clip": null,
-     "en": "And Rawal Malaji issued an order: from now on, every bride's plate must be weighed before serving.",
-     "shot": 2
-    },
-    {
-     "who": "woman",
-     "text": "আমার থালা যদি কেউ মেপে দেখে, তবে আগে ওর গোঁফ মেপে দেখাব!",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "If anyone tries to weigh my plate, I'll weigh their mustache first!",
-     "shot": 2
-    },
-    {
-     "who": "soldier",
-     "text": "তারপর সেই বউয়ের ছেলে হলো, উদ। সে একটা বাঘকে জ্যান্ত ধরে, বেঁধে রাওয়াল মালাজিকে গিফট করে দিল!",
-     "fact": 4,
-     "lie": false,
-     "clip": null,
-     "en": "Then that bride had a son, Uda. He caught a tiger alive, tied it up, and gifted it to Malaji!",
-     "shot": 3
-    },
-    {
-     "who": "woman",
-     "text": "লোকে গিফটে সাফা দেয়, আর এই বাঘ দিয়ে এল! ঘণো চোখো মেহমান তো!",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "People gift turbans; this guy gifts a tiger. What a lovely guest.",
-     "shot": 3
-    },
-    {
-     "who": "soldier",
-     "text": "মালাজি বাঘটা ফেরত পাঠিয়ে দিলে উদ ওর গলায় ঘণ্টা বেঁধে ছেড়ে দিল। আমি আগুনের পাশে চারণের মুখে নিজেই শুনেছি!",
-     "fact": 5,
-     "lie": false,
-     "clip": null,
-     "en": "Malaji returned the tiger, so Uda tied a bell around its neck and let it loose. I heard it myself from the old bard by the bonfire!",
-     "shot": 4
-    },
-    {
-     "who": "woman",
-     "text": "ঘণ্টা! যাতে যারা পালাবে তারা তালের সাথে পালাতে পারে?",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "A bell! So the people running for their lives have a beat to run to?",
-     "shot": 4
-    },
-    {
-     "who": "soldier",
-     "text": "তারপর সিংহল রাজপুতরা বাঘটাকে মেরে ফেলল, আর দুই বাড়ির মধ্যে পাক্কা শত্রুতা হয়ে গেল।",
-     "fact": 6,
-     "lie": false,
-     "clip": null,
-     "en": "Then the Singhal Rajputs killed the tiger, and a blood feud was born between the two houses.",
-     "shot": 5
-    },
-    {
-     "who": "woman",
-     "text": "সেইজন্যই তো নতুন বউ সাত বছর এল না। ঘণ্টার আওয়াজে ওর ঘুম আসত না! দাসীর বোন বলেছে।",
-     "fact": 7,
-     "lie": true,
-     "clip": null,
-     "en": "That's why the new bride didn't come for seven years. She couldn't sleep with that bell ringing! The maid's sister told me.",
-     "shot": 5
-    },
-    {
-     "who": "soldier",
-     "text": "কিন্তু এখন তো ঘণ্টা চুপ। আর আজ রাতে উদ নিজেই ঘোড়ায় চেপে শ্বশুরবাড়ি যাচ্ছে।",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "But the bell is silent now. And tonight, Uda himself is riding his horse to the in-laws.",
-     "shot": 6
-    },
-    {
-     "who": "woman",
-     "text": "ওই রাস্তায়? যেখানে দুদিকে তলোয়ার দাঁড়িয়ে আছে? হে রাম, তাহলে আজ রাতে...",
-     "fact": 0,
-     "lie": false,
-     "clip": null,
-     "en": "On that road? Where swords are drawn on both sides? Good lord, tonight then...",
-     "shot": 6
-    }
-   ],
-   "pauses": [
-    5,
-    9
-   ],
-   "practice": null,
-   "think": {
-    "soldier": {
-     "text": "হুম... দাঁড়ান, একটু মনে করতে দিন...",
-     "en": "Hmm... wait, let me remember...",
-     "clip": null
-    },
-    "woman": {
-     "text": "আরে, এটা তো ভাবতে হবে...",
-     "en": "Oh, this one needs some thought...",
-     "clip": null
-    }
-   },
-   "invite": {
-    "who": "woman",
-    "text": "আপনিও কিছু বলুন! বাঘের গলায় ঘণ্টা বাঁধতে হলে আমাদের পাড়া থেকে কাকে পাঠাবেন?",
-    "clip": null,
-    "en": "You say something too! If you had to bell a tiger, who from our neighborhood would you send?"
-   },
    "text": [
     [
      254,
@@ -368,110 +447,18 @@
      "ऊदा बोला--आज ही रात को जाऊंगा।\n\nघर आकर उसने अपनी काठण घोड़ी को उड़दाना (गुड़-पाटा मिलाकर) दिया। तब उसके भाई सिखरा ने पूछा-आज घोड़ी को उड़दाना क्यों देता है?\n\nउसने कहा-भादराजण जाऊंगा।\n\nसिखरा उसका बड़ा भाई था। उसने कहा-जहां ऐसा वैर है कि पग-पग पर आदमी मारे जाते हैं, तू वहां क्यों जाता है ?-ऊदा ने उसे कसम खिलाकर कहा कि मुझे मत रोके।"
     ]
    ],
-   "title_en": "Belling the Tiger",
-   "missing": [],
-   "shots": [
-    {
-     "place": "room",
-     "people": [
-      {
-       "who": "dulhin",
-       "does": "eat",
-       "holds": "plate"
-      }
-     ],
-     "things": [
-      "food"
-     ],
-     "mood": "hungry"
+   "think": {
+    "soldier": {
+     "text": "হুমম... দাঁড়ান, একটু মনে করতে দিন...",
+     "en": "Hmm... wait, let me remember...",
+     "clip": null
     },
-    {
-     "place": "court",
-     "people": [
-      {
-       "who": "sikhra",
-       "does": "give",
-       "holds": "letter"
-      }
-     ],
-     "things": [
-      "table"
-     ],
-     "mood": "fight"
-    },
-    {
-     "place": "court",
-     "people": [
-      {
-       "who": "mala",
-       "does": "talk"
-      }
-     ],
-     "things": [
-      "scale"
-     ],
-     "mood": "money"
-    },
-    {
-     "place": "court",
-     "people": [
-      {
-       "who": "uda",
-       "does": "give",
-       "holds": "rope"
-      },
-      {
-       "who": "mala",
-       "does": "wow"
-      }
-     ],
-     "things": [
-      "tiger"
-     ],
-     "mood": "proud"
-    },
-    {
-     "place": "forest",
-     "people": [
-      {
-       "who": "uda",
-       "does": "work",
-       "holds": "bell"
-      }
-     ],
-     "things": [
-      "tiger"
-     ],
-     "mood": "idea"
-    },
-    {
-     "place": "bedroom",
-     "people": [
-      {
-       "who": "dulhin",
-       "does": "cry"
-      }
-     ],
-     "things": [
-      "bed"
-     ],
-     "mood": "fear"
-    },
-    {
-     "place": "street",
-     "people": [
-      {
-       "who": "uda",
-       "does": "walk",
-       "holds": "sword"
-      }
-     ],
-     "things": [
-      "horse"
-     ],
-     "mood": "danger"
+    "woman": {
+     "text": "আরে, এটা তো ভাবতে হবে...",
+     "en": "Oh, this one needs some thought...",
+     "clip": null
     }
-   ]
+   }
   }
  ],
  "lang": "bn"
