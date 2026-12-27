@@ -41,7 +41,7 @@ Built for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackath
 | --- | --- | --- |
 | **Bulbul v4 Flash** | Speaks every neighbour's lines, in 11 languages | [`talk.py`](talk.py), [`tongue.py`](tongue.py) |
 | **Saaras v4** | Hears you when you speak up | [`talk.py`](talk.py) |
-| **Prism** (Decisions API) | Listens to you retell the story and decides which facts and which lies you told, in your own words and language | [`talk.py`](talk.py) |
+| **Prism** (Decisions API) | Listens to you retell the story and says how sure it is that you told each fact and each lie. Works together with Gemma 4 | [`talk.py`](talk.py) |
 | **Token Factory** (Gemma 4) | Writes the gossip and its lies, checks them, and writes the live replies | [`director.py`](director.py), [`talk.py`](talk.py) |
 | **Sarvam 105B Conversations** | Translates books. Gemma 4 takes over a lane it cannot do | [`tongue.py`](tongue.py) |
 | **Document AI** (Parse) | Reads scanned pages and photos of papers. Its boxes show where on the page each proof is | [`talk.py`](talk.py) |
@@ -56,7 +56,7 @@ flowchart LR
     E -->|Bulbul| F
     G["You speak"] -->|Saaras| H["Your words"]
     H -->|Gemma 4| I["A live reply"]
-    H -->|Prism| J["What you told, and which lies you passed on"]
+    H -->|Prism + Gemma 4| J["What you told, and which lies you passed on"]
     I -->|Bulbul| F
 ```
 
@@ -189,9 +189,18 @@ A new book asks one thing first: which language the mohalla should speak. It is 
 
 A common Hindi saying is that gossip does not digest: it sits in your stomach until you tell somebody. So when a story lane ends, your stomach swells into a clay pot, painted in that lane's own art, with each piece of news you heard as a small scene on it. The longer you wait, the more it cracks.
 
-Somebody who missed it all comes by, never one of the two who gossiped, and asks what happened. You tell them aloud or in writing. Saaras hears you, and Prism is asked about each fact and each lie: did this person say it, in any words? Whoever corrects a lie has not passed it on. The visitor asks one question about something you left out, the riskiest first, and never says what is false. The diary does.
+Somebody who missed it all comes by, never one of the two who gossiped, and asks what happened. You tell them aloud or in writing. Saaras hears you. Then two listeners check each fact and each lie at the same time: Prism, which is exact, and Gemma 4, which understands loose talk like "husband and wife fought and she stormed off". If one fails, the other is enough. Whoever corrects a lie has not passed it on. The visitor asks one question about something you left out, the riskiest first, and never says what is false. The diary does.
 
-We tested this with made-up retellings in Hindi, English, Tamil, Bengali and Odia. On the first try Prism found 131 of 134 true things that were told and 31 of 33 lies. Twice it reported a lie nobody told, both times on one badly translated Tamil line. If you would rather not tell, the diary offers it once more. Skill books end with practice instead.
+We tested this with made-up retellings, some written by Gemma and some by hand, in up to six languages:
+
+| | True things found | Lies found | Counted but not told |
+| --- | --- | --- | --- |
+| Full retellings (17), Prism alone | 46 of 46 | 10 of 11 | 0 |
+| Full retellings (17), both | 46 of 46 | 11 of 11 | 0 |
+| Short, loose ones (36), Prism alone | 1 of 75 | 1 of 14 | 0 |
+| Short, loose ones (36), both | 70 of 75 | 12 of 14 | 4 |
+
+Nobody was accused of a lie they had not told. If you would rather not tell, the diary offers it once more. Skill books end with practice instead.
 
 ## Nothing false stays with you
 

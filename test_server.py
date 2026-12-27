@@ -38,7 +38,7 @@ class Pretend:
         if "UNFIT" in user:
             read = read | dict(fit=False, why_not="test")
         return json.dumps(dict(producer=self.plan(user) if step == "producer" else 0, witness=dict(people=[dict(who=k, ok=True, why="") for k in re.findall(r'"(\w+)": \{"umar"', user)], fixes=[]), read=read, verify=dict(results=[v | dict(harm=False, rule=False) for v in t.VERIFY["results"]]), write=self.gossip(system) if step == "write" else 0, listen=t.LISTEN, stage=t.STAGE, reply=self.chat(user) if step == "reply" else 0,
-            visit=dict(text=LINE[asked(user)] or "अरे, हम तो बाज़ार में थे! तुम्हारा पेट गुड़गुड़ कर रहा है, बताओ क्या हुआ?", en="We were at the market! Your stomach is rumbling, tell us what happened?"),
+            heard=self.notes(user) if step == "heard" else 0, visit=dict(text=LINE[asked(user)] or "अरे, हम तो बाज़ार में थे! तुम्हारा पेट गुड़गुड़ कर रहा है, बताओ क्या हुआ?", en="We were at the market! Your stomach is rumbling, tell us what happened?"),
             tell=dict(text=LINE[asked(user)] or ("हाय राम! और वो घी का क्या किस्सा है?" if "सवाल पर ही" in user else "वाह! अब बात हमारे पेट में है, हम चले बताने!"), en="My goodness! And what about the ghee?" if "सवाल पर ही" in user else "Now it is in our stomach. Off we go to tell!"),
             translate={str(i): LINE[asked(user)] for i in range(1, 200)}, judge=dict(caught=[3, 2, 99] if "बहस" in user.split("user ने कहा:")[-1] else []), practice=dict(done=[True, False, True], text=LINE[asked(user)] or "कमाई और बचत साफ़ बताई, शाबाश! अगली बार तीनों खर्च भी गिनाना।", en="Income and savings were clear, well done! Next time list the three expenses too."))[step], ensure_ascii=False)
 
@@ -52,6 +52,12 @@ class Pretend:
         """The same lines, said by whoever the producer put in this lane."""
         who = re.findall(r"^- (\w+):", system, re.M); swap = dict(zip(("woman", "old_woman"), who))
         return dict(lines=[l | dict(who=swap[l["who"]]) for l in t.WRITE["lines"]])
+
+    loose = {}
+
+    def notes(self, user):
+        """The second listener. Hears only what a test puts in loose."""
+        news = json.loads(re.search(r"passed on: (.+)", user)[1]); return dict(news=[dict(id=n["id"], words="", said=self.loose.get(n["id"], "no")) for n in news])
 
     def chat(self, user):
         """Two lines that repeat your words, so you can see that the talk follows you."""
@@ -155,6 +161,16 @@ r = told(dict(f2=.9, r3=.97, f4=.79)); assert (r["told"], r["passed"], r["more"]
 r = told(dict(f3=.96, r3=.9)); assert (r["told"], r["passed"]) == ([3], []), "whoever corrects a lie has not passed it on"
 r = told(dict(f2=.9), ("a", "b", "c")); assert not r["more"], "one question, not an interrogation"
 assert not told({f"f{i}": .9 for i in F})["more"] and told(dict(f2=.9, f4=.9), heard=[2])["told"] == [2], "nothing left to ask, and only news you heard counts"
+class Casual(Sure):
+    def __init__(self, loose, **yes): super().__init__(**yes); self.loose = loose
+def loose(l, **yes): r = talk.tell(Casual(l, **yes), s, ["x"], set(F), "hi"); return r["told"], r["passed"]
+assert loose({2: "A", 3: "B"}) == ([2], [3]), "short and loose words count too"
+assert loose({4: "A"}, f2=.9, r3=.9) == ([2, 4], [3]), "what either listener hears counts"
+assert loose({3: "A"}, r3=.9) == ([3], []), "when they disagree, the one who understands loose talk decides"
+assert loose({2: "B"}, f4=.9) == ([4], []), "an answer that cannot be right is dropped, and the other listener is enough"
+class Deaf(Casual):
+    def decide(self, *a): raise RuntimeError("test")
+r = talk.tell(Deaf({2: "A"}), s, ["x"], set(F), "hi"); assert r["told"] == [2], "Prism may fail"
 ai.prompts.clear(); code, r = call("POST", "/api/tell", news | dict(said=["बारातियों के लिए मिलावटी घी खरीदा है"])); assert code == 200 and 3 in r["passed"] and r["audio"] and r["more"], (code, r)
 prompt = next(u for step, u in ai.prompts if step == "tell"); assert not any(F[i]["fact"] in prompt for i in s["lies"]), "the visitor must not learn what is false"
 assert not any(x in json.dumps(r, ensure_ascii=False) for x in ("jhooth", "झूठ")), "nothing is given away before the diary"
