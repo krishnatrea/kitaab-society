@@ -359,3 +359,26 @@ label.btn:focus-within{outline:3px solid #2b6cd4;outline-offset:2px}
 .quiz h2{color:var(--red);font-size:24px;line-height:1.3;outline:none}.quiz h2.right{color:var(--green)}.quiz .line{margin:10px 0 2px;font-size:20px;font-weight:700;line-height:1.4}.quiz .heard{text-decoration:line-through;text-decoration-color:var(--red);font-weight:500}
 .quiz .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:18px}.quiz .row button{min-height:48px;padding-inline:20px}.quiz .big{font-size:58px;font-weight:800;color:var(--green);line-height:1.1}.quiz .leafpage{margin:6px 0 0;text-align:left}
 .recall{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;width:min(760px,calc(100% - 28px));margin:22px auto;padding:14px 22px}.recall h2{color:var(--red);font-size:22px}
+
+/* you become the gossip: a pot full of news */
+.sit.away{visibility:hidden}
+.belly{position:absolute;inset:0;overflow:hidden;animation:fade .5s}.belly svg.pot{display:block;width:100%;height:100%}
+.jar{transform-origin:200px 288px}.belly .swell{transform-origin:200px 288px;animation:swell 1.5s cubic-bezier(.3,1.5,.5,1)}.belly .gup{animation:drop .45s ease-out calc(.35s + var(--n)*.16s) backwards}
+.belly .whose{position:absolute;left:50%;bottom:3%;transform:translateX(-50%);background:var(--ink);color:#fff;font-weight:700;font-size:15px;line-height:1.3;padding:1px 12px;border-radius:8px;white-space:nowrap}.gup,.wing{transform-box:fill-box;transform-origin:center}.wing{transform-origin:50% 100%}
+.gup{transition:opacity .3s,transform .3s}.gup.out{opacity:0;transform:scale(1.5)}
+.crack,.glow,.puff,.shake{opacity:0;transition:opacity .5s}.c1 .k1,.c2 .k2,.c3 .k3,.sore .glow,.sore .puff,.sore .shake{opacity:1}
+.lid{transition:transform .7s cubic-bezier(.4,1.4,.5,1)}.light .lid{transform:translate(122px,188px) rotate(24deg) scale(.8)}
+.sore .jar{animation:rattle .9s ease-in-out infinite}.sore .lid{animation:lid .9s ease-out infinite}.belly.sore .gup:not(.out){animation:drop .45s ease-out calc(.35s + var(--n)*.16s) backwards,wobble .7s ease-in-out calc(var(--n)*-.23s) infinite alternate}.sore .shake{animation:blink .45s steps(2,jump-none) infinite alternate}.sore .puff{animation:steam 1.8s ease-out infinite}
+.c2.sore .jar,.c2.sore .lid{animation-duration:.6s}.c3.sore .jar,.c3.sore .lid{animation-duration:.4s}
+.bird{transform:translate(var(--x),var(--y)) scale(var(--s),var(--a)) rotate(var(--t));animation:flyout 1.3s cubic-bezier(.3,.1,.3,1)}.bird .wing{animation:flap .35s ease-in-out infinite alternate}
+@keyframes swell{from{scale:.45}}@keyframes drop{from{opacity:0;scale:.2}}
+@keyframes rattle{0%,100%{transform:rotate(0)}20%{transform:rotate(-2.4deg)}45%{transform:rotate(2.2deg)}70%{transform:rotate(-1.4deg)}}
+@keyframes lid{0%,100%{transform:none}30%{transform:translate(4px,-22px) rotate(11deg)}55%{transform:none}75%{transform:translate(-3px,-9px) rotate(-7deg)}}
+@keyframes wobble{from{transform:translate(-1.5px,1px) rotate(-9deg)}to{transform:translate(1.5px,-1.5px) rotate(9deg)}}
+@keyframes blink{from{opacity:1}to{opacity:.25}}@keyframes steam{0%{opacity:0;transform:translateY(10px)}40%{opacity:1}100%{opacity:0;transform:translateY(-8px)}}
+@keyframes flap{from{transform:none}to{transform:scaleY(.35) rotate(-14deg)}}
+@keyframes flyout{0%{transform:translate(var(--x0),var(--y0)) scale(.1) rotate(0)}35%{transform:translate(200px,70px) scale(calc(var(--s)*.7),calc(var(--a)*.7)) rotate(-30deg)}100%{transform:translate(var(--x),var(--y)) scale(var(--s),var(--a)) rotate(var(--t))}}
+.tellings{background:#fff3d3;border:3px solid var(--ink);border-radius:12px;padding:10px 14px;margin-bottom:12px;display:grid;gap:6px;justify-items:start}.tellings p{margin:0;font-weight:700;color:var(--green)}.tellings .oops,.you.oops{color:#b3261e}
+
+/* four steps on the front page */
+@media(min-width:760px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1000px){.steps{grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}.steps .icon{height:150px}.steps .icon svg{height:136px}}

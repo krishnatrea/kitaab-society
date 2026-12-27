@@ -1,39 +1,68 @@
 # Kitaab Society
 
-**Your book becomes a neighbourhood that gossips about it.**
+**Your book becomes a neighbourhood that gossips about it. Some of the gossip is false. Can you catch it?**
 
-Pick a short book, and each chapter becomes a *mohalla* where aunties and dadis talk about what happened. Listen quietly, or speak up and they answer you. Some of what they say is wrong. A secret diary keeps track of what was *sach* and what was *jhooth*, then sends you to the real page: "Sach jaanna hai? Page 11 padho."
+### [▶ Try it live](https://kitaab-society.fly.dev) · [🎬 Watch the demo (2:31)](https://github.com/krishnatrea/kitaab-society/releases/download/checkpoint-2/kitaab-society-demo.mp4) · [🎙 Hear a live reply (0:16)](https://github.com/krishnatrea/kitaab-society/releases/download/checkpoint-2/checkpoint2-live-reply.mp4)
 
-> **Sharma aunty:** "Pet kharab hoga toh vakeel sahab hi case ladenge!"
->
-> **Verma dadi:** "Apni fees kaat lenge."
+No account and nothing to install. Works on a phone or a computer, in 11 languages. Best with sound.
 
-🎧 [Listen to the first test scene](gossip_test/aunties_test.mp3) (99 seconds, best with headphones). The robotic voice is a stand-in for the user.
+[![The front gate of Kitaab Society: a painted door with a moustached sun, beside a street of small houses](docs/front.jpg)](https://kitaab-society.fly.dev)
 
-Built for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackathon), for people who want to read more books, or learn a skill from one.
+Starting a book feels hard, and most of what we read is soon forgotten. But everybody leans in for gossip. So each part of a book becomes a lane where two neighbours talk about what happened. To know who is lying, you have to open the real page.
 
-## Status
+Built for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackathon), track **Read More Books**, by Prashant & Harshit.
 
-| Part | State |
-| --- | --- |
-| Website (`index.html`, `app.js`, `app.css`) | Playable, with 23 books on the shelf: 11 stories by 11 authors and 12 skill books, each in 11 languages. *Nirmala*, *EMI ka sach* and *UPI ka sach* are fully recorded in Hindi. The other 20 get their voices when somebody first listens, and show captions until then |
-| Server (`server.py`, `talk.py`): spoken and typed talk, your own book, skill practice | Built. The recorded gossip opens each lane; once you speak, both neighbours answer you live and carry on from what you said. Go quiet and the recorded gossip continues. One exchange costs about 0.45 credits |
-| Director (`director.py`): turns a short book into gossip scenes | Gemma 4 wrote the gossip of every book on the shelf. In a skill book a lie is only ever about something silly that somebody did, never about a rule |
-| Your own PDF (`pdf.js`) and the crew that plans its lanes | Built. It shows which pages were read, and proof on a picture of the real page |
-| Everyday skill: a photo of a bill, a rent agreement or a notice becomes a lane | Built, and tried with the real AI on a sample electricity bill |
-| Art library (`library/`, `library.html`): 34 people, 20 actions, 30 places, 60 things, 30 held items and 20 moods in 6 styles | Drawn. Each person has a persona and a Sarvam voice picked by name, not listened to yet |
-| Spending (`purse.py`) | No limit on the total. Every call reserves its worst cost first, and one day or one book cannot pass its own safety limit. Past the day's limit, live talk rests until tomorrow and saved books keep playing |
+## How it works
 
-The first scene covers pages 10–15 of *Nirmala*. We corrected two facts and chose the pauses by hand. The director is meant to make that automatic for any book.
+| 1. Listen, and doubt | 2. Open the diary | 3. See the proof |
+| --- | --- | --- |
+| ![Two neighbours gossip on either side of a Madhubani painting, with a button to doubt the line](docs/gossip.jpg) | ![The secret diary marks each line as a lie or true](docs/diary.jpg) | ![The real page of Nirmala with the proof highlighted](docs/proof.jpg) |
+| Two neighbours gossip aloud. Press **I doubt it**, or **Jump in** and they answer you live. | The secret diary shows what was true and what was a lie. Catch every lie and the door turns to gold. | Every fact opens the book's own page, with the words that prove it marked. |
 
-## Sarvam products used so far
+**Now you are the gossip.** You heard so much that you cannot keep it in: your stomach becomes a painted pot that rattles and cracks. A neighbour who missed it all comes by and asks what happened. Tell them aloud or in writing, and each thing you tell flies out as a bird. They ask about something you left out. Then the diary shows how much you told, and whether **you passed on a lie**.
 
-- **Token Factory:** Gemma 4 writes the gossip and the live replies. Sarvam 105B Conversations, Sarvam's own model, translates new books; Gemma 4 takes over a lane it cannot do.
-- **Bulbul v4 Flash:** gives each aunty a voice.
-- **Saaras v4:** turns what you say into text for the mic, and was used to check that the recorded speech is clear.
-- **Document AI (Parse):** reads scanned PDF pages and photos of papers, in all 11 languages. Its boxes show where on the page each proof is.
+![A painted clay pot: rattling and cracked while full of gossip, then half empty with birds out, then calm and empty](docs/pot.jpg)
 
-## Try it
+**The next day they ask you.** A neighbour comes back with "Remember what Baba said?" What you remember returns after 3 days and then 7. What you forgot returns tomorrow.
+
+**Bring your own.** Paste text or choose a PDF, scanned ones too. A photo of a bill, a rent agreement or a notice also becomes a lane.
+
+### Try it in two minutes
+
+1. Open [*Nirmala*](https://kitaab-society.fly.dev/#/books/nirmala) and open the door. Change the language at the top right if you like.
+2. When a line sounds wrong, press **I doubt it**. Two of the lines are lies.
+3. Press **Jump in** and argue with them.
+4. When the pot starts to rattle, tell the visitor what you heard.
+5. In the diary, see if you passed on a lie, then press **Want the truth?** to see the real page.
+
+## Where Sarvam does the work
+
+| Sarvam product | What it does here | Code |
+| --- | --- | --- |
+| **Bulbul v4 Flash** | Speaks every neighbour's lines, in 11 languages | [`talk.py`](talk.py), [`tongue.py`](tongue.py) |
+| **Saaras v4** | Hears you when you speak up | [`talk.py`](talk.py) |
+| **Prism** (Decisions API) | Listens to you retell the story and decides which facts and which lies you told, in your own words and language | [`talk.py`](talk.py) |
+| **Token Factory** (Gemma 4) | Writes the gossip and its lies, checks them, and writes the live replies | [`director.py`](director.py), [`talk.py`](talk.py) |
+| **Sarvam 105B Conversations** | Translates books. Gemma 4 takes over a lane it cannot do | [`tongue.py`](tongue.py) |
+| **Document AI** (Parse) | Reads scanned pages and photos of papers. Its boxes show where on the page each proof is | [`talk.py`](talk.py) |
+
+```mermaid
+flowchart LR
+    A["Text, PDF or photo"] -->|Document AI| B["Page text"]
+    B -->|Gemma 4| C["Facts, each proved on its page"]
+    C -->|Gemma 4| D["Gossip, with a few lies"]
+    D -->|Sarvam 105B| E["Other languages"]
+    D -->|Bulbul| F["Voices"]
+    E -->|Bulbul| F
+    G["You speak"] -->|Saaras| H["Your words"]
+    H -->|Gemma 4| I["A live reply"]
+    H -->|Prism| J["What you told, and which lies you passed on"]
+    I -->|Bulbul| F
+```
+
+**Lies stay safe.** In a skill book, a lie is only ever about something silly that somebody did, never about a rule. Leave a lane early and a note still tells you which lines were lies. The demo video was recorded on December 26, before this change, so its UPI scene shows an older lie that is no longer on the site, and the pot is not in it yet.
+
+## Run it yourself
 
 **The website:** this needs only Python, no key. The three recorded books play in full, the others play as captions; live talk and new books stay off.
 
@@ -93,6 +122,20 @@ uv run --env-file .env director.py books/emi-ka-sach/source.txt --title "EMI ka 
 uv run --env-file .env add_book.py emi-ka-sach --by "Kitaab Society"
 ```
 
+## What is built
+
+| Part | State |
+| --- | --- |
+| Website (`index.html`, `app.js`, `app.css`) | Playable, with 23 books on the shelf: 11 stories by 11 authors and 12 skill books, each in 11 languages. *Nirmala*, *EMI ka sach* and *UPI ka sach* are fully recorded in Hindi. The other 20 get their voices when somebody first listens, and show captions until then |
+| Server (`server.py`, `talk.py`): spoken and typed talk, telling a visitor what you heard, your own book, skill practice | Built. The recorded gossip opens each lane; once you speak, both neighbours answer you live and carry on from what you said. Go quiet and the recorded gossip continues. When all the news is out they say goodbye, and after seven turns they take the gossip back, so a talk always ends. One exchange costs about 0.45 credits |
+| Director (`director.py`): turns a short book into gossip scenes | Gemma 4 wrote the gossip of every book on the shelf. In a skill book a lie is only ever about something silly that somebody did, never about a rule |
+| Your own PDF (`pdf.js`) and the crew that plans its lanes | Built. It shows which pages were read, and proof on a picture of the real page |
+| Everyday skill: a photo of a bill, a rent agreement or a notice becomes a lane | Built, and tried with the real AI on a sample electricity bill |
+| Art library (`library/`, `library.html`): 34 people, 20 actions, 30 places, 60 things, 30 held items and 20 moods in 6 styles | Drawn. Each person has a persona and a Sarvam voice picked by name, not listened to yet |
+| Spending (`purse.py`) | No limit on the total. Every call reserves its worst cost first, and one day or one book cannot pass its own safety limit. Past the day's limit, live talk rests until tomorrow and saved books keep playing |
+
+The first scene covers pages 10–15 of *Nirmala*. We corrected two facts and chose the pauses by hand. The director is meant to make that automatic for any book.
+
 ## Credits
 
 - The twelve skill books were written for this project by Gemma 4, on Sarvam's API, from a short list of rules that we gave it: *EMI ka sach*, *UPI ka sach*, *The truth about GenZ slang*, *The truth about the electricity bill*, *The truth about fake jobs*, *How to beat a stain*, *Cooking for the first time*, *The truth about medicine labels*, *Getting ready for an interview*, *The truth about bargaining*, *When someone gets hurt*, *Your rights as a buyer*. They teach everyday sense and are not medical, legal or financial advice.
@@ -141,6 +184,14 @@ Each art has a page of its own (`#/kala/gond`, for example) with where it comes 
 Every art has its own 34 people (`folk` in `library/catalog.js`): Khiroda thakuma in Kalighat, Venkat Rao garu in Cheriyal, Phulwati bai in Gond, Janki maiya in Madhubani, Mirza sahab in the court style, Bhopa baba in Phad. The shelf books and all new lanes use these names and a light touch of how that place talks. In Hindi, Kalighat and Cheriyal also get Bengali and Telugu voices, so the accent is real. Sarvam has no voices for Mithila, the Gond villages or Awadh, so there the words carry it. Books made before this keep their old names, because their voices already say them. Names in the other scripts are spelled from the Hindi by code, except Bengali names in Kalighat and Telugu names in Cheriyal, which are written by hand.
 
 A new book asks one thing first: which language the mohalla should speak. It is made only in that language, and a friend reading in another one gets a button to hear it in its own.
+
+## You become the gossip
+
+A common Hindi saying is that gossip does not digest: it sits in your stomach until you tell somebody. So when a story lane ends, your stomach swells into a clay pot, painted in that lane's own art, with each piece of news you heard as a small scene on it. The longer you wait, the more it cracks.
+
+Somebody who missed it all comes by, never one of the two who gossiped, and asks what happened. You tell them aloud or in writing. Saaras hears you, and Prism is asked about each fact and each lie: did this person say it, in any words? Whoever corrects a lie has not passed it on. The visitor asks one question about something you left out, the riskiest first, and never says what is false. The diary does.
+
+We tested this with made-up retellings in Hindi, English, Tamil, Bengali and Odia. On the first try Prism found 131 of 134 true things that were told and 31 of 33 lies. Twice it reported a lie nobody told, both times on one badly translated Tamil line. If you would rather not tell, the diary offers it once more. Skill books end with practice instead.
 
 ## Nothing false stays with you
 
