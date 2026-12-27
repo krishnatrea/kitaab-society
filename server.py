@@ -113,7 +113,7 @@ class Site:
         told = {i for i in d.get("told", []) if type(i) is int} & {f["id"] for f in scene["facts"]}
         said = [dict(who=t["who"], text=str(t["text"])[:400]) for t in d.get("talk", [])[-20:] if isinstance(t, dict) and t.get("who") in ["user", *scene["tellers"]] and "text" in t]
         self.live(who); self.limit(who, "talk", 30, 3600)
-        return talk.reply(self.ai, scene, said, told, text, tongue.known(d.get("lang")))
+        return talk.reply(self.ai, scene, said, told, text, tongue.known(d.get("lang")), d.get("last") is True)
 
     def voices(self, d, who):
         """The next few lines get their voices, once and for everybody, when the first listener reaches them. Nobody listens: nothing is paid."""
@@ -135,6 +135,34 @@ class Site:
             raise No(400, "कुछ सुनाई नहीं दिया।")
         self.live(who); self.limit(who, "talk", 30, 3600)
         return talk.practice(self.ai, scene, text, tongue.known(d.get("lang")))
+
+    def visit(self, d, who):
+        """Somebody who missed the gossip comes by. Their first line and its voice are made once, like the other voices, and kept with the lane."""
+        path, i, lang = self.find(d.get("book"), tongue.known(d.get("lang"))), d.get("scene"), tongue.known(d.get("lang"))
+        self.scene(d)
+        with self.voicing:
+            book = json.loads(path.read_text()); s = book["scenes"][i]; lang = tongue.known(book.get("lang"))
+            v = s.get("visit")
+            if not v or not v.get("clip"):
+                self.live(who); self.limit(who, "talk", 30, 3600)
+                v = s["visit"] = v or talk.opener(self.ai, s, lang)
+                talk.record(self.ai, book, path.parent, lang=lang, jobs=[(v, v["who"], v["text"], f"{'' if lang == 'hi' else lang + '_'}s{i}_visit.mp3", tongue.folk(s))])
+                new = path.with_suffix(".new"); new.write_text(json.dumps(book, ensure_ascii=False, indent=1)); new.replace(path)
+        return v
+
+    def tell(self, d, who):
+        """You tell the visitor what you heard, in one or two goes with their question between."""
+        scene, said, heard = self.scene(d), d.get("said"), d.get("heard")
+        if not isinstance(said, list) or len(said) not in (1, 3) or not isinstance(heard, list):
+            raise No(400, "बात समझ नहीं आई।")
+        said = [" ".join(str(x).split())[:900] for x in said]
+        if not all(said):
+            raise No(400, "कुछ सुनाई नहीं दिया।")
+        heard = {i for i in heard if type(i) is int} & {f["id"] for f in scene["facts"]}
+        if not heard:
+            raise No(400, "बात समझ नहीं आई।")
+        self.live(who); self.limit(who, "talk", 30, 3600)
+        return talk.tell(self.ai, scene, said, heard, tongue.known(d.get("lang")))
 
     def hear(self, sound, kind, who, lang="hi"):
         kind = SOUNDS.get(kind.split(";")[0].strip())
@@ -340,7 +368,7 @@ def handler(site):
                     return self.send(200, site.hear(body, self.headers.get("Content-Type", ""), self.who(), tongue.known(parse_qs(urlsplit(self.path).query).get("lang", ["hi"])[0])))
                 if path == "/api/read":
                     return self.send(200, site.read(body, self.headers.get("Content-Type", ""), self.who(), tongue.known(parse_qs(urlsplit(self.path).query).get("lang", ["hi"])[0])))
-                job = {"/api/reply": site.reply, "/api/practice": site.practice, "/api/voices": site.voices, "/api/books": site.make, "/api/mine": site.mine, "/api/delete": site.erase}.get(path)
+                job = {"/api/reply": site.reply, "/api/practice": site.practice, "/api/visit": site.visit, "/api/tell": site.tell, "/api/voices": site.voices, "/api/books": site.make, "/api/mine": site.mine, "/api/delete": site.erase}.get(path)
                 if not job:
                     raise No(404, "यहाँ कुछ नहीं है।")
                 try:

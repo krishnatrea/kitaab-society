@@ -38,6 +38,8 @@ class Pretend:
         if "UNFIT" in user:
             read = read | dict(fit=False, why_not="test")
         return json.dumps(dict(producer=self.plan(user) if step == "producer" else 0, witness=dict(people=[dict(who=k, ok=True, why="") for k in re.findall(r'"(\w+)": \{"umar"', user)], fixes=[]), read=read, verify=dict(results=[v | dict(harm=False, rule=False) for v in t.VERIFY["results"]]), write=self.gossip(system) if step == "write" else 0, listen=t.LISTEN, stage=t.STAGE, reply=self.chat(user) if step == "reply" else 0,
+            visit=dict(text=LINE[asked(user)] or "अरे, हम तो बाज़ार में थे! तुम्हारा पेट गुड़गुड़ कर रहा है, बताओ क्या हुआ?", en="We were at the market! Your stomach is rumbling, tell us what happened?"),
+            tell=dict(text=LINE[asked(user)] or ("हाय राम! और वो घी का क्या किस्सा है?" if "सवाल पर ही" in user else "वाह! अब बात हमारे पेट में है, हम चले बताने!"), en="My goodness! And what about the ghee?" if "सवाल पर ही" in user else "Now it is in our stomach. Off we go to tell!"),
             translate={str(i): LINE[asked(user)] for i in range(1, 200)}, judge=dict(caught=[3, 2, 99] if "बहस" in user.split("user ने कहा:")[-1] else []), practice=dict(done=[True, False, True], text=LINE[asked(user)] or "कमाई और बचत साफ़ बताई, शाबाश! अगली बार तीनों खर्च भी गिनाना।", en="Income and savings were clear, well done! Next time list the three expenses too."))[step], ensure_ascii=False)
 
     def plan(self, user):
@@ -65,6 +67,11 @@ class Pretend:
 
     def hear(self, sound, kind, lang="hi"):
         time.sleep(self.slow); return "आंटी, मिलावट नहीं थी, घी पर तो बस बहस हुई थी"
+
+    def decide(self, state, questions):
+        """Hears a piece of news when four letters of one of its longer words are in what the speaker said."""
+        self.asked = (state, questions); you = " ".join(l for l in state.splitlines() if l.startswith("The speaker"))
+        return {k: 0.95 if sum(w[:4] in you for w in re.findall(r"[\w\u0900-\u0D7F]{4,}", q.split("? ", 1)[1])) >= 2 else 0.05 for k, q in questions.items()}
 
     def read(self, image, lang="hi", keep=0.0):
         time.sleep(self.slow); self.kept = keep; return [dict(text="निर्मला ने खिड़की से झाँका।", box=[0.1, 0.1, 0.5, 0.03])]
@@ -122,12 +129,43 @@ assert r["lines"][1]["fact"] == 7, "the lie that is still untold comes next"
 assert call("POST", "/api/reply", ask | dict(told=[1]))[1]["caught"] == [], "a lie nobody told cannot be caught"
 assert [l["who"] for l in call("POST", "/api/reply", ask | dict(text="सच में?"))[1]["lines"]] == ["old_woman", "woman"], "the last one to speak answers"
 assert call("POST", "/api/reply", ask | dict(told=[1, 2, 3, 4, 5, 6, 7]))[1]["lines"][1]["fact"] == 0
+# A talk ends by itself: with all the news told they close it, and after many turns they take the gossip back.
+assert (r["close"], r["end"]) == (False, False)
+ai.prompts.clear(); code, r = call("POST", "/api/reply", ask | dict(told=[f["id"] for f in s["facts"]])); u = next(u for step, u in ai.prompts if step == "reply")
+assert (r["close"], r["end"]) == (True, True) and not any(l["fact"] or l["text"].endswith("?") for l in r["lines"]) and "आख़िरी जवाब" in u and "एक छोटा सवाल" not in u, (code, r)
+ai.prompts.clear(); r = call("POST", "/api/reply", ask | dict(last=True))[1]; u = next(u for step, u in ai.prompts if step == "reply")
+assert (r["close"], r["end"]) == (True, False) and not any(l["fact"] for l in r["lines"]) and "चुपचाप सुनो" in u, r
+assert call("POST", "/api/reply", ask | dict(last="yes"))[1]["close"] is False
+ai.prompts.clear(); call("POST", "/api/reply", ask)
 prompt = next(u for step, u in ai.prompts if step == "reply"); lie = next(f for f in s["facts"] if f["id"] == 3)
 assert lie["rumour"] in prompt and lie["fact"] not in prompt, "a neighbour must not know her gossip is false"
 for bad in (dict(book="books/../x"), dict(scene=9), dict(scene=True), dict(told="x"), dict(talk="x"), dict(text="  "), dict(book=None)):
     assert call("POST", "/api/reply", ask | bad)[0] in (400, 404), bad
 assert call("POST", "/api/reply", ask | dict(talk=["x", dict(who="hacker", text="x")]))[0] == 200
 assert call("POST", "/api/reply", ask, Origin="https://evil.example")[0] == 403 and call("POST", "/api/reply", b"[1]")[0] == 400
+# 3b. You become the gossip: somebody who missed it comes by, and you tell them. Their first line is paid for once.
+come = dict(book="books/nirmala", scene=0); ai.said.clear(); code, v = call("POST", "/api/visit", come); assert code == 200 and v["who"] not in s["tellers"] and v["clip"] == "s0_visit.mp3" and len(ai.said) == 1, (code, v)
+assert call("POST", "/api/visit", come)[1] == v and len(ai.said) == 1 and call("GET", "/books/nirmala/s0_visit.mp3")[0] == 200 and not (director.HERE / "books/nirmala/s0_visit.mp3").exists(), "kept for the next listener, never in the real books"
+F = {f["id"]: f for f in s["facts"]}; news = come | dict(heard=list(F))
+class Sure(Pretend):
+    def __init__(self, **yes): self.yes = yes
+    def decide(self, state, questions): self.asked = (state, questions); return {k: self.yes.get(k, 0.1) for k in questions}
+def told(yes, said=("x",), heard=F): return talk.tell(Sure(**yes), s, list(said), set(heard), "hi")
+r = told(dict(f2=.9, r3=.97, f4=.79)); assert (r["told"], r["passed"], r["more"]) == ([2], [3], True) and r["who"] == v["who"] and r["audio"], "sure enough counts, a lie is noticed, and one question follows"
+r = told(dict(f3=.96, r3=.9)); assert (r["told"], r["passed"]) == ([3], []), "whoever corrects a lie has not passed it on"
+r = told(dict(f2=.9), ("a", "b", "c")); assert not r["more"], "one question, not an interrogation"
+assert not told({f"f{i}": .9 for i in F})["more"] and told(dict(f2=.9, f4=.9), heard=[2])["told"] == [2], "nothing left to ask, and only news you heard counts"
+ai.prompts.clear(); code, r = call("POST", "/api/tell", news | dict(said=["बारातियों के लिए मिलावटी घी खरीदा है"])); assert code == 200 and 3 in r["passed"] and r["audio"] and r["more"], (code, r)
+prompt = next(u for step, u in ai.prompts if step == "tell"); assert not any(F[i]["fact"] in prompt for i in s["lies"]), "the visitor must not learn what is false"
+assert not any(x in json.dumps(r, ensure_ascii=False) for x in ("jhooth", "झूठ")), "nothing is given away before the diary"
+for bad in (dict(said=[]), dict(said="x"), dict(said=["a", "b"]), dict(said=[" "]), dict(heard=[]), dict(heard="x"), dict(heard=[99]), dict(scene=9), dict(book="books/../x"), dict(said=["a"] * 5)):
+    assert call("POST", "/api/tell", news | dict(said=["x"]) | bad)[0] in (400, 404), bad
+assert call("POST", "/api/visit", dict(book="books/nirmala", scene=9))[0] == 400
+for b in json.loads((director.HERE / "books/shelf.json").read_text()):
+    for x in json.loads((director.HERE / b["book"] / "story.json").read_text())["scenes"]:
+        for k in tongue.LANGS:
+            w = talk.visitor(x, k); assert w not in x["tellers"] and tongue.voice(w, k, tongue.folk(x))["speaker"] not in {tongue.voice(y, k, tongue.folk(x))["speaker"] for y in x["tellers"]}, (b["book"], k)
+site.seen.clear()
 # 4. The mic.
 assert "बहस" in call("POST", "/api/hear", b"x" * 900, Content_Type="audio/webm;codecs=opus")[1]["text"]
 assert call("POST", "/api/hear", b"x" * 900, Content_Type="text/plain")[0] == 400 and call("POST", "/api/hear", b"x" * 400_001, Content_Type="audio/webm")[0] == 413
@@ -231,6 +269,8 @@ for k in tongue.LANGS:
     for art in ("", tongue.folk(s)):  # the everyday name and the one from the art's own place
         assert all(talk.who_answers(s, [], tongue.name(w, k, art) + "!", k) == w for w in s["tellers"]), (k, art)
     assert call("POST", "/api/practice", dict(book="books/emi-ka-sach", scene=0, text="x", lang=k))[0] == 200
+    v, r = call("POST", "/api/visit", come | dict(lang=k)), call("POST", "/api/tell", news | dict(lang=k, said=["x"])); assert v[0] == r[0] == 200 and tongue.speaks(v[1]["text"], k) and tongue.speaks(r[1]["text"], k), (k, v, r)
+    site.seen.clear()
 assert talk.who_answers(s, [dict(who="old_woman", text="x")], "ആന്റീ, മായമില്ലായിരുന്നു", "ml") == "woman", "calling someone changes the end of the name"
 ai.stubborn = True
 with contextlib.redirect_stdout(io.StringIO()):

@@ -694,6 +694,30 @@ function teller(style, look, colour = 0) {
   const box = r.kid ? [-46, -137, 92, 96] : [-64, -184, 128, 134];
   return `<svg class="teller" viewBox="${box.join(' ')}" aria-hidden="true"><g class="body">${person(st, look, 'talk', null, colour)}<ellipse class="mouth" cx="${mx * hs * k}" cy="${(my * hs - 122) * k}" rx="${4.500 * k}" ry="0" fill="#6e0d0a" stroke="${st.ink}" stroke-width=".8"/></g><g class="dots">${rep(3, i => dot((26 + i * 12) * k, -164 * k, 4.500 * k, '#fff', `stroke="#1c100c" stroke-width="1.500"`))}</g></svg>`;
 }
-window.ART = {scene, teller, STYLE, has: {people: LOOK, actions: {...DO, leave: 1}, holds: HOLD, places: PLACE, things: THING, moods: {...MOOD, none: 1}, styles: STYLE},
+// The pot you become when you have heard too much. Each piece of gossip is painted on it as a small round scene, shots = [[id, shot]].
+// The page adds .sore (it rattles, the lid jumps), .c1 to .c3 (cracks), .out on a scene that was told, and .light when it is calm again. alone: only the pot, without the wall.
+const CLAY = {madhubani: '#c4622d', kalighat: '#d98b45', gond: '#e63f6f', cheriyal: '#f0a92b', darbari: '#5d79ad', phad: '#d9662b'};
+function pot(style, cast, shots, alone) {
+  const s = STYLE[style] || STYLE.madhubani, clay = CLAY[style] || CLAY.madhubani, many = shots.length > 6, r = many ? 18 : 23, id = 'p' + uid++, light = ['gond', 'cheriyal'].includes(style) ? s.pale : s.ink;
+  const spots = many ? [[128, 172], [176, 177], [224, 177], [272, 172], [134, 226], [179, 233], [221, 233], [266, 226]] : [[137, 172], [200, 178], [263, 172], [144, 230], [200, 236], [256, 230]];
+  const body = 'M160 92Q158 106 138 114Q88 136 88 194Q90 256 150 282H250Q310 256 312 194Q312 136 262 114Q242 106 240 92z';
+  const lid = s.S('M-46 0Q-40 -24 0 -26Q40 -24 46 0Q0 10 -46 0z', s.c[0]) + s.S('M-8 -25Q-15 -40 0 -42Q15 -40 8 -25z', s.gold) + rep(5, i => dot(-26 + i * 13, -8 - (i % 4 ? 3 : 0), 2.6, s.pale));
+  const news = shots.slice(0, 8).map(([key, shot], n) => { const [x, y] = spots[n], c = 'p' + uid++;
+    return dot(x, y, r + 3, '#00000030', `stroke="${s.pale}" stroke-width="2" stroke-dasharray="3 5"`) + `<g class="gup" data-id="${+key}" data-x="${x}" data-y="${y}" style="--n:${n}">` + dot(x, y, r + 4, s.gold, `stroke="${s.ink}" stroke-width="2"`) + rep(16, k => dot((x + Math.cos(k * Math.PI / 8) * (r + 4)).toFixed(1), (y + Math.sin(k * Math.PI / 8) * (r + 4)).toFixed(1), 1.7, s.pale)) +
+      `<clipPath id="${c}"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath><g clip-path="url(#${c})">${scene(style, cast, shot).replace('<svg class="scene"', `<svg x="${x - r * 1.5}" y="${y - r * 1.12}" width="${r * 3}" height="${r * 2.25}"`)}</g>${dot(x, y, r, 'none', `stroke="${s.ink}" stroke-width="2"`)}</g>`; }).join('');
+  const crack = (n, ds) => `<g class="crack k${n}">${ds.map(d => P(d, 'none', '#ffe98a', 7, 'opacity=".75"') + P(d, 'none', s.ink, 3.4)).join('')}</g>`;
+  const puffs = ['M148 72q-16 -4 -14 -18t-16 -14', 'M260 66q16 -6 12 -20t16 -16', 'M172 44q-8 -8 0 -16t-2 -14', 'M236 32q8 -6 2 -14t6 -12'].map((d, i) => P(d, 'none', s.ink, 6) + P(d, 'none', i % 2 ? s.c[0] : s.gold, 3.6)).join('');
+  return `<svg class="pot" viewBox="${alone ? '82 24 236 272' : '0 0 400 300'}">${alone ? '' : s.air() + s.border}<g class="swell"><g class="jar">${P('M140 284Q200 296 260 284L268 292Q200 304 132 292z', s.wood, s.ink, 2)}${s.S(body, clay)}<clipPath id="${id}"><path d="${body}"/></clipPath><g clip-path="url(#${id})">${P('M80 128Q200 146 320 128V118Q200 134 80 118z', s.pale, s.ink, 1.5)}${rep(16, i => dot(94 + i * 14.2, (127 + 6.4 * (1 - ((i - 7.5) / 7.5) ** 2)).toFixed(1), 3, s.c[i % 2 ? 1 : 2]))}${P('M80 262H320V284H80z', s.c[1], s.ink, 1.8)}${rep(15, i => P(`M${86 + i * 15.6} 284q7.8 -15 15.6 0z`, s.gold, s.ink, 1.2))}${rep(12, i => dot(110 + i * 16.5, 267, 2.2, s.pale))}<path d="M300 120Q330 200 262 290H330V120z" opacity=".13"/><path d="M116 142Q100 172 104 206" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".33"/></g>${news}
+    ${crack(1, ['M168 112l8 16 -10 12 12 14 -8 10', 'M232 112l-6 14 9 12'])}${crack(2, ['M90 196l18 5 6 -11 14 14 6 16', 'M311 200l-18 -4 -7 13 -13 -4 -6 14'])}${crack(3, ['M200 281l-6 -14 11 -9 -8 -14', 'M116 262l10 -12 -4 -10 12 -10', 'M284 258l-9 -11 5 -9'])}
+    <ellipse cx="200" cy="92" rx="43" ry="10" fill="${s.dark}" stroke="${s.ink}" stroke-width="2.5"/><ellipse class="glow" cx="200" cy="93" rx="32" ry="6" fill="#ffe98a"/>${s.S('M154 92Q154 106 200 107Q246 106 246 92Q246 100 200 102Q154 100 154 92z', s.c[0])}<g transform="translate(200 90)"><g class="lid">${lid}</g></g></g></g>
+    <g class="puff">${puffs}</g><g class="shake">${P('M74 170q-9 22 0 44M62 178q-7 15 0 28M326 170q9 22 0 44M338 178q7 15 0 28', 'none', light, 3)}</g><g class="sky"></g></svg>`;
+}
+// Told gossip leaves the pot as a bird. n: which colours it wears.
+function bird(style, n) {
+  const s = STYLE[style] || STYLE.madhubani, c = i => s.c[(n + i) % 4];
+  return s.S('M-20 2Q-44 -8 -58 6Q-46 6 -52 16Q-40 10 -40 22Q-28 12 -18 12z', c(1)) + s.S('M-24 6Q-14 -16 10 -14Q14 -28 27 -24Q36 -20 34 -10Q30 14 2 16Q-14 16 -24 6z', c(0)) + P('M34 -17l14 5 -14 4z', s.gold, s.ink, 2) + dot(26, -14, 4, '#fff', `stroke="${s.ink}" stroke-width="1.5"`) + dot(27, -14, 1.8, s.ink) +
+    `<g class="wing">${s.S('M-10 -4Q-26 -44 -4 -52Q0 -30 14 -6Q2 4 -10 -4z', c(2))}${rep(3, i => P(`M${-6 + i * 5} -12Q${-10 + i * 4} -26 ${-6 + i * 2} -38`, 'none', s.pale, 1.6))}</g>`;
+}
+window.ART = {scene, teller, pot, bird, STYLE, has: {people: LOOK, actions: {...DO, leave: 1}, holds: HOLD, places: PLACE, things: THING, moods: {...MOOD, none: 1}, styles: STYLE},
   look: (k, l) => swatch(STYLE[k], person(STYLE[k], l, 'stand', HOLD[LOOK[l].prop] ? LOOK[l].prop : null, 1), '-66 -190 132 200'), thing: (k, t) => swatch(STYLE[k], THING[t].d(STYLE[k]), '-104 -190 208 204'), hold: (k, h) => swatch(STYLE[k], HOLD[h](STYLE[k]), {stick: '-62 -60 130 149', umbrella: '-42 -86 90 103', sword: '-38 -64 76 87', broom: '-48 -42 100 115', flag: '-34 -64 80 92'}[h] || '-30 -46 68 78'), mood: (k, m) => swatch(STYLE[k], MOOD[m] ? MOOD[m](STYLE[k]) : '', '-36 -36 72 72')};
 })();

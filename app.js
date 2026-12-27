@@ -312,7 +312,8 @@ async function landing() {
   words.lang = 'hi'; paper.append(words, el('cite', '', `${titleOf(b.book ? b : {book: 'books/nirmala', title: b.title})}, ${unit(b, f ? f.book.page : s.pages[0])}`));
   const talk2 = box2('gossip', ...[s.lines[0], l].map(x => { const n = Math.max(0, s.tellers.indexOf(x.who)), d = box2('says'), w = el('div'); d.innerHTML = ART.teller(s.style, x.who, n * 2); w.append(el('b', '', name(x.who, artOf(s))), p(x.text)); d.append(w); return d; }));
   const step = (svg, title, text) => { const x = el('li'); x.append(draw('icon', svg), el('h3', '', title), p(text)); return x; }, steps = el('ol', 'steps');
-  steps.append(step(bare(ART.thing('kalighat', 'books'), '-44 -62 88 63'), t('1. Kitaab lao'), t('Hamari kitaab chuno, apni PDF lao, ya bijli ke bill ki photo kheencho.')), step(ART.teller('madhubani', 'old_woman', 2) + ART.teller('madhubani', 'woman', 0), t('2. Gapshap suno'), t('Padosi tumhari bhasha mein baat karte hain. Gyarah bhashayein hain.')), step(ART.teller('gond', 'watchman', 1), t('3. Jhooth pakdo'), t('Padosi kabhi kabhi galat bolte hain. Shaq karo, phir asli panne par saboot dekho.')));
+  steps.append(step(bare(ART.thing('kalighat', 'books'), '-44 -62 88 63'), t('1. Kitaab lao'), t('Hamari kitaab chuno, apni PDF lao, ya bijli ke bill ki photo kheencho.')), step(ART.teller('madhubani', 'old_woman', 2) + ART.teller('madhubani', 'woman', 0), t('2. Gapshap suno'), t('Padosi tumhari bhasha mein baat karte hain. Gyarah bhashayein hain.')), step(ART.teller('gond', 'watchman', 1), t('3. Jhooth pakdo'), t('Padosi kabhi kabhi galat bolte hain. Shaq karo, phir asli panne par saboot dekho.')),
+    step(ART.pot('cheriyal', {a: {look: 'woman', colour: 0}, b: {look: 'old_man', colour: 1}, c: {look: 'girl', colour: 2}}, HEARD.map((x, i) => [i, x]), true), t('4. Ab tum batao'), t('Ek padosi poochhega ki kya hua. Batao, warna pet gudgud karega. Phir dekho, kahin jhooth to nahi phaila diya.')));
   // six tall walls, one for each art, with two of its own people
   const PAIR = {madhubani: ['woman', 'old_man'], kalighat: ['old_woman', 'man'], gond: ['teen_girl', 'watchman'], cheriyal: ['king', 'queen'], darbari: ['queen', 'king'], phad: ['woman', 'old_man']};
   const panes = box2('panes', ...STYLES.map(k => { const a = el('a', 'pane'), st = ART.STYLE[k]; a.href = '#/kala/' + k; a.append(draw('air', `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice">${st.air(false, false)}</svg>`), draw('folk2', PAIR[k].map(x => bare(ART.look(k, ART.has.people[x] ? x : 'woman'))).join('')), box2('plate', el('b', '', craft(k).name()), el('span', '', craft(k).place()))); return a; }));
@@ -565,12 +566,15 @@ function picture(shot) { if (shown === shot) return; shown = shot; const d = el(
 const fact = id => scene.facts.find(f => f.id === id), save = () => { st.found = scene.lies.filter(i => st.marks.includes(i) || st.caught.includes(i)).length; mem.notes[`${path}/${idx}`] = st; keep(); };
 const add = (k, v) => { if (v != null && !st[k].includes(v)) st[k].push(v); save(); };
 
+// Who sits left and right of the picture. A seat without a person stays empty.
+function sit(...who) { ['a', 'b'].forEach((s, n) => { const k = who[n]; $(s).className = 'sit' + (k ? '' : ' away'); $(s).innerHTML = k ? ART.teller(scene.style, k, n * 2) : ''; if (k) $(s).append(el('span', '', nb(k))); }); }
+
 async function lane(p, i) {
   if (!mem.seen) { mem.seen = true; keep(); }
   const me = ++view; run++; let b; try { b = await load(p); } catch {} if (me !== view) return; if (!b?.scenes[i]) return void (location.hash = '#/');
   path = p; story = b; idx = i; scene = b.scenes[i]; shown = null; st = {marks: [], caught: [], fell: [], pages: [], ...note(p, i)}; checkServer().then(() => { if (me === view) voices(0); });
   $('laneT').textContent = scene.title; $('laneS').textContent = `${titleOf({book: path, title: b.title})}, ${unit(b, ...scene.pages)}`; document.title = `${scene.title} · Kitaab Society`;
-  ['a', 'b'].forEach((s, n) => { const k = scene.tellers[n]; $(s).className = 'sit'; $(s).innerHTML = ART.teller(scene.style, k, n * 2); $(s).append(el('span', '', nb(k))); });
+  sit(...scene.tellers);
   $('pic').className = ''; $('pic').innerHTML = pair(x => inner(x, scene), 'in') + (ctx ? '' : pop(doorOf(p, i), scene.style) + pair(x => leaf(x, doorOf(p, i)), 'out')); picture(scene.shots[0]);
   $('home').hidden = true; $('lane').hidden = false; $('pause').hidden = true; $('me').hidden = true; $('wait').hidden = true;
   show(scene.tellers.map(nb).join(' · '), scene.about, ''); buttons([]); scrollTo({top: 0, behavior: 'instant'});
@@ -589,35 +593,36 @@ function voices(i) {
   return (s.asked ??= {})[from] ??= post('api/voices', {book: path, lang: mem.lang, scene: idx, from}).then(r => { for (const [n, c] of Object.entries(r.lines)) if (c) s.lines[n].clip = c; if (r.invite && s.invite) s.invite.clip = r.invite; }).catch(() => {});
 }
 async function play() {
-  const me = ++run; paused = false; cut = null; talk = []; told = new Set(); hands = false; st = {marks: [], caught: [], fell: [], pages: st.pages, done: st.done, gold: st.gold, found: 0};
-  $('start')?.remove(); $('pause').hidden = false; $('pause').textContent = t('Ruko'); $('pic').offsetWidth; $('pic').classList.add('open'); shown = null; picture(scene.shots[scene.lines[0].shot]);
+  const me = ++run; paused = false; cut = null; talk = []; told = new Set(); hands = false; turns = 0; st = {marks: [], caught: [], fell: [], pages: st.pages, done: st.done, gold: st.gold, found: 0, tell: null};
+  $('start')?.remove(); $('pic').querySelector('.belly')?.remove(); sit(...scene.tellers); $('pause').hidden = false; $('pause').textContent = t('Ruko'); $('pic').offsetWidth; $('pic').classList.add('open'); shown = null; picture(scene.shots[scene.lines[0].shot]);
   show(scene.title, t('दरवाज़ा खुल रहा है...'), 'The doors are opening...'); buttons([]); await rest(calm ? 200 : $('pic').querySelector('.out') ? 4200 : 1300, me); $('pic').querySelectorAll('.pop,.out').forEach(x => x.remove());
   const L = scene.lines, end = L.length - 2; let stray = false, gone = new Set(); // gone: news you already got live. stray: a recorded line that answers one we skipped
   for (let i = 0; i < L.length; i++) {
     if (me !== run) return; const l = L[i], next = L[i + 1];
     if (l.fact) stray = gone.has(l.fact); if (stray && i < end) continue; stray = false;
-    voices(i + 2); const wait = voices(i); if (wait) await Promise.race([wait, sleep(6000)]); if (me !== run) return;
+    voices(i + 2); if (i === end) visitor(); const wait = voices(i); if (wait) await Promise.race([wait, sleep(6000)]); if (me !== run) return;
     if (ctx && next?.clip) clip(`${path}/${next.clip}`);
     if (await line(l, me) === false) return;
     const wants = cut, stop = i === scene.pauses[0]; cut = null;
-    if (wants || l.asks?.length || live && scene.pauses.includes(i)) if (await conversation(i, me, wants, stop && live && scene.invite)) { stray = true; gone = new Set(told); } // you changed the talk, so go on from the next untold news
+    if (wants || turns < MOST && (l.asks?.length || live && scene.pauses.includes(i))) { const how = await conversation(i, me, wants, stop && live && scene.invite); if (how === 'end') break; if (how) { stray = true; gone = new Set(told); } } // you changed the talk, so go on from the next untold news
   }
   if (me !== run) return;
-  if (scene.practice) await practice(me); if (me !== run) return;
+  if (scene.practice) await practice(me); else if (live) await tell(me); if (me !== run) return;
   $('pause').hidden = true; show(t('Gossip khatam'), t('तुम्हें किसकी बात सही लगी?'), 'Whose word would you trust?');
   buttons([...scene.tellers.map(k => [nb(k), () => diary(k), 'green']), [t('Pata nahi'), () => diary(), 'soft']]);
 }
 // Any line, recorded or live: picture, words, voice, and a place in the memory of this talk.
-async function line(l, me) {
+async function line(l, me, closing) {
   if (l.fact) told.add(l.fact); owe(l.fact); talk.push({who: l.who, text: l.text});
   const shot = l.shot ?? scene.lines.find(x => x.fact && x.fact === l.fact)?.shot; if (shot != null) picture(scene.shots[shot]);
-  show(nb(l.who), l.text, l.en); lineButtons(l); await speak(l.who, l, me); await rest(200, me); return me === run;
+  show(nb(l.who), l.text, l.en); closing ? buttons([]) : lineButtons(l); await speak(l.who, l, me); await rest(200, me); return me === run;
 }
 
 // ================= you join in. Once you speak, the talk follows you. Stay quiet and the gossip carries on by itself =================
-let mic = null, hands = false, told = new Set();
+const MOST = 7; // so many times you can speak before they take the gossip back. With all the news told they close the talk even sooner
+let mic = null, hands = false, told = new Set(), turns = 0;
 const micOff = () => { mic?.getTracks().forEach(t => t.stop()); mic = null; };
-async function conversation(i, me, first, invite) { // true if anything was said live
+async function conversation(i, me, first, invite) { // true if anything was said live, 'end' if they closed the talk
   let spoke = false;
   try {
     if (invite) { if (await line(invite, me) === false) return false; first ||= cut; cut = null; }
@@ -630,7 +635,7 @@ async function conversation(i, me, first, invite) { // true if anything was said
         if (!pick || me !== run) break;
       }
       const r = await answer(pick, i, me); if (me !== run) break;
-      spoke ||= r === 'live'; if (!r) break; if (cut) { first = cut; cut = null; }
+      if (r === 'end') return 'end'; spoke ||= r === 'live' || r === 'back'; if (!r || r === 'back') break; if (cut) { first = cut; cut = null; }
     }
   } finally { micOff(); $('me').hidden = true; }
   return spoke;
@@ -653,7 +658,7 @@ function turn(i, me, round, typing) {
 const mine = text => { $('me').textContent = t('Tum: {t}', {t: text}); $('me').hidden = false; };
 async function trouble(why, me) { show('Kitaab Society', t(why), ''); buttons([]); await rest(2400, me); }
 
-// Gives 'live' after a live answer, true if you may try again, and false when the gossip should carry on.
+// Gives 'live' after a live answer, 'end' when they closed the talk, 'back' when they go on by themselves, true if you may try again, and false when the gossip should carry on.
 async function answer(pick, i, me) {
   buttons([]);
   if (pick.say) { // no live talk: a saved question with a recorded answer
@@ -668,7 +673,7 @@ async function answer(pick, i, me) {
     mine(text); add('fell', pick.falls); const short = text.split(/\s+/).length < 5;
     if (short && /^(आगे|बस सुन|जारी|aage|continue)/i.test(text)) return {end: true};
     if (short && /(किताब|पेज|page|kitaab).*(खोल|दिखा|khol|dikha|open)/i.test(text)) { openFact(fact(scene.lines[i].fact) || scene.facts[0]); return {again: true}; }
-    return {said: text, ...await post('api/reply', {book: path, lang: mem.lang, scene: idx, talk: talk.slice(-20), told: [...told], text})};
+    return {said: text, ...await post('api/reply', {book: path, lang: mem.lang, scene: idx, talk: talk.slice(-20), told: [...told], text, last: turns + 1 >= MOST})};
   })().catch(e => ({why: e.message})).finally(() => ready = true);
   // Most answers come within two seconds. Only a slow one gets the spoken "hmm", and that stops when the answer is ready.
   $(seat(who)).classList.add('think'); show(nb(who), '...', '');
@@ -676,9 +681,9 @@ async function answer(pick, i, me) {
   if (!ready && me === run) { show(nb(who), th.text, th.en); await speak(who, th, me, true, () => ready); $(seat(who)).classList.add('think'); }
   const r = await job; $(seat(who)).classList.remove('think'); if (me !== run) return false;
   if (r.why) { await trouble(r.why, me); return live; } if (r.again) return true; if (!r.lines) return false;
-  r.caught.forEach(x => add('caught', x)); talk.push({who: 'user', text: r.said});
-  for (const l of r.lines) { if (await line(l, me) === false) return false; if (cut) break; }
-  return 'live';
+  r.caught.forEach(x => add('caught', x)); talk.push({who: 'user', text: r.said}); turns++; if (r.close) { hands = false; if (r.end) visitor(); }
+  for (const l of r.lines) { if (await line(l, me, r.close) === false) return false; if (cut && !r.close) break; }
+  if (r.close) cut = null; return r.end ? 'end' : r.close ? 'back' : 'live';
 }
 // Listens until you stop talking, 20 seconds at most (29 for practice, as Saaras hears 30). If you say nothing it gives null and nothing is sent.
 async function record(me, auto, long) {
@@ -689,7 +694,7 @@ async function record(me, auto, long) {
   const ear = ctx?.createMediaStreamSource(mic), meter = ctx?.createAnalyser(), wave = new Float32Array(1024); if (ear) { meter.fftSize = 1024; ear.connect(meter); if (ctx.state === 'suspended') ctx.resume(); }
   const end = new Promise(d => r.onstop = d), stop = how => { out = how; if (r.state === 'recording') r.stop(); };
   $('who').textContent = t('Mic on hai, bolo...');
-  buttons([[t('Bol diya'), () => stop('send'), 'mic rec'], [t('Likho'), () => stop('type'), 'green'], [t('Bas sunna hai'), () => stop('quiet'), 'soft']]);
+  buttons([[t('Bol diya'), () => stop('send'), 'mic rec'], [t('Likho'), () => stop('type'), 'green'], ...(long ? [] : [[t('Bas sunna hai'), () => stop('quiet'), 'soft']])]);
   const bar = $('wait').firstChild; $('wait').hidden = false; r.start();
   const tick = setInterval(() => {
     if (me !== run || stopped()) return stop('quiet'); ms += 50; let loud = 0;
@@ -716,6 +721,72 @@ async function practice(me) {
       st.done3 = r.done; save(); show(nb(r.who), r.text, r.en); await speak(r.who, r, me); await rest(900, me);
     } catch (e) { $(seat(first)).classList.remove('think'); await trouble(e.name === 'NotAllowedError' || e.name === 'NotFoundError' ? 'mic नहीं खुला। लिखकर दिखाओ।' : e.message, me); }
   }
+}
+
+// ================= you become the gossip: your stomach cannot hold it, so you must tell somebody =================
+const canTell = () => live && !scene.practice;
+const visitor = () => canTell() ? scene.came ??= post('api/visit', {book: path, lang: mem.lang, scene: idx}).catch(() => { delete scene.came; return null; }) : null;
+// Six small scenes for the pot on the front page.
+const HEARD = [['a', 'b', 'room', 'fight'], ['b', 'c', 'market', 'fear'], ['c', 'a', 'river', 'sad'], ['a', 'c', 'kitchen', 'secret'], ['b', 'a', 'street', 'joy'], ['c', 'b', 'festival', 'love']].map(([one, two, place, mood]) => ({place, mood, people: [{who: one, does: 'talk'}, {who: two, does: 'think'}]}));
+// Your stomach is a painted clay pot: every piece of news you heard is a small scene on it. ids: what is still inside.
+function belly(ids) {
+  const b = el('div', 'belly'); b.setAttribute('aria-hidden', 'true');
+  b.innerHTML = ART.pot(scene.style, scene.cast, ids.map(id => [id, scene.shots[scene.lines.find(x => x.fact === id)?.shot ?? 0]]));
+  b.append(el('span', 'whose', t('Tumhara pet'))); $('pic').querySelector('.belly')?.remove(); $('pic').append(b); return b;
+}
+// The longer you keep quiet, the more it cracks. Telling closes the cracks again.
+const cracks = (b, n) => { b.dataset.k = n; [1, 2, 3].forEach(i => b.classList.toggle('c' + i, n >= i)); };
+// A stomach that growls, and the small pop of a secret getting out. Made in code, no sound files.
+function noise(growl) {
+  if (!ctx || ctx.state !== 'running') return; const now = ctx.currentTime, o = ctx.createOscillator(), g = ctx.createGain(), secs = growl ? 1.3 : .16;
+  o.type = growl ? 'sawtooth' : 'sine'; const f = ctx.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = growl ? 210 : 2000;
+  if (growl) for (let i = 0; i <= 13; i++) o.frequency.linearRampToValueAtTime(48 + 34 * Math.random(), now + i / 10); else { o.frequency.setValueAtTime(260, now); o.frequency.exponentialRampToValueAtTime(900, now + secs); }
+  g.gain.setValueAtTime(0, now); g.gain.linearRampToValueAtTime(growl ? .32 : .16, now + .04);
+  if (growl) for (let i = 1; i < 12; i++) g.gain.linearRampToValueAtTime(i % 2 ? .08 : .32, now + i / 10);
+  g.gain.linearRampToValueAtTime(0, now + secs); o.connect(f).connect(g).connect(ctx.destination); o.start(); o.stop(now + secs);
+}
+const SKY = [[70, 84, -8, -.86], [322, 72, -22, .8], [128, 42, -14, -.7], [254, 44, -4, .72], [52, 152, -4, -.62], [344, 140, -30, .62], [352, 214, -10, .56], [48, 214, -10, -.56]]; // where each bird stays: x, y, turn, size
+async function letOut(b, ids, all, me) {
+  const inside = () => b.querySelectorAll('.gup:not(.out)').length;
+  for (const id of ids) {
+    const i = b.querySelector(`.gup[data-id="${id}"]:not(.out)`); if (!i) continue; if (me !== run) return;
+    const n = b.querySelectorAll('.gup.out').length, [x, y, turn, size] = SKY[n % 8], g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    i.classList.add('out'); noise(false); cracks(b, Math.max(0, (+b.dataset.k || 0) - 1));
+    g.setAttribute('class', 'bird'); g.style.cssText = `--x:${x}px;--y:${y}px;--x0:${i.dataset.x}px;--y0:${i.dataset.y}px;--t:${turn}deg;--s:${size};--a:${Math.abs(size)}`; g.innerHTML = ART.bird(scene.style, n); b.querySelector('.sky').append(g); await rest(calm ? 60 : 520, me);
+  }
+  if (!inside()) { cracks(b, 0); b.classList.add('light'); }
+}
+// Gives true if you told something. What you passed on, true or false, stays a secret until the diary.
+async function tell(me) {
+  const heard = scene.facts.filter(f => told.has(f.id) || said(scene, f.id)).map(f => f.id), coming = visitor(); if (!heard.length || !coming) return false;
+  const b = belly(heard), growl = () => { if (me !== run) return clearInterval(rumble); if (!stopped() && b.classList.contains('sore')) { noise(true); cracks(b, Math.min(3, (+b.dataset.k || 0) + 1)); } }, rumble = setInterval(growl, 5200); b.classList.add('sore');
+  const choose = list => new Promise(d => { const alive = setInterval(() => { if (me !== run) { clearInterval(alive); d(null); } }, 200), go = x => { clearInterval(alive); d(x); }; buttons(list(go)); });
+  try {
+    sit(); show(t('Pet mein gudgud!'), t('Itni gapshap sun li ki tumhara pet bhara hua matka ban gaya. Kisi ko batao, warna phat jayega!'), ''); growl();
+    if (!await choose(go => [[t('Kisi ko batao'), () => go(true), 'green'], [t('Pet dard manzoor hai'), () => go(null), 'soft']]) || me !== run) return false;
+    const v = await Promise.race([coming, sleep(9000)]); if (me !== run) return false; if (!v) { await trouble('आवाज़ बीच में कट गई। फिर से बोलो।', me); return false; }
+    sit(v.who); show(nb(v.who), v.text, v.en); buttons([]); await speak(v.who, v, me); const words = []; let ask = v;
+    st.tell = {who: v.who, heard, told: [], passed: []}; save();
+    while (me === run) {
+      cut = null; show(nb(v.who), ask.text, ask.en); b.classList.add('sore');
+      const write = go => { buttons([[t('Bas, itna hi'), () => go(null), 'soft']]); $('type').hidden = false; $('typed').value = ''; $('typed').maxLength = 900; $('typed').focus(); $('type').onsubmit = e => { e.preventDefault(); const x = $('typed').value.trim(); if (x) go({text: x}); }; };
+      let pick = await choose(go => [[t('Bolkar batao'), () => go({mic: true}), 'green mic'], [t('Likhkar batao'), () => write(go), 'green'], [t('Bas, itna hi'), () => go(null), 'soft']]);
+      $('typed').maxLength = 300; if (!pick || me !== run) break; buttons([]);
+      try {
+        let text = pick.text; b.classList.remove('sore');
+        if (pick.mic) { let s = await record(me, false, true).finally(micOff); if (me !== run) break; if (!s) continue;
+          if (s === 'type') { show(nb(v.who), ask.text, ask.en); pick = await choose(go => { setTimeout(() => write(go)); return []; }); $('typed').maxLength = 300; if (!pick || me !== run) break; buttons([]); text = pick.text; } else { s = s.sound; show(nb(v.who), '...', ''); $('a').classList.add('think'); text = (await post('api/hear?lang=' + mem.lang, s, s.type)).text; if (me !== run) break; if (!text) throw Error('कुछ सुनाई नहीं दिया। फिर से बोलो।'); } }
+        mine(text); show(nb(v.who), '...', ''); $('a').classList.add('think');
+        const r = await post('api/tell', {book: path, lang: mem.lang, scene: idx, heard, said: [...words, text]}); $('a').classList.remove('think'); if (me !== run) break;
+        st.tell.passed = [...new Set([...st.tell.passed.filter(x => !r.told.includes(x)), ...r.passed])]; st.tell.told = [...new Set([...st.tell.told, ...r.told])].filter(x => !st.tell.passed.includes(x)); save();
+        await letOut(b, [...r.told, ...r.passed], heard.length, me); show(nb(r.who), r.text, r.en); await speak(r.who, r, me); await rest(500, me); $('me').hidden = true;
+        if (!r.more) break; words.push(text, r.text); ask = r;
+      } catch (e) { $('a').classList.remove('think'); $('me').hidden = true; await trouble(e.name === 'NotAllowedError' || e.name === 'NotFoundError' ? 'mic नहीं खुला। लिखकर दिखाओ।' : e.message, me); }
+    }
+    if (me !== run) return false; $('me').hidden = true; const out = st.tell.told.length + st.tell.passed.length, left = heard.length - out; if (!out) return false;
+    b.classList.remove('sore'); if (left <= heard.length / 2) { cracks(b, 0); b.classList.add('light'); }
+    show(t(left <= heard.length / 2 ? 'Aah! Pet halka ho gaya.' : 'Thodi gapshap abhi bhi pet mein hai.'), t('Ab diary mein dekho, tumne sach bataya ya jhooth.'), ''); await rest(2600, me); return true;
+  } finally { clearInterval(rumble); if (me === run) { sit(...scene.tellers); $('me').hidden = true; } }
 }
 
 // ================= before you go: nobody leaves with a lie that the diary has not put right =================
@@ -796,7 +867,7 @@ const openFact = f => { openPage(Math.max(0, scene.text.findIndex(([n]) => n ===
 function diary(trust) {
   st.gold = !!st.gold || perfect(scene, st); st.done = true; delete mem.owed; save(); readToday(); learn(); $('now').hidden = !fresh.length; const lies = scene.facts.filter(f => scene.lies.includes(f.id)), liars = new Set(lies.map(f => scene.lines.find(l => l.fact === f.id)?.who));
   const count = () => [t('Jhooth the {n}, tumne pakde {k}.', {n: lies.length, k: st.found}), trust && t(liars.has(trust) ? '{who} par bharosa? Jhooth unhi ki baaton mein tha!' : '{who} par bharosa sahi tha.', {who: nb(trust)}), st.pages.length ? t('Tumne asli kitaab ke panne khole: {n}.', {n: st.pages.length}) : t('Ab asli panna kholkar dekho.')].filter(Boolean).join(' ');
-  $('score').textContent = count();
+  $('score').textContent = count(); const T = st.tell && st.tell.told.length + st.tell.passed.length ? st.tell : null;
   $('share').textContent = t('Score bhejo');
   $('share').onclick = async () => { const d = {title: 'Kitaab Society', text: t('Kitaab Society mein maine {k} / {n} jhooth pakde. Tum kitne pakdoge?', {k: st.found, n: lies.length}) + (streak() > 1 ? ' 🔥 ' + t('Silsila: {n} din', {n: streak()}) : ''), url: location.href}; try { if (navigator.share) await navigator.share(d); else { await navigator.clipboard.writeText(`${d.text} ${d.url}`); $('share').textContent = t('Score copy ho gaya'); } } catch {} };
   $('notes').replaceChildren(...[...scene.facts].sort((a, b) => scene.lies.includes(b.id) - scene.lies.includes(a.id) || a.book.page - b.book.page).map(f => {
@@ -804,9 +875,12 @@ function diary(trust) {
     if (lie) d.append(hi('heard', f.rumour), el('div', 't', f.rumour_en || ''));
     d.append(hi('', f.fact), el('div', 't', f.fact_en || ''));
     const you = lie ? (st.caught.includes(f.id) ? 'Tumne seedha bata diya!' : sus ? 'Tumhara shaq sahi tha!' : st.fell.includes(f.id) ? 'Tumne bhi maan liya tha.' : 'Yeh nikal gaya.') : sus ? 'Tumhe shaq tha, par yeh sach nikla.' : ''; if (you) d.append(el('div', 'you', t(you)));
+    if (T?.passed.includes(f.id)) { n.classList.add('spread'); d.append(el('div', 'you oops', '📣 ' + t('Yeh jhooth tumne aage bata diya!'))); } else if (T?.told.includes(f.id)) d.append(el('div', 'you', '🗣 ' + t('Tumne yeh sach sahi bataya.')));
     d.append(button(t(lie ? 'Sach jaanna hai? {page} padho' : '{page} padho', {page: unit(story, f.book.page)}), () => { openFact(f); $('score').textContent = count(); }, lie ? '' : 'soft')); n.append(el('span', 'stamp', t(lie ? 'Jhooth' : 'Sach')), d); return n;
   }));
   if (scene.lies.length) $('notes').prepend(el('p', 'prize' + (st.gold ? ' won' : ''), t(st.gold ? 'Sone ka darwaza mil gaya! Ab yeh gali sone ki hai.' : 'Har jhooth pakdo aur sach par shaq mat karo, to darwaza sone ka ho jayega.')));
+  if (T) { const c = el('div', 'tellings'); c.append(el('b', '', t('{who} ko tumne {n} mein se {k} baatein batayi.', {who: nb(T.who), n: T.heard.length, k: T.told.length + T.passed.length})), el('p', T.passed.length ? 'oops' : '', T.passed.length ? t('Tumhare muh se phaile jhooth: {n}', {n: T.passed.length}) : t('Tumne ek bhi jhooth aage nahi phailaya!'))); $('notes').prepend(c); }
+  else if (canTell()) { const c = el('div', 'tellings'); c.append(el('b', '', t('Pet abhi bhi gudgud kar raha hai!')), button(t('Kisi ko batao'), async () => { $('diary').close(); const me = ++run; hushNow(); paused = false; cut = null; told = new Set(); $('pause').hidden = false; await tell(me); if (me === run) { $('pause').hidden = true; diary(trust); } }, 'green')); $('notes').prepend(c); }
   const art = el('div', 'note plain'), about = el('div'); about.append(el('p', '', artLine(scene.style)), el('p', 'sub', craft(scene.style).about()), sources(craft(scene.style))); art.append(about); $('notes').append(art);
   $('whole').hidden = !/^https:\/\//.test(story.link || ''); if (!$('whole').hidden) $('whole').href = story.link;
   $('diary').showModal(); $('diary').scrollTop = 0; show(scene.title, t('गली शांत है। अभी के लिए।'), 'The lane is quiet. For now.'); buttons([[t('Diary kholo'), () => $('diary').showModal(), 'green'], [t('Phir se suno'), play, 'soft'], ...(idx === story.scenes.length - 1 && nextFrom(myBook(path)) ? [[t('Agle panne'), () => location.hash = '#/aage/' + path.slice(5), 'green']] : [])]);
