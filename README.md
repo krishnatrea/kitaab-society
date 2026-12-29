@@ -80,7 +80,7 @@ python3 test_server.py --serve    # then open http://localhost:8131
 
 - Voices are made four lines at a time, only when somebody reaches them, and kept for the next listener.
 - A new book costs about 1 credit per lane before anyone listens, and never more than `KITAAB_BOOK` (8).
-- One day never costs more than `KITAAB_DAILY` (30 by default, 300 on the live site; `inf` means no limit). New books leave `KITAAB_KEEP` (5) of those for live talk.
+- One day never costs more than `KITAAB_DAILY` (30 by default, 800 on the live site; `inf` means no limit). New books leave `KITAAB_KEEP` (5) of those for live talk.
 - Set `KITAAB_CAP` if you also want a limit on the total.
 
 ```bash
