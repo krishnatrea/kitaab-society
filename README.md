@@ -2,7 +2,7 @@
 
 **Your book becomes a neighbourhood that gossips about it. Some of the gossip is false. Can you catch it?**
 
-### [▶ Try it live](https://kitaab-society.fly.dev) · [🎬 Watch the demo (2:31)](https://github.com/krishnatrea/kitaab-society/releases/download/checkpoint-2/kitaab-society-demo.mp4) · [🎙 Hear a live reply (0:16)](https://github.com/krishnatrea/kitaab-society/releases/download/checkpoint-2/checkpoint2-live-reply.mp4)
+### [▶ Try it live](https://kitaab-society.fly.dev) · [🎬 Watch the demo (2:49)](https://github.com/krishnatrea/kitaab-society/releases/download/demo-2/kitaab-society-demo-2.mp4) · [🎙 Hear a live reply (0:16)](https://github.com/krishnatrea/kitaab-society/releases/download/checkpoint-2/checkpoint2-live-reply.mp4)
 
 No account and nothing to install. Works on a phone or a computer, in 11 languages. Best with sound.
 
@@ -60,7 +60,7 @@ flowchart LR
     I -->|Bulbul| F
 ```
 
-**Lies stay safe.** In a skill book, a lie is only ever about something silly that somebody did, never about a rule. Leave a lane early and a note still tells you which lines were lies. The demo video was recorded on December 26, before this change, so its UPI scene shows an older lie that is no longer on the site, and the pot is not in it yet.
+**Lies stay safe.** In a skill book, a lie is only ever about something silly that somebody did, never about a rule. Leave a lane early and a note still tells you which lines were lies.
 
 ## Run it yourself
 
